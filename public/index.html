@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MPCheckUK — MP Spending in Context</title>
+  <meta name="description" content="Explore official UK MP expenses, registered financial interests, voting records, and peer-group spending comparisons from IPSA and UK Parliament datasets." />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Source+Serif+4:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <a href="#mainContent" class="skip-link">Skip to main content</a>
+
+  <!-- Data Source & Open Parliament Licence Banner -->
+  <div id="dataBanner" class="data-banner" role="region" aria-label="Dataset status and official sources">
+    <div class="container data-banner-inner">
+      <div id="dataBannerText" class="data-banner-line">Loading official UK Parliament &amp; IPSA dataset...</div>
+    </div>
+  </div>
+
+  <!-- Site Header & Primary Navigation -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-top-row">
+        <a href="/" id="brandHomeLink" class="brand-link">
+          <span class="brand-mark" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="44" height="44" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#1e293b"/>
+                  <stop offset="100%" stop-color="#0f172a"/>
+                </linearGradient>
+              </defs>
+              <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bgGrad)" stroke="#334155" stroke-width="2"/>
+              <text x="31" y="43" text-anchor="middle" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="25" letter-spacing="-0.5">MP</text>
+              <circle cx="49" cy="15" r="7.5" fill="#10b981" stroke="#182232" stroke-width="2"/>
+              <path d="M45.5 15.2 L47.8 17.5 L52.5 12.8" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <div>
+            <h1 class="brand-title">MPCheckUK</h1>
+            <p class="brand-sub">Check any UK MP's official expenses, registered interests, voting record, and peer-group comparisons.</p>
+          </div>
+        </a>
+        <button
+          type="button"
+          id="themeToggleBtn"
+          class="theme-switch"
+          role="switch"
+          aria-checked="true"
+          aria-label="Toggle light or dark mode"
+          title="Toggle light or dark mode"
+        >
+          <span class="theme-switch-icon theme-switch-icon-moon" aria-hidden="true">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </span>
+          <span class="theme-switch-icon theme-switch-icon-sun" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.2M12 19.8V22M4.93 4.93l1.55 1.55M17.52 17.52l1.55 1.55M2 12h2.2M19.8 12H22M4.93 19.07l1.55-1.55M17.52 6.48l1.55-1.55"/></svg>
+          </span>
+          <span class="theme-switch-thumb" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <button type="button" class="nav-btn" data-view="directory" aria-current="page">Browse MPs</button>
+        <button type="button" class="nav-btn" data-view="compare">Compare MPs</button>
+        <button type="button" class="nav-btn" data-view="methodology">Data &amp; Corrections</button>
+        <button type="button" class="nav-btn" data-view="contact">Contact</button>
+      </nav>
+
+      <!-- Search Bar: MP Name, Constituency, or UK Postcode -->
+      <section class="search-panel" aria-label="Search MPs by name, constituency, or UK postcode">
+        <form id="searchForm" class="search-form">
+          <div class="search-input-wrap">
+            <label for="searchInput" class="sr-only">Search by MP name, constituency, or UK postcode</label>
+            <input
+              id="searchInput"
+              class="search-input"
+              type="search"
+              placeholder="Search by MP name, constituency, or UK postcode (e.g. NW3, SW1A 2AA, M2 5DB, EH9 3DW)..."
+              autocomplete="off"
+            />
+            <button type="button" id="clearSearchBtn" class="search-clear" aria-label="Clear search" hidden>✕</button>
+          </div>
+          <button type="submit" class="btn-primary">Find MP</button>
+        </form>
+
+        <div class="search-hints">
+          <span>Type an MP name, constituency, or UK postcode to look up your MP.</span>
+          <div class="postcode-chips" aria-label="Example UK postcodes">
+            <span>Examples:</span>
+            <button type="button" class="postcode-chip" data-postcode="NW3">NW3</button>
+            <button type="button" class="postcode-chip" data-postcode="SW1A 2AA">SW1A 2AA</button>
+          </div>
+        </div>
+        <div id="postcodeStatus" class="postcode-status" hidden role="status" aria-live="polite"></div>
+      </section>
+    </div>
+  </header>
+
+  <main id="mainContent" class="container main-content" tabindex="-1">
+    <!-- VIEW 1: MP DIRECTORY -->
+    <section id="view-directory" class="view-section" aria-label="MP Directory">
+      <!-- Featured Officeholders & Commons Party Leaders Quick-Access Strip -->
+      <section id="featuredLeadersSection" class="featured-leaders-section" aria-labelledby="featuredLeadersHeading">
+        <div class="featured-leaders-head">
+          <div>
+            <div class="section-kicker">Quick Access</div>
+            <h2 id="featuredLeadersHeading" class="featured-leaders-title">Commons Party Leaders &amp; Key Officeholders</h2>
+            <p class="featured-leaders-sub">
+              Includes sitting House of Commons party leaders and senior parliamentary officeholders, matched by official Parliament Member ID and never selected by spending.
+            </p>
+          </div>
+          <button
+            type="button"
+            id="featuredMethodologyLink"
+            class="btn-secondary"
+            title="Front-page Quick Access cards feature the Prime Minister, Leader of the Opposition, and sitting House of Commons leaders of national political parties active across Great Britain. All featured profiles are matched strictly by official Parliament Member ID and are never selected based on spending figures."
+          >Selection policy &rarr;</button>
+        </div>
+        <div id="featuredLeadersGrid" class="featured-leaders-grid" aria-busy="true">
+          <div class="skeleton-card skeleton-leader" aria-hidden="true"></div>
+          <div class="skeleton-card skeleton-leader" aria-hidden="true"></div>
+          <div class="skeleton-card skeleton-leader" aria-hidden="true"></div>
+          <div class="skeleton-card skeleton-leader" aria-hidden="true"></div>
+          <div class="skeleton-card skeleton-leader" aria-hidden="true"></div>
+          <div class="skeleton-card skeleton-leader" aria-hidden="true"></div>
+          <div class="skeleton-card skeleton-leader" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <div id="kpiGrid" class="summary-strip" aria-label="Directory summary counts">
+        <div class="summary-metric"><span class="summary-metric-label">Showing:</span><span class="summary-metric-value">650 MPs</span></div>
+      </div>
+
+      <section class="filter-bar" aria-label="Directory filters">
+        <div class="filter-grid">
+          <div class="filter-group">
+            <label for="stateFilter">Peer Range Category</label>
+            <select id="stateFilter" class="filter-select">
+              <option value="All">All Peer Range States</option>
+              <option value="Below interquartile range">Below interquartile range (&lt;25th)</option>
+              <option value="Within interquartile range">Within interquartile range (25th–75th)</option>
+              <option value="Above interquartile range">Above interquartile range (75th–90th)</option>
+              <option value="Well above interquartile range">Well above interquartile range (&gt;90th)</option>
+              <option value="Not enough data to compare">Not enough data to compare</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="bandFilter">Westminster Distance Band <button type="button" class="info-tip-btn" aria-label="Explain Westminster Distance Band" data-tip="Groups MPs by how far their constituency sits from Westminster so travel and accommodation allowances are compared fairly among peers with similar geographic needs.">?</button></label>
+            <select id="bandFilter" class="filter-select">
+              <option value="All">All Distance Bands</option>
+              <option value="London">London</option>
+              <option value="Under 100 Miles">Under 100 Miles</option>
+              <option value="100–250 Miles">100–250 Miles</option>
+              <option value="250+ Miles">250+ Miles</option>
+              <option value="Unstable">Unstable across band definitions</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="partyFilter">Parliamentary Party</label>
+            <select id="partyFilter" class="filter-select">
+              <option value="All">All Parties</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="roleFilter">Role / Context Filter</label>
+            <select id="roleFilter" class="filter-select">
+              <option value="All">All MPs</option>
+              <option value="Minister">Government Minister</option>
+              <option value="Committee">Select Committee Member</option>
+              <option value="FirstYear">First year in post</option>
+              <option value="PartYear">Part-year / Excluded</option>
+              <option value="HighCO2">Estimated Flight CO2 &ge; 1t</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="filter-footer">
+          <div id="directoryCount">Loading MPs...</div>
+          <button type="button" id="resetFiltersBtn" class="btn-secondary">Reset filters</button>
+        </div>
+      </section>
+
+      <div id="mpGrid" class="mp-grid" aria-busy="true">
+        <div class="skeleton-card skeleton-mp" aria-hidden="true"></div>
+        <div class="skeleton-card skeleton-mp" aria-hidden="true"></div>
+        <div class="skeleton-card skeleton-mp" aria-hidden="true"></div>
+        <div class="skeleton-card skeleton-mp" aria-hidden="true"></div>
+        <div class="skeleton-card skeleton-mp" aria-hidden="true"></div>
+        <div class="skeleton-card skeleton-mp" aria-hidden="true"></div>
+        <div class="skeleton-card skeleton-mp" aria-hidden="true"></div>
+        <div class="skeleton-card skeleton-mp" aria-hidden="true"></div>
+        <div class="skeleton-card skeleton-mp" aria-hidden="true"></div>
+      </div>
+      <nav id="paginationBar" class="pagination-bar" aria-label="MP Directory pagination" hidden></nav>
+      <div id="directoryEmpty" class="empty-state" hidden>
+        No MPs match the selected filters. Try resetting filters or broadening your search term.
+      </div>
+    </section>
+
+    <!-- VIEW 2: MP PROFILE PAGE (7 REQUIRED SECTIONS) -->
+    <section id="view-profile" class="view-section" hidden aria-label="MP Profile">
+      <div class="profile-top-bar">
+        <button type="button" id="backToDirectoryBtn" class="btn-secondary">← Back to MP Directory</button>
+        <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+          <button type="button" id="compareThisMpBtn" class="btn-secondary">Compare with another MP</button>
+          <button type="button" id="openShareCardBtn" class="btn-secondary">Download / Copy Share Card (PNG)</button>
+        </div>
+      </div>
+
+      <nav class="section-jump-nav" aria-label="Jump to MP profile section">
+        <a href="#sec-overview">1. Overview &amp; Context</a>
+        <a href="#sec-expenses">2. Discretionary Expenses</a>
+        <a href="#sec-staffing">3. Demand-Led &amp; Staffing</a>
+        <a href="#sec-interests">4. Declared Interests</a>
+        <a href="#sec-activity">5. Activity &amp; Voting</a>
+        <a href="#sec-sources">6. Sources &amp; Corrections</a>
+      </nav>
+
+      <div id="profileContainer"></div>
+    </section>
+
+    <!-- VIEW 3: COMPARE TWO MPs -->
+    <section id="view-compare" class="view-section" hidden aria-label="Compare Two MPs">
+      <div class="profile-section">
+        <div class="section-kicker">Side-by-Side Comparison</div>
+        <h2>Compare Two MPs</h2>
+        <p style="color: var(--text-secondary);">
+          Compare two MPs across role, tenure, Westminster distance peer group, multi-year discretionary totals, separated staffing context, and declared financial interests.
+        </p>
+
+        <div class="compare-selectors">
+          <div class="filter-group">
+            <label for="compareSelectA">First MP</label>
+            <select id="compareSelectA" class="filter-select"></select>
+          </div>
+          <div class="filter-group">
+            <label for="compareSelectB">Second MP</label>
+            <select id="compareSelectB" class="filter-select"></select>
+          </div>
+        </div>
+
+        <div id="compareResult"></div>
+      </div>
+    </section>
+
+    <!-- VIEW 4: DATA & METHODOLOGY + PUBLIC CHANGELOG -->
+    <section id="view-methodology" class="view-section" hidden aria-label="Data, Methodology, and Changelog">
+      <div id="methodologyContainer"></div>
+
+      <section id="changelogSection" class="profile-section" aria-labelledby="changelogHeading">
+        <div class="section-kicker">Accountability &amp; Accuracy</div>
+        <h2 id="changelogHeading">Public Changelog</h2>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Scope</th>
+                <th>Summary of Change</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>2026-12-08</code></td>
+                <td>Usability &amp; SEO v2.2</td>
+                <td>Added Cloudflare Worker SSR meta/JSON-LD for all 650 <code>/mp/{id}</code> profiles, neutral 0–100th peer percentile spectrum bars, plain-English <code>?</code> tooltips, filtered CSV export, and direct Hansard spoken contribution links.</td>
+                <td>Published</td>
+              </tr>
+              <tr>
+                <td><code>2026-12-08</code></td>
+                <td>Activity v2.1</td>
+                <td>Added Section 5 (Parliamentary Activity &amp; Voting) using UK Parliament Commons Votes, Written Questions (with expandable official ministerial answers), and Committees APIs, strictly separated from financial metrics.</td>
+                <td>Published</td>
+              </tr>
+              <tr>
+                <td><code>2026-12-08</code></td>
+                <td>Methodology v2.0.0</td>
+                <td>Launched neutral 5-state interquartile scale, sensitivity checks, strict Member ID joins, and IPSA <code>totalSpend</code> reconciliation.</td>
+                <td>Published</td>
+              </tr>
+              <tr>
+                <td><code>2026-12-08</code></td>
+                <td>Non-sitting MPs</td>
+                <td>Verified £0.00 drawn salary for Sinn Féin MPs and excluded non-sitting and Chair/Deputy roles from peer comparisons.</td>
+                <td>Verified</td>
+              </tr>
+              <tr>
+                <td><code>2026-12-08</code></td>
+                <td>Standards Records</td>
+                <td>Noted HTTP 403 blocks on <code>www.parliament.uk</code> HTML pages and included official rectifications via <code>interests-api.parliament.uk</code>.</td>
+                <td>Documented</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+
+    <!-- VIEW 5: CONTACT, CORRECTIONS & SUGGESTIONS -->
+    <section id="view-contact" class="view-section" hidden aria-label="Contact, Corrections, and Right of Reply">
+      <section id="correctionsSection" class="profile-section" aria-labelledby="correctionsHeading">
+        <div class="section-kicker">Accountability &amp; Accuracy</div>
+        <h2 id="correctionsHeading">Corrections &amp; Right-of-Reply Policy</h2>
+        <p>
+          <strong>MPCheckUK — MP Spending in Context</strong> republishes official figures from the Independent Parliamentary Standards Authority (IPSA) and UK Parliament APIs without editorial commentary or scoring verdicts.
+        </p>
+        <p>
+          If an MP, member of staff, or member of the public spots a transcription issue, a missing parliamentary role, an IPSA repayment/amendment not yet reflected in the latest bulk CSV, or wishes to add a factual Right-of-Reply note, please report it citing the official Parliament Member ID and source release link.
+        </p>
+
+        <div id="contactFormCard" class="contact-form-card">
+          <h3 style="margin-top: 0;">Contact, Corrections &amp; Suggestions</h3>
+          <p class="kpi-sub" style="margin-top: 0; margin-bottom: 0.9rem;">
+            Zero tracking or cookies — messages are submitted directly to the MPCheckUK team without reloading the page.
+          </p>
+          <form id="contactForm" class="contact-form" novalidate>
+            <input type="hidden" name="access_key" value="80dfd8b9-3caa-40e5-b168-37a2d74e146f" />
+            <input type="hidden" name="from_name" value="MPCheckUK Website" />
+            <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" />
+
+            <div class="contact-form-grid">
+              <div class="contact-field">
+                <label for="contactTopic">Topic</label>
+                <select id="contactTopic" name="topic" class="filter-select" required>
+                  <option value="Data Correction / Right-of-Reply">Data Correction / Right-of-Reply</option>
+                  <option value="Feature Suggestion">Feature Suggestion</option>
+                  <option value="General Feedback">General Feedback</option>
+                </select>
+              </div>
+
+              <div class="contact-field">
+                <label for="contactMpRef">MP Name, ID, or Page URL (optional)</label>
+                <input
+                  id="contactMpRef"
+                  name="mp_reference"
+                  type="text"
+                  class="contact-input"
+                  placeholder="e.g. Andy Burnham (#1427) or https://mpcheck.uk/mp/1427"
+                />
+              </div>
+            </div>
+
+            <div class="contact-field">
+              <label for="contactEmail">Your email (optional, if you'd like a reply)</label>
+              <input
+                id="contactEmail"
+                name="email"
+                type="email"
+                class="contact-input"
+                placeholder="name@example.com"
+                autocomplete="email"
+              />
+            </div>
+
+            <div class="contact-field">
+              <label for="contactMessage">Message <span aria-hidden="true">*</span></label>
+              <textarea
+                id="contactMessage"
+                name="message"
+                rows="4"
+                class="contact-textarea"
+                placeholder="Describe the correction, source link, right-of-reply note, or suggestion..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="contact-actions">
+              <button type="submit" id="contactSubmitBtn" class="btn-primary">Send Message</button>
+              <div id="contactFormStatus" class="contact-status" hidden role="status" aria-live="polite"></div>
+            </div>
+          </form>
+
+          <p class="contact-email-fallback">
+            MPs' offices, researchers, or journalists who prefer email can contact us directly at
+            <a href="mailto:contact@mpcheck.uk">contact@mpcheck.uk</a>
+            <button type="button" id="copyContactEmailBtn" class="btn-secondary copy-inline-btn" aria-label="Copy contact@mpcheck.uk to clipboard">Copy</button>
+          </p>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <!-- Site Footer with Buy Me a Coffee Support Bar & Open Parliament Licence -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="coffee-bar">
+        <p class="coffee-text">
+          This civic transparency tool is 100% free with no signups or tracking. If it helped you check your MP's record today, consider buying me a coffee to help keep the servers and data updates running.
+        </p>
+        <a
+          class="btn-coffee"
+          href="https://buymeacoffee.com/mpcheckuk"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Buy Me a Coffee
+        </a>
+      </div>
+
+      <div class="footer-meta">
+        <span>
+          MPCheckUK — MP Spending in Context · Contains Parliamentary information licensed under the
+          <a href="https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/" target="_blank" rel="noopener noreferrer">Open Parliament Licence v3.0</a>
+          and IPSA official releases ·
+          <a href="#contact" id="footerContactLink">Contact</a> ·
+          <a href="mailto:contact@mpcheck.uk">contact@mpcheck.uk</a>
+        </span>
+        <span id="footerGeneratedAt"></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Neutral 1200x675 PNG Share Card Modal -->
+  <dialog id="shareModal" class="civic-modal" aria-labelledby="shareModalTitle">
+    <div class="modal-header">
+      <h2 id="shareModalTitle">MPCheckUK Neutral Summary Card (1200&times;675 PNG)</h2>
+      <button type="button" id="closeShareModalBtn" class="btn-secondary" aria-label="Close dialog">Close</button>
+    </div>
+    <div class="modal-body">
+      <img id="sharePreviewImg" class="share-preview-img" alt="Neutral factual summary card preview for the selected MP" />
+      <canvas id="shareCanvas" width="1200" height="675" hidden></canvas>
+      <div class="modal-actions">
+        <button type="button" id="downloadSharePngBtn" class="btn-secondary">Download PNG Card</button>
+        <button type="button" id="copyShareImageBtn" class="btn-secondary">Copy Card Image</button>
+        <button type="button" id="copyShareTextBtn" class="btn-secondary">Copy Factual Summary Text</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div id="infoTipPopover" class="info-tip-popover" role="tooltip" hidden></div>
+  <div id="toast" class="toast" hidden role="status" aria-live="polite"></div>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+# MPCheckUK — MP Spending in Context
+> Official, neutral UK parliamentary transparency reference covering all 650 sitting House of Commons MPs: IPSA business costs (2023–27), Register of Members' Financial Interests, Commons voting records, Written Questions with official ministerial answers, and active Select Committees.
+
+All records are matched strictly by official UK Parliament numeric Member ID and republished without editorial scoring or verdict labels under the Open Parliament Licence v3.0 and IPSA Publication Terms.
+
+## Site Navigation
+- [MP Directory](https://mpcheck.uk/): Search and filter all 650 sitting UK MPs by name, constituency, UK postcode, party, parliamentary role, or Westminster distance band.
+- [Compare Two MPs](https://mpcheck.uk/#compare): Side-by-side comparison of official IPSA multi-year spending, peer-group interquartile position, declared interests, and role context.
+- [Data, Methodology & Public Changelog](https://mpcheck.uk/#methodology): Full peer-group thresholds, sensitivity checks, IPSA totalSpend reconciliation tables, and known limitations.
+- [Contact & Right-of-Reply](https://mpcheck.uk/#contact): Report data corrections, IPSA repayments, or right-of-reply notes.
+
+## Public Machine-Readable Datasets (JSON)
+- [All 650 MPs Summary Dataset](https://mpcheck.uk/data/mps.json): Complete index of all 650 sitting MPs with salary, multi-year IPSA summaries, peer-group percentiles, Register of Interests totals, and parliamentary activity summaries.
+- [Methodology & Reconciliation Metadata](https://mpcheck.uk/data/methodology.json): Committed config thresholds, peer-band statistics, IPSA totalSpend reconciliation, and pilot validation results.
+- [MP Profile Pages Pattern](https://mpcheck.uk/sitemap.xml): Canonical `/mp/{member_id}` profile URLs for all 650 MPs (individual itemized claims live at `/data/claims/{member_id}.json` and voting/questions/committees live at `/data/activity/{member_id}.json`).
+
+## Official Licences & Attribution
+- [Open Parliament Licence v3.0](https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/): UK Parliament Members, Interests, Commons Votes, Written Questions, and Committees APIs.
+- [IPSA Annual Publications](https://www.theipsa.org.uk/mp-staffing-business-costs/annual-publications): Independent Parliamentary Standards Authority business costs and pay data.

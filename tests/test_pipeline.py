@@ -1,0 +1,366 @@
+"""Unit and validation tests for MP Spending in Context (MPCheckUK)."""
+
+from __future__ import annotations
+
+import json
+import sqlite3
+import tempfile
+import unittest
+from datetime import date
+from pathlib import Path
+
+from fetch_data import run_pipeline
+from pipeline.config import load_config
+from pipeline.emissions import estimate_mp_emissions
+from pipeline.expenses import aggregate_mp_expenses, classify_ipsa_budget_bucket
+from pipeline.interests_analysis import analyze_member_interests
+from pipeline.peer_analysis import (
+    compute_robust_group_stats,
+    evaluate_edge_cases,
+    percentile_rank,
+    run_peer_comparison,
+    was_in_parliament_on_date,
+)
+from pipeline.validation import validate_pilot_sample
+
+
+class MemberIdJoinAndBudgetLineTests(unittest.TestCase):
+    def setUp(self) -> None:
+        self.cfg = load_config()
+
+    def test_budget_line_separation_excludes_staffing_and_demand_led(self) -> None:
+        self.assertEqual(classify_ipsa_budget_bucket("Office Costs", "Stationery & printing", self.cfg), "discretionary")
+        self.assertEqual(classify_ipsa_budget_bucket("Accommodation", "Rent", self.cfg), "discretionary")
+        self.assertEqual(classify_ipsa_budget_bucket("MP Travel", "Rail", self.cfg), "discretionary")
+
+        self.assertEqual(classify_ipsa_budget_bucket("Staffing", "Payroll", self.cfg), "staffing")
+        self.assertEqual(classify_ipsa_budget_bucket("Staff Travel", "Rail", self.cfg), "staffing")
+        self.assertEqual(classify_ipsa_budget_bucket("Office Costs", "Pooled staffing services", self.cfg), "staffing")
+
+        self.assertEqual(classify_ipsa_budget_bucket("Office Costs", "Security equipment", self.cfg), "demand_led")
+        self.assertEqual(classify_ipsa_budget_bucket("Office Costs", "Disability assistance", self.cfg), "demand_led")
+        self.assertEqual(classify_ipsa_budget_bucket("Dependant Travel", "Rail", self.cfg), "demand_led")
+
+    def test_strict_member_id_join_ignores_name_only_matches(self) -> None:
+        mps_meta = {
+            101: {"member_id": 101, "name": "Alex Smith", "constituency_changed_2024": False},
+        }
+        ipsa_data = {
+            "claims_by_year": {
+                "2025-26": [
+                    {
+                        "member_id": 101,
+                        "financial_year": "2025-26",
+                        "ipsa_category": "Office Costs",
+                        "cost_type": "Rent",
+                        "amount_claimed": 1000.0,
+                        "amount_paid": 1000.0,
+                    },
+                    {
+                        # Same name, different Member ID -> MUST NOT join to 101
+                        "member_id": 99999,
+                        "financial_year": "2025-26",
+                        "ipsa_category": "Office Costs",
+                        "cost_type": "Rent",
+                        "amount_claimed": 50000.0,
+                        "amount_paid": 50000.0,
+                    },
+                ]
+            },
+            "total_spend_by_year": {},
+        }
+        expenses_by_id, recon = aggregate_mp_expenses(
+            [101], mps_meta, ipsa_data, self.cfg, "2026-12-08T00:00:00+00:00"
+        )
+        self.assertEqual(expenses_by_id[101]["primary_year_summary"]["discretionary_gbp"], 1000.0)
+        self.assertEqual(recon["unmatched_former_mp_claims_count"], 1)
+
+
+class PeerBandingSensitivityAndEdgeCaseTests(unittest.TestCase):
+    def setUp(self) -> None:
+        self.cfg = load_config()
+        self.ref_date = date(2026, 12, 8)
+
+    def _make_mp(
+        self,
+        mid: int,
+        lat: float,
+        lon: float,
+        disc_gbp: float,
+        party: str = "Labour",
+        start_date: str = "2019-12-12",
+        seat_start: str = "2024-07-04",
+        is_chair: bool = False,
+    ) -> dict:
+        return {
+            "member_id": mid,
+            "name": f"MP {mid}",
+            "party": party,
+            "constituency": f"Seat {mid}",
+            "coordinates": {"latitude": lat, "longitude": lon},
+            "membership_start_date": seat_start,
+            "earliest_commons_start_date": start_date,
+            "representations": [{"constituency": f"Seat {mid}", "constituency_id": mid}],
+            "is_chair_or_deputy": is_chair,
+            "salary": {
+                "base_salary_gbp": 93903.96,
+                "additional_salary_gbp": 0.0,
+                "additional_salary_reason": None,
+                "total_parliamentary_salary_gbp": 93903.96,
+                "salary_year": "2025-26",
+                "is_standard_default": False,
+            },
+            "expenses": {
+                "primary_year": "2025-26",
+                "primary_year_summary": {
+                    "discretionary_gbp": disc_gbp,
+                    "non_office_discretionary_gbp": disc_gbp * 0.5,
+                    "staffing_gbp": 150000.0,
+                    "demand_led_gbp": 2500.0,
+                },
+            },
+            "interests": {
+                "entry_count_counted": 0,
+                "total_declared_gbp": 0.0,
+            },
+            "source_links": {
+                "parliament_profile": f"https://members.parliament.uk/member/{mid}/contact"
+            },
+        }
+
+    def test_robust_percentile_and_iqr(self) -> None:
+        stats = compute_robust_group_stats([10.0, 20.0, 30.0, 40.0, 50.0])
+        self.assertEqual(stats["min_gbp"], 10.0)
+        self.assertEqual(stats["q25_gbp"], 20.0)
+        self.assertEqual(stats["median_gbp"], 30.0)
+        self.assertEqual(stats["q75_gbp"], 40.0)
+        self.assertEqual(stats["iqr_gbp"], 20.0)
+        self.assertEqual(stats["max_gbp"], 50.0)
+        self.assertEqual(percentile_rank([10.0, 20.0, 30.0, 40.0, 50.0], 30.0), 50.0)
+
+    def test_edge_cases_speaker_sinn_fein_part_year_first_year(self) -> None:
+        # Speaker -> Not enough data to compare
+        sp = self._make_mp(1, 53.65, -2.63, 25000.0, party="Speaker", is_chair=True)
+        e_sp = evaluate_edge_cases(sp, self.cfg, self.ref_date)
+        self.assertFalse(e_sp["eligible_for_peer_comparison"])
+
+        # Sinn Fein -> Not enough data to compare
+        sf = self._make_mp(2, 54.59, -5.93, 20000.0, party="Sinn Féin")
+        e_sf = evaluate_edge_cases(sf, self.cfg, self.ref_date)
+        self.assertFalse(e_sf["eligible_for_peer_comparison"])
+
+        # Part-year by-election MP -> Not enough data to compare + First year in post
+        py = self._make_mp(3, 51.50, -0.12, 4000.0, start_date="2026-05-01", seat_start="2026-05-01")
+        e_py = evaluate_edge_cases(py, self.cfg, self.ref_date)
+        self.assertFalse(e_py["eligible_for_peer_comparison"])
+        self.assertTrue(e_py["is_part_year"])
+        self.assertTrue(e_py["is_first_year"])
+
+        # Full-year MP whose latestHouseMembership.membershipStartDate was refreshed mid-year -> NOT part-year
+        full_yr = self._make_mp(4, 51.79, 1.15, 22000.0, start_date="2024-07-04", seat_start="2025-10-01")
+        e_full = evaluate_edge_cases(full_yr, self.cfg, self.ref_date)
+        self.assertFalse(e_full["is_part_year"])
+        self.assertTrue(e_full["eligible_for_peer_comparison"])
+
+        # Non-sitting MP with £0 salary passes pilot validation
+        sf["salary"]["base_salary_gbp"] = 0.0
+        scored_sf, _ = run_peer_comparison([sf], self.cfg, self.ref_date)
+        res = validate_pilot_sample(scored_sf, self.cfg)
+        self.assertTrue(res["all_invariants_passed"])
+
+    def test_returning_mp_with_gap_excluded_from_prior_fy(self) -> None:
+        # Returning MP (e.g. served 2001-2017, returned via June 2026 by-election)
+        ret_mp = self._make_mp(1427, 53.54, -2.63, 0.0, start_date="2001-06-07", seat_start="2026-06-18")
+        ret_mp["constituency"] = "Makerfield"
+        ret_mp["representations"] = [
+            {"constituency": "Makerfield", "constituency_id": 4165, "start_date": "2026-06-18", "end_date": None},
+            {"constituency": "Leigh", "constituency_id": 3573, "start_date": "2010-05-06", "end_date": "2017-05-03"},
+            {"constituency": "Leigh", "constituency_id": 1738, "start_date": "2001-06-07", "end_date": "2010-05-06"},
+        ]
+        ret_mp["expenses"]["multi_year"] = [
+            {"financial_year": "2023-24", "claim_count": 0, "discretionary_gbp": 0.0},
+            {"financial_year": "2024-25", "claim_count": 0, "discretionary_gbp": 0.0},
+            {"financial_year": "2025-26", "claim_count": 0, "discretionary_gbp": 0.0},
+            {"financial_year": "2026-27", "claim_count": 0, "discretionary_gbp": 0.0},
+        ]
+        edge = evaluate_edge_cases(ret_mp, self.cfg, self.ref_date)
+        self.assertFalse(edge["eligible_for_peer_comparison"])
+        self.assertFalse(edge["in_office_primary_fy"])
+        self.assertEqual(edge["days_in_primary_fy"], 0)
+        self.assertIn("seat started Jun 2026", edge["exclusion_reason"])
+        self.assertIn("Mayor of Greater Manchester", edge["tenure_note"])
+        by_yr = {y["financial_year"]: y for y in ret_mp["expenses"]["multi_year"]}
+        self.assertFalse(by_yr["2023-24"]["in_office"])
+        self.assertFalse(by_yr["2024-25"]["in_office"])
+        self.assertFalse(by_yr["2025-26"]["in_office"])
+        self.assertTrue(by_yr["2026-27"]["in_office"])
+
+    def test_burnham_pre_seat_division_not_merged_across_multiyear_gap(self) -> None:
+        # Andy Burnham served 2001-2017, then returned 2026-06-18 (9-year gap > 90 days)
+        burnham = self._make_mp(1427, 53.54, -2.63, 0.0, start_date="2001-06-07", seat_start="2026-06-18")
+        burnham["representations"] = [
+            {"constituency": "Makerfield", "constituency_id": 4165, "start_date": "2026-06-18", "end_date": None},
+            {"constituency": "Leigh", "constituency_id": 3573, "start_date": "2010-05-06", "end_date": "2017-05-03"},
+            {"constituency": "Leigh", "constituency_id": 1738, "start_date": "2001-06-07", "end_date": "2010-05-06"},
+        ]
+        # Divisions during gap before 2026-06-18 MUST be "Not in Parliament on this date" (False)
+        self.assertFalse(was_in_parliament_on_date(burnham, "2025-03-19"))
+        self.assertFalse(was_in_parliament_on_date(burnham, "2026-06-01"))
+        # Division after returning on 2026-06-18 MUST be in Parliament (True)
+        self.assertTrue(was_in_parliament_on_date(burnham, "2026-11-04"))
+
+        # Continuous MP across 35-day 2024 dissolution (e.g., Caroline Nokes since 2010) stays True
+        nokes = self._make_mp(4048, 50.99, -1.50, 25000.0, start_date="2010-05-06", seat_start="2024-07-04")
+        nokes["representations"] = [
+            {"constituency": "Romsey and Southampton North", "constituency_id": 4264, "start_date": "2024-07-04", "end_date": None},
+            {"constituency": "Romsey and Southampton North", "constituency_id": 3704, "start_date": "2010-05-06", "end_date": "2024-05-30"},
+        ]
+        self.assertTrue(was_in_parliament_on_date(nokes, "2024-03-01"))
+        self.assertTrue(was_in_parliament_on_date(nokes, "2024-06-15"))
+        self.assertTrue(was_in_parliament_on_date(nokes, "2025-03-19"))
+
+    def test_min_peer_size_merge_and_sensitivity_unstable(self) -> None:
+        # Create 18 London MPs (<= 16 miles) with spend 1000..18000
+        # Create 18 Under-100 MPs (~45 miles) with spend 20000..37000
+        # Place 1 boundary MP at ~18 miles (Under 100 in primary, London in alternative!) with spend 15500:
+        #   In primary (Under 100: 20k..37k), 15500 is lowest -> "Within peer range"
+        #   In alternative (London: 1k..18k), 15500 is top -> "Above peer range" / "Well above peer range" -> UNSTABLE!
+        mps = []
+        for i in range(18):
+            mps.append(self._make_mp(100 + i, 51.507, -0.127, 1000.0 * (i + 1)))
+        for i in range(18):
+            mps.append(self._make_mp(200 + i, 50.822, -0.137, 20000.0 + 1000.0 * i))
+        # Boundary MP ~18 miles away from Westminster (latitude ~51.76, lon -0.12)
+        mps.append(self._make_mp(999, 51.76, -0.12, 15500.0))
+
+        # Add 2 MPs in 250+ Miles (< min_peer_group_size=15 -> should merge with Under 100 Miles!)
+        mps.append(self._make_mp(301, 55.92, -3.17, 25000.0))
+        mps.append(self._make_mp(302, 57.12, -2.12, 26000.0))
+
+        scored, peer_summary = run_peer_comparison(mps, self.cfg, self.ref_date)
+        by_id = {m["member_id"]: m for m in scored}
+
+        # Verify boundary MP 999 changed comparison category -> marked Unstable & assigned_band_label is None
+        self.assertEqual(by_id[999]["comparison"]["comparison_stability"], "Unstable")
+        self.assertIsNone(by_id[999]["comparison"]["assigned_band_label"])
+
+        # Verify small 250+ Miles band (<15 peers) merged cleanly into adjacent band
+        self.assertNotEqual(peer_summary["band_merge_map"]["250+ Miles"], "250+ Miles")
+
+
+class InterestsAndEmissionsTests(unittest.TestCase):
+    def setUp(self) -> None:
+        self.cfg = load_config()
+
+    def test_zero_double_counting_late_flag_and_committee_overlap(self) -> None:
+        mps_meta = {
+            501: {
+                "member_id": 501,
+                "name": "Committee MP",
+                "profile_url": "https://members.parliament.uk/member/501/contact",
+                "committee_memberships": [
+                    {
+                        "committee_id": 99,
+                        "name": "Energy Security and Net Zero Committee",
+                        "is_current": True,
+                        "source_url": "https://committees.parliament.uk/committee/99/",
+                    }
+                ],
+            }
+        }
+        raw_interests = [
+            {
+                "id": 10,
+                "parentInterestId": None,
+                "member": {"id": 501},
+                "category": {"name": "Employment and earnings"},
+                "summary": "Adviser to Green Power Energy Ltd (£10,000 annual retainer)",
+                "registrationDate": "2026-03-01",
+                "publishedDate": "2026-03-05",
+                "rectified": False,
+                "fields": [{"name": "StartDate", "value": "2026-01-01"}],  # 59 days -> late!
+            },
+            {
+                # Child payment linked to parent 10: parent 10 must NOT also be summed
+                "id": 11,
+                "parentInterestId": 10,
+                "member": {"id": 501},
+                "category": {"name": "Employment and earnings - Ad hoc payments"},
+                "summary": "Payment received for Green Power Energy Ltd advisory session",
+                "registrationDate": "2026-04-15",
+                "publishedDate": "2026-04-18",
+                "rectified": True,
+                "rectifiedDetails": "Late declaration rectified",
+                "fields": [
+                    {"name": "Value", "value": "2500.00"},
+                    {"name": "ReceivedDate", "value": "2026-02-01"},  # 73 days -> late!
+                ],
+            },
+        ]
+        res = analyze_member_interests([501], mps_meta, raw_interests, self.cfg, "2026-12-08T00:00:00Z")
+        info = res[501]
+        # Only child payment 2500.00 counted (parent 10 container excluded from totals)
+        self.assertEqual(info["total_declared_gbp"], 2500.0)
+        self.assertEqual(info["entry_count_counted"], 1)
+        self.assertEqual(info["late_registration_count"], 2)
+        self.assertEqual(info["rectified_count"], 1)
+        # Documented overlap emitted citing committee & interest
+        self.assertEqual(len(info["committee_overlap_notes"]), 1)
+        self.assertEqual(info["committee_overlap_notes"][0]["domain"], "Energy & Net Zero")
+
+    def test_emissions_estimator(self) -> None:
+        mp = {"coordinates": {"latitude": 57.15, "longitude": -2.09}}
+        claims = [
+            {
+                "ipsa_category": "MP Travel",
+                "cost_type": "Air travel",
+                "financial_year": "2025-26",
+                "date": "2025-09-10",
+                "short_description": "Aberdeen to London return",
+                "details": "Economy flight",
+                "source_url": "https://www.theipsa.org.uk",
+            }
+        ]
+        emis = estimate_mp_emissions(mp, claims, [])
+        self.assertEqual(emis["methodology_label"], "Estimated CO2e (UK Gov DESNZ factors)")
+        self.assertGreater(emis["total_kg_co2e"], 200.0)
+
+
+class OfflinePipelineIntegrationTests(unittest.TestCase):
+    def test_offline_pipeline_exports_and_validation(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_dir = Path(tmp)
+            result = run_pipeline(
+                offline=True,
+                save_snapshots=False,
+                db_path=tmp_dir / "mp_tracker.db",
+                json_path=tmp_dir / "mps.json",
+                methodology_path=tmp_dir / "methodology.json",
+            )
+            self.assertEqual(result["mp_count"], 16)
+            mps_doc = json.loads((tmp_dir / "mps.json").read_text(encoding="utf-8"))
+            meth_doc = json.loads((tmp_dir / "methodology.json").read_text(encoding="utf-8"))
+
+            self.assertEqual(mps_doc["metadata"]["brand_slug"], "MPCheckUK")
+            self.assertTrue(mps_doc["metadata"]["claims_lazy_loaded"])
+            self.assertTrue(meth_doc["pilot_sample_validation"]["all_invariants_passed"])
+            for mp in mps_doc["mps"]:
+                self.assertNotIn("traffic_light", mp)
+                self.assertNotIn("all_claims", mp["expenses"])
+                self.assertIn("claims_file", mp["expenses"])
+                claim_file = tmp_dir / "claims" / f"{mp['member_id']}.json"
+                self.assertTrue(claim_file.exists())
+                claim_data = json.loads(claim_file.read_text(encoding="utf-8"))
+                self.assertEqual(claim_data["member_id"], mp["member_id"])
+                self.assertIn(mp["comparison"]["comparison_category"], mps_doc["metadata"]["comparison_states"])
+
+            conn = sqlite3.connect(str(tmp_dir / "mp_tracker.db"))
+            try:
+                cnt = conn.execute("SELECT COUNT(*) FROM mps").fetchone()[0]
+                self.assertEqual(cnt, 16)
+            finally:
+                conn.close()
+
+
+if __name__ == "__main__":
+    unittest.main()

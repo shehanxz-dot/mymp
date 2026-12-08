@@ -1,0 +1,206 @@
+{
+  "project_name": "MP Spending in Context",
+  "brand_slug": "MPCheckUK",
+  "schema_version": "2.0.0",
+  "licences": {
+    "parliament": {
+      "name": "Open Parliament Licence v3.0",
+      "url": "https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/",
+      "attribution": "Contains Parliamentary information licensed under the Open Parliament Licence v3.0."
+    },
+    "ipsa": {
+      "name": "IPSA Publication Terms",
+      "url": "https://www.theipsa.org.uk/mp-staffing-business-costs/annual-publications",
+      "attribution": "Expense and remuneration data published by the Independent Parliamentary Standards Authority (IPSA)."
+    },
+    "postcodes": {
+      "name": "Postcodes.io (OS OpenData / ONS)",
+      "url": "https://postcodes.io/",
+      "attribution": "Contains OS data and ONS postcode directory data."
+    }
+  },
+  "sources": {
+    "members_api_search": "https://members-api.parliament.uk/api/Members/Search",
+    "members_api_base": "https://members-api.parliament.uk/api/Members",
+    "constituency_geometry": "https://members-api.parliament.uk/api/Location/Constituency/{constituency_id}/Geometry",
+    "interests_api": "https://interests-api.parliament.uk/api/v1/Interests",
+    "commons_votes_api": "https://commonsvotes-api.parliament.uk/data/divisions.json/search",
+    "commons_division_detail": "https://commonsvotes-api.parliament.uk/data/division/{division_id}.json",
+    "postcodes_api": "https://api.postcodes.io/postcodes",
+    "ipsa_publications": "https://www.theipsa.org.uk/mp-staffing-business-costs/annual-publications",
+    "ipsa_individual_costs": "https://www.theipsa.org.uk/api/download?type=individualBusinessCosts&year={year_code}",
+    "ipsa_total_spend": "https://www.theipsa.org.uk/api/download?type=totalSpend&year={year_code}",
+    "ipsa_other_info": "https://www.theipsa.org.uk/api/download?type=otherInfo&year={year_code}",
+    "ipsa_pay_and_pensions": "https://www.theipsa.org.uk/mps-pay-and-pensions",
+    "standards_commissioner": "https://www.parliament.uk/mps-lords-and-offices/standards-and-financial-interests/parliamentary-commissioner-for-standards/complaints-and-investigations/"
+  },
+  "financial_years": {
+    "primary_comparison_year": "2025-26",
+    "primary_comparison_code": "25_26",
+    "primary_year_start": "2025-04-01",
+    "primary_year_end": "2026-03-31",
+    "multi_year_codes": [
+      { "code": "23_24", "label": "2023-24", "is_complete": true, "has_total_spend": true },
+      { "code": "24_25", "label": "2024-25", "is_complete": true, "has_total_spend": true },
+      { "code": "25_26", "label": "2025-26", "is_complete": true, "has_total_spend": true },
+      { "code": "26_27", "label": "2026-27", "is_complete": false, "has_total_spend": false }
+    ]
+  },
+  "westminster_coordinates": {
+    "latitude": 51.4995,
+    "longitude": -0.1248
+  },
+  "distance_bands": {
+    "primary": [
+      { "label": "London", "min_miles": 0.0, "max_miles": 16.0, "inclusive_max": true },
+      { "label": "Under 100 Miles", "min_miles": 16.0, "max_miles": 100.0, "inclusive_max": false },
+      { "label": "100–250 Miles", "min_miles": 100.0, "max_miles": 250.0, "inclusive_max": true },
+      { "label": "250+ Miles", "min_miles": 250.0, "max_miles": null, "inclusive_max": false }
+    ],
+    "sensitivity_alternative": [
+      { "label": "London", "min_miles": 0.0, "max_miles": 20.0, "inclusive_max": true },
+      { "label": "Under 100 Miles", "min_miles": 20.0, "max_miles": 85.0, "inclusive_max": false },
+      { "label": "100–250 Miles", "min_miles": 85.0, "max_miles": 220.0, "inclusive_max": true },
+      { "label": "250+ Miles", "min_miles": 220.0, "max_miles": null, "inclusive_max": false }
+    ],
+    "min_peer_group_size": 15
+  },
+  "peer_comparison_rules": {
+    "below_iqr_max_percentile": 25.0,
+    "within_peer_range_max_percentile": 75.0,
+    "above_peer_range_max_percentile": 90.0,
+    "states": [
+      "Below interquartile range",
+      "Within interquartile range",
+      "Above interquartile range",
+      "Well above interquartile range",
+      "Not enough data to compare"
+    ]
+  },
+  "edge_cases": {
+    "part_year_min_days_in_primary_fy": 330,
+    "first_year_max_tenure_days": 365,
+    "non_sitting_parties": ["Sinn Féin"],
+    "chair_parties": ["Speaker"],
+    "chair_post_keywords": [
+      "speaker of the house of commons",
+      "deputy speaker",
+      "chairman of ways and means",
+      "first deputy chairman of ways and means",
+      "second deputy chairman of ways and means"
+    ],
+    "one_off_yoy_change_pct_threshold": 35.0,
+    "one_off_yoy_change_gbp_threshold": 5000.0
+  },
+  "ipsa_budget_lines": {
+    "discretionary_categories": [
+      "Office Costs",
+      "Accommodation",
+      "MP Travel"
+    ],
+    "staffing_categories": [
+      "Staffing",
+      "Staff Travel"
+    ],
+    "staffing_cost_types": [
+      "Pooled staffing services"
+    ],
+    "demand_led_categories": [
+      "Dependant Travel",
+      "Miscellaneous"
+    ],
+    "demand_led_cost_type_keywords": [
+      "security",
+      "disability",
+      "assistance",
+      "absence",
+      "winding-up",
+      "winding up",
+      "contingency",
+      "recall"
+    ]
+  },
+  "salary": {
+    "standard_mp_base_salary_gbp": 98599.0,
+    "standard_mp_base_salary_effective": "2026-04-01"
+  },
+  "interests_rules": {
+    "late_registration_days": 28,
+    "committee_sector_overlaps": [
+      {
+        "domain": "Energy & Net Zero",
+        "committee_keywords": ["energy security", "net zero", "environment, food", "environmental audit"],
+        "interest_keywords": ["energy", "oil", "gas", "petroleum", "renewable", "solar", "wind", "nuclear", "power", "electricity", "utilities"]
+      },
+      {
+        "domain": "Health & Social Care",
+        "committee_keywords": ["health and social care"],
+        "interest_keywords": ["pharma", "pharmaceutical", "healthcare", "medical", "nhs", "hospital", "biotech", "therapeutics"]
+      },
+      {
+        "domain": "Treasury & Financial Services",
+        "committee_keywords": ["treasury", "public accounts"],
+        "interest_keywords": ["bank", "banking", "hedge fund", "private equity", "asset management", "insurance", "fintech", "financial services", "capital"]
+      },
+      {
+        "domain": "Science, Innovation & Technology",
+        "committee_keywords": ["science, innovation and technology", "culture, media and sport"],
+        "interest_keywords": ["software", "artificial intelligence", "telecom", "broadcasting", "media", "digital", "cyber", "technology"]
+      },
+      {
+        "domain": "Transport & Infrastructure",
+        "committee_keywords": ["transport"],
+        "interest_keywords": ["aviation", "airline", "airport", "rail", "railway", "maritime", "shipping", "automotive", "haulage"]
+      },
+      {
+        "domain": "Defence & Foreign Affairs",
+        "committee_keywords": ["defence", "foreign affairs", "international development"],
+        "interest_keywords": ["defence", "aerospace", "munitions", "security systems", "overseas visit", "foreign ministry"]
+      },
+      {
+        "domain": "Housing & Local Government",
+        "committee_keywords": ["housing, communities and local government"],
+        "interest_keywords": ["property", "real estate", "housing", "developer", "construction", "landlord"]
+      }
+    ]
+  },
+  "commons_votes_search_terms": [
+    "Winter Fuel",
+    "Energy Independence",
+    "Water (Special Measures)",
+    "Railways Bill"
+  ],
+  "featured_officeholders": {
+    "selection_policy": "Front-page Quick Access cards feature the Prime Minister, Leader of the Opposition, and sitting House of Commons leaders of national political parties active across Great Britain. All featured profiles are matched strictly by official Parliament Member ID and are never selected based on spending figures.",
+    "members": [
+      {
+        "member_id": 1427,
+        "office_title": "Prime Minister & Labour Party Leader"
+      },
+      {
+        "member_id": 4597,
+        "office_title": "Leader of the Opposition & Conservative Party Leader"
+      },
+      {
+        "member_id": 188,
+        "office_title": "Liberal Democrat Leader"
+      },
+      {
+        "member_id": 5091,
+        "office_title": "Reform UK Leader"
+      },
+      {
+        "member_id": 5249,
+        "office_title": "Green Party Commons Leader"
+      },
+      {
+        "member_id": 4736,
+        "office_title": "SNP Westminster Leader"
+      },
+      {
+        "member_id": 5158,
+        "office_title": "Restore Britain Leader"
+      }
+    ]
+  }
+}

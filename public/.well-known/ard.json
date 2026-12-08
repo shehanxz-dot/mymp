@@ -1,0 +1,38 @@
+{
+  "$schema": "https://agenticregistry.org/schemas/ard/0.91.json",
+  "version": "0.91",
+  "publisher": {
+    "name": "MPCheckUK",
+    "url": "https://mpcheck.uk",
+    "contact": "mailto:contact@mpcheck.uk"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:mpcheck:dataset:mps-summary",
+      "displayName": "MPCheckUK All 650 UK MPs Summary Dataset",
+      "description": "Official IPSA business costs (2023-27), Register of Members' Financial Interests, peer-group interquartile comparisons, and parliamentary activity summaries for all 650 sitting House of Commons MPs.",
+      "type": "dataset",
+      "url": "https://mpcheck.uk/data/mps.json",
+      "mediaType": "application/json",
+      "license": "https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/"
+    },
+    {
+      "identifier": "urn:air:mpcheck:dataset:methodology",
+      "displayName": "MPCheckUK Methodology & IPSA Reconciliation Metadata",
+      "description": "Committed peer-group thresholds, Westminster distance-band statistics, sensitivity checks, and IPSA totalSpend reconciliation tables.",
+      "type": "dataset",
+      "url": "https://mpcheck.uk/data/methodology.json",
+      "mediaType": "application/json",
+      "license": "https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/"
+    },
+    {
+      "identifier": "urn:air:mpcheck:dataset:sitemap",
+      "displayName": "MPCheckUK 650 MP Profiles Sitemap",
+      "description": "Canonical /mp/{member_id} URLs for all 650 sitting House of Commons MPs.",
+      "type": "dataset",
+      "url": "https://mpcheck.uk/sitemap.xml",
+      "mediaType": "application/xml",
+      "license": "https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/"
+    }
+  ]
+}

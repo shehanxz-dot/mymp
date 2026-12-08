@@ -1,0 +1,11 @@
+# Generated SQLite database, raw snapshots, and Wrangler local cache
+mp_tracker.db
+data/snapshots/
+.wrangler/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/

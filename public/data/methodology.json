@@ -1,0 +1,900 @@
+{
+  "project_name": "MP Spending in Context",
+  "brand_slug": "MPCheckUK",
+  "schema_version": "2.0.0",
+  "generated_at": "2026-12-08T10:20:24.279707+00:00",
+  "licences": {
+    "parliament": {
+      "name": "Open Parliament Licence v3.0",
+      "url": "https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/",
+      "attribution": "Contains Parliamentary information licensed under the Open Parliament Licence v3.0."
+    },
+    "ipsa": {
+      "name": "IPSA Publication Terms",
+      "url": "https://www.theipsa.org.uk/mp-staffing-business-costs/annual-publications",
+      "attribution": "Expense and remuneration data published by the Independent Parliamentary Standards Authority (IPSA)."
+    },
+    "postcodes": {
+      "name": "Postcodes.io (OS OpenData / ONS)",
+      "url": "https://postcodes.io/",
+      "attribution": "Contains OS data and ONS postcode directory data."
+    }
+  },
+  "featured_officeholders_policy": "Front-page featured cards include all registered political party leaders currently sitting in the House of Commons and are never selected based on spending figures. All figures are retrieved dynamically by official Parliament Member ID from the same dataset applied to every MP.",
+  "featured_officeholders": [
+    {
+      "member_id": 1427,
+      "office_title": "Prime Minister & Labour Party Leader"
+    },
+    {
+      "member_id": 4597,
+      "office_title": "Leader of the Opposition & Conservative Party Leader"
+    },
+    {
+      "member_id": 188,
+      "office_title": "Liberal Democrat Leader"
+    },
+    {
+      "member_id": 5091,
+      "office_title": "Reform UK Leader"
+    },
+    {
+      "member_id": 5249,
+      "office_title": "Green Party Commons Leader"
+    },
+    {
+      "member_id": 4736,
+      "office_title": "SNP Westminster Leader"
+    },
+    {
+      "member_id": 5158,
+      "office_title": "Restore Britain Leader"
+    }
+  ],
+  "committed_config": {
+    "project_name": "MP Spending in Context",
+    "brand_slug": "MPCheckUK",
+    "schema_version": "2.0.0",
+    "licences": {
+      "parliament": {
+        "name": "Open Parliament Licence v3.0",
+        "url": "https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/",
+        "attribution": "Contains Parliamentary information licensed under the Open Parliament Licence v3.0."
+      },
+      "ipsa": {
+        "name": "IPSA Publication Terms",
+        "url": "https://www.theipsa.org.uk/mp-staffing-business-costs/annual-publications",
+        "attribution": "Expense and remuneration data published by the Independent Parliamentary Standards Authority (IPSA)."
+      },
+      "postcodes": {
+        "name": "Postcodes.io (OS OpenData / ONS)",
+        "url": "https://postcodes.io/",
+        "attribution": "Contains OS data and ONS postcode directory data."
+      }
+    },
+    "sources": {
+      "members_api_search": "https://members-api.parliament.uk/api/Members/Search",
+      "members_api_base": "https://members-api.parliament.uk/api/Members",
+      "constituency_geometry": "https://members-api.parliament.uk/api/Location/Constituency/{constituency_id}/Geometry",
+      "interests_api": "https://interests-api.parliament.uk/api/v1/Interests",
+      "commons_votes_api": "https://commonsvotes-api.parliament.uk/data/divisions.json/search",
+      "commons_division_detail": "https://commonsvotes-api.parliament.uk/data/division/{division_id}.json",
+      "postcodes_api": "https://api.postcodes.io/postcodes",
+      "ipsa_publications": "https://www.theipsa.org.uk/mp-staffing-business-costs/annual-publications",
+      "ipsa_individual_costs": "https://www.theipsa.org.uk/api/download?type=individualBusinessCosts&year={year_code}",
+      "ipsa_total_spend": "https://www.theipsa.org.uk/api/download?type=totalSpend&year={year_code}",
+      "ipsa_other_info": "https://www.theipsa.org.uk/api/download?type=otherInfo&year={year_code}",
+      "ipsa_pay_and_pensions": "https://www.theipsa.org.uk/mps-pay-and-pensions",
+      "standards_commissioner": "https://www.parliament.uk/mps-lords-and-offices/standards-and-financial-interests/parliamentary-commissioner-for-standards/complaints-and-investigations/"
+    },
+    "financial_years": {
+      "primary_comparison_year": "2025-26",
+      "primary_comparison_code": "25_26",
+      "primary_year_start": "2025-04-01",
+      "primary_year_end": "2026-03-31",
+      "multi_year_codes": [
+        {
+          "code": "23_24",
+          "label": "2023-24",
+          "is_complete": true,
+          "has_total_spend": true
+        },
+        {
+          "code": "24_25",
+          "label": "2024-25",
+          "is_complete": true,
+          "has_total_spend": true
+        },
+        {
+          "code": "25_26",
+          "label": "2025-26",
+          "is_complete": true,
+          "has_total_spend": true
+        },
+        {
+          "code": "26_27",
+          "label": "2026-27",
+          "is_complete": false,
+          "has_total_spend": false
+        }
+      ]
+    },
+    "westminster_coordinates": {
+      "latitude": 51.4995,
+      "longitude": -0.1248
+    },
+    "distance_bands": {
+      "primary": [
+        {
+          "label": "London",
+          "min_miles": 0.0,
+          "max_miles": 16.0,
+          "inclusive_max": true
+        },
+        {
+          "label": "Under 100 Miles",
+          "min_miles": 16.0,
+          "max_miles": 100.0,
+          "inclusive_max": false
+        },
+        {
+          "label": "100–250 Miles",
+          "min_miles": 100.0,
+          "max_miles": 250.0,
+          "inclusive_max": true
+        },
+        {
+          "label": "250+ Miles",
+          "min_miles": 250.0,
+          "max_miles": null,
+          "inclusive_max": false
+        }
+      ],
+      "sensitivity_alternative": [
+        {
+          "label": "London",
+          "min_miles": 0.0,
+          "max_miles": 20.0,
+          "inclusive_max": true
+        },
+        {
+          "label": "Under 100 Miles",
+          "min_miles": 20.0,
+          "max_miles": 85.0,
+          "inclusive_max": false
+        },
+        {
+          "label": "100–250 Miles",
+          "min_miles": 85.0,
+          "max_miles": 220.0,
+          "inclusive_max": true
+        },
+        {
+          "label": "250+ Miles",
+          "min_miles": 220.0,
+          "max_miles": null,
+          "inclusive_max": false
+        }
+      ],
+      "min_peer_group_size": 15
+    },
+    "peer_comparison_rules": {
+      "below_iqr_max_percentile": 25.0,
+      "within_peer_range_max_percentile": 75.0,
+      "above_peer_range_max_percentile": 90.0,
+      "states": [
+        "Below interquartile range",
+        "Within interquartile range",
+        "Above interquartile range",
+        "Well above interquartile range",
+        "Not enough data to compare"
+      ]
+    },
+    "edge_cases": {
+      "part_year_min_days_in_primary_fy": 330,
+      "first_year_max_tenure_days": 365,
+      "non_sitting_parties": [
+        "Sinn Féin"
+      ],
+      "chair_parties": [
+        "Speaker"
+      ],
+      "chair_post_keywords": [
+        "speaker of the house of commons",
+        "deputy speaker",
+        "chairman of ways and means",
+        "first deputy chairman of ways and means",
+        "second deputy chairman of ways and means"
+      ],
+      "one_off_yoy_change_pct_threshold": 35.0,
+      "one_off_yoy_change_gbp_threshold": 5000.0
+    },
+    "ipsa_budget_lines": {
+      "discretionary_categories": [
+        "Office Costs",
+        "Accommodation",
+        "MP Travel"
+      ],
+      "staffing_categories": [
+        "Staffing",
+        "Staff Travel"
+      ],
+      "staffing_cost_types": [
+        "Pooled staffing services"
+      ],
+      "demand_led_categories": [
+        "Dependant Travel",
+        "Miscellaneous"
+      ],
+      "demand_led_cost_type_keywords": [
+        "security",
+        "disability",
+        "assistance",
+        "absence",
+        "winding-up",
+        "winding up",
+        "contingency",
+        "recall"
+      ]
+    },
+    "salary": {
+      "standard_mp_base_salary_gbp": 98599.0,
+      "standard_mp_base_salary_effective": "2026-04-01"
+    },
+    "interests_rules": {
+      "late_registration_days": 28,
+      "committee_sector_overlaps": [
+        {
+          "domain": "Energy & Net Zero",
+          "committee_keywords": [
+            "energy security",
+            "net zero",
+            "environment, food",
+            "environmental audit"
+          ],
+          "interest_keywords": [
+            "energy",
+            "oil",
+            "gas",
+            "petroleum",
+            "renewable",
+            "solar",
+            "wind",
+            "nuclear",
+            "power",
+            "electricity",
+            "utilities"
+          ]
+        },
+        {
+          "domain": "Health & Social Care",
+          "committee_keywords": [
+            "health and social care"
+          ],
+          "interest_keywords": [
+            "pharma",
+            "pharmaceutical",
+            "healthcare",
+            "medical",
+            "nhs",
+            "hospital",
+            "biotech",
+            "therapeutics"
+          ]
+        },
+        {
+          "domain": "Treasury & Financial Services",
+          "committee_keywords": [
+            "treasury",
+            "public accounts"
+          ],
+          "interest_keywords": [
+            "bank",
+            "banking",
+            "hedge fund",
+            "private equity",
+            "asset management",
+            "insurance",
+            "fintech",
+            "financial services",
+            "capital"
+          ]
+        },
+        {
+          "domain": "Science, Innovation & Technology",
+          "committee_keywords": [
+            "science, innovation and technology",
+            "culture, media and sport"
+          ],
+          "interest_keywords": [
+            "software",
+            "artificial intelligence",
+            "telecom",
+            "broadcasting",
+            "media",
+            "digital",
+            "cyber",
+            "technology"
+          ]
+        },
+        {
+          "domain": "Transport & Infrastructure",
+          "committee_keywords": [
+            "transport"
+          ],
+          "interest_keywords": [
+            "aviation",
+            "airline",
+            "airport",
+            "rail",
+            "railway",
+            "maritime",
+            "shipping",
+            "automotive",
+            "haulage"
+          ]
+        },
+        {
+          "domain": "Defence & Foreign Affairs",
+          "committee_keywords": [
+            "defence",
+            "foreign affairs",
+            "international development"
+          ],
+          "interest_keywords": [
+            "defence",
+            "aerospace",
+            "munitions",
+            "security systems",
+            "overseas visit",
+            "foreign ministry"
+          ]
+        },
+        {
+          "domain": "Housing & Local Government",
+          "committee_keywords": [
+            "housing, communities and local government"
+          ],
+          "interest_keywords": [
+            "property",
+            "real estate",
+            "housing",
+            "developer",
+            "construction",
+            "landlord"
+          ]
+        }
+      ]
+    },
+    "commons_votes_search_terms": [
+      "Winter Fuel",
+      "Energy Independence",
+      "Water (Special Measures)",
+      "Railways Bill"
+    ],
+    "featured_officeholders": {
+      "selection_policy": "Front-page featured cards include all registered political party leaders currently sitting in the House of Commons and are never selected based on spending figures. All figures are retrieved dynamically by official Parliament Member ID from the same dataset applied to every MP.",
+      "members": [
+        {
+          "member_id": 1427,
+          "office_title": "Prime Minister & Labour Party Leader"
+        },
+        {
+          "member_id": 4597,
+          "office_title": "Leader of the Opposition & Conservative Party Leader"
+        },
+        {
+          "member_id": 188,
+          "office_title": "Liberal Democrat Leader"
+        },
+        {
+          "member_id": 5091,
+          "office_title": "Reform UK Leader"
+        },
+        {
+          "member_id": 5249,
+          "office_title": "Green Party Commons Leader"
+        },
+        {
+          "member_id": 4736,
+          "office_title": "SNP Westminster Leader"
+        },
+        {
+          "member_id": 5158,
+          "office_title": "Restore Britain Leader"
+        }
+      ]
+    }
+  },
+  "peer_summary": {
+    "primary_band_stats": {
+      "London": {
+        "peer_count": 79,
+        "min_gbp": 4554.72,
+        "q25_gbp": 21230.75,
+        "median_gbp": 28837.38,
+        "q75_gbp": 34258.36,
+        "iqr_gbp": 13027.61,
+        "p90_gbp": 40111.87,
+        "max_gbp": 52306.65
+      },
+      "Under 100 Miles": {
+        "peer_count": 196,
+        "min_gbp": 4138.58,
+        "q25_gbp": 37977.91,
+        "median_gbp": 51339.46,
+        "q75_gbp": 63305.65,
+        "iqr_gbp": 25327.74,
+        "p90_gbp": 70983.91,
+        "max_gbp": 91208.22
+      },
+      "100–250 Miles": {
+        "peer_count": 283,
+        "min_gbp": 0.0,
+        "q25_gbp": 53622.81,
+        "median_gbp": 63697.49,
+        "q75_gbp": 71678.93,
+        "iqr_gbp": 18056.12,
+        "p90_gbp": 81225.92,
+        "max_gbp": 108526.49
+      },
+      "250+ Miles": {
+        "peer_count": 75,
+        "min_gbp": 37951.09,
+        "q25_gbp": 68030.37,
+        "median_gbp": 78121.92,
+        "q75_gbp": 87352.17,
+        "iqr_gbp": 19321.8,
+        "p90_gbp": 96956.06,
+        "max_gbp": 120031.57
+      }
+    },
+    "band_merge_map": {
+      "London": "London",
+      "Under 100 Miles": "Under 100 Miles",
+      "100–250 Miles": "100–250 Miles",
+      "250+ Miles": "250+ Miles"
+    },
+    "comparable_mp_count": 633,
+    "excluded_mp_count": 17,
+    "sensitivity_unstable_count": 77
+  },
+  "reconciliation_against_ipsa_total_spend": {
+    "unmatched_former_mp_claims_count": 72973,
+    "by_year": {
+      "2023-24": {
+        "financial_year": "2023-24",
+        "total_spend_mp_count": 664,
+        "individual_claims_row_count": 91567,
+        "office_spend_total_spend_gbp": 14381232.53,
+        "office_spend_csv_sum_gbp": 15311372.56,
+        "office_diff_gbp": 930140.03,
+        "accommodation_spend_total_spend_gbp": 10686494.66,
+        "accommodation_spend_csv_sum_gbp": 10967594.3,
+        "accommodation_diff_gbp": 281099.64,
+        "travel_total_spend_gbp": 6291972.01,
+        "travel_csv_sum_gbp": 6283863.6,
+        "travel_diff_gbp": -8108.41,
+        "staffing_total_spend_gbp": 132263728.36,
+        "staffing_csv_sum_gbp": 132270329.87,
+        "staffing_diff_gbp": 6601.51,
+        "demand_led_winding_up_and_other_gbp": 563582.23
+      },
+      "2024-25": {
+        "financial_year": "2024-25",
+        "total_spend_mp_count": 1007,
+        "individual_claims_row_count": 105876,
+        "office_spend_total_spend_gbp": 18815328.52,
+        "office_spend_csv_sum_gbp": 19128906.19,
+        "office_diff_gbp": 313577.67,
+        "accommodation_spend_total_spend_gbp": 12706269.15,
+        "accommodation_spend_csv_sum_gbp": 12767653.15,
+        "accommodation_diff_gbp": 61384.0,
+        "travel_total_spend_gbp": 7080472.66,
+        "travel_csv_sum_gbp": 7078396.95,
+        "travel_diff_gbp": -2075.71,
+        "staffing_total_spend_gbp": 153310091.12,
+        "staffing_csv_sum_gbp": 153407817.67,
+        "staffing_diff_gbp": 97726.55,
+        "demand_led_winding_up_and_other_gbp": 16910451.69
+      },
+      "2025-26": {
+        "financial_year": "2025-26",
+        "total_spend_mp_count": 685,
+        "individual_claims_row_count": 59503,
+        "office_spend_total_spend_gbp": 19308161.59,
+        "office_spend_csv_sum_gbp": 19486354.52,
+        "office_diff_gbp": 178192.93,
+        "accommodation_spend_total_spend_gbp": 13670850.17,
+        "accommodation_spend_csv_sum_gbp": 13700246.87,
+        "accommodation_diff_gbp": 29396.7,
+        "travel_total_spend_gbp": 8147963.49,
+        "travel_csv_sum_gbp": 8144568.66,
+        "travel_diff_gbp": -3394.83,
+        "staffing_total_spend_gbp": 160243209.4,
+        "staffing_csv_sum_gbp": 160187089.71,
+        "staffing_diff_gbp": -56119.69,
+        "demand_led_winding_up_and_other_gbp": 384132.89
+      }
+    }
+  },
+  "confounder_distributions": {
+    "comparison_state_counts": {
+      "Within interquartile range": 315,
+      "Well above interquartile range": 63,
+      "Above interquartile range": 96,
+      "Below interquartile range": 159,
+      "Not enough data to compare": 17
+    },
+    "by_party": {
+      "Labour": {
+        "peer_count": 361,
+        "min_gbp": 0.0,
+        "q25_gbp": 41230.63,
+        "median_gbp": 60154.88,
+        "q75_gbp": 70053.24,
+        "iqr_gbp": 28822.61,
+        "p90_gbp": 79715.64,
+        "max_gbp": 120031.57
+      },
+      "Conservative": {
+        "peer_count": 118,
+        "min_gbp": 0.0,
+        "q25_gbp": 29391.42,
+        "median_gbp": 48251.85,
+        "q75_gbp": 63747.48,
+        "iqr_gbp": 34356.06,
+        "p90_gbp": 75271.83,
+        "max_gbp": 103791.37
+      },
+      "Liberal Democrat": {
+        "peer_count": 71,
+        "min_gbp": 19806.61,
+        "q25_gbp": 45901.57,
+        "median_gbp": 60583.85,
+        "q75_gbp": 70773.8,
+        "iqr_gbp": 24872.23,
+        "p90_gbp": 80115.92,
+        "max_gbp": 97908.05
+      },
+      "Labour (Co-op)": {
+        "peer_count": 43,
+        "min_gbp": 0.0,
+        "q25_gbp": 36287.18,
+        "median_gbp": 56880.26,
+        "q75_gbp": 69490.23,
+        "iqr_gbp": 33203.05,
+        "p90_gbp": 81083.22,
+        "max_gbp": 89245.25
+      },
+      "Independent": {
+        "peer_count": 12,
+        "min_gbp": 11142.81,
+        "q25_gbp": 58979.28,
+        "median_gbp": 65365.25,
+        "q75_gbp": 67862.49,
+        "iqr_gbp": 8883.21,
+        "p90_gbp": 82385.21,
+        "max_gbp": 87121.3
+      },
+      "Reform UK": {
+        "peer_count": 8,
+        "min_gbp": 14448.45,
+        "q25_gbp": 36764.06,
+        "median_gbp": 45957.96,
+        "q75_gbp": 51806.62,
+        "iqr_gbp": 15042.56,
+        "p90_gbp": 68823.33,
+        "max_gbp": 89973.97
+      },
+      "Scottish National Party": {
+        "peer_count": 8,
+        "min_gbp": 0.0,
+        "q25_gbp": 81326.41,
+        "median_gbp": 84769.73,
+        "q75_gbp": 99432.76,
+        "iqr_gbp": 18106.35,
+        "p90_gbp": 103367.47,
+        "max_gbp": 104784.38
+      },
+      "Sinn Féin": {
+        "peer_count": 7,
+        "min_gbp": 24045.77,
+        "q25_gbp": 37735.74,
+        "median_gbp": 43260.08,
+        "q75_gbp": 45584.84,
+        "iqr_gbp": 7849.1,
+        "p90_gbp": 51162.64,
+        "max_gbp": 56961.15
+      },
+      "Green Party": {
+        "peer_count": 5,
+        "min_gbp": 5333.59,
+        "q25_gbp": 57537.09,
+        "median_gbp": 63307.85,
+        "q75_gbp": 65617.35,
+        "iqr_gbp": 8080.26,
+        "p90_gbp": 66871.33,
+        "max_gbp": 67707.32
+      },
+      "Plaid Cymru": {
+        "peer_count": 4,
+        "min_gbp": 19064.7,
+        "q25_gbp": 50648.35,
+        "median_gbp": 62676.68,
+        "q75_gbp": 68841.47,
+        "iqr_gbp": 18193.12,
+        "p90_gbp": 77237.27,
+        "max_gbp": 82834.48
+      },
+      "Democratic Unionist Party": {
+        "peer_count": 4,
+        "min_gbp": 77017.02,
+        "q25_gbp": 77062.25,
+        "median_gbp": 77196.83,
+        "q75_gbp": 78874.73,
+        "iqr_gbp": 1812.48,
+        "p90_gbp": 81679.86,
+        "max_gbp": 83549.94
+      },
+      "Social Democratic & Labour Party": {
+        "peer_count": 2,
+        "min_gbp": 68844.92,
+        "q25_gbp": 68921.79,
+        "median_gbp": 68998.67,
+        "q75_gbp": 69075.54,
+        "iqr_gbp": 153.75,
+        "p90_gbp": 69121.66,
+        "max_gbp": 69152.41
+      },
+      "Your Party": {
+        "peer_count": 2,
+        "min_gbp": 13765.73,
+        "q25_gbp": 21508.16,
+        "median_gbp": 29250.58,
+        "q75_gbp": 36993.01,
+        "iqr_gbp": 15484.85,
+        "p90_gbp": 41638.47,
+        "max_gbp": 44735.44
+      },
+      "Traditional Unionist Voice": {
+        "peer_count": 1,
+        "min_gbp": 95167.49,
+        "q25_gbp": 95167.49,
+        "median_gbp": 95167.49,
+        "q75_gbp": 95167.49,
+        "iqr_gbp": 0.0,
+        "p90_gbp": 95167.49,
+        "max_gbp": 95167.49
+      },
+      "Ulster Unionist Party": {
+        "peer_count": 1,
+        "min_gbp": 80476.04,
+        "q25_gbp": 80476.04,
+        "median_gbp": 80476.04,
+        "q75_gbp": 80476.04,
+        "iqr_gbp": 0.0,
+        "p90_gbp": 80476.04,
+        "max_gbp": 80476.04
+      },
+      "Restore Britain": {
+        "peer_count": 1,
+        "min_gbp": 33281.15,
+        "q25_gbp": 33281.15,
+        "median_gbp": 33281.15,
+        "q75_gbp": 33281.15,
+        "iqr_gbp": 0.0,
+        "p90_gbp": 33281.15,
+        "max_gbp": 33281.15
+      },
+      "Speaker": {
+        "peer_count": 1,
+        "min_gbp": 30931.7,
+        "q25_gbp": 30931.7,
+        "median_gbp": 30931.7,
+        "q75_gbp": 30931.7,
+        "iqr_gbp": 0.0,
+        "p90_gbp": 30931.7,
+        "max_gbp": 30931.7
+      },
+      "Alliance": {
+        "peer_count": 1,
+        "min_gbp": 56639.66,
+        "q25_gbp": 56639.66,
+        "median_gbp": 56639.66,
+        "q75_gbp": 56639.66,
+        "iqr_gbp": 0.0,
+        "p90_gbp": 56639.66,
+        "max_gbp": 56639.66
+      }
+    },
+    "by_assigned_band": {
+      "100–250 Miles": {
+        "peer_count": 264,
+        "min_gbp": 0.0,
+        "q25_gbp": 53087.56,
+        "median_gbp": 63050.12,
+        "q75_gbp": 70819.88,
+        "iqr_gbp": 17732.32,
+        "p90_gbp": 81184.94,
+        "max_gbp": 108526.49
+      },
+      "Under 100 Miles": {
+        "peer_count": 154,
+        "min_gbp": 4138.58,
+        "q25_gbp": 36370.11,
+        "median_gbp": 51223.73,
+        "q75_gbp": 60408.69,
+        "iqr_gbp": 24038.58,
+        "p90_gbp": 71080.22,
+        "max_gbp": 91208.22
+      },
+      "Unstable (Sensitivity)": {
+        "peer_count": 77,
+        "min_gbp": 22733.03,
+        "q25_gbp": 47186.66,
+        "median_gbp": 65076.47,
+        "q75_gbp": 71262.66,
+        "iqr_gbp": 24076.0,
+        "p90_gbp": 81066.33,
+        "max_gbp": 97359.98
+      },
+      "London": {
+        "peer_count": 75,
+        "min_gbp": 4554.72,
+        "q25_gbp": 20873.29,
+        "median_gbp": 27411.89,
+        "q75_gbp": 33641.15,
+        "iqr_gbp": 12767.86,
+        "p90_gbp": 39010.64,
+        "max_gbp": 52306.65
+      },
+      "250+ Miles": {
+        "peer_count": 63,
+        "min_gbp": 37951.09,
+        "q25_gbp": 68550.76,
+        "median_gbp": 78121.92,
+        "q75_gbp": 88124.18,
+        "iqr_gbp": 19573.42,
+        "p90_gbp": 97359.94,
+        "max_gbp": 120031.57
+      },
+      "Excluded (Edge Case)": {
+        "peer_count": 17,
+        "min_gbp": 0.0,
+        "q25_gbp": 5333.59,
+        "median_gbp": 39275.17,
+        "q75_gbp": 47296.96,
+        "iqr_gbp": 41963.37,
+        "p90_gbp": 57381.31,
+        "max_gbp": 62267.92
+      }
+    },
+    "by_role": {
+      "Backbench MP": {
+        "peer_count": 276,
+        "min_gbp": 11142.81,
+        "q25_gbp": 50054.64,
+        "median_gbp": 63709.6,
+        "q75_gbp": 73655.71,
+        "iqr_gbp": 23601.07,
+        "p90_gbp": 82144.17,
+        "max_gbp": 120031.57
+      },
+      "Opposition Role History": {
+        "peer_count": 244,
+        "min_gbp": 0.0,
+        "q25_gbp": 34004.26,
+        "median_gbp": 54672.69,
+        "q75_gbp": 66741.31,
+        "iqr_gbp": 32737.05,
+        "p90_gbp": 78560.91,
+        "max_gbp": 104784.38
+      },
+      "Minister (Government)": {
+        "peer_count": 113,
+        "min_gbp": 7967.27,
+        "q25_gbp": 34294.55,
+        "median_gbp": 53691.31,
+        "q75_gbp": 67528.14,
+        "iqr_gbp": 33233.59,
+        "p90_gbp": 74519.89,
+        "max_gbp": 102380.34
+      },
+      "Non-sitting MP": {
+        "peer_count": 7,
+        "min_gbp": 24045.77,
+        "q25_gbp": 37735.74,
+        "median_gbp": 43260.08,
+        "q75_gbp": 45584.84,
+        "iqr_gbp": 7849.1,
+        "p90_gbp": 51162.64,
+        "max_gbp": 56961.15
+      },
+      "Part-year MP": {
+        "peer_count": 5,
+        "min_gbp": 0.0,
+        "q25_gbp": 0.0,
+        "median_gbp": 0.0,
+        "q75_gbp": 0.0,
+        "iqr_gbp": 0.0,
+        "p90_gbp": 3200.15,
+        "max_gbp": 5333.59
+      },
+      "Speaker / Deputy": {
+        "peer_count": 5,
+        "min_gbp": 30931.7,
+        "q25_gbp": 40885.63,
+        "median_gbp": 52904.28,
+        "q75_gbp": 58011.56,
+        "iqr_gbp": 17125.93,
+        "p90_gbp": 60565.38,
+        "max_gbp": 62267.92
+      }
+    }
+  },
+  "pilot_sample_validation": {
+    "pilot_sample_count": 50,
+    "pilot_member_ids": [
+      39,
+      221,
+      473,
+      1482,
+      1579,
+      3991,
+      4056,
+      4119,
+      4277,
+      4391,
+      4457,
+      4500,
+      4571,
+      4616,
+      4651,
+      4742,
+      4786,
+      4823,
+      4870,
+      4995,
+      5037,
+      5053,
+      5070,
+      5086,
+      5102,
+      5118,
+      5134,
+      5150,
+      5166,
+      5182,
+      5198,
+      5214,
+      5230,
+      5246,
+      5262,
+      5278,
+      5294,
+      5310,
+      5326,
+      5342,
+      87,
+      163,
+      177,
+      206,
+      400,
+      413,
+      420,
+      467,
+      483,
+      491
+    ],
+    "full_dataset_checked": 650,
+    "all_invariants_passed": true
+  },
+  "standards_commissioner_source": {
+    "source_name": "Parliamentary Commissioner for Standards",
+    "source_url": "https://www.parliament.uk/mps-lords-and-offices/standards-and-financial-interests/parliamentary-commissioner-for-standards/complaints-and-investigations/",
+    "accessible": true,
+    "note": "Official findings page accessible."
+  },
+  "snapshot_manifest": null
+}

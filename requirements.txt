@@ -1,0 +1,1 @@
+# Zero third-party packages required: the pipeline uses Python 3.10+ standard library only.

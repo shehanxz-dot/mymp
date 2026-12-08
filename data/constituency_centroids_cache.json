@@ -1,0 +1,3902 @@
+{
+  "4142": {
+    "constituency": "Leicester South",
+    "latitude": 52.61267,
+    "longitude": -1.11415,
+    "postcode": null
+  },
+  "4105": {
+    "constituency": "Holborn and St Pancras",
+    "latitude": 51.53548,
+    "longitude": -0.13332,
+    "postcode": "NW1 1NH"
+  },
+  "4230": {
+    "constituency": "Oldham East and Saddleworth",
+    "latitude": 53.56433,
+    "longitude": -2.01803,
+    "postcode": null
+  },
+  "4117": {
+    "constituency": "Ipswich",
+    "latitude": 52.05082,
+    "longitude": 1.16544,
+    "postcode": null
+  },
+  "4074": {
+    "constituency": "Hackney North and Stoke Newington",
+    "latitude": 51.56322,
+    "longitude": -0.0548,
+    "postcode": null
+  },
+  "4204": {
+    "constituency": "North Durham",
+    "latitude": 54.84003,
+    "longitude": -1.76794,
+    "postcode": null
+  },
+  "4396": {
+    "constituency": "Weston-super-Mare",
+    "latitude": 51.34745,
+    "longitude": -2.99601,
+    "postcode": null
+  },
+  "4477": {
+    "constituency": "Glasgow South West",
+    "latitude": 55.83331,
+    "longitude": -4.31965,
+    "postcode": null
+  },
+  "4352": {
+    "constituency": "Swindon South",
+    "latitude": 51.5543,
+    "longitude": -1.79096,
+    "postcode": null
+  },
+  "4485": {
+    "constituency": "Lothian East",
+    "latitude": 55.94569,
+    "longitude": -2.70938,
+    "postcode": null
+  },
+  "4316": {
+    "constituency": "Southend East and Rochford",
+    "latitude": 51.58147,
+    "longitude": 0.86166,
+    "postcode": null
+  },
+  "3901": {
+    "constituency": "Bethnal Green and Stepney",
+    "latitude": 51.52174,
+    "longitude": -0.05662,
+    "postcode": null
+  },
+  "4365": {
+    "constituency": "Tooting",
+    "latitude": 51.43853,
+    "longitude": -0.16427,
+    "postcode": null
+  },
+  "4432": {
+    "constituency": "North Antrim",
+    "latitude": 55.04559,
+    "longitude": -6.31674,
+    "postcode": null
+  },
+  "3909": {
+    "constituency": "Birmingham Hall Green and Moseley",
+    "latitude": 52.4408,
+    "longitude": -1.86879,
+    "postcode": null
+  },
+  "4355": {
+    "constituency": "Taunton and Wellington",
+    "latitude": 50.98828,
+    "longitude": -3.09457,
+    "postcode": null
+  },
+  "3956": {
+    "constituency": "Buckingham and Bletchley",
+    "latitude": 51.96937,
+    "longitude": -0.89388,
+    "postcode": null
+  },
+  "4214": {
+    "constituency": "North Somerset",
+    "latitude": 51.41929,
+    "longitude": -2.74155,
+    "postcode": null
+  },
+  "3883": {
+    "constituency": "Ashfield",
+    "latitude": 53.10875,
+    "longitude": -1.25442,
+    "postcode": null
+  },
+  "4249": {
+    "constituency": "Putney",
+    "latitude": 51.45264,
+    "longitude": -0.22043,
+    "postcode": null
+  },
+  "4007": {
+    "constituency": "Daventry",
+    "latitude": 52.28965,
+    "longitude": -1.00592,
+    "postcode": null
+  },
+  "4512": {
+    "constituency": "Gower",
+    "latitude": 51.65459,
+    "longitude": -4.10304,
+    "postcode": null
+  },
+  "4308": {
+    "constituency": "South Shropshire",
+    "latitude": 52.50486,
+    "longitude": -2.74599,
+    "postcode": null
+  },
+  "4172": {
+    "constituency": "Melton and Syston",
+    "latitude": 52.81175,
+    "longitude": -0.89516,
+    "postcode": null
+  },
+  "4211": {
+    "constituency": "North Norfolk",
+    "latitude": 52.83568,
+    "longitude": 1.22679,
+    "postcode": null
+  },
+  "4470": {
+    "constituency": "Edinburgh South West",
+    "latitude": 55.88451,
+    "longitude": -3.3115,
+    "postcode": null
+  },
+  "4159": {
+    "constituency": "Lowestoft",
+    "latitude": 52.47476,
+    "longitude": 1.66047,
+    "postcode": null
+  },
+  "4116": {
+    "constituency": "Ilford South",
+    "latitude": 51.5716,
+    "longitude": 0.10721,
+    "postcode": null
+  },
+  "4158": {
+    "constituency": "Louth and Horncastle",
+    "latitude": 53.28158,
+    "longitude": 0.00371,
+    "postcode": null
+  },
+  "4391": {
+    "constituency": "West Ham and Beckton",
+    "latitude": 51.51869,
+    "longitude": 0.04552,
+    "postcode": null
+  },
+  "4346": {
+    "constituency": "Sunderland Central",
+    "latitude": 54.90101,
+    "longitude": -1.39363,
+    "postcode": null
+  },
+  "4008": {
+    "constituency": "Derby North",
+    "latitude": 52.92152,
+    "longitude": -1.48695,
+    "postcode": null
+  },
+  "4034": {
+    "constituency": "Eastbourne",
+    "latitude": 50.77338,
+    "longitude": 0.27454,
+    "postcode": null
+  },
+  "4232": {
+    "constituency": "Orpington",
+    "latitude": 51.35229,
+    "longitude": 0.09901,
+    "postcode": null
+  },
+  "4149": {
+    "constituency": "Leyton and Wanstead",
+    "latitude": 51.57311,
+    "longitude": 0.0168,
+    "postcode": null
+  },
+  "4217": {
+    "constituency": "North West Essex",
+    "latitude": 51.89153,
+    "longitude": 0.32013,
+    "postcode": null
+  },
+  "4324": {
+    "constituency": "St Helens North",
+    "latitude": 53.48315,
+    "longitude": -2.70081,
+    "postcode": null
+  },
+  "3878": {
+    "constituency": "Aldershot",
+    "latitude": 51.29172,
+    "longitude": -0.78613,
+    "postcode": null
+  },
+  "4394": {
+    "constituency": "West Worcestershire",
+    "latitude": 52.16741,
+    "longitude": -2.28827,
+    "postcode": null
+  },
+  "4479": {
+    "constituency": "Glenrothes and Mid Fife",
+    "latitude": 56.17459,
+    "longitude": -3.19481,
+    "postcode": null
+  },
+  "4254": {
+    "constituency": "Reading West and Mid Berkshire",
+    "latitude": 51.46045,
+    "longitude": -1.16871,
+    "postcode": null
+  },
+  "4362": {
+    "constituency": "Tipton and Wednesbury",
+    "latitude": 52.5414,
+    "longitude": -2.0415,
+    "postcode": null
+  },
+  "4076": {
+    "constituency": "Halesowen",
+    "latitude": 52.45635,
+    "longitude": -2.06469,
+    "postcode": null
+  },
+  "4155": {
+    "constituency": "Liverpool Wavertree",
+    "latitude": 53.38526,
+    "longitude": -2.92632,
+    "postcode": null
+  },
+  "4507": {
+    "constituency": "Cardiff West",
+    "latitude": 51.50788,
+    "longitude": -3.29821,
+    "postcode": "CF5 2QR"
+  },
+  "4491": {
+    "constituency": "Paisley and Renfrewshire South",
+    "latitude": 55.81736,
+    "longitude": -4.57739,
+    "postcode": null
+  },
+  "4205": {
+    "constituency": "North East Cambridgeshire",
+    "latitude": 52.56267,
+    "longitude": 0.01922,
+    "postcode": null
+  },
+  "4373": {
+    "constituency": "Uxbridge and South Ruislip",
+    "latitude": 51.55196,
+    "longitude": -0.43874,
+    "postcode": null
+  },
+  "3994": {
+    "constituency": "Corby and East Northamptonshire",
+    "latitude": 52.48003,
+    "longitude": -0.5419,
+    "postcode": null
+  },
+  "3919": {
+    "constituency": "Blackpool North and Fleetwood",
+    "latitude": 53.89138,
+    "longitude": -3.01784,
+    "postcode": null
+  },
+  "4245": {
+    "constituency": "Poplar and Limehouse",
+    "latitude": 51.50523,
+    "longitude": -0.03517,
+    "postcode": null
+  },
+  "4438": {
+    "constituency": "West Tyrone",
+    "latitude": 54.69433,
+    "longitude": -7.36329,
+    "postcode": null
+  },
+  "4179": {
+    "constituency": "Mid Leicestershire",
+    "latitude": 52.67312,
+    "longitude": -1.23083,
+    "postcode": null
+  },
+  "4138": {
+    "constituency": "Leeds South",
+    "latitude": 53.77446,
+    "longitude": -1.52293,
+    "postcode": null
+  },
+  "4181": {
+    "constituency": "Mid Sussex",
+    "latitude": 50.96452,
+    "longitude": -0.15025,
+    "postcode": null
+  },
+  "3945": {
+    "constituency": "Brighton Pavilion",
+    "latitude": 50.85536,
+    "longitude": -0.13649,
+    "postcode": "BN1 1EE"
+  },
+  "4523": {
+    "constituency": "Swansea West",
+    "latitude": 51.64414,
+    "longitude": -3.95749,
+    "postcode": null
+  },
+  "4173": {
+    "constituency": "Meriden and Solihull East",
+    "latitude": 52.42136,
+    "longitude": -1.69855,
+    "postcode": null
+  },
+  "4031": {
+    "constituency": "East Thanet",
+    "latitude": 51.35352,
+    "longitude": 1.40158,
+    "postcode": null
+  },
+  "4285": {
+    "constituency": "Sheffield South East",
+    "latitude": 53.37058,
+    "longitude": -1.39226,
+    "postcode": null
+  },
+  "4455": {
+    "constituency": "Arbroath and Broughty Ferry",
+    "latitude": 56.57498,
+    "longitude": -2.72365,
+    "postcode": null
+  },
+  "4055": {
+    "constituency": "Forest of Dean",
+    "latitude": 51.80926,
+    "longitude": -2.43122,
+    "postcode": null
+  },
+  "4085": {
+    "constituency": "Harrow East",
+    "latitude": 51.61012,
+    "longitude": -0.31525,
+    "postcode": null
+  },
+  "4283": {
+    "constituency": "Sheffield Hallam",
+    "latitude": 53.37606,
+    "longitude": -1.60235,
+    "postcode": null
+  },
+  "3987": {
+    "constituency": "Cities of London and Westminster",
+    "latitude": 51.51173,
+    "longitude": -0.13073,
+    "postcode": "SW1A 2AA"
+  },
+  "4449": {
+    "constituency": "Aberdeen North",
+    "latitude": 57.19025,
+    "longitude": -2.16964,
+    "postcode": null
+  },
+  "4101": {
+    "constituency": "Heywood and Middleton North",
+    "latitude": 53.60891,
+    "longitude": -2.21676,
+    "postcode": null
+  },
+  "4305": {
+    "constituency": "South Northamptonshire",
+    "latitude": 52.12743,
+    "longitude": -0.97933,
+    "postcode": null
+  },
+  "4331": {
+    "constituency": "Stevenage",
+    "latitude": 51.88179,
+    "longitude": -0.1967,
+    "postcode": null
+  },
+  "4256": {
+    "constituency": "Redditch",
+    "latitude": 52.22934,
+    "longitude": -2.01365,
+    "postcode": null
+  },
+  "4233": {
+    "constituency": "Ossett and Denby Dale",
+    "latitude": 53.63,
+    "longitude": -1.62238,
+    "postcode": null
+  },
+  "4409": {
+    "constituency": "Wolverhampton North East",
+    "latitude": 52.61133,
+    "longitude": -2.07745,
+    "postcode": null
+  },
+  "4448": {
+    "constituency": "West Aberdeenshire and Kincardine",
+    "latitude": 57.02376,
+    "longitude": -2.94344,
+    "postcode": null
+  },
+  "3979": {
+    "constituency": "Chester South and Eddisbury",
+    "latitude": 53.11755,
+    "longitude": -2.68194,
+    "postcode": null
+  },
+  "4087": {
+    "constituency": "Hartlepool",
+    "latitude": 54.67438,
+    "longitude": -1.26566,
+    "postcode": null
+  },
+  "4048": {
+    "constituency": "Fareham and Waterlooville",
+    "latitude": 50.8837,
+    "longitude": -1.11769,
+    "postcode": null
+  },
+  "4329": {
+    "constituency": "Staffordshire Moorlands",
+    "latitude": 53.09278,
+    "longitude": -1.99361,
+    "postcode": null
+  },
+  "4207": {
+    "constituency": "North East Hampshire",
+    "latitude": 51.28496,
+    "longitude": -0.9539,
+    "postcode": null
+  },
+  "3981": {
+    "constituency": "Chichester",
+    "latitude": 50.8376,
+    "longitude": -0.80635,
+    "postcode": null
+  },
+  "4288": {
+    "constituency": "Shrewsbury",
+    "latitude": 52.69804,
+    "longitude": -2.82196,
+    "postcode": null
+  },
+  "3940": {
+    "constituency": "Brentwood and Ongar",
+    "latitude": 51.67728,
+    "longitude": 0.25869,
+    "postcode": null
+  },
+  "4522": {
+    "constituency": "Rhondda and Ogmore",
+    "latitude": 51.63372,
+    "longitude": -3.49196,
+    "postcode": null
+  },
+  "3927": {
+    "constituency": "Bolton West",
+    "latitude": 53.57503,
+    "longitude": -2.53195,
+    "postcode": null
+  },
+  "4135": {
+    "constituency": "Leeds East",
+    "latitude": 53.7928,
+    "longitude": -1.43673,
+    "postcode": null
+  },
+  "4317": {
+    "constituency": "Southend West and Leigh",
+    "latitude": 51.55112,
+    "longitude": 0.68247,
+    "postcode": null
+  },
+  "3937": {
+    "constituency": "Brent East",
+    "latitude": 51.5624,
+    "longitude": -0.24565,
+    "postcode": null
+  },
+  "4156": {
+    "constituency": "Liverpool West Derby",
+    "latitude": 53.42669,
+    "longitude": -2.89813,
+    "postcode": null
+  },
+  "4475": {
+    "constituency": "Glasgow North East",
+    "latitude": 55.87911,
+    "longitude": -4.16086,
+    "postcode": null
+  },
+  "4165": {
+    "constituency": "Makerfield",
+    "latitude": 53.52103,
+    "longitude": -2.62637,
+    "postcode": null
+  },
+  "3939": {
+    "constituency": "Brentford and Isleworth",
+    "latitude": 51.47353,
+    "longitude": -0.34402,
+    "postcode": null
+  },
+  "3910": {
+    "constituency": "Birmingham Hodge Hill and Solihull North",
+    "latitude": 52.48868,
+    "longitude": -1.79529,
+    "postcode": null
+  },
+  "4372": {
+    "constituency": "Tynemouth",
+    "latitude": 55.03075,
+    "longitude": -1.46308,
+    "postcode": null
+  },
+  "4426": {
+    "constituency": "East Londonderry",
+    "latitude": 55.01552,
+    "longitude": -6.89479,
+    "postcode": null
+  },
+  "4446": {
+    "constituency": "North Ayrshire and Arran",
+    "latitude": 55.65823,
+    "longitude": -4.96387,
+    "postcode": null
+  },
+  "3955": {
+    "constituency": "Broxtowe",
+    "latitude": 52.97339,
+    "longitude": -1.25934,
+    "postcode": null
+  },
+  "3888": {
+    "constituency": "Barking",
+    "latitude": 51.53792,
+    "longitude": 0.11417,
+    "postcode": null
+  },
+  "4239": {
+    "constituency": "Penrith and Solway",
+    "latitude": 54.71049,
+    "longitude": -2.91256,
+    "postcode": null
+  },
+  "4039": {
+    "constituency": "Ely and East Cambridgeshire",
+    "latitude": 52.33501,
+    "longitude": 0.27445,
+    "postcode": null
+  },
+  "4154": {
+    "constituency": "Liverpool Walton",
+    "latitude": 53.46124,
+    "longitude": -2.92194,
+    "postcode": null
+  },
+  "4216": {
+    "constituency": "North West Cambridgeshire",
+    "latitude": 52.54418,
+    "longitude": -0.25349,
+    "postcode": null
+  },
+  "3914": {
+    "constituency": "Birmingham Selly Oak",
+    "latitude": 52.42481,
+    "longitude": -1.90498,
+    "postcode": null
+  },
+  "4309": {
+    "constituency": "South Suffolk",
+    "latitude": 52.063,
+    "longitude": 0.95724,
+    "postcode": null
+  },
+  "4447": {
+    "constituency": "Orkney and Shetland",
+    "latitude": 59.76581,
+    "longitude": -2.57258,
+    "postcode": null
+  },
+  "4489": {
+    "constituency": "North East Fife",
+    "latitude": 56.31656,
+    "longitude": -2.96495,
+    "postcode": null
+  },
+  "4402": {
+    "constituency": "Winchester",
+    "latitude": 51.04722,
+    "longitude": -1.24635,
+    "postcode": null
+  },
+  "4267": {
+    "constituency": "Rotherham",
+    "latitude": 53.41961,
+    "longitude": -1.35593,
+    "postcode": null
+  },
+  "4420": {
+    "constituency": "York Outer",
+    "latitude": 53.96561,
+    "longitude": -1.07193,
+    "postcode": null
+  },
+  "3986": {
+    "constituency": "Christchurch",
+    "latitude": 50.79299,
+    "longitude": -1.8115,
+    "postcode": null
+  },
+  "4500": {
+    "constituency": "Brecon, Radnor and Cwm Tawe",
+    "latitude": 52.08062,
+    "longitude": -3.44558,
+    "postcode": null
+  },
+  "4318": {
+    "constituency": "Southgate and Wood Green",
+    "latitude": 51.63707,
+    "longitude": -0.13135,
+    "postcode": null
+  },
+  "4210": {
+    "constituency": "North Herefordshire",
+    "latitude": 52.15918,
+    "longitude": -2.73981,
+    "postcode": null
+  },
+  "4040": {
+    "constituency": "Enfield North",
+    "latitude": 51.66431,
+    "longitude": -0.08625,
+    "postcode": null
+  },
+  "3936": {
+    "constituency": "Braintree",
+    "latitude": 51.95798,
+    "longitude": 0.54486,
+    "postcode": null
+  },
+  "4016": {
+    "constituency": "Dorking and Horley",
+    "latitude": 51.20958,
+    "longitude": -0.29627,
+    "postcode": null
+  },
+  "4201": {
+    "constituency": "North Cotswolds",
+    "latitude": 51.89975,
+    "longitude": -1.98878,
+    "postcode": null
+  },
+  "3958": {
+    "constituency": "Burton and Uttoxeter",
+    "latitude": 52.9098,
+    "longitude": -1.81371,
+    "postcode": null
+  },
+  "3954": {
+    "constituency": "Broxbourne",
+    "latitude": 51.74529,
+    "longitude": -0.03418,
+    "postcode": null
+  },
+  "3975": {
+    "constituency": "Chelsea and Fulham",
+    "latitude": 51.47936,
+    "longitude": -0.18857,
+    "postcode": null
+  },
+  "4412": {
+    "constituency": "Worcester",
+    "latitude": 52.19655,
+    "longitude": -2.20988,
+    "postcode": null
+  },
+  "4083": {
+    "constituency": "Harpenden and Berkhamsted",
+    "latitude": 51.79383,
+    "longitude": -0.49454,
+    "postcode": null
+  },
+  "4187": {
+    "constituency": "Morecambe and Lunesdale",
+    "latitude": 54.18359,
+    "longitude": -2.6435,
+    "postcode": null
+  },
+  "4389": {
+    "constituency": "West Bromwich",
+    "latitude": 52.52002,
+    "longitude": -1.99546,
+    "postcode": null
+  },
+  "3898": {
+    "constituency": "Beckenham and Penge",
+    "latitude": 51.39492,
+    "longitude": -0.03316,
+    "postcode": null
+  },
+  "4176": {
+    "constituency": "Mid Cheshire",
+    "latitude": 53.21116,
+    "longitude": -2.51596,
+    "postcode": null
+  },
+  "4414": {
+    "constituency": "Worthing West",
+    "latitude": 50.8484,
+    "longitude": -0.43749,
+    "postcode": null
+  },
+  "4243": {
+    "constituency": "Pontefract, Castleford and Knottingley",
+    "latitude": 53.69355,
+    "longitude": -1.33433,
+    "postcode": null
+  },
+  "4120": {
+    "constituency": "Islington North",
+    "latitude": 51.5608,
+    "longitude": -0.10954,
+    "postcode": "N7 7AJ"
+  },
+  "4322": {
+    "constituency": "St Albans",
+    "latitude": 51.73383,
+    "longitude": -0.32673,
+    "postcode": null
+  },
+  "4303": {
+    "constituency": "South Leicestershire",
+    "latitude": 52.50522,
+    "longitude": -1.17731,
+    "postcode": null
+  },
+  "4462": {
+    "constituency": "Dumfries and Galloway",
+    "latitude": 54.97819,
+    "longitude": -4.30057,
+    "postcode": null
+  },
+  "4024": {
+    "constituency": "Ealing Southall",
+    "latitude": 51.51165,
+    "longitude": -0.35223,
+    "postcode": null
+  },
+  "4030": {
+    "constituency": "East Surrey",
+    "latitude": 51.23773,
+    "longitude": -0.05694,
+    "postcode": null
+  },
+  "4367": {
+    "constituency": "Torridge and Tavistock",
+    "latitude": 50.81592,
+    "longitude": -4.27542,
+    "postcode": null
+  },
+  "3900": {
+    "constituency": "Bermondsey and Old Southwark",
+    "latitude": 51.4985,
+    "longitude": -0.07015,
+    "postcode": null
+  },
+  "3991": {
+    "constituency": "Colchester",
+    "latitude": 51.88602,
+    "longitude": 0.90093,
+    "postcode": null
+  },
+  "4361": {
+    "constituency": "Thurrock",
+    "latitude": 51.4944,
+    "longitude": 0.30601,
+    "postcode": null
+  },
+  "3995": {
+    "constituency": "Coventry East",
+    "latitude": 52.41746,
+    "longitude": -1.46844,
+    "postcode": null
+  },
+  "4480": {
+    "constituency": "Gordon and Buchan",
+    "latitude": 57.39187,
+    "longitude": -2.44915,
+    "postcode": null
+  },
+  "4378": {
+    "constituency": "Walthamstow",
+    "latitude": 51.58507,
+    "longitude": -0.02399,
+    "postcode": null
+  },
+  "3934": {
+    "constituency": "Bradford South",
+    "latitude": 53.75995,
+    "longitude": -1.75699,
+    "postcode": null
+  },
+  "4146": {
+    "constituency": "Lewisham East",
+    "latitude": 51.43634,
+    "longitude": -0.00072,
+    "postcode": null
+  },
+  "4427": {
+    "constituency": "Fermanagh and South Tyrone",
+    "latitude": 54.3625,
+    "longitude": -7.40102,
+    "postcode": null
+  },
+  "4185": {
+    "constituency": "Milton Keynes North",
+    "latitude": 52.10578,
+    "longitude": -0.73899,
+    "postcode": null
+  },
+  "4443": {
+    "constituency": "Na h-Eileanan an Iar",
+    "latitude": 57.95628,
+    "longitude": -7.23094,
+    "postcode": null
+  },
+  "4418": {
+    "constituency": "Yeovil",
+    "latitude": 50.89962,
+    "longitude": -2.84523,
+    "postcode": null
+  },
+  "4277": {
+    "constituency": "Scunthorpe",
+    "latitude": 53.58955,
+    "longitude": -0.57663,
+    "postcode": null
+  },
+  "4392": {
+    "constituency": "West Lancashire",
+    "latitude": 53.56625,
+    "longitude": -2.86779,
+    "postcode": null
+  },
+  "4366": {
+    "constituency": "Torbay",
+    "latitude": 50.44926,
+    "longitude": -3.52313,
+    "postcode": null
+  },
+  "4127": {
+    "constituency": "Kingston and Surbiton",
+    "latitude": 51.37172,
+    "longitude": -0.28766,
+    "postcode": null
+  },
+  "4184": {
+    "constituency": "Milton Keynes Central",
+    "latitude": 52.01808,
+    "longitude": -0.7338,
+    "postcode": null
+  },
+  "4502": {
+    "constituency": "Caerfyrddin",
+    "latitude": 51.93302,
+    "longitude": -4.185,
+    "postcode": null
+  },
+  "4177": {
+    "constituency": "Mid Derbyshire",
+    "latitude": 52.97172,
+    "longitude": -1.46774,
+    "postcode": null
+  },
+  "4068": {
+    "constituency": "Grantham and Bourne",
+    "latitude": 52.90301,
+    "longitude": -0.49704,
+    "postcode": null
+  },
+  "4027": {
+    "constituency": "East Grinstead and Uckfield",
+    "latitude": 51.01133,
+    "longitude": -0.03245,
+    "postcode": null
+  },
+  "3992": {
+    "constituency": "Colne Valley",
+    "latitude": 53.59633,
+    "longitude": -1.8568,
+    "postcode": null
+  },
+  "4356": {
+    "constituency": "Telford",
+    "latitude": 52.66732,
+    "longitude": -2.456,
+    "postcode": null
+  },
+  "4065": {
+    "constituency": "Goole and Pocklington",
+    "latitude": 53.81645,
+    "longitude": -0.75606,
+    "postcode": null
+  },
+  "3896": {
+    "constituency": "Battersea",
+    "latitude": 51.46386,
+    "longitude": -0.15742,
+    "postcode": null
+  },
+  "4098": {
+    "constituency": "Hertford and Stortford",
+    "latitude": 51.83534,
+    "longitude": 0.03889,
+    "postcode": null
+  },
+  "4521": {
+    "constituency": "Pontypridd",
+    "latitude": 51.60833,
+    "longitude": -3.3809,
+    "postcode": null
+  },
+  "4077": {
+    "constituency": "Halifax",
+    "latitude": 53.73777,
+    "longitude": -1.87557,
+    "postcode": null
+  },
+  "3968": {
+    "constituency": "Carshalton and Wallington",
+    "latitude": 51.35743,
+    "longitude": -0.15878,
+    "postcode": null
+  },
+  "3946": {
+    "constituency": "Bristol Central",
+    "latitude": 51.46389,
+    "longitude": -2.59989,
+    "postcode": "BS1 5TR"
+  },
+  "4292": {
+    "constituency": "Slough",
+    "latitude": 51.51516,
+    "longitude": -0.59315,
+    "postcode": null
+  },
+  "3942": {
+    "constituency": "Bridlington and The Wolds",
+    "latitude": 54.00354,
+    "longitude": -0.49185,
+    "postcode": null
+  },
+  "4191": {
+    "constituency": "Newbury",
+    "latitude": 51.44117,
+    "longitude": -1.39857,
+    "postcode": null
+  },
+  "4006": {
+    "constituency": "Dartford",
+    "latitude": 51.43441,
+    "longitude": 0.24687,
+    "postcode": null
+  },
+  "4287": {
+    "constituency": "Shipley",
+    "latitude": 53.8528,
+    "longitude": -1.82304,
+    "postcode": null
+  },
+  "4067": {
+    "constituency": "Gosport",
+    "latitude": 50.80954,
+    "longitude": -1.17767,
+    "postcode": null
+  },
+  "4234": {
+    "constituency": "Oxford East",
+    "latitude": 51.74857,
+    "longitude": -1.22163,
+    "postcode": null
+  },
+  "4454": {
+    "constituency": "Angus and Perthshire Glens",
+    "latitude": 56.7011,
+    "longitude": -3.56949,
+    "postcode": null
+  },
+  "4506": {
+    "constituency": "Cardiff South and Penarth",
+    "latitude": 51.43959,
+    "longitude": -3.18846,
+    "postcode": null
+  },
+  "4089": {
+    "constituency": "Hastings and Rye",
+    "latitude": 50.92128,
+    "longitude": 0.68484,
+    "postcode": null
+  },
+  "3978": {
+    "constituency": "Chester North and Neston",
+    "latitude": 53.24666,
+    "longitude": -2.98809,
+    "postcode": null
+  },
+  "4465": {
+    "constituency": "Dunfermline and Dollar",
+    "latitude": 56.10886,
+    "longitude": -3.57938,
+    "postcode": null
+  },
+  "4099": {
+    "constituency": "Hertsmere",
+    "latitude": 51.68432,
+    "longitude": -0.23543,
+    "postcode": null
+  },
+  "3928": {
+    "constituency": "Bootle",
+    "latitude": 53.46675,
+    "longitude": -3.00101,
+    "postcode": null
+  },
+  "4244": {
+    "constituency": "Poole",
+    "latitude": 50.71776,
+    "longitude": -1.97225,
+    "postcode": null
+  },
+  "3982": {
+    "constituency": "Chingford and Woodford Green",
+    "latitude": 51.61933,
+    "longitude": 0.02112,
+    "postcode": null
+  },
+  "4062": {
+    "constituency": "Glastonbury and Somerton",
+    "latitude": 51.04842,
+    "longitude": -2.6553,
+    "postcode": null
+  },
+  "3966": {
+    "constituency": "Canterbury",
+    "latitude": 51.27552,
+    "longitude": 1.08294,
+    "postcode": "CT1 2JE"
+  },
+  "4376": {
+    "constituency": "Wallasey",
+    "latitude": 53.4138,
+    "longitude": -3.08043,
+    "postcode": null
+  },
+  "4433": {
+    "constituency": "North Down",
+    "latitude": 54.64588,
+    "longitude": -5.69219,
+    "postcode": null
+  },
+  "4152": {
+    "constituency": "Liverpool Garston",
+    "latitude": 53.35864,
+    "longitude": -2.87613,
+    "postcode": null
+  },
+  "4339": {
+    "constituency": "Stourbridge",
+    "latitude": 52.46562,
+    "longitude": -2.12034,
+    "postcode": null
+  },
+  "4428": {
+    "constituency": "Foyle",
+    "latitude": 55.00603,
+    "longitude": -7.29299,
+    "postcode": null
+  },
+  "4429": {
+    "constituency": "Lagan Valley",
+    "latitude": 54.4583,
+    "longitude": -6.1605,
+    "postcode": null
+  },
+  "4038": {
+    "constituency": "Eltham and Chislehurst",
+    "latitude": 51.43691,
+    "longitude": 0.05689,
+    "postcode": null
+  },
+  "4262": {
+    "constituency": "Rochester and Strood",
+    "latitude": 51.42232,
+    "longitude": 0.56871,
+    "postcode": null
+  },
+  "3948": {
+    "constituency": "Bristol North East",
+    "latitude": 51.47509,
+    "longitude": -2.52928,
+    "postcode": null
+  },
+  "4353": {
+    "constituency": "Tamworth",
+    "latitude": 52.65851,
+    "longitude": -1.75128,
+    "postcode": null
+  },
+  "3925": {
+    "constituency": "Bolton North East",
+    "latitude": 53.59864,
+    "longitude": -2.41447,
+    "postcode": null
+  },
+  "4258": {
+    "constituency": "Ribble Valley",
+    "latitude": 53.88062,
+    "longitude": -2.50523,
+    "postcode": null
+  },
+  "4374": {
+    "constituency": "Vauxhall and Camberwell Green",
+    "latitude": 51.48943,
+    "longitude": -0.10984,
+    "postcode": null
+  },
+  "4501": {
+    "constituency": "Bridgend",
+    "latitude": 51.52129,
+    "longitude": -3.601,
+    "postcode": null
+  },
+  "4503": {
+    "constituency": "Caerphilly",
+    "latitude": 51.61719,
+    "longitude": -3.20205,
+    "postcode": null
+  },
+  "4278": {
+    "constituency": "Sefton Central",
+    "latitude": 53.54549,
+    "longitude": -3.00671,
+    "postcode": null
+  },
+  "4151": {
+    "constituency": "Lincoln",
+    "latitude": 53.20488,
+    "longitude": -0.57242,
+    "postcode": null
+  },
+  "4236": {
+    "constituency": "Peckham",
+    "latitude": 51.47724,
+    "longitude": -0.07457,
+    "postcode": null
+  },
+  "4103": {
+    "constituency": "Hinckley and Bosworth",
+    "latitude": 52.61465,
+    "longitude": -1.41916,
+    "postcode": null
+  },
+  "3881": {
+    "constituency": "Amber Valley",
+    "latitude": 53.04195,
+    "longitude": -1.3979,
+    "postcode": null
+  },
+  "3962": {
+    "constituency": "Calder Valley",
+    "latitude": 53.72051,
+    "longitude": -1.95026,
+    "postcode": null
+  },
+  "3989": {
+    "constituency": "Clacton",
+    "latitude": 51.85037,
+    "longitude": 1.15124,
+    "postcode": null
+  },
+  "4395": {
+    "constituency": "Westmorland and Lonsdale",
+    "latitude": 54.38694,
+    "longitude": -2.66321,
+    "postcode": null
+  },
+  "4478": {
+    "constituency": "Glasgow West",
+    "latitude": 55.893,
+    "longitude": -4.34182,
+    "postcode": null
+  },
+  "4059": {
+    "constituency": "Gateshead Central and Whickham",
+    "latitude": 54.93656,
+    "longitude": -1.64715,
+    "postcode": null
+  },
+  "3924": {
+    "constituency": "Bolsover",
+    "latitude": 53.19697,
+    "longitude": -1.31829,
+    "postcode": null
+  },
+  "4422": {
+    "constituency": "Belfast North",
+    "latitude": 54.64404,
+    "longitude": -5.94889,
+    "postcode": null
+  },
+  "4106": {
+    "constituency": "Honiton and Sidmouth",
+    "latitude": 50.78987,
+    "longitude": -3.18226,
+    "postcode": null
+  },
+  "3998": {
+    "constituency": "Cramlington and Killingworth",
+    "latitude": 55.06547,
+    "longitude": -1.58701,
+    "postcode": null
+  },
+  "4516": {
+    "constituency": "Monmouthshire",
+    "latitude": 51.75018,
+    "longitude": -2.90376,
+    "postcode": null
+  },
+  "4407": {
+    "constituency": "Woking",
+    "latitude": 51.30757,
+    "longitude": -0.5555,
+    "postcode": null
+  },
+  "4306": {
+    "constituency": "South Ribble",
+    "latitude": 53.685,
+    "longitude": -2.76181,
+    "postcode": null
+  },
+  "3952": {
+    "constituency": "Bromley and Biggin Hill",
+    "latitude": 51.36033,
+    "longitude": 0.02349,
+    "postcode": null
+  },
+  "4147": {
+    "constituency": "Lewisham North",
+    "latitude": 51.47159,
+    "longitude": -0.01881,
+    "postcode": null
+  },
+  "3988": {
+    "constituency": "City of Durham",
+    "latitude": 54.75517,
+    "longitude": -1.65899,
+    "postcode": null
+  },
+  "3941": {
+    "constituency": "Bridgwater",
+    "latitude": 51.18691,
+    "longitude": -3.03289,
+    "postcode": null
+  },
+  "4180": {
+    "constituency": "Mid Norfolk",
+    "latitude": 52.62212,
+    "longitude": 0.9029,
+    "postcode": null
+  },
+  "4229": {
+    "constituency": "Old Bexley and Sidcup",
+    "latitude": 51.44227,
+    "longitude": 0.12278,
+    "postcode": null
+  },
+  "4252": {
+    "constituency": "Rayleigh and Wickford",
+    "latitude": 51.60386,
+    "longitude": 0.60021,
+    "postcode": null
+  },
+  "4073": {
+    "constituency": "Guildford",
+    "latitude": 51.27317,
+    "longitude": -0.5209,
+    "postcode": null
+  },
+  "3904": {
+    "constituency": "Bexleyheath and Crayford",
+    "latitude": 51.46354,
+    "longitude": 0.16809,
+    "postcode": null
+  },
+  "3959": {
+    "constituency": "Bury North",
+    "latitude": 53.61453,
+    "longitude": -2.31447,
+    "postcode": null
+  },
+  "4199": {
+    "constituency": "North Bedfordshire",
+    "latitude": 52.17985,
+    "longitude": -0.40638,
+    "postcode": null
+  },
+  "4281": {
+    "constituency": "Sheffield Brightside and Hillsborough",
+    "latitude": 53.4139,
+    "longitude": -1.46879,
+    "postcode": null
+  },
+  "4097": {
+    "constituency": "Herne Bay and Sandwich",
+    "latitude": 51.31001,
+    "longitude": 1.2357,
+    "postcode": null
+  },
+  "3938": {
+    "constituency": "Brent West",
+    "latitude": 51.55963,
+    "longitude": -0.29846,
+    "postcode": null
+  },
+  "4337": {
+    "constituency": "Stoke-on-Trent South",
+    "latitude": 52.94236,
+    "longitude": -2.09078,
+    "postcode": null
+  },
+  "4301": {
+    "constituency": "South East Cornwall",
+    "latitude": 50.44336,
+    "longitude": -4.46818,
+    "postcode": null
+  },
+  "4326": {
+    "constituency": "St Ives",
+    "latitude": 50.05118,
+    "longitude": -5.7169,
+    "postcode": "TR26 2DS"
+  },
+  "4416": {
+    "constituency": "Wyre Forest",
+    "latitude": 52.38514,
+    "longitude": -2.27793,
+    "postcode": null
+  },
+  "4510": {
+    "constituency": "Clwyd North",
+    "latitude": 53.24992,
+    "longitude": -3.56605,
+    "postcode": null
+  },
+  "4441": {
+    "constituency": "Central Ayrshire",
+    "latitude": 55.55909,
+    "longitude": -4.56816,
+    "postcode": null
+  },
+  "4348": {
+    "constituency": "Sussex Weald",
+    "latitude": 50.99165,
+    "longitude": 0.20861,
+    "postcode": null
+  },
+  "3907": {
+    "constituency": "Birmingham Edgbaston",
+    "latitude": 52.45346,
+    "longitude": -1.95914,
+    "postcode": "B15 2TT"
+  },
+  "4363": {
+    "constituency": "Tiverton and Minehead",
+    "latitude": 51.04581,
+    "longitude": -3.44677,
+    "postcode": null
+  },
+  "4468": {
+    "constituency": "Edinburgh North and Leith",
+    "latitude": 55.96828,
+    "longitude": -3.20295,
+    "postcode": null
+  },
+  "3983": {
+    "constituency": "Chippenham",
+    "latitude": 51.49035,
+    "longitude": -2.01633,
+    "postcode": null
+  },
+  "4509": {
+    "constituency": "Clwyd East",
+    "latitude": 53.1525,
+    "longitude": -3.25263,
+    "postcode": null
+  },
+  "4012": {
+    "constituency": "Didcot and Wantage",
+    "latitude": 51.62678,
+    "longitude": -1.35498,
+    "postcode": null
+  },
+  "3974": {
+    "constituency": "Chelmsford",
+    "latitude": 51.7307,
+    "longitude": 0.48375,
+    "postcode": null
+  },
+  "4275": {
+    "constituency": "Salisbury",
+    "latitude": 51.07402,
+    "longitude": -1.90777,
+    "postcode": null
+  },
+  "4193": {
+    "constituency": "Newcastle upon Tyne East and Wallsend",
+    "latitude": 54.98988,
+    "longitude": -1.54416,
+    "postcode": null
+  },
+  "4304": {
+    "constituency": "South Norfolk",
+    "latitude": 52.56515,
+    "longitude": 1.372,
+    "postcode": null
+  },
+  "4473": {
+    "constituency": "Glasgow East",
+    "latitude": 55.84225,
+    "longitude": -4.17127,
+    "postcode": null
+  },
+  "4228": {
+    "constituency": "Nuneaton",
+    "latitude": 52.52639,
+    "longitude": -1.52718,
+    "postcode": null
+  },
+  "4250": {
+    "constituency": "Queen's Park and Maida Vale",
+    "latitude": 51.53106,
+    "longitude": -0.21029,
+    "postcode": null
+  },
+  "4084": {
+    "constituency": "Harrogate and Knaresborough",
+    "latitude": 54.018,
+    "longitude": -1.48356,
+    "postcode": null
+  },
+  "3977": {
+    "constituency": "Chesham and Amersham",
+    "latitude": 51.65974,
+    "longitude": -0.61625,
+    "postcode": null
+  },
+  "4164": {
+    "constituency": "Maidstone and Malling",
+    "latitude": 51.27856,
+    "longitude": 0.46583,
+    "postcode": null
+  },
+  "4513": {
+    "constituency": "Llanelli",
+    "latitude": 51.74168,
+    "longitude": -4.21892,
+    "postcode": null
+  },
+  "3882": {
+    "constituency": "Arundel and South Downs",
+    "latitude": 50.94718,
+    "longitude": -0.58191,
+    "postcode": null
+  },
+  "4227": {
+    "constituency": "Nottingham South",
+    "latitude": 52.9374,
+    "longitude": -1.18925,
+    "postcode": null
+  },
+  "3923": {
+    "constituency": "Bognor Regis and Littlehampton",
+    "latitude": 50.80223,
+    "longitude": -0.61018,
+    "postcode": null
+  },
+  "4380": {
+    "constituency": "Warrington South",
+    "latitude": 53.36836,
+    "longitude": -2.60219,
+    "postcode": null
+  },
+  "4219": {
+    "constituency": "North West Leicestershire",
+    "latitude": 52.77476,
+    "longitude": -1.40482,
+    "postcode": null
+  },
+  "4136": {
+    "constituency": "Leeds North East",
+    "latitude": 53.84945,
+    "longitude": -1.53038,
+    "postcode": null
+  },
+  "3908": {
+    "constituency": "Birmingham Erdington",
+    "latitude": 52.53203,
+    "longitude": -1.84185,
+    "postcode": null
+  },
+  "4045": {
+    "constituency": "Esher and Walton",
+    "latitude": 51.37861,
+    "longitude": -0.37702,
+    "postcode": null
+  },
+  "4423": {
+    "constituency": "Belfast South and Mid Down",
+    "latitude": 54.52553,
+    "longitude": -5.89703,
+    "postcode": "BT7 1NN"
+  },
+  "4130": {
+    "constituency": "Kingston upon Hull West and Haltemprice",
+    "latitude": 53.73898,
+    "longitude": -0.4054,
+    "postcode": null
+  },
+  "4284": {
+    "constituency": "Sheffield Heeley",
+    "latitude": 53.35081,
+    "longitude": -1.45635,
+    "postcode": null
+  },
+  "3969": {
+    "constituency": "Castle Point",
+    "latitude": 51.54546,
+    "longitude": 0.60318,
+    "postcode": null
+  },
+  "4302": {
+    "constituency": "South Holland and The Deepings",
+    "latitude": 52.8123,
+    "longitude": -0.04685,
+    "postcode": null
+  },
+  "4518": {
+    "constituency": "Neath and Swansea East",
+    "latitude": 51.69491,
+    "longitude": -3.75742,
+    "postcode": null
+  },
+  "4300": {
+    "constituency": "South Dorset",
+    "latitude": 50.63703,
+    "longitude": -2.22477,
+    "postcode": null
+  },
+  "4020": {
+    "constituency": "Dulwich and West Norwood",
+    "latitude": 51.44565,
+    "longitude": -0.09059,
+    "postcode": null
+  },
+  "3930": {
+    "constituency": "Bournemouth East",
+    "latitude": 50.7426,
+    "longitude": -1.81171,
+    "postcode": null
+  },
+  "4052": {
+    "constituency": "Filton and Bradley Stoke",
+    "latitude": 51.5133,
+    "longitude": -2.54896,
+    "postcode": null
+  },
+  "4435": {
+    "constituency": "South Down",
+    "latitude": 54.20963,
+    "longitude": -5.98854,
+    "postcode": null
+  },
+  "4251": {
+    "constituency": "Rawmarsh and Conisbrough",
+    "latitude": 53.46237,
+    "longitude": -1.31099,
+    "postcode": null
+  },
+  "4248": {
+    "constituency": "Preston",
+    "latitude": 53.77386,
+    "longitude": -2.71013,
+    "postcode": null
+  },
+  "4296": {
+    "constituency": "South Cambridgeshire",
+    "latitude": 52.13784,
+    "longitude": 0.09434,
+    "postcode": null
+  },
+  "4029": {
+    "constituency": "East Hampshire",
+    "latitude": 51.05245,
+    "longitude": -1.03721,
+    "postcode": null
+  },
+  "4075": {
+    "constituency": "Hackney South and Shoreditch",
+    "latitude": 51.53666,
+    "longitude": -0.05679,
+    "postcode": "E8 3RH"
+  },
+  "4237": {
+    "constituency": "Pendle and Clitheroe",
+    "latitude": 53.87263,
+    "longitude": -2.23477,
+    "postcode": null
+  },
+  "4208": {
+    "constituency": "North East Hertfordshire",
+    "latitude": 51.90886,
+    "longitude": -0.06684,
+    "postcode": null
+  },
+  "4382": {
+    "constituency": "Washington and Gateshead South",
+    "latitude": 54.90344,
+    "longitude": -1.54386,
+    "postcode": null
+  },
+  "3895": {
+    "constituency": "Bath",
+    "latitude": 51.39552,
+    "longitude": -2.36481,
+    "postcode": null
+  },
+  "4359": {
+    "constituency": "Thirsk and Malton",
+    "latitude": 54.19845,
+    "longitude": -0.95879,
+    "postcode": null
+  },
+  "4203": {
+    "constituency": "North Dorset",
+    "latitude": 50.89568,
+    "longitude": -2.12866,
+    "postcode": null
+  },
+  "3892": {
+    "constituency": "Basildon and Billericay",
+    "latitude": 51.60495,
+    "longitude": 0.44033,
+    "postcode": null
+  },
+  "4078": {
+    "constituency": "Hamble Valley",
+    "latitude": 50.881,
+    "longitude": -1.27263,
+    "postcode": null
+  },
+  "4161": {
+    "constituency": "Luton South and South Bedfordshire",
+    "latitude": 51.85683,
+    "longitude": -0.49988,
+    "postcode": null
+  },
+  "4018": {
+    "constituency": "Droitwich and Evesham",
+    "latitude": 52.18393,
+    "longitude": -2.0176,
+    "postcode": null
+  },
+  "3985": {
+    "constituency": "Chorley",
+    "latitude": 53.67248,
+    "longitude": -2.6129,
+    "postcode": null
+  },
+  "4041": {
+    "constituency": "Epping Forest",
+    "latitude": 51.68345,
+    "longitude": 0.06852,
+    "postcode": null
+  },
+  "4498": {
+    "constituency": "Bangor Aberconwy",
+    "latitude": 53.14612,
+    "longitude": -3.75673,
+    "postcode": null
+  },
+  "4431": {
+    "constituency": "Newry and Armagh",
+    "latitude": 54.22009,
+    "longitude": -6.58445,
+    "postcode": null
+  },
+  "4276": {
+    "constituency": "Scarborough and Whitby",
+    "latitude": 54.37737,
+    "longitude": -0.68361,
+    "postcode": null
+  },
+  "4064": {
+    "constituency": "Godalming and Ash",
+    "latitude": 51.17887,
+    "longitude": -0.57869,
+    "postcode": null
+  },
+  "4022": {
+    "constituency": "Ealing Central and Acton",
+    "latitude": 51.51601,
+    "longitude": -0.27164,
+    "postcode": null
+  },
+  "3933": {
+    "constituency": "Bradford East",
+    "latitude": 53.81598,
+    "longitude": -1.73675,
+    "postcode": null
+  },
+  "4319": {
+    "constituency": "Southport",
+    "latitude": 53.67319,
+    "longitude": -2.94518,
+    "postcode": null
+  },
+  "3917": {
+    "constituency": "Blackburn",
+    "latitude": 53.74734,
+    "longitude": -2.50114,
+    "postcode": null
+  },
+  "4328": {
+    "constituency": "Stafford",
+    "latitude": 52.8547,
+    "longitude": -2.26893,
+    "postcode": null
+  },
+  "4001": {
+    "constituency": "Croydon East",
+    "latitude": 51.36136,
+    "longitude": -0.04475,
+    "postcode": null
+  },
+  "4471": {
+    "constituency": "Edinburgh West",
+    "latitude": 55.94869,
+    "longitude": -3.33163,
+    "postcode": null
+  },
+  "4013": {
+    "constituency": "Doncaster Central",
+    "latitude": 53.48701,
+    "longitude": -1.12429,
+    "postcode": null
+  },
+  "3889": {
+    "constituency": "Barnsley North",
+    "latitude": 53.57627,
+    "longitude": -1.4522,
+    "postcode": null
+  },
+  "4035": {
+    "constituency": "Eastleigh",
+    "latitude": 50.95434,
+    "longitude": -1.33601,
+    "postcode": null
+  },
+  "4088": {
+    "constituency": "Harwich and North Essex",
+    "latitude": 51.87127,
+    "longitude": 0.99642,
+    "postcode": null
+  },
+  "4190": {
+    "constituency": "Newark",
+    "latitude": 53.15233,
+    "longitude": -0.85521,
+    "postcode": null
+  },
+  "4312": {
+    "constituency": "South West Norfolk",
+    "latitude": 52.55101,
+    "longitude": 0.61854,
+    "postcode": null
+  },
+  "4195": {
+    "constituency": "Newcastle-under-Lyme",
+    "latitude": 53.02913,
+    "longitude": -2.2939,
+    "postcode": null
+  },
+  "4291": {
+    "constituency": "Sleaford and North Hykeham",
+    "latitude": 53.10856,
+    "longitude": -0.4798,
+    "postcode": null
+  },
+  "4129": {
+    "constituency": "Kingston upon Hull North and Cottingham",
+    "latitude": 53.77591,
+    "longitude": -0.3843,
+    "postcode": null
+  },
+  "4153": {
+    "constituency": "Liverpool Riverside",
+    "latitude": 53.40655,
+    "longitude": -2.97957,
+    "postcode": "L3 1DP"
+  },
+  "4408": {
+    "constituency": "Wokingham",
+    "latitude": 51.45716,
+    "longitude": -0.89026,
+    "postcode": null
+  },
+  "3949": {
+    "constituency": "Bristol North West",
+    "latitude": 51.44303,
+    "longitude": -2.84456,
+    "postcode": null
+  },
+  "4444": {
+    "constituency": "Kilmarnock and Loudoun",
+    "latitude": 55.59435,
+    "longitude": -4.29782,
+    "postcode": null
+  },
+  "4520": {
+    "constituency": "Newport West and Islwyn",
+    "latitude": 51.62251,
+    "longitude": -3.09932,
+    "postcode": null
+  },
+  "4514": {
+    "constituency": "Merthyr Tydfil and Aberdare",
+    "latitude": 51.73987,
+    "longitude": -3.43382,
+    "postcode": null
+  },
+  "4003": {
+    "constituency": "Croydon West",
+    "latitude": 51.37708,
+    "longitude": -0.09709,
+    "postcode": null
+  },
+  "4320": {
+    "constituency": "Spelthorne",
+    "latitude": 51.42651,
+    "longitude": -0.46198,
+    "postcode": null
+  },
+  "3884": {
+    "constituency": "Ashford",
+    "latitude": 51.14327,
+    "longitude": 1.01894,
+    "postcode": null
+  },
+  "4411": {
+    "constituency": "Wolverhampton West",
+    "latitude": 52.59183,
+    "longitude": -2.15995,
+    "postcode": null
+  },
+  "4293": {
+    "constituency": "Smethwick",
+    "latitude": 52.48674,
+    "longitude": -1.99792,
+    "postcode": null
+  },
+  "4417": {
+    "constituency": "Wythenshawe and Sale East",
+    "latitude": 53.38923,
+    "longitude": -2.29123,
+    "postcode": null
+  },
+  "4315": {
+    "constituency": "Southampton Test",
+    "latitude": 50.9234,
+    "longitude": -1.42726,
+    "postcode": null
+  },
+  "4494": {
+    "constituency": "Stirling and Strathallan",
+    "latitude": 56.252,
+    "longitude": -4.2229,
+    "postcode": null
+  },
+  "4273": {
+    "constituency": "Rutland and Stamford",
+    "latitude": 52.70101,
+    "longitude": -0.67448,
+    "postcode": null
+  },
+  "4168": {
+    "constituency": "Manchester Rusholme",
+    "latitude": 53.45736,
+    "longitude": -2.23284,
+    "postcode": null
+  },
+  "4061": {
+    "constituency": "Gillingham and Rainham",
+    "latitude": 51.3729,
+    "longitude": 0.59128,
+    "postcode": null
+  },
+  "4143": {
+    "constituency": "Leicester West",
+    "latitude": 52.64114,
+    "longitude": -1.17048,
+    "postcode": null
+  },
+  "3913": {
+    "constituency": "Birmingham Perry Barr",
+    "latitude": 52.52905,
+    "longitude": -1.91269,
+    "postcode": null
+  },
+  "4369": {
+    "constituency": "Truro and Falmouth",
+    "latitude": 50.26665,
+    "longitude": -4.98238,
+    "postcode": null
+  },
+  "4401": {
+    "constituency": "Wimbledon",
+    "latitude": 51.4101,
+    "longitude": -0.22667,
+    "postcode": null
+  },
+  "4496": {
+    "constituency": "Aberafan Maesteg",
+    "latitude": 51.60915,
+    "longitude": -3.71701,
+    "postcode": null
+  },
+  "4386": {
+    "constituency": "Wellingborough and Rushden",
+    "latitude": 52.30752,
+    "longitude": -0.6377,
+    "postcode": null
+  },
+  "4019": {
+    "constituency": "Dudley",
+    "latitude": 52.51993,
+    "longitude": -2.10793,
+    "postcode": null
+  },
+  "4340": {
+    "constituency": "Stratford and Bow",
+    "latitude": 51.53923,
+    "longitude": -0.00851,
+    "postcode": null
+  },
+  "4032": {
+    "constituency": "East Wiltshire",
+    "latitude": 51.33717,
+    "longitude": -1.74656,
+    "postcode": null
+  },
+  "3886": {
+    "constituency": "Aylesbury",
+    "latitude": 51.84095,
+    "longitude": -0.70053,
+    "postcode": null
+  },
+  "4508": {
+    "constituency": "Ceredigion Preseli",
+    "latitude": 52.19479,
+    "longitude": -4.43458,
+    "postcode": null
+  },
+  "3999": {
+    "constituency": "Crawley",
+    "latitude": 51.12602,
+    "longitude": -0.19416,
+    "postcode": null
+  },
+  "4385": {
+    "constituency": "Weald of Kent",
+    "latitude": 51.12941,
+    "longitude": 0.69179,
+    "postcode": null
+  },
+  "4368": {
+    "constituency": "Tottenham",
+    "latitude": 51.58454,
+    "longitude": -0.07288,
+    "postcode": null
+  },
+  "4440": {
+    "constituency": "Berwickshire, Roxburgh and Selkirk",
+    "latitude": 55.52749,
+    "longitude": -2.69504,
+    "postcode": null
+  },
+  "3922": {
+    "constituency": "Blyth and Ashington",
+    "latitude": 55.1516,
+    "longitude": -1.57098,
+    "postcode": null
+  },
+  "4464": {
+    "constituency": "Dundee Central",
+    "latitude": 56.4735,
+    "longitude": -3.00369,
+    "postcode": null
+  },
+  "4323": {
+    "constituency": "St Austell and Newquay",
+    "latitude": 50.35193,
+    "longitude": -4.87763,
+    "postcode": null
+  },
+  "4321": {
+    "constituency": "Spen Valley",
+    "latitude": 53.70619,
+    "longitude": -1.70109,
+    "postcode": null
+  },
+  "4111": {
+    "constituency": "Hove and Portslade",
+    "latitude": 50.84982,
+    "longitude": -0.19625,
+    "postcode": null
+  },
+  "4487": {
+    "constituency": "Moray West, Nairn and Strathspey",
+    "latitude": 57.25027,
+    "longitude": -3.7938,
+    "postcode": null
+  },
+  "4453": {
+    "constituency": "Alloa and Grangemouth",
+    "latitude": 56.10715,
+    "longitude": -3.76267,
+    "postcode": null
+  },
+  "4307": {
+    "constituency": "South Shields",
+    "latitude": 54.96903,
+    "longitude": -1.40621,
+    "postcode": null
+  },
+  "4224": {
+    "constituency": "Norwich South",
+    "latitude": 52.60526,
+    "longitude": 1.37227,
+    "postcode": null
+  },
+  "4388": {
+    "constituency": "Welwyn Hatfield",
+    "latitude": 51.78141,
+    "longitude": -0.20793,
+    "postcode": null
+  },
+  "4058": {
+    "constituency": "Gainsborough",
+    "latitude": 53.39788,
+    "longitude": -0.47625,
+    "postcode": null
+  },
+  "4188": {
+    "constituency": "New Forest East",
+    "latitude": 50.85602,
+    "longitude": -1.50055,
+    "postcode": null
+  },
+  "4451": {
+    "constituency": "Aberdeenshire North and Moray East",
+    "latitude": 57.54403,
+    "longitude": -2.44098,
+    "postcode": null
+  },
+  "4375": {
+    "constituency": "Wakefield and Rothwell",
+    "latitude": 53.7113,
+    "longitude": -1.48664,
+    "postcode": null
+  },
+  "4274": {
+    "constituency": "Salford",
+    "latitude": 53.50126,
+    "longitude": -2.29989,
+    "postcode": null
+  },
+  "4437": {
+    "constituency": "Upper Bann",
+    "latitude": 54.44225,
+    "longitude": -6.42948,
+    "postcode": null
+  },
+  "4107": {
+    "constituency": "Hornchurch and Upminster",
+    "latitude": 51.5748,
+    "longitude": 0.26353,
+    "postcode": null
+  },
+  "4450": {
+    "constituency": "Aberdeen South",
+    "latitude": 57.11934,
+    "longitude": -2.18854,
+    "postcode": "AB10 7QA"
+  },
+  "4071": {
+    "constituency": "Great Yarmouth",
+    "latitude": 52.63434,
+    "longitude": 1.64561,
+    "postcode": null
+  },
+  "4145": {
+    "constituency": "Lewes",
+    "latitude": 50.85006,
+    "longitude": 0.08902,
+    "postcode": null
+  },
+  "4223": {
+    "constituency": "Norwich North",
+    "latitude": 52.6628,
+    "longitude": 1.28996,
+    "postcode": null
+  },
+  "4265": {
+    "constituency": "Rossendale and Darwen",
+    "latitude": 53.68476,
+    "longitude": -2.34423,
+    "postcode": null
+  },
+  "4483": {
+    "constituency": "Inverness, Skye and West Ross-shire",
+    "latitude": 57.29198,
+    "longitude": -5.31677,
+    "postcode": "IV1 1AA"
+  },
+  "4398": {
+    "constituency": "Whitehaven and Workington",
+    "latitude": 54.51998,
+    "longitude": -3.41849,
+    "postcode": null
+  },
+  "4200": {
+    "constituency": "North Cornwall",
+    "latitude": 50.66565,
+    "longitude": -4.65251,
+    "postcode": null
+  },
+  "4037": {
+    "constituency": "Ellesmere Port and Bromborough",
+    "latitude": 53.30987,
+    "longitude": -2.93884,
+    "postcode": null
+  },
+  "4042": {
+    "constituency": "Epsom and Ewell",
+    "latitude": 51.32672,
+    "longitude": -0.28881,
+    "postcode": null
+  },
+  "4051": {
+    "constituency": "Feltham and Heston",
+    "latitude": 51.4602,
+    "longitude": -0.41377,
+    "postcode": null
+  },
+  "4090": {
+    "constituency": "Havant",
+    "latitude": 50.83329,
+    "longitude": -0.99027,
+    "postcode": null
+  },
+  "4218": {
+    "constituency": "North West Hampshire",
+    "latitude": 51.2788,
+    "longitude": -1.30609,
+    "postcode": null
+  },
+  "4430": {
+    "constituency": "Mid Ulster",
+    "latitude": 54.70133,
+    "longitude": -6.70909,
+    "postcode": null
+  },
+  "3911": {
+    "constituency": "Birmingham Ladywood",
+    "latitude": 52.4814,
+    "longitude": -1.89095,
+    "postcode": null
+  },
+  "4370": {
+    "constituency": "Tunbridge Wells",
+    "latitude": 51.10229,
+    "longitude": 0.37858,
+    "postcode": null
+  },
+  "4246": {
+    "constituency": "Portsmouth North",
+    "latitude": 50.82816,
+    "longitude": -1.0967,
+    "postcode": null
+  },
+  "4419": {
+    "constituency": "York Central",
+    "latitude": 53.95456,
+    "longitude": -1.08142,
+    "postcode": null
+  },
+  "4279": {
+    "constituency": "Selby",
+    "latitude": 53.75552,
+    "longitude": -1.1683,
+    "postcode": null
+  },
+  "4424": {
+    "constituency": "Belfast West",
+    "latitude": 54.57348,
+    "longitude": -5.99914,
+    "postcode": null
+  },
+  "4021": {
+    "constituency": "Dunstable and Leighton Buzzard",
+    "latitude": 51.91892,
+    "longitude": -0.59305,
+    "postcode": null
+  },
+  "4495": {
+    "constituency": "West Dunbartonshire",
+    "latitude": 55.98669,
+    "longitude": -4.51475,
+    "postcode": null
+  },
+  "4171": {
+    "constituency": "Melksham and Devizes",
+    "latitude": 51.35242,
+    "longitude": -2.11087,
+    "postcode": null
+  },
+  "3947": {
+    "constituency": "Bristol East",
+    "latitude": 51.4402,
+    "longitude": -2.5491,
+    "postcode": null
+  },
+  "3951": {
+    "constituency": "Broadland and Fakenham",
+    "latitude": 52.73639,
+    "longitude": 1.19296,
+    "postcode": null
+  },
+  "4482": {
+    "constituency": "Inverclyde and Renfrewshire West",
+    "latitude": 55.90379,
+    "longitude": -4.70186,
+    "postcode": null
+  },
+  "4186": {
+    "constituency": "Mitcham and Morden",
+    "latitude": 51.40225,
+    "longitude": -0.17939,
+    "postcode": null
+  },
+  "4182": {
+    "constituency": "Middlesbrough and Thornaby East",
+    "latitude": 54.55206,
+    "longitude": -1.24165,
+    "postcode": null
+  },
+  "4406": {
+    "constituency": "Witney",
+    "latitude": 51.71071,
+    "longitude": -1.51986,
+    "postcode": null
+  },
+  "4333": {
+    "constituency": "Stockton North",
+    "latitude": 54.58873,
+    "longitude": -1.28173,
+    "postcode": null
+  },
+  "4005": {
+    "constituency": "Darlington",
+    "latitude": 54.5623,
+    "longitude": -1.60032,
+    "postcode": null
+  },
+  "4442": {
+    "constituency": "East Renfrewshire",
+    "latitude": 55.74947,
+    "longitude": -4.3848,
+    "postcode": null
+  },
+  "4091": {
+    "constituency": "Hayes and Harlington",
+    "latitude": 51.49785,
+    "longitude": -0.44286,
+    "postcode": null
+  },
+  "4410": {
+    "constituency": "Wolverhampton South East",
+    "latitude": 52.5709,
+    "longitude": -2.06824,
+    "postcode": null
+  },
+  "3906": {
+    "constituency": "Birkenhead",
+    "latitude": 53.37675,
+    "longitude": -3.03182,
+    "postcode": null
+  },
+  "4476": {
+    "constituency": "Glasgow South",
+    "latitude": 55.81144,
+    "longitude": -4.2712,
+    "postcode": null
+  },
+  "4063": {
+    "constituency": "Gloucester",
+    "latitude": 51.84516,
+    "longitude": -2.23931,
+    "postcode": null
+  },
+  "4194": {
+    "constituency": "Newcastle upon Tyne North",
+    "latitude": 55.01033,
+    "longitude": -1.61531,
+    "postcode": null
+  },
+  "4231": {
+    "constituency": "Oldham West, Chadderton and Royton",
+    "latitude": 53.54611,
+    "longitude": -2.13907,
+    "postcode": null
+  },
+  "4289": {
+    "constituency": "Sittingbourne and Sheppey",
+    "latitude": 51.38291,
+    "longitude": 0.78252,
+    "postcode": null
+  },
+  "4505": {
+    "constituency": "Cardiff North",
+    "latitude": 51.53282,
+    "longitude": -3.18944,
+    "postcode": null
+  },
+  "4295": {
+    "constituency": "South Basildon and East Thurrock",
+    "latitude": 51.52061,
+    "longitude": 0.43214,
+    "postcode": null
+  },
+  "4354": {
+    "constituency": "Tatton",
+    "latitude": 53.28411,
+    "longitude": -2.44097,
+    "postcode": null
+  },
+  "4527": {
+    "constituency": "Ynys Môn",
+    "latitude": 53.27808,
+    "longitude": -4.35716,
+    "postcode": null
+  },
+  "4445": {
+    "constituency": "Midlothian",
+    "latitude": 55.82121,
+    "longitude": -3.10764,
+    "postcode": null
+  },
+  "4459": {
+    "constituency": "Coatbridge and Bellshill",
+    "latitude": 55.86325,
+    "longitude": -4.05208,
+    "postcode": null
+  },
+  "4132": {
+    "constituency": "Knowsley",
+    "latitude": 53.4494,
+    "longitude": -2.85502,
+    "postcode": null
+  },
+  "3905": {
+    "constituency": "Bicester and Woodstock",
+    "latitude": 51.88342,
+    "longitude": -1.26368,
+    "postcode": null
+  },
+  "3967": {
+    "constituency": "Carlisle",
+    "latitude": 55.00267,
+    "longitude": -2.83397,
+    "postcode": null
+  },
+  "4015": {
+    "constituency": "Doncaster North",
+    "latitude": 53.57429,
+    "longitude": -1.16285,
+    "postcode": null
+  },
+  "4109": {
+    "constituency": "Horsham",
+    "latitude": 51.04017,
+    "longitude": -0.35967,
+    "postcode": null
+  },
+  "4332": {
+    "constituency": "Stockport",
+    "latitude": 53.41859,
+    "longitude": -2.17077,
+    "postcode": null
+  },
+  "4350": {
+    "constituency": "Sutton Coldfield",
+    "latitude": 52.55888,
+    "longitude": -1.81036,
+    "postcode": null
+  },
+  "4011": {
+    "constituency": "Dewsbury and Batley",
+    "latitude": 53.67774,
+    "longitude": -1.64067,
+    "postcode": null
+  },
+  "4282": {
+    "constituency": "Sheffield Central",
+    "latitude": 53.37613,
+    "longitude": -1.48597,
+    "postcode": "S1 2HH"
+  },
+  "4123": {
+    "constituency": "Keighley and Ilkley",
+    "latitude": 53.87364,
+    "longitude": -1.91938,
+    "postcode": null
+  },
+  "4311": {
+    "constituency": "South West Hertfordshire",
+    "latitude": 51.67024,
+    "longitude": -0.45094,
+    "postcode": null
+  },
+  "4519": {
+    "constituency": "Newport East",
+    "latitude": 51.58,
+    "longitude": -2.92632,
+    "postcode": null
+  },
+  "3963": {
+    "constituency": "Camborne and Redruth",
+    "latitude": 50.22156,
+    "longitude": -5.25924,
+    "postcode": null
+  },
+  "4390": {
+    "constituency": "West Dorset",
+    "latitude": 50.80185,
+    "longitude": -2.62526,
+    "postcode": null
+  },
+  "4213": {
+    "constituency": "North Shropshire",
+    "latitude": 52.86589,
+    "longitude": -2.76854,
+    "postcode": null
+  },
+  "4235": {
+    "constituency": "Oxford West and Abingdon",
+    "latitude": 51.72414,
+    "longitude": -1.29706,
+    "postcode": "OX14 3HJ"
+  },
+  "4247": {
+    "constituency": "Portsmouth South",
+    "latitude": 50.79472,
+    "longitude": -1.07704,
+    "postcode": "PO5 3AA"
+  },
+  "4100": {
+    "constituency": "Hexham",
+    "latitude": 55.07544,
+    "longitude": -2.15544,
+    "postcode": null
+  },
+  "4026": {
+    "constituency": "Easington",
+    "latitude": 54.77184,
+    "longitude": -1.35524,
+    "postcode": null
+  },
+  "3903": {
+    "constituency": "Bexhill and Battle",
+    "latitude": 50.94102,
+    "longitude": 0.50612,
+    "postcode": null
+  },
+  "3973": {
+    "constituency": "Cheadle",
+    "latitude": 53.36738,
+    "longitude": -2.18256,
+    "postcode": null
+  },
+  "3879": {
+    "constituency": "Aldridge-Brownhills",
+    "latitude": 52.60499,
+    "longitude": -1.93174,
+    "postcode": null
+  },
+  "3897": {
+    "constituency": "Beaconsfield",
+    "latitude": 51.56022,
+    "longitude": -0.6403,
+    "postcode": null
+  },
+  "4463": {
+    "constituency": "Dumfriesshire, Clydesdale and Tweeddale",
+    "latitude": 55.37089,
+    "longitude": -3.48993,
+    "postcode": null
+  },
+  "4004": {
+    "constituency": "Dagenham and Rainham",
+    "latitude": 51.53005,
+    "longitude": 0.18409,
+    "postcode": null
+  },
+  "4387": {
+    "constituency": "Wells and Mendip Hills",
+    "latitude": 51.26173,
+    "longitude": -2.74486,
+    "postcode": null
+  },
+  "4467": {
+    "constituency": "Edinburgh East and Musselburgh",
+    "latitude": 55.94152,
+    "longitude": -3.11792,
+    "postcode": null
+  },
+  "3893": {
+    "constituency": "Basingstoke",
+    "latitude": 51.24801,
+    "longitude": -1.14511,
+    "postcode": null
+  },
+  "4469": {
+    "constituency": "Edinburgh South",
+    "latitude": 55.91455,
+    "longitude": -3.15998,
+    "postcode": "EH9 3DW"
+  },
+  "4461": {
+    "constituency": "Cumbernauld and Kirkintilloch",
+    "latitude": 55.95696,
+    "longitude": -4.02743,
+    "postcode": null
+  },
+  "4023": {
+    "constituency": "Ealing North",
+    "latitude": 51.53533,
+    "longitude": -0.36063,
+    "postcode": null
+  },
+  "4486": {
+    "constituency": "Mid Dunbartonshire",
+    "latitude": 55.96331,
+    "longitude": -4.25671,
+    "postcode": null
+  },
+  "4313": {
+    "constituency": "South West Wiltshire",
+    "latitude": 51.20494,
+    "longitude": -2.16072,
+    "postcode": null
+  },
+  "4183": {
+    "constituency": "Middlesbrough South and East Cleveland",
+    "latitude": 54.5391,
+    "longitude": -1.03658,
+    "postcode": null
+  },
+  "4000": {
+    "constituency": "Crewe and Nantwich",
+    "latitude": 53.08077,
+    "longitude": -2.4286,
+    "postcode": null
+  },
+  "4400": {
+    "constituency": "Wigan",
+    "latitude": 53.56854,
+    "longitude": -2.63874,
+    "postcode": null
+  },
+  "4488": {
+    "constituency": "Motherwell, Wishaw and Carluke",
+    "latitude": 55.75421,
+    "longitude": -3.7864,
+    "postcode": null
+  },
+  "4272": {
+    "constituency": "Rushcliffe",
+    "latitude": 52.87388,
+    "longitude": -1.08037,
+    "postcode": null
+  },
+  "4525": {
+    "constituency": "Vale of Glamorgan",
+    "latitude": 51.44709,
+    "longitude": -3.43929,
+    "postcode": null
+  },
+  "3965": {
+    "constituency": "Cannock Chase",
+    "latitude": 52.70684,
+    "longitude": -1.98286,
+    "postcode": null
+  },
+  "4264": {
+    "constituency": "Romsey and Southampton North",
+    "latitude": 51.09198,
+    "longitude": -1.50134,
+    "postcode": null
+  },
+  "4298": {
+    "constituency": "South Derbyshire",
+    "latitude": 52.82245,
+    "longitude": -1.51159,
+    "postcode": null
+  },
+  "4379": {
+    "constituency": "Warrington North",
+    "latitude": 53.43242,
+    "longitude": -2.56559,
+    "postcode": null
+  },
+  "4096": {
+    "constituency": "Hereford and South Herefordshire",
+    "latitude": 51.97385,
+    "longitude": -2.78273,
+    "postcode": null
+  },
+  "4113": {
+    "constituency": "Huntingdon",
+    "latitude": 52.35007,
+    "longitude": -0.22407,
+    "postcode": null
+  },
+  "4226": {
+    "constituency": "Nottingham North and Kimberley",
+    "latitude": 52.99481,
+    "longitude": -1.21205,
+    "postcode": null
+  },
+  "4209": {
+    "constituency": "North East Somerset and Hanham",
+    "latitude": 51.37547,
+    "longitude": -2.55525,
+    "postcode": null
+  },
+  "4081": {
+    "constituency": "Harborough, Oadby and Wigston",
+    "latitude": 52.53829,
+    "longitude": -1.01145,
+    "postcode": null
+  },
+  "4260": {
+    "constituency": "Richmond Park",
+    "latitude": 51.44961,
+    "longitude": -0.27621,
+    "postcode": "TW9 1DN"
+  },
+  "4070": {
+    "constituency": "Great Grimsby and Cleethorpes",
+    "latitude": 53.56381,
+    "longitude": -0.06599,
+    "postcode": null
+  },
+  "4344": {
+    "constituency": "Stroud",
+    "latitude": 51.71957,
+    "longitude": -2.33452,
+    "postcode": null
+  },
+  "4192": {
+    "constituency": "Newcastle upon Tyne Central and West",
+    "latitude": 54.98524,
+    "longitude": -1.67105,
+    "postcode": null
+  },
+  "4456": {
+    "constituency": "Argyll, Bute and South Lochaber",
+    "latitude": 56.08147,
+    "longitude": -5.78393,
+    "postcode": null
+  },
+  "4036": {
+    "constituency": "Edmonton and Winchmore Hill",
+    "latitude": 51.6288,
+    "longitude": -0.06627,
+    "postcode": null
+  },
+  "4122": {
+    "constituency": "Jarrow and Gateshead East",
+    "latitude": 54.95788,
+    "longitude": -1.50666,
+    "postcode": null
+  },
+  "4044": {
+    "constituency": "Erith and Thamesmead",
+    "latitude": 51.48869,
+    "longitude": 0.12104,
+    "postcode": null
+  },
+  "3972": {
+    "constituency": "Chatham and Aylesford",
+    "latitude": 51.34025,
+    "longitude": 0.47904,
+    "postcode": null
+  },
+  "4160": {
+    "constituency": "Luton North",
+    "latitude": 51.90792,
+    "longitude": -0.442,
+    "postcode": null
+  },
+  "3996": {
+    "constituency": "Coventry North West",
+    "latitude": 52.4327,
+    "longitude": -1.55572,
+    "postcode": null
+  },
+  "4405": {
+    "constituency": "Witham",
+    "latitude": 51.84267,
+    "longitude": 0.71333,
+    "postcode": null
+  },
+  "4240": {
+    "constituency": "Peterborough",
+    "latitude": 52.61748,
+    "longitude": -0.1594,
+    "postcode": null
+  },
+  "4314": {
+    "constituency": "Southampton Itchen",
+    "latitude": 50.90473,
+    "longitude": -1.37043,
+    "postcode": null
+  },
+  "4257": {
+    "constituency": "Reigate",
+    "latitude": 51.27454,
+    "longitude": -0.20748,
+    "postcode": null
+  },
+  "4404": {
+    "constituency": "Wirral West",
+    "latitude": 53.36794,
+    "longitude": -3.12196,
+    "postcode": null
+  },
+  "4060": {
+    "constituency": "Gedling",
+    "latitude": 52.99779,
+    "longitude": -1.09578,
+    "postcode": null
+  },
+  "3890": {
+    "constituency": "Barnsley South",
+    "latitude": 53.51731,
+    "longitude": -1.39179,
+    "postcode": null
+  },
+  "3980": {
+    "constituency": "Chesterfield",
+    "latitude": 53.24774,
+    "longitude": -1.40166,
+    "postcode": null
+  },
+  "4102": {
+    "constituency": "High Peak",
+    "latitude": 53.36756,
+    "longitude": -1.84396,
+    "postcode": null
+  },
+  "4072": {
+    "constituency": "Greenwich and Woolwich",
+    "latitude": 51.4854,
+    "longitude": 0.02693,
+    "postcode": null
+  },
+  "4341": {
+    "constituency": "Stratford-on-Avon",
+    "latitude": 52.16175,
+    "longitude": -1.72962,
+    "postcode": null
+  },
+  "3915": {
+    "constituency": "Birmingham Yardley",
+    "latitude": 52.45736,
+    "longitude": -1.80716,
+    "postcode": null
+  },
+  "4110": {
+    "constituency": "Houghton and Sunderland South",
+    "latitude": 54.85558,
+    "longitude": -1.43949,
+    "postcode": null
+  },
+  "4347": {
+    "constituency": "Surrey Heath",
+    "latitude": 51.31385,
+    "longitude": -0.66201,
+    "postcode": null
+  },
+  "4014": {
+    "constituency": "Doncaster East and the Isle of Axholme",
+    "latitude": 53.55525,
+    "longitude": -0.89478,
+    "postcode": null
+  },
+  "4002": {
+    "constituency": "Croydon South",
+    "latitude": 51.33132,
+    "longitude": -0.10855,
+    "postcode": "CR8 2LN"
+  },
+  "4094": {
+    "constituency": "Hendon",
+    "latitude": 51.60277,
+    "longitude": -0.25194,
+    "postcode": null
+  },
+  "4144": {
+    "constituency": "Leigh and Atherton",
+    "latitude": 53.49244,
+    "longitude": -2.52462,
+    "postcode": null
+  },
+  "4270": {
+    "constituency": "Runcorn and Helsby",
+    "latitude": 53.27924,
+    "longitude": -2.75357,
+    "postcode": null
+  },
+  "4125": {
+    "constituency": "Kensington and Bayswater",
+    "latitude": 51.50871,
+    "longitude": -0.19192,
+    "postcode": null
+  },
+  "4167": {
+    "constituency": "Manchester Central",
+    "latitude": 53.495,
+    "longitude": -2.1915,
+    "postcode": "M2 5DB"
+  },
+  "4242": {
+    "constituency": "Plymouth Sutton and Devonport",
+    "latitude": 50.36665,
+    "longitude": -4.13863,
+    "postcode": null
+  },
+  "3961": {
+    "constituency": "Bury St Edmunds and Stowmarket",
+    "latitude": 52.27316,
+    "longitude": 0.84892,
+    "postcode": null
+  },
+  "4484": {
+    "constituency": "Livingston",
+    "latitude": 55.86288,
+    "longitude": -3.56554,
+    "postcode": null
+  },
+  "4119": {
+    "constituency": "Isle of Wight West",
+    "latitude": 50.67112,
+    "longitude": -1.39909,
+    "postcode": null
+  },
+  "4358": {
+    "constituency": "The Wrekin",
+    "latitude": 52.75585,
+    "longitude": -2.45097,
+    "postcode": null
+  },
+  "3926": {
+    "constituency": "Bolton South and Walkden",
+    "latitude": 53.54593,
+    "longitude": -2.40102,
+    "postcode": null
+  },
+  "4046": {
+    "constituency": "Exeter",
+    "latitude": 50.7262,
+    "longitude": -3.52557,
+    "postcode": null
+  },
+  "4384": {
+    "constituency": "Waveney Valley",
+    "latitude": 52.35294,
+    "longitude": 1.25991,
+    "postcode": null
+  },
+  "4141": {
+    "constituency": "Leicester East",
+    "latitude": 52.64596,
+    "longitude": -1.08884,
+    "postcode": null
+  },
+  "3880": {
+    "constituency": "Altrincham and Sale West",
+    "latitude": 53.39753,
+    "longitude": -2.38205,
+    "postcode": null
+  },
+  "4526": {
+    "constituency": "Wrexham",
+    "latitude": 53.01491,
+    "longitude": -2.93598,
+    "postcode": null
+  },
+  "3885": {
+    "constituency": "Ashton-under-Lyne",
+    "latitude": 53.49183,
+    "longitude": -2.11218,
+    "postcode": null
+  },
+  "4222": {
+    "constituency": "Northampton South",
+    "latitude": 52.23099,
+    "longitude": -0.88041,
+    "postcode": null
+  },
+  "4047": {
+    "constituency": "Exmouth and Exeter East",
+    "latitude": 50.71572,
+    "longitude": -3.42343,
+    "postcode": null
+  },
+  "4403": {
+    "constituency": "Windsor",
+    "latitude": 51.44462,
+    "longitude": -0.59328,
+    "postcode": null
+  },
+  "4148": {
+    "constituency": "Lewisham West and East Dulwich",
+    "latitude": 51.44382,
+    "longitude": -0.05566,
+    "postcode": null
+  },
+  "4140": {
+    "constituency": "Leeds West and Pudsey",
+    "latitude": 53.81088,
+    "longitude": -1.63879,
+    "postcode": null
+  },
+  "4466": {
+    "constituency": "East Kilbride and Strathaven",
+    "latitude": 55.67809,
+    "longitude": -4.1157,
+    "postcode": null
+  },
+  "4342": {
+    "constituency": "Streatham and Croydon North",
+    "latitude": 51.42098,
+    "longitude": -0.1104,
+    "postcode": null
+  },
+  "4163": {
+    "constituency": "Maidenhead",
+    "latitude": 51.47142,
+    "longitude": -0.74223,
+    "postcode": null
+  },
+  "4474": {
+    "constituency": "Glasgow North",
+    "latitude": 55.89255,
+    "longitude": -4.2769,
+    "postcode": "G12 8QQ"
+  },
+  "4415": {
+    "constituency": "Wycombe",
+    "latitude": 51.60426,
+    "longitude": -0.8122,
+    "postcode": null
+  },
+  "3990": {
+    "constituency": "Clapham and Brixton Hill",
+    "latitude": 51.45803,
+    "longitude": -0.1297,
+    "postcode": null
+  },
+  "4330": {
+    "constituency": "Stalybridge and Hyde",
+    "latitude": 53.47868,
+    "longitude": -2.03136,
+    "postcode": null
+  },
+  "4266": {
+    "constituency": "Rother Valley",
+    "latitude": 53.36877,
+    "longitude": -1.23886,
+    "postcode": null
+  },
+  "4221": {
+    "constituency": "Northampton North",
+    "latitude": 52.2562,
+    "longitude": -0.88518,
+    "postcode": null
+  },
+  "4325": {
+    "constituency": "St Helens South and Whiston",
+    "latitude": 53.42822,
+    "longitude": -2.7384,
+    "postcode": null
+  },
+  "4345": {
+    "constituency": "Suffolk Coastal",
+    "latitude": 52.18663,
+    "longitude": 1.44879,
+    "postcode": null
+  },
+  "4150": {
+    "constituency": "Lichfield",
+    "latitude": 52.76445,
+    "longitude": -1.82023,
+    "postcode": null
+  },
+  "4421": {
+    "constituency": "Belfast East",
+    "latitude": 54.59578,
+    "longitude": -5.83897,
+    "postcode": null
+  },
+  "4162": {
+    "constituency": "Macclesfield",
+    "latitude": 53.27033,
+    "longitude": -2.14246,
+    "postcode": null
+  },
+  "4253": {
+    "constituency": "Reading Central",
+    "latitude": 51.46144,
+    "longitude": -0.97909,
+    "postcode": "RG1 1JX"
+  },
+  "4118": {
+    "constituency": "Isle of Wight East",
+    "latitude": 50.66222,
+    "longitude": -1.16637,
+    "postcode": null
+  },
+  "4202": {
+    "constituency": "North Devon",
+    "latitude": 51.06136,
+    "longitude": -3.92892,
+    "postcode": null
+  },
+  "3993": {
+    "constituency": "Congleton",
+    "latitude": 53.16583,
+    "longitude": -2.29893,
+    "postcode": null
+  },
+  "3957": {
+    "constituency": "Burnley",
+    "latitude": 53.77973,
+    "longitude": -2.22729,
+    "postcode": null
+  },
+  "4033": {
+    "constituency": "East Worthing and Shoreham",
+    "latitude": 50.84203,
+    "longitude": -0.3104,
+    "postcode": null
+  },
+  "3916": {
+    "constituency": "Bishop Auckland",
+    "latitude": 54.66084,
+    "longitude": -1.97867,
+    "postcode": null
+  },
+  "4263": {
+    "constituency": "Romford",
+    "latitude": 51.58979,
+    "longitude": 0.18489,
+    "postcode": null
+  },
+  "4056": {
+    "constituency": "Frome and East Somerset",
+    "latitude": 51.23755,
+    "longitude": -2.45719,
+    "postcode": null
+  },
+  "4511": {
+    "constituency": "Dwyfor Meirionnydd",
+    "latitude": 52.86282,
+    "longitude": -4.00906,
+    "postcode": null
+  },
+  "3891": {
+    "constituency": "Barrow and Furness",
+    "latitude": 54.25286,
+    "longitude": -3.23139,
+    "postcode": null
+  },
+  "4139": {
+    "constituency": "Leeds South West and Morley",
+    "latitude": 53.75081,
+    "longitude": -1.58153,
+    "postcode": null
+  },
+  "3935": {
+    "constituency": "Bradford West",
+    "latitude": 53.7997,
+    "longitude": -1.81933,
+    "postcode": null
+  },
+  "4009": {
+    "constituency": "Derby South",
+    "latitude": 52.89403,
+    "longitude": -1.46299,
+    "postcode": null
+  },
+  "4493": {
+    "constituency": "Rutherglen",
+    "latitude": 55.81317,
+    "longitude": -4.13806,
+    "postcode": null
+  },
+  "4436": {
+    "constituency": "Strangford",
+    "latitude": 54.45083,
+    "longitude": -5.69182,
+    "postcode": null
+  },
+  "4294": {
+    "constituency": "Solihull West and Shirley",
+    "latitude": 52.41056,
+    "longitude": -1.81577,
+    "postcode": null
+  },
+  "4397": {
+    "constituency": "Wetherby and Easingwold",
+    "latitude": 54.01995,
+    "longitude": -1.28731,
+    "postcode": null
+  },
+  "4080": {
+    "constituency": "Hampstead and Highgate",
+    "latitude": 51.56038,
+    "longitude": -0.17344,
+    "postcode": null
+  },
+  "4157": {
+    "constituency": "Loughborough",
+    "latitude": 52.7737,
+    "longitude": -1.18534,
+    "postcode": null
+  },
+  "4053": {
+    "constituency": "Finchley and Golders Green",
+    "latitude": 51.58955,
+    "longitude": -0.1943,
+    "postcode": null
+  },
+  "4206": {
+    "constituency": "North East Derbyshire",
+    "latitude": 53.2309,
+    "longitude": -1.44066,
+    "postcode": null
+  },
+  "4269": {
+    "constituency": "Ruislip, Northwood and Pinner",
+    "latitude": 51.59848,
+    "longitude": -0.42716,
+    "postcode": null
+  },
+  "4297": {
+    "constituency": "South Cotswolds",
+    "latitude": 51.60434,
+    "longitude": -2.02375,
+    "postcode": null
+  },
+  "4268": {
+    "constituency": "Rugby",
+    "latitude": 52.4393,
+    "longitude": -1.32148,
+    "postcode": null
+  },
+  "4178": {
+    "constituency": "Mid Dorset and North Poole",
+    "latitude": 50.76616,
+    "longitude": -2.07432,
+    "postcode": null
+  },
+  "4133": {
+    "constituency": "Lancaster and Wyre",
+    "latitude": 53.94471,
+    "longitude": -2.79214,
+    "postcode": null
+  },
+  "4079": {
+    "constituency": "Hammersmith and Chiswick",
+    "latitude": 51.49286,
+    "longitude": -0.25152,
+    "postcode": null
+  },
+  "4212": {
+    "constituency": "North Northumberland",
+    "latitude": 55.48066,
+    "longitude": -1.93268,
+    "postcode": null
+  },
+  "4169": {
+    "constituency": "Manchester Withington",
+    "latitude": 53.42578,
+    "longitude": -2.2526,
+    "postcode": null
+  },
+  "4092": {
+    "constituency": "Hazel Grove",
+    "latitude": 53.39942,
+    "longitude": -2.07418,
+    "postcode": null
+  },
+  "4290": {
+    "constituency": "Skipton and Ripon",
+    "latitude": 54.05587,
+    "longitude": -1.96603,
+    "postcode": null
+  },
+  "4175": {
+    "constituency": "Mid Buckinghamshire",
+    "latitude": 51.78971,
+    "longitude": -0.87187,
+    "postcode": null
+  },
+  "4499": {
+    "constituency": "Blaenau Gwent and Rhymney",
+    "latitude": 51.74818,
+    "longitude": -3.22024,
+    "postcode": null
+  },
+  "4310": {
+    "constituency": "South West Devon",
+    "latitude": 50.42214,
+    "longitude": -4.00177,
+    "postcode": null
+  },
+  "4114": {
+    "constituency": "Hyndburn",
+    "latitude": 53.74906,
+    "longitude": -2.3844,
+    "postcode": null
+  },
+  "4335": {
+    "constituency": "Stoke-on-Trent Central",
+    "latitude": 53.0152,
+    "longitude": -2.15956,
+    "postcode": null
+  },
+  "4057": {
+    "constituency": "Fylde",
+    "latitude": 53.79332,
+    "longitude": -2.92575,
+    "postcode": null
+  },
+  "3950": {
+    "constituency": "Bristol South",
+    "latitude": 51.42381,
+    "longitude": -2.59945,
+    "postcode": null
+  },
+  "4134": {
+    "constituency": "Leeds Central and Headingley",
+    "latitude": 53.8266,
+    "longitude": -1.57911,
+    "postcode": "LS1 1UR"
+  },
+  "4271": {
+    "constituency": "Runnymede and Weybridge",
+    "latitude": 51.36922,
+    "longitude": -0.46283,
+    "postcode": null
+  },
+  "3971": {
+    "constituency": "Central Suffolk and North Ipswich",
+    "latitude": 52.16984,
+    "longitude": 1.21631,
+    "postcode": null
+  },
+  "4327": {
+    "constituency": "St Neots and Mid Cambridgeshire",
+    "latitude": 52.25448,
+    "longitude": -0.07699,
+    "postcode": null
+  },
+  "4066": {
+    "constituency": "Gorton and Denton",
+    "latitude": 53.44596,
+    "longitude": -2.15328,
+    "postcode": null
+  },
+  "4472": {
+    "constituency": "Falkirk",
+    "latitude": 55.9732,
+    "longitude": -3.82841,
+    "postcode": null
+  },
+  "4174": {
+    "constituency": "Mid Bedfordshire",
+    "latitude": 52.01253,
+    "longitude": -0.49897,
+    "postcode": null
+  },
+  "4452": {
+    "constituency": "Airdrie and Shotts",
+    "latitude": 55.85024,
+    "longitude": -3.86645,
+    "postcode": null
+  },
+  "4049": {
+    "constituency": "Farnham and Bordon",
+    "latitude": 51.14961,
+    "longitude": -0.79691,
+    "postcode": null
+  },
+  "4504": {
+    "constituency": "Cardiff East",
+    "latitude": 51.50565,
+    "longitude": -3.1253,
+    "postcode": null
+  },
+  "4439": {
+    "constituency": "Ayr, Carrick and Cumnock",
+    "latitude": 55.2516,
+    "longitude": -4.56361,
+    "postcode": null
+  },
+  "4351": {
+    "constituency": "Swindon North",
+    "latitude": 51.62831,
+    "longitude": -1.75111,
+    "postcode": null
+  },
+  "4104": {
+    "constituency": "Hitchin",
+    "latitude": 51.95196,
+    "longitude": -0.28077,
+    "postcode": null
+  },
+  "4115": {
+    "constituency": "Ilford North",
+    "latitude": 51.5906,
+    "longitude": 0.09338,
+    "postcode": null
+  },
+  "4197": {
+    "constituency": "Newton Aycliffe and Spennymoor",
+    "latitude": 54.66806,
+    "longitude": -1.5046,
+    "postcode": null
+  },
+  "4458": {
+    "constituency": "Caithness, Sutherland and Easter Ross",
+    "latitude": 58.03106,
+    "longitude": -4.34069,
+    "postcode": null
+  },
+  "3918": {
+    "constituency": "Blackley and Middleton South",
+    "latitude": 53.5237,
+    "longitude": -2.21153,
+    "postcode": null
+  },
+  "3970": {
+    "constituency": "Central Devon",
+    "latitude": 50.6926,
+    "longitude": -3.79869,
+    "postcode": null
+  },
+  "3902": {
+    "constituency": "Beverley and Holderness",
+    "latitude": 53.75598,
+    "longitude": -0.25105,
+    "postcode": null
+  },
+  "4069": {
+    "constituency": "Gravesham",
+    "latitude": 51.39717,
+    "longitude": 0.40094,
+    "postcode": null
+  },
+  "4457": {
+    "constituency": "Bathgate and Linlithgow",
+    "latitude": 55.93458,
+    "longitude": -3.62689,
+    "postcode": null
+  },
+  "3997": {
+    "constituency": "Coventry South",
+    "latitude": 52.39225,
+    "longitude": -1.53249,
+    "postcode": null
+  },
+  "4259": {
+    "constituency": "Richmond and Northallerton",
+    "latitude": 54.35741,
+    "longitude": -1.67045,
+    "postcode": null
+  },
+  "4434": {
+    "constituency": "South Antrim",
+    "latitude": 54.66769,
+    "longitude": -6.19168,
+    "postcode": null
+  },
+  "3932": {
+    "constituency": "Bracknell",
+    "latitude": 51.38134,
+    "longitude": -0.77747,
+    "postcode": null
+  },
+  "4189": {
+    "constituency": "New Forest West",
+    "latitude": 50.85777,
+    "longitude": -1.73619,
+    "postcode": null
+  },
+  "4497": {
+    "constituency": "Alyn and Deeside",
+    "latitude": 53.18917,
+    "longitude": -3.06612,
+    "postcode": null
+  },
+  "4017": {
+    "constituency": "Dover and Deal",
+    "latitude": 51.18115,
+    "longitude": 1.27446,
+    "postcode": null
+  },
+  "4490": {
+    "constituency": "Paisley and Renfrewshire North",
+    "latitude": 55.88641,
+    "longitude": -4.48451,
+    "postcode": null
+  },
+  "4093": {
+    "constituency": "Hemel Hempstead",
+    "latitude": 51.73147,
+    "longitude": -0.49236,
+    "postcode": null
+  },
+  "4349": {
+    "constituency": "Sutton and Cheam",
+    "latitude": 51.36018,
+    "longitude": -0.20949,
+    "postcode": null
+  },
+  "4215": {
+    "constituency": "North Warwickshire and Bedworth",
+    "latitude": 52.56137,
+    "longitude": -1.62112,
+    "postcode": null
+  },
+  "4241": {
+    "constituency": "Plymouth Moor View",
+    "latitude": 50.41531,
+    "longitude": -4.14145,
+    "postcode": null
+  },
+  "4357": {
+    "constituency": "Tewkesbury",
+    "latitude": 51.95487,
+    "longitude": -2.03654,
+    "postcode": null
+  },
+  "4086": {
+    "constituency": "Harrow West",
+    "latitude": 51.58014,
+    "longitude": -0.35145,
+    "postcode": null
+  },
+  "4524": {
+    "constituency": "Torfaen",
+    "latitude": 51.70145,
+    "longitude": -3.05142,
+    "postcode": null
+  },
+  "3953": {
+    "constituency": "Bromsgrove",
+    "latitude": 52.36167,
+    "longitude": -2.00659,
+    "postcode": null
+  },
+  "4043": {
+    "constituency": "Erewash",
+    "latitude": 52.93805,
+    "longitude": -1.30463,
+    "postcode": null
+  },
+  "4121": {
+    "constituency": "Islington South and Finsbury",
+    "latitude": 51.53818,
+    "longitude": -0.10254,
+    "postcode": null
+  },
+  "4238": {
+    "constituency": "Penistone and Stocksbridge",
+    "latitude": 53.51228,
+    "longitude": -1.62778,
+    "postcode": null
+  },
+  "4393": {
+    "constituency": "West Suffolk",
+    "latitude": 52.25801,
+    "longitude": 0.55792,
+    "postcode": null
+  },
+  "3929": {
+    "constituency": "Boston and Skegness",
+    "latitude": 53.06531,
+    "longitude": 0.05563,
+    "postcode": null
+  },
+  "3931": {
+    "constituency": "Bournemouth West",
+    "latitude": 50.7443,
+    "longitude": -1.90335,
+    "postcode": null
+  },
+  "4028": {
+    "constituency": "East Ham",
+    "latitude": 51.54183,
+    "longitude": 0.05583,
+    "postcode": null
+  },
+  "3984": {
+    "constituency": "Chipping Barnet",
+    "latitude": 51.63763,
+    "longitude": -0.21586,
+    "postcode": null
+  },
+  "4280": {
+    "constituency": "Sevenoaks",
+    "latitude": 51.32619,
+    "longitude": 0.17117,
+    "postcode": null
+  },
+  "4364": {
+    "constituency": "Tonbridge",
+    "latitude": 51.26443,
+    "longitude": 0.23337,
+    "postcode": null
+  },
+  "4198": {
+    "constituency": "Normanton and Hemsworth",
+    "latitude": 53.64311,
+    "longitude": -1.37174,
+    "postcode": null
+  },
+  "4515": {
+    "constituency": "Mid and South Pembrokeshire",
+    "latitude": 51.77123,
+    "longitude": -5.04982,
+    "postcode": null
+  },
+  "4128": {
+    "constituency": "Kingston upon Hull East",
+    "latitude": 53.77079,
+    "longitude": -0.29554,
+    "postcode": null
+  },
+  "4383": {
+    "constituency": "Watford",
+    "latitude": 51.66983,
+    "longitude": -0.40128,
+    "postcode": null
+  },
+  "3912": {
+    "constituency": "Birmingham Northfield",
+    "latitude": 52.41379,
+    "longitude": -1.97351,
+    "postcode": null
+  },
+  "4255": {
+    "constituency": "Redcar",
+    "latitude": 54.58653,
+    "longitude": -1.07004,
+    "postcode": null
+  },
+  "3921": {
+    "constituency": "Blaydon and Consett",
+    "latitude": 54.90644,
+    "longitude": -1.78064,
+    "postcode": null
+  },
+  "4112": {
+    "constituency": "Huddersfield",
+    "latitude": 53.6512,
+    "longitude": -1.76952,
+    "postcode": null
+  },
+  "4399": {
+    "constituency": "Widnes and Halewood",
+    "latitude": 53.36335,
+    "longitude": -2.77341,
+    "postcode": null
+  },
+  "4054": {
+    "constituency": "Folkestone and Hythe",
+    "latitude": 51.00787,
+    "longitude": 0.99908,
+    "postcode": null
+  },
+  "4095": {
+    "constituency": "Henley and Thame",
+    "latitude": 51.63658,
+    "longitude": -1.06201,
+    "postcode": null
+  },
+  "4377": {
+    "constituency": "Walsall and Bloxwich",
+    "latitude": 52.59713,
+    "longitude": -1.98892,
+    "postcode": null
+  },
+  "3943": {
+    "constituency": "Brigg and Immingham",
+    "latitude": 53.57533,
+    "longitude": -0.30655,
+    "postcode": null
+  },
+  "4334": {
+    "constituency": "Stockton West",
+    "latitude": 54.53494,
+    "longitude": -1.41287,
+    "postcode": null
+  },
+  "4082": {
+    "constituency": "Harlow",
+    "latitude": 51.79401,
+    "longitude": 0.16111,
+    "postcode": null
+  },
+  "3960": {
+    "constituency": "Bury South",
+    "latitude": 53.54525,
+    "longitude": -2.30398,
+    "postcode": null
+  },
+  "4299": {
+    "constituency": "South Devon",
+    "latitude": 50.37203,
+    "longitude": -3.71607,
+    "postcode": null
+  },
+  "4481": {
+    "constituency": "Hamilton and Clyde Valley",
+    "latitude": 55.68423,
+    "longitude": -3.92521,
+    "postcode": null
+  },
+  "3944": {
+    "constituency": "Brighton Kemptown and Peacehaven",
+    "latitude": 50.82267,
+    "longitude": -0.05288,
+    "postcode": null
+  },
+  "4460": {
+    "constituency": "Cowdenbeath and Kirkcaldy",
+    "latitude": 56.08067,
+    "longitude": -3.26752,
+    "postcode": null
+  },
+  "3920": {
+    "constituency": "Blackpool South",
+    "latitude": 53.80713,
+    "longitude": -3.02986,
+    "postcode": null
+  },
+  "4261": {
+    "constituency": "Rochdale",
+    "latitude": 53.63401,
+    "longitude": -2.10666,
+    "postcode": null
+  },
+  "4286": {
+    "constituency": "Sherwood Forest",
+    "latitude": 53.12315,
+    "longitude": -1.09235,
+    "postcode": null
+  },
+  "4108": {
+    "constituency": "Hornsey and Friern Barnet",
+    "latitude": 51.59614,
+    "longitude": -0.12955,
+    "postcode": null
+  },
+  "4343": {
+    "constituency": "Stretford and Urmston",
+    "latitude": 53.44498,
+    "longitude": -2.35368,
+    "postcode": null
+  },
+  "4050": {
+    "constituency": "Faversham and Mid Kent",
+    "latitude": 51.28676,
+    "longitude": 0.7549,
+    "postcode": null
+  },
+  "4010": {
+    "constituency": "Derbyshire Dales",
+    "latitude": 53.12245,
+    "longitude": -1.68755,
+    "postcode": null
+  },
+  "4381": {
+    "constituency": "Warwick and Leamington",
+    "latitude": 52.2831,
+    "longitude": -1.51204,
+    "postcode": null
+  },
+  "4413": {
+    "constituency": "Worsley and Eccles",
+    "latitude": 53.47035,
+    "longitude": -2.41083,
+    "postcode": null
+  },
+  "3894": {
+    "constituency": "Bassetlaw",
+    "latitude": 53.35932,
+    "longitude": -0.99469,
+    "postcode": null
+  },
+  "4225": {
+    "constituency": "Nottingham East",
+    "latitude": 52.97014,
+    "longitude": -1.13514,
+    "postcode": null
+  },
+  "4137": {
+    "constituency": "Leeds North West",
+    "latitude": 53.87247,
+    "longitude": -1.6765,
+    "postcode": null
+  },
+  "4220": {
+    "constituency": "North West Norfolk",
+    "latitude": 52.81899,
+    "longitude": 0.4876,
+    "postcode": null
+  },
+  "4166": {
+    "constituency": "Maldon",
+    "latitude": 51.68537,
+    "longitude": 0.67946,
+    "postcode": null
+  },
+  "4371": {
+    "constituency": "Twickenham",
+    "latitude": 51.42844,
+    "longitude": -0.34728,
+    "postcode": null
+  },
+  "3976": {
+    "constituency": "Cheltenham",
+    "latitude": 51.88716,
+    "longitude": -2.07661,
+    "postcode": null
+  },
+  "4336": {
+    "constituency": "Stoke-on-Trent North",
+    "latitude": 53.07417,
+    "longitude": -2.20059,
+    "postcode": null
+  },
+  "4338": {
+    "constituency": "Stone, Great Wyrley and Penkridge",
+    "latitude": 52.77024,
+    "longitude": -2.12907,
+    "postcode": null
+  },
+  "4425": {
+    "constituency": "East Antrim",
+    "latitude": 54.88338,
+    "longitude": -6.00693,
+    "postcode": null
+  },
+  "4517": {
+    "constituency": "Montgomeryshire and Glyndŵr",
+    "latitude": 52.70386,
+    "longitude": -3.4451,
+    "postcode": null
+  },
+  "4492": {
+    "constituency": "Perth and Kinross-shire",
+    "latitude": 56.32541,
+    "longitude": -3.63069,
+    "postcode": null
+  },
+  "4131": {
+    "constituency": "Kingswinford and South Staffordshire",
+    "latitude": 52.53601,
+    "longitude": -2.22938,
+    "postcode": null
+  },
+  "3887": {
+    "constituency": "Banbury",
+    "latitude": 52.00323,
+    "longitude": -1.43479,
+    "postcode": null
+  },
+  "4126": {
+    "constituency": "Kettering",
+    "latitude": 52.43733,
+    "longitude": -0.76006,
+    "postcode": null
+  },
+  "4124": {
+    "constituency": "Kenilworth and Southam",
+    "latitude": 52.22646,
+    "longitude": -1.49468,
+    "postcode": null
+  },
+  "4025": {
+    "constituency": "Earley and Woodley",
+    "latitude": 51.4338,
+    "longitude": -0.93855,
+    "postcode": null
+  },
+  "3899": {
+    "constituency": "Bedford",
+    "latitude": 52.13516,
+    "longitude": -0.46273,
+    "postcode": null
+  },
+  "4170": {
+    "constituency": "Mansfield",
+    "latitude": 53.17578,
+    "longitude": -1.16785,
+    "postcode": null
+  },
+  "4196": {
+    "constituency": "Newton Abbot",
+    "latitude": 50.55824,
+    "longitude": -3.57498,
+    "postcode": null
+  },
+  "3964": {
+    "constituency": "Cambridge",
+    "latitude": 52.19762,
+    "longitude": 0.12428,
+    "postcode": "CB2 3QJ"
+  },
+  "4360": {
+    "constituency": "Thornbury and Yate",
+    "latitude": 51.55272,
+    "longitude": -2.48156,
+    "postcode": null
+  }
+}

@@ -120,6 +120,9 @@ export default {
       `<script type="application/ld+json">${safeJsonLd}</script>`,
     ].join("\n  ");
 
+    const headingText = `${mp.n} (${mp.c})`;
+    const subHeadingText = "MPCheckUK — Official UK Parliament & IPSA profile";
+
     const rewritten = new HTMLRewriter()
       .on("title", {
         element(el) {
@@ -134,6 +137,16 @@ export default {
       .on("head", {
         element(el) {
           el.append(`\n  ${injectedTags}\n`, { html: true });
+        },
+      })
+      .on("h1.brand-title", {
+        element(el) {
+          el.setInnerContent(headingText);
+        },
+      })
+      .on("p.brand-sub", {
+        element(el) {
+          el.setInnerContent(subHeadingText);
         },
       })
       .transform(indexResp);

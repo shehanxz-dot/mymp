@@ -337,12 +337,15 @@ select {
 }
 
 .nav-btn {
+  display: inline-flex;
+  align-items: center;
   padding: 0.48rem 0.85rem;
   border-radius: var(--radius-sm);
   border: 1px solid rgba(255, 255, 255, 0.25);
   background: rgba(255, 255, 255, 0.06);
   color: #f8fafc;
   font-size: 0.86rem;
+  text-decoration: none;
   font-weight: 600;
   cursor: pointer;
 }
@@ -1466,6 +1469,91 @@ select {
   padding: 0.34rem 0.75rem;
   font-size: 0.8125rem;
   white-space: nowrap;
+}
+
+/* Static Homepage About, Methodology & FAQ Sections */
+.static-info-section {
+  margin-top: 1.75rem;
+}
+
+.static-lead {
+  margin: 0 0 1.1rem;
+  font-size: 0.96rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+  max-width: 78ch;
+}
+
+.about-pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.95rem;
+}
+
+.about-pillar-card {
+  padding: 1rem 1.05rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface-muted);
+  border: 1px solid var(--border-subtle);
+}
+
+.about-pillar-card h3 {
+  margin: 0 0 0.45rem;
+  font-size: 1rem;
+  font-family: var(--font-serif);
+  color: var(--text-primary);
+}
+
+.about-pillar-card p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+.official-sources-list {
+  margin: 0.5rem 0 0;
+  padding-left: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 0.86rem;
+}
+
+.faq-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.95rem;
+}
+
+.faq-item {
+  padding: 1rem 1.1rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface-muted);
+  border: 1px solid var(--border-subtle);
+}
+
+.faq-item h3 {
+  margin: 0 0 0.45rem;
+  font-size: 1rem;
+  font-family: var(--font-serif);
+  color: var(--text-primary);
+}
+
+.faq-item p {
+  margin: 0;
+  font-size: 0.89rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .about-pillars-grid {
+    grid-template-columns: 1fr;
+  }
+  .faq-list {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 720px) {

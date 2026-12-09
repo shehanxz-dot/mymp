@@ -5,6 +5,68 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>MPCheckUK — MP Spending in Context</title>
   <meta name="description" content="Explore official UK MP expenses, registered financial interests, voting records, and peer-group spending comparisons from IPSA and UK Parliament datasets." />
+  <link rel="canonical" href="https://mpcheck.uk/" />
+  <script id="homeJsonLd" type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://mpcheck.uk/#website",
+        "name": "MPCheckUK",
+        "alternateName": ["MPCheck UK", "MPCheck", "MPCheckUK — MP Spending in Context"],
+        "url": "https://mpcheck.uk/",
+        "description": "Free, non-partisan UK civic transparency tool to check any of the 650 Members of Parliament's official IPSA expenses, staffing costs, declared financial interests, parliamentary voting record, and Westminster distance peer-group comparisons.",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://mpcheck.uk/?q={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://mpcheck.uk/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is MPCheckUK?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MPCheckUK (mpcheck.uk) is a free, non-partisan UK civic transparency website that lets voters, journalists, and researchers look up any of the 650 sitting Members of Parliament by name, constituency, or UK postcode to view their official expenses, declared interests, and voting record in context."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where does MPCheckUK get its data?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "All figures on MPCheckUK are sourced directly from official public datasets published by the Independent Parliamentary Standards Authority (IPSA) for MP business costs and staffing, alongside official UK Parliament APIs for declared financial interests, Commons divisions (votes), written questions, and committee memberships."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does MPCheckUK compare MPs fairly?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Instead of raw league tables, MPCheckUK compares MPs against peers in the same Westminster distance band using neutral interquartile ranges (25th to 75th percentile). Non-sitting MPs (such as Sinn Féin) and Commons Speakers/Deputies are excluded from peer spending comparisons."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is MPCheckUK affiliated with Parliament or a political party?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. MPCheckUK is an independent, non-partisan public-interest project with no political affiliation, ads, user tracking, or paywalls. Parliamentary information is republished under the Open Parliament Licence v3.0."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -71,6 +133,7 @@
         <button type="button" class="nav-btn" data-view="directory" aria-current="page">Browse MPs</button>
         <button type="button" class="nav-btn" data-view="compare">Compare MPs</button>
         <button type="button" class="nav-btn" data-view="methodology">Data &amp; Corrections</button>
+        <a href="#about-methodology" id="navAboutFaqLink" class="nav-btn">About &amp; FAQ</a>
         <button type="button" class="nav-btn" data-view="contact">Contact</button>
       </nav>
 
@@ -206,6 +269,65 @@
       <div id="directoryEmpty" class="empty-state" hidden>
         No MPs match the selected filters. Try resetting filters or broadening your search term.
       </div>
+
+      <!-- STATIC CRAWLABLE SECTION A: ABOUT & METHODOLOGY -->
+      <section id="about-methodology" class="profile-section static-info-section" aria-labelledby="aboutMethodologyHeading">
+        <div class="section-kicker">Independent Civic Reference</div>
+        <h2 id="aboutMethodologyHeading">About &amp; Methodology</h2>
+        <p class="static-lead">
+          <strong>MPCheckUK</strong> (<a href="https://mpcheck.uk/">mpcheck.uk</a>) is an independent, free, zero-tracking UK civic transparency project built to make official parliamentary and expense records easy to explore in plain English—without editorial verdicts, political commentary, or scoring.
+        </p>
+
+        <div class="about-pillars-grid">
+          <div class="about-pillar-card">
+            <h3>Peer-Group Comparisons</h3>
+            <p>
+              MPs are grouped by constituency distance from Westminster (<strong>London</strong>, <strong>Under 100 Miles</strong>, <strong>100–250 Miles</strong>, and <strong>250+ Miles</strong>) and compared using a neutral 5-state interquartile range (25th–75th percentile) rather than raw league tables.
+            </p>
+          </div>
+          <div class="about-pillar-card">
+            <h3>Separated Categories</h3>
+            <p>
+              Discretionary office, accommodation, and travel expenses are strictly separated from demand-led staffing budgets, declared financial interests, and parliamentary activity so each official dataset is read in its proper context.
+            </p>
+          </div>
+          <div class="about-pillar-card">
+            <h3>Official Data Sources</h3>
+            <p>
+              Every record is matched strictly by official UK Parliament Member ID and sourced directly from:
+            </p>
+            <ul class="official-sources-list">
+              <li><a href="https://www.theipsa.org.uk/" target="_blank" rel="noopener noreferrer">Independent Parliamentary Standards Authority (IPSA) ↗</a></li>
+              <li><a href="https://developer.parliament.uk/" target="_blank" rel="noopener noreferrer">UK Parliament Members, Interests &amp; Votes APIs ↗</a></li>
+              <li><a href="https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/" target="_blank" rel="noopener noreferrer">Open Parliament Licence v3.0 ↗</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- STATIC CRAWLABLE SECTION B: FREQUENTLY ASKED QUESTIONS -->
+      <section id="faq" class="profile-section static-info-section" aria-labelledby="faqHeading">
+        <div class="section-kicker">Common Questions</div>
+        <h2 id="faqHeading">Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3>What is MPCheckUK?</h3>
+            <p>MPCheckUK (mpcheck.uk) is a free, non-partisan UK civic transparency website that lets voters, journalists, and researchers look up any of the 650 sitting Members of Parliament by name, constituency, or UK postcode to view their official expenses, declared interests, and voting record in context.</p>
+          </article>
+          <article class="faq-item">
+            <h3>Where does MPCheckUK get its data?</h3>
+            <p>All figures on MPCheckUK are sourced directly from official public datasets published by the Independent Parliamentary Standards Authority (IPSA) for MP business costs and staffing, alongside official UK Parliament APIs for declared financial interests, Commons divisions (votes), written questions, and committee memberships.</p>
+          </article>
+          <article class="faq-item">
+            <h3>How does MPCheckUK compare MPs fairly?</h3>
+            <p>Instead of raw league tables, MPCheckUK compares MPs against peers in the same Westminster distance band using neutral interquartile ranges (25th to 75th percentile). Non-sitting MPs (such as Sinn Féin) and Commons Speakers/Deputies are excluded from peer spending comparisons.</p>
+          </article>
+          <article class="faq-item">
+            <h3>Is MPCheckUK affiliated with Parliament or a political party?</h3>
+            <p>No. MPCheckUK is an independent, non-partisan public-interest project with no political affiliation, ads, user tracking, or paywalls. Parliamentary information is republished under the Open Parliament Licence v3.0.</p>
+          </article>
+        </div>
+      </section>
     </section>
 
     <!-- VIEW 2: MP PROFILE PAGE (7 REQUIRED SECTIONS) -->

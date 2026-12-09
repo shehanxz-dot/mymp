@@ -2545,6 +2545,16 @@
       });
     });
 
+    document.getElementById("navAboutFaqLink")?.addEventListener("click", (e) => {
+      e.preventDefault();
+      if (state.currentView !== "directory") {
+        syncPageHeaderAndTitle(null);
+        showView("directory");
+      }
+      document.getElementById("about-methodology")?.scrollIntoView({ behavior: "smooth", block: "start" });
+      history.replaceState(null, "", "/#about-methodology");
+    });
+
     els.searchInput.addEventListener("input", () => {
       const val = els.searchInput.value;
       els.clearSearchBtn.hidden = val.length === 0;
@@ -2840,7 +2850,19 @@
     } else if (hash === "#contact" || hash === "#corrections") {
       showView("contact", false);
     } else {
+      const qParam = new URLSearchParams(window.location.search).get("q");
+      if (qParam && els.searchInput) {
+        const trimmed = qParam.trim();
+        els.searchInput.value = trimmed;
+        state.filters.query = trimmed;
+        els.clearSearchBtn.hidden = trimmed.length === 0;
+        state.currentPage = 1;
+        renderDirectory();
+      }
       showView("directory", false);
+      if (hash === "#about-methodology" || hash === "#faq") {
+        document.getElementById(hash.slice(1))?.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
     }
   }
 

@@ -134,6 +134,16 @@ export default {
           el.setAttribute("content", meta.description);
         },
       })
+      .on('link[rel="canonical"]', {
+        element(el) {
+          el.remove();
+        },
+      })
+      .on("script#homeJsonLd", {
+        element(el) {
+          el.remove();
+        },
+      })
       .on("head", {
         element(el) {
           el.append(`\n  ${injectedTags}\n`, { html: true });

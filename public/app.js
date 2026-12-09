@@ -1185,9 +1185,6 @@
         `<a href="${escapeHtml(s.url)}" class="mp-social-chip" target="_blank" rel="noopener noreferrer">${escapeHtml(s.platform || "Link")} ↗</a>`
       );
     }
-    linkChips.push(
-      `<a href="/mp/${encodeURIComponent(mp.member_id)}/feed.xml" class="mp-social-chip" target="_blank" rel="noopener noreferrer" title="Subscribe to RSS 2.0 updates for ${escapeHtml(mp.name)}">RSS Feed (XML) ↗</a>`
-    );
     if (linkChips.length > 0) {
       items.push(`
         <div class="mp-contact-item mp-contact-links-item">
@@ -1918,8 +1915,16 @@
             <a href="https://hansard.parliament.uk/search/MemberContributions?memberId=${encodeURIComponent(mp.member_id)}&amp;type=Spoken" target="_blank" rel="noopener noreferrer">Hansard Spoken Contributions ↗</a> ·
             <a href="${escapeHtml(mp.source_links.financial_interests)}" target="_blank" rel="noopener noreferrer">Register of Interests ↗</a> ·
             <a href="${escapeHtml(mp.source_links.ipsa_publications)}" target="_blank" rel="noopener noreferrer">IPSA Releases ↗</a> ·
-            <a href="${escapeHtml(sal.source_url)}" target="_blank" rel="noopener noreferrer">IPSA Salary ↗</a> ·
-            <a href="/mp/${encodeURIComponent(mp.member_id)}/feed.xml" target="_blank" rel="noopener noreferrer">RSS Feed (XML) ↗</a>
+            <a href="${escapeHtml(sal.source_url)}" target="_blank" rel="noopener noreferrer">IPSA Salary ↗</a>
+          </div>
+          <div class="profile-rss-row">
+            <span class="profile-rss-copy">
+              <strong>Follow Updates via RSS:</strong> Follow official expense, interest, and voting updates for this MP in a feed reader (e.g. Feedly, NetNewsWire):
+            </span>
+            <div class="profile-rss-actions">
+              <button type="button" id="copyMpRssBtn" class="btn-secondary" data-rss-url="https://mpcheck.uk/mp/${encodeURIComponent(mp.member_id)}/feed.xml">Copy RSS URL</button>
+              <a href="/mp/${encodeURIComponent(mp.member_id)}/feed.xml" class="profile-rss-preview-link" target="_blank" rel="noopener noreferrer">Preview Feed ↗</a>
+            </div>
           </div>
           <div class="profile-footer-row">
             <span>
@@ -2455,6 +2460,21 @@
       }
     };
     loadActivityForMp();
+
+    document.getElementById("copyMpRssBtn")?.addEventListener("click", async (e) => {
+      const btn = e.currentTarget;
+      const rssUrl = btn.getAttribute("data-rss-url") || `https://mpcheck.uk/mp/${mp.member_id}/feed.xml`;
+      try {
+        await navigator.clipboard.writeText(rssUrl);
+        btn.textContent = "Copied";
+        clearTimeout(btn._rssTimer);
+        btn._rssTimer = setTimeout(() => {
+          btn.textContent = "Copy RSS URL";
+        }, 2000);
+      } catch (_) {
+        showToast(`RSS URL: ${rssUrl}`);
+      }
+    });
 
     document.getElementById("profileCorrectionsBtn").addEventListener("click", () => {
       if (els.contactTopic) els.contactTopic.value = "Data Correction / Right-of-Reply";

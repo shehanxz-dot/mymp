@@ -545,6 +545,12 @@ class ConstituencyContextAndRssFeedTests(unittest.TestCase):
         xml_a = build_mp_rss_xml(sample_mp, activity_doc=sample_act, generated_at="2026-12-09T12:00:00Z")
         xml_b = build_mp_rss_xml(sample_mp, activity_doc=sample_act, generated_at="2026-12-09T12:00:00Z")
         self.assertEqual(xml_a, xml_b)
+        self.assertIn('<?xml-stylesheet type="text/xsl" href="/rss.xsl"?>', xml_a)
+
+        # Verify XSLT stylesheet itself is well-formed XML
+        xsl_file = Path(__file__).resolve().parent.parent / "public" / "rss.xsl"
+        self.assertTrue(xsl_file.exists())
+        ET.fromstring(xsl_file.read_text(encoding="utf-8"))
 
         root = ET.fromstring(xml_a)
         self.assertEqual(root.tag, "rss")

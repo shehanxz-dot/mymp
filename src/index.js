@@ -94,6 +94,25 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
+    // Same-origin XSLT stylesheet for human-friendly browser previews of /mp/{id}/feed.xml
+    if (url.pathname === "/rss.xsl") {
+      const method = request.method === "HEAD" ? "HEAD" : "GET";
+      const xslResp = await env.ASSETS.fetch(new Request(`${url.origin}/rss.xsl`, { method }));
+      if (!xslResp.ok) {
+        return new Response("404 Not Found\n", {
+          status: 404,
+          headers: { "Content-Type": "text/plain; charset=utf-8" },
+        });
+      }
+      return new Response(method === "HEAD" ? null : xslResp.body, {
+        status: 200,
+        headers: {
+          "Content-Type": "text/xsl; charset=utf-8",
+          "Cache-Control": "public, max-age=3600",
+        },
+      });
+    }
+
     // Stateless Per-MP RSS 2.0 Feeds: /mp/{id}/feed.xml (with strict 404 on unknown/invalid Member IDs)
     const feedMatch = url.pathname.match(/^\/mp\/([^/]+)\/feed\.xml$/);
     if (feedMatch) {
@@ -120,11 +139,18 @@ export default {
           headers: { "Content-Type": "text/plain; charset=utf-8" },
         });
       }
+      // Browsers send Accept: text/html,... and require application/xml to apply <?xml-stylesheet?>;
+      // RSS feed readers & CLI tools receive application/rss+xml.
+      const accept = request.headers.get("Accept") || "";
+      const feedContentType = accept.includes("text/html")
+        ? "application/xml; charset=utf-8"
+        : "application/rss+xml; charset=utf-8";
       return new Response(method === "HEAD" ? null : feedResp.body, {
         status: 200,
         headers: {
-          "Content-Type": "application/rss+xml; charset=utf-8",
+          "Content-Type": feedContentType,
           "Cache-Control": "public, max-age=3600",
+          "Vary": "Accept",
         },
       });
     }

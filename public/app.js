@@ -6,14 +6,30 @@
   const UK_FULL_POSTCODE_REGEX = /^[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}$/i;
   const UK_OUTCODE_REGEX = /^[A-Z]{1,2}\d[A-Z\d]?$/i;
   const PAGE_SIZE = 9;
-  const DEFAULT_PAGE_TITLE = document.title;
+  const DEFAULT_PAGE_TITLE = "MPCheckUK — MP Spending in Context";
+  const DEFAULT_BRAND_TITLE = "MPCheckUK";
+  const DEFAULT_BRAND_SUB =
+    "Check any UK MP's official expenses, registered interests, voting record, and peer-group comparisons.";
   const DEFAULT_META_DESC =
-    document.querySelector('meta[name="description"]')?.getAttribute("content") ||
     "Explore official UK MP expenses, registered financial interests, voting records, and peer-group spending comparisons from IPSA and UK Parliament datasets.";
 
   function setMetaDescription(text) {
     const el = document.querySelector('meta[name="description"]');
     if (el) el.setAttribute("content", text || DEFAULT_META_DESC);
+  }
+
+  function syncPageHeaderAndTitle(mp = null) {
+    const titleEl = document.querySelector(".brand-title");
+    const subEl = document.querySelector(".brand-sub");
+    if (mp) {
+      document.title = `${mp.name} (${mp.constituency}) — Expenses, Interests & Voting | MPCheckUK`;
+      if (titleEl) titleEl.textContent = `${mp.name} (${mp.constituency})`;
+      if (subEl) subEl.textContent = "MPCheckUK — Official UK Parliament & IPSA profile";
+    } else {
+      document.title = DEFAULT_PAGE_TITLE;
+      if (titleEl) titleEl.textContent = DEFAULT_BRAND_TITLE;
+      if (subEl) subEl.textContent = DEFAULT_BRAND_SUB;
+    }
   }
 
   const FALLBACK_FEATURED_LEADERS = [
@@ -589,8 +605,10 @@
   function showView(viewName, updateHash = true) {
     const resolvedView = viewName === "corrections" ? "contact" : viewName;
     state.currentView = resolvedView;
-    if (resolvedView !== "profile") {
-      document.title = DEFAULT_PAGE_TITLE;
+    if (resolvedView === "profile") {
+      syncPageHeaderAndTitle(state.selectedMp || null);
+    } else {
+      syncPageHeaderAndTitle(null);
       if (resolvedView !== "compare") setMetaDescription(DEFAULT_META_DESC);
     }
     const views = ["directory", "profile", "compare", "methodology", "contact"];
@@ -980,7 +998,7 @@
     };
     renderProfile(mp);
     showView("profile", updateHash);
-    document.title = `${mp.name} (${mp.constituency}) — Expenses & Interests | MPCheckUK`;
+    syncPageHeaderAndTitle(mp);
     setMetaDescription(
       `Explore official IPSA expenses, registered financial interests, voting record, and peer-group spending context for ${mp.name} (${mp.party}, ${mp.constituency}) on MPCheckUK.`
     );
@@ -2497,6 +2515,7 @@
   function bindEvents() {
     els.brandHomeLink.addEventListener("click", (e) => {
       e.preventDefault();
+      syncPageHeaderAndTitle(null);
       showView("directory");
     });
 

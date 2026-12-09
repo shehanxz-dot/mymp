@@ -211,6 +211,162 @@ def _fetch_member_biography(member_id: int, base_url: str) -> tuple[int, dict[st
         return member_id, {}
 
 
+def normalize_contact_platform(raw_type: Any) -> str:
+    """Normalise UK Parliament Contact API platform names (mapping Twitter variants to 'X (Twitter)')."""
+    label = str(raw_type or "").strip()
+    if not label:
+        return "Website"
+    low = label.lower()
+    if low in ("twitter", "x", "x (formerly twitter)", "x (twitter)") or "twitter" in low:
+        return "X (Twitter)"
+    return label
+
+
+def normalize_contact_url(raw_url: Any, platform: str = "") -> str | None:
+    """Normalise website/social URLs by prepending https:// when neither http:// nor https:// is present."""
+    if raw_url is None:
+        return None
+    val = str(raw_url).strip()
+    if not val:
+        return None
+    # Handle bare @handle entries on X/Twitter
+    if val.startswith("@") and " " not in val and normalize_contact_platform(platform) == "X (Twitter)":
+        handle = val.lstrip("@").strip()
+        return f"https://x.com/{handle}" if handle else None
+    # Reject values with whitespace or obvious non-URLs (unless they look like domain/path)
+    if any(ch.isspace() for ch in val):
+        val = val.split()[0].strip()
+    low = val.lower()
+    if low.startswith(("mailto:", "tel:", "javascript:")):
+        return None
+    if low.startswith(("http://", "https://")):
+        return val
+    cleaned = val.lstrip("/")
+    if cleaned.startswith("://"):
+        cleaned = cleaned[3:]
+    if "." not in cleaned:
+        # Bare username on X/Twitter without @
+        if normalize_contact_platform(platform) == "X (Twitter)" and re.match(r"^[A-Za-z0-9_]{1,30}$", cleaned):
+            return f"https://x.com/{cleaned}"
+        return None
+    return f"https://{cleaned}"
+
+
+def _clean_contact_str(val: Any) -> str | None:
+    if val is None:
+        return None
+    s = re.sub(r"\s+", " ", str(val)).strip()
+    return s if s else None
+
+
+def parse_member_contacts(raw_entries: Any) -> dict[str, Any]:
+    """Extract & normalise parliamentary email, constituency phone/address, website, and social links."""
+    empty: dict[str, Any] = {
+        "parliamentary_email": None,
+        "constituency_phone": None,
+        "constituency_address": None,
+        "website": None,
+        "social_links": [],
+    }
+    if not isinstance(raw_entries, list):
+        return empty
+
+    parl_email: str | None = None
+    fallback_email: str | None = None
+    const_phone: str | None = None
+    const_address: str | None = None
+    website: str | None = None
+    social_links: list[dict[str, str]] = []
+    seen_urls: set[str] = set()
+
+    for entry in raw_entries:
+        if not isinstance(entry, dict):
+            continue
+        raw_type = str(entry.get("type") or entry.get("typeDescription") or "").strip()
+        low_type = raw_type.lower()
+        is_web = bool(entry.get("isWebAddress"))
+        is_pref = bool(entry.get("isPreferred"))
+
+        if is_web or low_type in (
+            "website",
+            "twitter",
+            "x (formerly twitter)",
+            "x",
+            "bluesky",
+            "facebook",
+            "instagram",
+            "linkedin",
+            "youtube",
+            "tiktok",
+            "threads",
+            "mastodon",
+        ):
+            raw_link = entry.get("website") or entry.get("line1") or entry.get("line2")
+            platform = normalize_contact_platform(raw_type)
+            norm_url = normalize_contact_url(raw_link, platform=platform)
+            if not norm_url:
+                continue
+            if "website" in low_type or entry.get("typeId") == 6:
+                if website is None or is_pref:
+                    website = norm_url
+                elif norm_url.lower() not in seen_urls:
+                    seen_urls.add(norm_url.lower())
+                    social_links.append({"platform": "Official Website", "url": norm_url})
+            else:
+                key = norm_url.lower()
+                if key not in seen_urls:
+                    seen_urls.add(key)
+                    social_links.append({"platform": platform, "url": norm_url})
+            continue
+
+        # Office / postal / email / phone contact record
+        email_val = _clean_contact_str(entry.get("email"))
+        if email_val and "@" in email_val and " " not in email_val:
+            if "parliamentary" in low_type or entry.get("typeId") == 1:
+                if parl_email is None or is_pref:
+                    parl_email = email_val
+            elif fallback_email is None:
+                fallback_email = email_val
+
+        # Inline website field on an office entry, if present
+        office_web = normalize_contact_url(entry.get("website"), platform="Website")
+        if office_web and website is None:
+            website = office_web
+
+        if "constituency" in low_type or entry.get("typeId") == 4:
+            phone_val = _clean_contact_str(entry.get("phone"))
+            if phone_val and phone_val.lower() not in ("n/a", "none", "-"):
+                if const_phone is None or is_pref:
+                    const_phone = phone_val
+
+            addr_parts: list[str] = []
+            for field in ("line1", "line2", "line3", "line4", "line5", "postcode"):
+                part = _clean_contact_str(entry.get(field))
+                if part and (not addr_parts or addr_parts[-1].lower() != part.lower()):
+                    addr_parts.append(part)
+            if addr_parts and (const_address is None or is_pref):
+                const_address = ", ".join(addr_parts)
+
+    if website:
+        social_links = [s for s in social_links if s["url"].lower() != website.lower()]
+
+    return {
+        "parliamentary_email": parl_email or fallback_email,
+        "constituency_phone": const_phone,
+        "constituency_address": const_address,
+        "website": website,
+        "social_links": social_links,
+    }
+
+
+def _fetch_member_contact(member_id: int, base_url: str) -> tuple[int, dict[str, Any]]:
+    try:
+        data = _http_get_json(f"{base_url}/{member_id}/Contact", timeout=20)
+        return member_id, parse_member_contacts(data.get("value"))
+    except (urllib.error.URLError, TimeoutError, ValueError, json.JSONDecodeError, OSError):
+        return member_id, parse_member_contacts(None)
+
+
 def _extract_biography_context(bio: dict[str, Any], cfg: dict[str, Any]) -> dict[str, Any]:
     """Extract ministerial status, tenure, boundary changes, and committee memberships."""
     gov_posts = bio.get("governmentPosts") or []
@@ -326,6 +482,7 @@ def fetch_parliament_members(
             copy_m.setdefault("committee_memberships", [])
             copy_m.setdefault("representations", [])
             copy_m.setdefault("constituency_changed_2024", False)
+            copy_m.setdefault("contact", parse_member_contacts(copy_m.get("raw_contacts")))
             members.append(copy_m)
         return members, True
 
@@ -363,17 +520,23 @@ def fetch_parliament_members(
             if limit and len(members) >= limit:
                 break
 
-        # Fetch Biography for every MP strictly by member_id (gentle concurrency to avoid 429)
+        # Fetch Biography & Contact details for every MP strictly by member_id (gentle concurrency)
         bios_by_id: dict[int, dict[str, Any]] = {}
+        contacts_by_id: dict[int, dict[str, Any]] = {}
         with ThreadPoolExecutor(max_workers=6) as pool:
-            futs = [pool.submit(_fetch_member_biography, m["member_id"], base_url) for m in members]
-            for fut in as_completed(futs):
+            bio_futs = [pool.submit(_fetch_member_biography, m["member_id"], base_url) for m in members]
+            con_futs = [pool.submit(_fetch_member_contact, m["member_id"], base_url) for m in members]
+            for fut in as_completed(bio_futs):
                 mid, bio = fut.result()
                 bios_by_id[mid] = bio
+            for fut in as_completed(con_futs):
+                mid, con = fut.result()
+                contacts_by_id[mid] = con
 
         for m in members:
             bio_ctx = _extract_biography_context(bios_by_id.get(m["member_id"], {}), cfg)
             m.update(bio_ctx)
+            m["contact"] = contacts_by_id.get(m["member_id"]) or parse_member_contacts(None)
             if not m["earliest_commons_start_date"]:
                 m["earliest_commons_start_date"] = m["membership_start_date"]
 

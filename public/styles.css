@@ -757,7 +757,8 @@ select {
   gap: 0.85rem;
 }
 
-.filter-group label {
+.filter-group label,
+.filter-group-label {
   display: block;
   font-size: 0.75rem;
   font-weight: 700;
@@ -765,6 +766,118 @@ select {
   letter-spacing: 0.04em;
   color: var(--text-muted);
   margin-bottom: 0.3rem;
+}
+
+.role-toggles-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.filter-chip-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.45rem 0.72rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface-muted);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.25;
+  cursor: pointer;
+  transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+.filter-chip-toggle:hover {
+  border-color: var(--accent-primary);
+  background: var(--bg-surface-hover);
+}
+
+.filter-chip-toggle[aria-pressed="true"] {
+  background: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: #ffffff;
+}
+
+.filter-chip-toggle:focus-visible,
+.advanced-filters-summary:focus-visible,
+.tech-notes-summary:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+/* Collapsible Advanced Filters Drawer */
+.advanced-filters-drawer {
+  margin-top: 0.75rem;
+  border-top: 1px solid var(--border-subtle);
+  padding-top: 0.65rem;
+}
+
+.advanced-filters-summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.32rem 0.6rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+
+.advanced-filters-summary::-webkit-details-marker {
+  display: none;
+}
+
+.advanced-filters-summary:hover {
+  color: var(--text-primary);
+  background: var(--bg-surface-muted);
+}
+
+.adv-summary-chevron {
+  display: inline-block;
+  font-size: 0.78rem;
+  transition: transform 0.15s ease;
+}
+
+.advanced-filters-drawer[open] .adv-summary-chevron {
+  transform: rotate(90deg);
+}
+
+.adv-count-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.35rem;
+  height: 1.3rem;
+  padding: 0 0.42rem;
+  border-radius: 999px;
+  background: var(--accent-primary);
+  color: #ffffff;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.adv-count-pill[hidden] {
+  display: none;
+}
+
+.advanced-filters-panel {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.6rem;
+  padding: 0.65rem 0.75rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface-muted);
+  border: 1px solid var(--border-subtle);
 }
 
 .filter-select {
@@ -1554,6 +1667,131 @@ select {
   .faq-list {
     grid-template-columns: 1fr;
   }
+}
+
+/* MP Profile: Contact Your MP Card */
+.mp-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.mp-contact-item {
+  padding: 0.9rem 1rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface-muted);
+  border: 1px solid var(--border-subtle);
+}
+
+.mp-contact-links-item {
+  grid-column: 1 / -1;
+}
+
+.mp-contact-val {
+  margin-top: 0.28rem;
+  font-size: 0.93rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  word-break: break-word;
+}
+
+.mp-contact-note {
+  margin: 0.42rem 0 0;
+  font-size: 0.81rem;
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+.mp-social-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.48rem;
+  margin-top: 0.45rem;
+}
+
+.mp-social-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.36rem 0.72rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color 0.14s ease, background-color 0.14s ease;
+}
+
+.mp-social-chip:hover {
+  border-color: var(--accent-primary);
+  background: var(--accent-soft);
+  color: var(--accent-primary);
+}
+
+.mp-social-chip.is-website {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+}
+
+@media (max-width: 720px) {
+  .mp-contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Collapsible Technical & Developer Notes Drawer */
+.tech-notes-drawer {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface-muted);
+  padding: 0.2rem 1rem;
+}
+
+.tech-notes-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem 0.2rem;
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  cursor: pointer;
+  list-style: none;
+}
+
+.tech-notes-summary::-webkit-details-marker {
+  display: none;
+}
+
+.tech-notes-summary::after {
+  content: "Show notes ▾";
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--accent-primary);
+}
+
+.tech-notes-drawer[open] .tech-notes-summary::after {
+  content: "Hide notes ▴";
+}
+
+.tech-notes-body {
+  padding: 0.25rem 0.2rem 0.95rem;
+  border-top: 1px solid var(--border-subtle);
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.tech-notes-body ul {
+  margin: 0.5rem 0 0;
+  padding-left: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
 }
 
 @media (max-width: 720px) {

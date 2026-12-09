@@ -67,7 +67,10 @@ function buildMpMeta(mid, mp) {
         name: mp.n,
         jobTitle: "Member of Parliament",
         description: `MP for ${mp.c} (${mp.p})`,
-        url: canonicalUrl,
+        url: mp.web || canonicalUrl,
+        mainEntityOfPage: canonicalUrl,
+        ...(mp.em ? { email: mp.em } : {}),
+        ...(mp.tel ? { telephone: mp.tel } : {}),
         ...(mp.img ? { image: mp.img } : {}),
         memberOf: [
           { "@type": "Organization", name: mp.p },

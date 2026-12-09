@@ -55,7 +55,12 @@
       peerState: "All",
       band: "All",
       party: "All",
-      role: "All",
+      minister: false,
+      committee: false,
+      unstable: false,
+      firstYear: false,
+      partYear: false,
+      highCo2: false,
     },
     claimFilters: {
       year: "2025-26",
@@ -80,7 +85,12 @@
     stateFilter: document.getElementById("stateFilter"),
     bandFilter: document.getElementById("bandFilter"),
     partyFilter: document.getElementById("partyFilter"),
-    roleFilter: document.getElementById("roleFilter"),
+    toggleMinisterBtn: document.getElementById("toggleMinisterBtn"),
+    toggleCommitteeBtn: document.getElementById("toggleCommitteeBtn"),
+    advancedFiltersDrawer: document.getElementById("advancedFiltersDrawer"),
+    advancedFiltersSummary: document.getElementById("advancedFiltersSummary"),
+    advancedFiltersBadge: document.getElementById("advancedFiltersBadge"),
+    openTechNotesFromHomeBtn: document.getElementById("openTechNotesFromHomeBtn"),
     resetFiltersBtn: document.getElementById("resetFiltersBtn"),
     directoryCount: document.getElementById("directoryCount"),
     mpGrid: document.getElementById("mpGrid"),
@@ -745,9 +755,134 @@
       parties.map((p) => `<option value="${escapeHtml(p)}">${escapeHtml(p)}</option>`).join("");
   }
 
+  function getActiveAdvancedFilterCount() {
+    const f = state.filters;
+    return [f.unstable, f.firstYear, f.partYear, f.highCo2].filter(Boolean).length;
+  }
+
+  function updateFilterControlsUi() {
+    const f = state.filters;
+    if (els.searchInput && els.searchInput.value !== f.query) {
+      els.searchInput.value = f.query;
+    }
+    if (els.clearSearchBtn) {
+      els.clearSearchBtn.hidden = f.query.length === 0;
+    }
+    if (els.stateFilter) els.stateFilter.value = f.peerState;
+    if (els.bandFilter) els.bandFilter.value = f.band;
+    if (els.partyFilter) els.partyFilter.value = f.party;
+    if (els.toggleMinisterBtn) els.toggleMinisterBtn.setAttribute("aria-pressed", String(Boolean(f.minister)));
+    if (els.toggleCommitteeBtn) els.toggleCommitteeBtn.setAttribute("aria-pressed", String(Boolean(f.committee)));
+
+    document.querySelectorAll(".adv-filter-toggle[data-adv-filter]").forEach((btn) => {
+      const key = btn.dataset.advFilter;
+      btn.setAttribute("aria-pressed", String(Boolean(f[key])));
+    });
+
+    const advCount = getActiveAdvancedFilterCount();
+    if (els.advancedFiltersBadge) {
+      els.advancedFiltersBadge.textContent = String(advCount);
+      els.advancedFiltersBadge.hidden = advCount === 0;
+    }
+    if (els.advancedFiltersSummary) {
+      els.advancedFiltersSummary.setAttribute(
+        "aria-label",
+        advCount > 0 ? `Advanced filters, ${advCount} active` : "Advanced filters"
+      );
+    }
+  }
+
+  function syncFiltersToUrl() {
+    if (state.currentView !== "directory") return;
+    const f = state.filters;
+    const params = new URLSearchParams();
+    if (f.query.trim()) params.set("q", f.query.trim());
+    if (f.peerState !== "All") params.set("state", f.peerState);
+    if (f.band !== "All") params.set("band", f.band);
+    if (f.party !== "All") params.set("party", f.party);
+    if (f.minister) params.set("minister", "1");
+    if (f.committee) params.set("committee", "1");
+    if (f.unstable) params.set("unstable", "1");
+    if (f.firstYear) params.set("first_year", "1");
+    if (f.partYear) params.set("part_year", "1");
+    if (f.highCo2) params.set("high_co2", "1");
+    const qs = params.toString();
+    const target = qs ? `/?${qs}` : "/";
+    const current = `${window.location.pathname}${window.location.search}`;
+    if (current !== target && !window.location.hash) {
+      history.replaceState(null, "", target);
+    }
+  }
+
+  function applyFiltersFromUrlParams(autoExpandDrawer = true) {
+    const params = new URLSearchParams(window.location.search);
+    if ([...params.keys()].length === 0) {
+      updateFilterControlsUi();
+      return false;
+    }
+
+    const isTruthyParam = (val) => val !== null && !["0", "false", "no", ""].includes(String(val).toLowerCase());
+    const f = {
+      query: (params.get("q") || "").trim(),
+      peerState: "All",
+      band: "All",
+      party: "All",
+      minister: isTruthyParam(params.get("minister")),
+      committee: isTruthyParam(params.get("committee")),
+      unstable: isTruthyParam(params.get("unstable")),
+      firstYear: isTruthyParam(params.get("first_year")) || isTruthyParam(params.get("firstYear")),
+      partYear: isTruthyParam(params.get("part_year")) || isTruthyParam(params.get("partYear")),
+      highCo2: isTruthyParam(params.get("high_co2")) || isTruthyParam(params.get("highCo2")),
+    };
+
+    const rawState = params.get("state");
+    if (rawState && els.stateFilter && Array.from(els.stateFilter.options).some((o) => o.value === rawState)) {
+      f.peerState = rawState;
+    }
+
+    const rawBand = params.get("band");
+    if (rawBand) {
+      if (rawBand.toLowerCase() === "unstable") {
+        f.unstable = true;
+      } else if (els.bandFilter && Array.from(els.bandFilter.options).some((o) => o.value === rawBand)) {
+        f.band = rawBand;
+      }
+    }
+
+    const rawParty = params.get("party");
+    if (rawParty && els.partyFilter && Array.from(els.partyFilter.options).some((o) => o.value === rawParty)) {
+      f.party = rawParty;
+    }
+
+    const rawRole = (params.get("role") || "").toLowerCase();
+    if (rawRole === "minister") f.minister = true;
+    else if (rawRole === "committee") f.committee = true;
+    else if (rawRole === "firstyear" || rawRole === "first_year") f.firstYear = true;
+    else if (rawRole === "partyear" || rawRole === "part_year") f.partYear = true;
+    else if (rawRole === "highco2" || rawRole === "high_co2") f.highCo2 = true;
+
+    const rawAdv = params.get("adv");
+    if (rawAdv) {
+      for (const token of rawAdv.split(",").map((s) => s.trim().toLowerCase())) {
+        if (token === "unstable") f.unstable = true;
+        if (token === "firstyear" || token === "first_year") f.firstYear = true;
+        if (token === "partyear" || token === "part_year") f.partYear = true;
+        if (token === "highco2" || token === "high_co2") f.highCo2 = true;
+      }
+    }
+
+    state.filters = f;
+    state.currentPage = 1;
+    updateFilterControlsUi();
+    if (autoExpandDrawer && getActiveAdvancedFilterCount() > 0 && els.advancedFiltersDrawer) {
+      els.advancedFiltersDrawer.open = true;
+    }
+    return true;
+  }
+
   function getFilteredMps() {
     if (!state.dataset) return [];
-    const { query, peerState, band, party, role } = state.filters;
+    const { query, peerState, band, party, minister, committee, unstable, firstYear, partYear, highCo2 } = state.filters;
     const qTrim = query.trim();
     const normQ = normalizeText(qTrim);
     const isFullPc = UK_FULL_POSTCODE_REGEX.test(qTrim);
@@ -758,18 +893,15 @@
       const edge = mp.edge_cases || {};
 
       if (peerState !== "All" && comp.comparison_category !== peerState) return false;
-      if (band === "Unstable") {
-        if (comp.comparison_stability !== "Unstable") return false;
-      } else if (band !== "All") {
-        if (comp.assigned_band_label !== band) return false;
-      }
+      if (band !== "All" && comp.assigned_band_label !== band) return false;
       if (party !== "All" && mp.party !== party) return false;
 
-      if (role === "Minister" && !mp.is_minister) return false;
-      if (role === "Committee" && !(mp.committee_memberships || []).some((c) => c.is_current)) return false;
-      if (role === "FirstYear" && !edge.is_first_year) return false;
-      if (role === "PartYear" && edge.eligible_for_peer_comparison) return false;
-      if (role === "HighCO2" && !mp.emissions?.high_flight_co2) return false;
+      if (minister && !mp.is_minister) return false;
+      if (committee && !(mp.committee_memberships || []).some((c) => c.is_current)) return false;
+      if (unstable && comp.comparison_stability !== "Unstable") return false;
+      if (firstYear && !edge.is_first_year) return false;
+      if (partYear && edge.eligible_for_peer_comparison) return false;
+      if (highCo2 && !mp.emissions?.high_flight_co2) return false;
 
       if (normQ && !isFullPc && !isOutcode) {
         const hay = normalizeText(`${mp.name} ${mp.constituency} ${mp.party} ${mp.postcode || ""} ${mp.member_id}`);
@@ -984,6 +1116,84 @@
       els.postcodeStatus.textContent = `Could not resolve postcode "${cleaned}" (${err.message}).`;
       return true;
     }
+  }
+
+  function formatTelHref(rawPhone) {
+    const cleaned = String(rawPhone || "").replace(/[^\d+]/g, "");
+    return cleaned ? `tel:${cleaned}` : "";
+  }
+
+  function renderMpContactCardHtml(mp) {
+    const con = mp.contact || {};
+    const email = con.parliamentary_email ? String(con.parliamentary_email).trim() : "";
+    const phone = con.constituency_phone ? String(con.constituency_phone).trim() : "";
+    const address = con.constituency_address ? String(con.constituency_address).trim() : "";
+    const website = con.website ? String(con.website).trim() : "";
+    const socials = Array.isArray(con.social_links) ? con.social_links.filter((s) => s && s.url) : [];
+
+    if (!email && !phone && !address && !website && socials.length === 0) {
+      return "";
+    }
+
+    const items = [];
+    if (email) {
+      items.push(`
+        <div class="mp-contact-item">
+          <div class="kpi-label">Parliamentary Email</div>
+          <div class="mp-contact-val"><a href="mailto:${escapeHtml(email)}">${escapeHtml(email)}</a></div>
+          <p class="mp-contact-note">Note: MPs' offices generally require your full name and constituency postal address to respond.</p>
+        </div>
+      `);
+    }
+    if (phone) {
+      const telHref = formatTelHref(phone);
+      items.push(`
+        <div class="mp-contact-item">
+          <div class="kpi-label">Constituency Office Phone</div>
+          <div class="mp-contact-val">${
+            telHref ? `<a href="${escapeHtml(telHref)}">${escapeHtml(phone)}</a>` : escapeHtml(phone)
+          }</div>
+        </div>
+      `);
+    }
+    if (address) {
+      items.push(`
+        <div class="mp-contact-item">
+          <div class="kpi-label">Constituency Office Address</div>
+          <div class="mp-contact-val">${escapeHtml(address)}</div>
+        </div>
+      `);
+    }
+
+    const linkChips = [];
+    if (website) {
+      linkChips.push(
+        `<a href="${escapeHtml(website)}" class="mp-social-chip is-website" target="_blank" rel="noopener noreferrer">Official Website ↗</a>`
+      );
+    }
+    for (const s of socials) {
+      linkChips.push(
+        `<a href="${escapeHtml(s.url)}" class="mp-social-chip" target="_blank" rel="noopener noreferrer">${escapeHtml(s.platform || "Link")} ↗</a>`
+      );
+    }
+    if (linkChips.length > 0) {
+      items.push(`
+        <div class="mp-contact-item mp-contact-links-item">
+          <div class="kpi-label">Official Website &amp; Verified Social Links</div>
+          <div class="mp-social-chips">${linkChips.join("")}</div>
+        </div>
+      `);
+    }
+
+    return `
+      <section id="sec-mp-contact" class="profile-section mp-contact-section" aria-labelledby="h-sec-mp-contact">
+        <div class="section-kicker">Official UK Parliament Contact</div>
+        <h2 id="h-sec-mp-contact">Contact Your MP</h2>
+        <div class="mp-contact-grid">
+          ${items.join("")}
+        </div>
+      </section>
+    `;
   }
 
   /* MP Profile Page (7 Required Sections) */
@@ -1253,12 +1463,16 @@
         ? `during ${escapeHtml(String(primaryYr).replace("-", "–"))} (peer benchmarking is not applied to this role)`
         : "once a full financial year of IPSA claims is published";
 
+    const mpContactHtml = renderMpContactCardHtml(mp);
+    const contactJumpLink = mpContactHtml ? `<a href="#sec-mp-contact">Contact MP</a>` : "";
+
     // Keep sticky jump-pill bar synced with active section structure (5 vs 6 sections)
     const jumpNav = document.querySelector("#view-profile .section-jump-nav");
     if (jumpNav) {
       jumpNav.innerHTML = isLimitedNoClaimsMp
         ? `
           <a href="#sec-overview">1. Overview &amp; Context</a>
+          ${contactJumpLink}
           <a href="#sec-expenses">2. Expenses &amp; Peer Band</a>
           <a href="#sec-interests">3. Declared Interests</a>
           <a href="#sec-activity">4. Activity &amp; Voting</a>
@@ -1266,6 +1480,7 @@
         `
         : `
           <a href="#sec-overview">1. Overview &amp; Context</a>
+          ${contactJumpLink}
           <a href="#sec-expenses">2. Discretionary Expenses</a>
           <a href="#sec-staffing">3. Demand-Led &amp; Staffing</a>
           <a href="#sec-interests">4. Declared Interests</a>
@@ -1356,6 +1571,8 @@
           </div>
         </div>
       </section>
+
+      ${mpContactHtml}
 
       <!-- SECTION 2: DISCRETIONARY EXPENSES IN CONTEXT -->
       <section id="sec-expenses" class="profile-section" aria-labelledby="h-sec-2">
@@ -2563,6 +2780,7 @@
       if (state.currentView !== "directory" && !UK_FULL_POSTCODE_REGEX.test(val.trim()) && !UK_OUTCODE_REGEX.test(val.trim())) {
         showView("directory");
       }
+      syncFiltersToUrl();
       renderDirectory();
     });
 
@@ -2572,6 +2790,7 @@
       els.postcodeStatus.hidden = true;
       state.filters.query = "";
       state.currentPage = 1;
+      syncFiltersToUrl();
       renderDirectory();
       els.searchInput.focus();
     });
@@ -2601,26 +2820,63 @@
       state.filters.peerState = els.stateFilter.value;
       state.filters.band = els.bandFilter.value;
       state.filters.party = els.partyFilter.value;
-      state.filters.role = els.roleFilter.value;
       state.currentPage = 1;
+      updateFilterControlsUi();
+      syncFiltersToUrl();
       renderDirectory();
     };
     els.stateFilter.addEventListener("change", onFilterChange);
     els.bandFilter.addEventListener("change", onFilterChange);
     els.partyFilter.addEventListener("change", onFilterChange);
-    els.roleFilter.addEventListener("change", onFilterChange);
+
+    const bindToggleFilter = (btn, key) => {
+      btn?.addEventListener("click", () => {
+        state.filters[key] = !state.filters[key];
+        state.currentPage = 1;
+        updateFilterControlsUi();
+        syncFiltersToUrl();
+        renderDirectory();
+      });
+    };
+    bindToggleFilter(els.toggleMinisterBtn, "minister");
+    bindToggleFilter(els.toggleCommitteeBtn, "committee");
+
+    document.querySelectorAll(".adv-filter-toggle[data-adv-filter]").forEach((btn) => {
+      bindToggleFilter(btn, btn.dataset.advFilter);
+    });
 
     els.resetFiltersBtn.addEventListener("click", () => {
-      state.filters = { query: "", peerState: "All", band: "All", party: "All", role: "All" };
+      state.filters = {
+        query: "",
+        peerState: "All",
+        band: "All",
+        party: "All",
+        minister: false,
+        committee: false,
+        unstable: false,
+        firstYear: false,
+        partYear: false,
+        highCo2: false,
+      };
       state.currentPage = 1;
-      els.searchInput.value = "";
-      els.clearSearchBtn.hidden = true;
       els.postcodeStatus.hidden = true;
-      els.stateFilter.value = "All";
-      els.bandFilter.value = "All";
-      els.partyFilter.value = "All";
-      els.roleFilter.value = "All";
+      updateFilterControlsUi();
+      if (els.advancedFiltersDrawer) {
+        els.advancedFiltersDrawer.open = false;
+      }
+      if (state.currentView === "directory") {
+        history.replaceState(null, "", "/");
+      }
       renderDirectory();
+    });
+
+    els.openTechNotesFromHomeBtn?.addEventListener("click", () => {
+      showView("methodology");
+      const techDetails = document.getElementById("technicalDeveloperNotes");
+      if (techDetails) {
+        techDetails.open = true;
+        techDetails.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
     });
 
     els.featuredMethodologyLink?.addEventListener("click", () => {
@@ -2850,17 +3106,11 @@
     } else if (hash === "#contact" || hash === "#corrections") {
       showView("contact", false);
     } else {
-      const qParam = new URLSearchParams(window.location.search).get("q");
-      if (qParam && els.searchInput) {
-        const trimmed = qParam.trim();
-        els.searchInput.value = trimmed;
-        state.filters.query = trimmed;
-        els.clearSearchBtn.hidden = trimmed.length === 0;
-        state.currentPage = 1;
+      if (applyFiltersFromUrlParams(true)) {
         renderDirectory();
       }
       showView("directory", false);
-      if (hash === "#about-methodology" || hash === "#faq") {
+      if (hash === "#about-methodology" || hash === "#faq" || hash === "#public-changelog") {
         document.getElementById(hash.slice(1))?.scrollIntoView({ behavior: "smooth", block: "start" });
       }
     }

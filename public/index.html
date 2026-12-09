@@ -224,7 +224,6 @@
               <option value="Under 100 Miles">Under 100 Miles</option>
               <option value="100–250 Miles">100–250 Miles</option>
               <option value="250+ Miles">250+ Miles</option>
-              <option value="Unstable">Unstable across band definitions</option>
             </select>
           </div>
 
@@ -236,17 +235,27 @@
           </div>
 
           <div class="filter-group">
-            <label for="roleFilter">Role / Context Filter</label>
-            <select id="roleFilter" class="filter-select">
-              <option value="All">All MPs</option>
-              <option value="Minister">Government Minister</option>
-              <option value="Committee">Select Committee Member</option>
-              <option value="FirstYear">First year in post</option>
-              <option value="PartYear">Part-year / Excluded</option>
-              <option value="HighCO2">Estimated Flight CO2 &ge; 1t</option>
-            </select>
+            <span id="roleTogglesLabel" class="filter-group-label">Parliamentary Role</span>
+            <div class="role-toggles-row" role="group" aria-labelledby="roleTogglesLabel">
+              <button type="button" id="toggleMinisterBtn" class="filter-chip-toggle" data-role-toggle="minister" aria-pressed="false">Government Minister</button>
+              <button type="button" id="toggleCommitteeBtn" class="filter-chip-toggle" data-role-toggle="committee" aria-pressed="false">Select Committee Member</button>
+            </div>
           </div>
         </div>
+
+        <details id="advancedFiltersDrawer" class="advanced-filters-drawer">
+          <summary id="advancedFiltersSummary" class="advanced-filters-summary" aria-label="Advanced filters">
+            <span class="adv-summary-chevron" aria-hidden="true">&#9656;</span>
+            <span class="adv-summary-text">Advanced filters</span>
+            <span id="advancedFiltersBadge" class="adv-count-pill" hidden aria-hidden="true">0</span>
+          </summary>
+          <div class="advanced-filters-panel" role="group" aria-label="Advanced edge-case filters">
+            <button type="button" class="filter-chip-toggle adv-filter-toggle" data-adv-filter="unstable" aria-pressed="false">Unstable across band definitions</button>
+            <button type="button" class="filter-chip-toggle adv-filter-toggle" data-adv-filter="firstYear" aria-pressed="false">First year in post</button>
+            <button type="button" class="filter-chip-toggle adv-filter-toggle" data-adv-filter="partYear" aria-pressed="false">Part-year / Excluded</button>
+            <button type="button" class="filter-chip-toggle adv-filter-toggle" data-adv-filter="highCo2" aria-pressed="false">Estimated Flight CO2 &ge; 1t</button>
+          </div>
+        </details>
 
         <div class="filter-footer">
           <div id="directoryCount">Loading MPs...</div>
@@ -328,6 +337,50 @@
           </article>
         </div>
       </section>
+
+      <!-- STATIC CRAWLABLE SECTION C: PLAIN-ENGLISH PUBLIC CHANGELOG -->
+      <section id="public-changelog" class="profile-section static-info-section" aria-labelledby="homeChangelogHeading">
+        <div class="featured-leaders-head" style="margin-bottom: 0.85rem;">
+          <div>
+            <div class="section-kicker">What's New</div>
+            <h2 id="homeChangelogHeading" style="margin: 0;">Recent Updates</h2>
+          </div>
+          <button type="button" id="openTechNotesFromHomeBtn" class="btn-secondary">Methodology &amp; Technical Notes &rarr;</button>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Release</th>
+                <th>What Changed for Readers</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>2026-12-09</code></td>
+                <td><strong>v2.3</strong></td>
+                <td>Added an official <strong>Contact Your MP</strong> card on every MP profile with parliamentary email, constituency office phone and address, and verified website and social links; tucked specialist edge-case filters into a tidy <strong>Advanced filters</strong> drawer; and rewrote release notes in plain English.</td>
+              </tr>
+              <tr>
+                <td><code>2026-12-08</code></td>
+                <td><strong>v2.2</strong></td>
+                <td>Added visual 0–100th percentile bars showing where each MP sits within their peer group, plain-English <code>?</code> help buttons next to specialist terms, one-click spreadsheet download for any filtered MP list, direct links to spoken debates in Hansard, and clearer link previews when sharing an MP profile.</td>
+              </tr>
+              <tr>
+                <td><code>2026-12-08</code></td>
+                <td><strong>v2.1</strong></td>
+                <td>Added a dedicated <strong>Parliamentary Activity &amp; Voting</strong> section on every MP profile showing recent Commons votes, written questions with expandable ministerial answers, and active Select Committee roles—kept strictly separate from expense figures.</td>
+              </tr>
+              <tr>
+                <td><code>2026-12-08</code></td>
+                <td><strong>v2.0</strong></td>
+                <td>Launched fair peer-group spending comparisons grouping MPs by constituency distance from Westminster, separating staff salaries from office and travel costs, and handling non-sitting MPs, Commons Speakers, and recent by-election MPs accurately.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
     </section>
 
     <!-- VIEW 2: MP PROFILE PAGE (7 REQUIRED SECTIONS) -->
@@ -382,51 +435,61 @@
 
       <section id="changelogSection" class="profile-section" aria-labelledby="changelogHeading">
         <div class="section-kicker">Accountability &amp; Accuracy</div>
-        <h2 id="changelogHeading">Public Changelog</h2>
-        <div class="table-wrap">
+        <h2 id="changelogHeading">Release History &amp; Technical Notes</h2>
+        <div class="table-wrap" style="margin-bottom: 1.15rem;">
           <table class="data-table">
             <thead>
               <tr>
                 <th>Date</th>
-                <th>Scope</th>
-                <th>Summary of Change</th>
+                <th>Release</th>
+                <th>Summary for Readers</th>
                 <th>Status</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td><code>2026-12-08</code></td>
-                <td>Usability &amp; SEO v2.2</td>
-                <td>Added Cloudflare Worker SSR meta/JSON-LD for all 650 <code>/mp/{id}</code> profiles, neutral 0–100th peer percentile spectrum bars, plain-English <code>?</code> tooltips, filtered CSV export, and direct Hansard spoken contribution links.</td>
+                <td><code>2026-12-09</code></td>
+                <td><strong>v2.3</strong></td>
+                <td>Added official Contact Your MP cards (email, constituency phone/address, website, and verified social links), moved specialist edge-case filters into a collapsible Advanced filters drawer, and separated plain-English release notes from developer audit notes.</td>
                 <td>Published</td>
               </tr>
               <tr>
                 <td><code>2026-12-08</code></td>
-                <td>Activity v2.1</td>
-                <td>Added Section 5 (Parliamentary Activity &amp; Voting) using UK Parliament Commons Votes, Written Questions (with expandable official ministerial answers), and Committees APIs, strictly separated from financial metrics.</td>
+                <td><strong>v2.2</strong></td>
+                <td>Added visual 0–100th peer percentile bars, plain-English <code>?</code> help buttons, filtered spreadsheet export, direct Hansard spoken debate links, and clearer profile previews for search engines and social sharing.</td>
                 <td>Published</td>
               </tr>
               <tr>
                 <td><code>2026-12-08</code></td>
-                <td>Methodology v2.0.0</td>
-                <td>Launched neutral 5-state interquartile scale, sensitivity checks, strict Member ID joins, and IPSA <code>totalSpend</code> reconciliation.</td>
+                <td><strong>v2.1</strong></td>
+                <td>Added Parliamentary Activity &amp; Voting (recent Commons divisions, written questions with expandable ministerial answers, and active Select Committee memberships), strictly separated from financial figures.</td>
                 <td>Published</td>
               </tr>
               <tr>
                 <td><code>2026-12-08</code></td>
-                <td>Non-sitting MPs</td>
-                <td>Verified £0.00 drawn salary for Sinn Féin MPs and excluded non-sitting and Chair/Deputy roles from peer comparisons.</td>
-                <td>Verified</td>
-              </tr>
-              <tr>
-                <td><code>2026-12-08</code></td>
-                <td>Standards Records</td>
-                <td>Noted HTTP 403 blocks on <code>www.parliament.uk</code> HTML pages and included official rectifications via <code>interests-api.parliament.uk</code>.</td>
-                <td>Documented</td>
+                <td><strong>v2.0</strong></td>
+                <td>Launched distance-band peer comparisons using a neutral 5-state middle-50% scale, separating staff payroll from office and travel costs and excluding non-sitting MPs and Commons Speakers/Deputies from peer averages.</td>
+                <td>Published</td>
               </tr>
             </tbody>
           </table>
         </div>
+
+        <details id="technicalDeveloperNotes" class="tech-notes-drawer">
+          <summary class="tech-notes-summary">Technical &amp; Developer Notes</summary>
+          <div class="tech-notes-body">
+            <p style="margin: 0 0 0.45rem;">
+              Full implementation and data-reconciliation log preserved for researchers, journalists, and auditors:
+            </p>
+            <ul>
+              <li><strong>v2.3 Official Contact Ingestion &amp; Hygiene:</strong> Fetches <code>https://members-api.parliament.uk/api/Members/{id}/Contact</code> strictly by numeric Parliament Member ID; prepends <code>https://</code> when public website/social URLs omit a protocol; maps <code>Twitter</code> / <code>X (formerly Twitter)</code> contact types to <code>X (Twitter)</code>; and enriches Cloudflare Worker <code>Person</code> JSON-LD with cleaned <code>email</code>, <code>telephone</code>, and <code>url</code> properties when published.</li>
+              <li><strong>v2.2 Edge SSR &amp; Structured Data:</strong> Cloudflare Worker <code>HTMLRewriter</code> injects server-rendered <code>&lt;title&gt;</code>, <code>&lt;meta name="description"&gt;</code>, canonical tags, Open Graph metadata, header <code>&lt;h1&gt;</code> context, and <code>Person</code> / <code>BreadcrumbList</code> JSON-LD across all 650 <code>/mp/{id}</code> routes, alongside homepage <code>WebSite</code> + <code>FAQPage</code> JSON-LD, <code>/sitemap.xml</code> (651 URLs), <code>/llms.txt</code>, and <code>/.well-known/ard.json</code> (ARD v0.91).</li>
+              <li><strong>v2.1 Parliamentary Activity Joins:</strong> Joined strictly on numeric Member ID across <code>commonsvotes-api.parliament.uk</code> (eligible division windows bounded by continuous Commons service start), <code>questions-statements-api.parliament.uk</code> (with HTML-sanitised ministerial answer text), and <code>committees-api.parliament.uk</code>.</li>
+              <li><strong>v2.0 IPSA Reconciliation &amp; Sensitivity Checks:</strong> Multi-year IPSA claim rows reconciled to &le; &pound;0.01 against annual <code>totalSpend</code> CSV releases; distance-band sensitivity re-tested at 20 / 85 / 220 miles to flag boundary-unstable constituencies; £0.00 drawn salary verified for abstentionist Sinn F&eacute;in MPs; and <code>www.parliament.uk</code> HTML HTTP 403 scraping blocks documented with official rectifications sourced via <code>interests-api.parliament.uk</code>.</li>
+              <li><strong>Zero-Tracking Static Architecture &amp; Monthly CI:</strong> Zero cookies, analytics beacons, or third-party tracking scripts; scheduled GitHub Actions workflow (<code>.github/workflows/monthly-data-refresh.yml</code>) runs on the 1st of each month at 04:00 UTC, executes unit tests, deploys static assets via Wrangler, and commits refreshed JSON snapshots back to <code>main</code>.</li>
+            </ul>
+          </div>
+        </details>
       </section>
     </section>
 

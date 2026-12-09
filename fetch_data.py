@@ -38,6 +38,7 @@ from pipeline.sources import (
     fetch_financial_interests,
     fetch_ipsa_multi_year,
     fetch_parliament_members,
+    parse_member_contacts,
 )
 from pipeline.storage import save_methodology_json, save_mps_json, save_sqlite
 from pipeline.validation import compute_confounder_distributions, validate_pilot_sample
@@ -160,6 +161,7 @@ def run_pipeline(
             "committee_memberships": m.get("committee_memberships") or [],
             "representations": m.get("representations") or [],
             "constituency_changed_2024": bool(m.get("constituency_changed_2024")),
+            "contact": m.get("contact") or parse_member_contacts(None),
             "salary": salary_obj,
             "expenses": mp_exp,
             "interests": mp_int,

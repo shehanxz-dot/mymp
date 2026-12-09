@@ -51,7 +51,8 @@ def write_seo_index(mp_records: list[dict[str, Any]], public_dir: Path) -> Path:
         exp_yr = (mp.get("expenses") or {}).get("primary_year_summary") or {}
         ints = mp.get("interests") or {}
         act = mp.get("activity_summary") or {}
-        index[mid] = {
+        con = mp.get("contact") or {}
+        entry: dict[str, Any] = {
             "n": mp.get("name") or "",
             "p": mp.get("party") or "",
             "c": mp.get("constituency") or "",
@@ -67,6 +68,13 @@ def write_seo_index(mp_records: list[dict[str, Any]], public_dir: Path) -> Path:
             "ve": act.get("eligible_divisions"),
             "wq": act.get("written_questions_total"),
         }
+        if con.get("parliamentary_email"):
+            entry["em"] = con["parliamentary_email"]
+        if con.get("constituency_phone"):
+            entry["tel"] = con["constituency_phone"]
+        if con.get("website"):
+            entry["web"] = con["website"]
+        index[mid] = entry
     out_path = public_dir / "data" / "seo-index.json"
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

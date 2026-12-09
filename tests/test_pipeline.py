@@ -21,6 +21,7 @@ from pipeline.peer_analysis import (
     run_peer_comparison,
     was_in_parliament_on_date,
 )
+from pipeline.sources import normalize_contact_platform, normalize_contact_url, parse_member_contacts
 from pipeline.validation import validate_pilot_sample
 
 
@@ -360,6 +361,73 @@ class OfflinePipelineIntegrationTests(unittest.TestCase):
                 self.assertEqual(cnt, 16)
             finally:
                 conn.close()
+
+
+class MemberContactHygieneTests(unittest.TestCase):
+    def test_url_protocol_normalisation_and_twitter_mapping(self) -> None:
+        self.assertEqual(normalize_contact_url("www.examplemp.org.uk"), "https://www.examplemp.org.uk")
+        self.assertEqual(normalize_contact_url("http://www.edwarddavey.co.uk"), "http://www.edwarddavey.co.uk")
+        self.assertEqual(normalize_contact_url("https://elliechowns.org.uk/"), "https://elliechowns.org.uk/")
+        self.assertEqual(normalize_contact_url("@ExampleMP", platform="Twitter"), "https://x.com/ExampleMP")
+        self.assertIsNone(normalize_contact_url(None))
+        self.assertIsNone(normalize_contact_url("   "))
+        self.assertIsNone(normalize_contact_url("javascript:alert(1)"))
+
+        self.assertEqual(normalize_contact_platform("Twitter"), "X (Twitter)")
+        self.assertEqual(normalize_contact_platform("X (formerly Twitter)"), "X (Twitter)")
+        self.assertEqual(normalize_contact_platform("Bluesky"), "Bluesky")
+
+    def test_parse_member_contacts_handles_missing_and_mixed_entries(self) -> None:
+        self.assertEqual(
+            parse_member_contacts(None),
+            {
+                "parliamentary_email": None,
+                "constituency_phone": None,
+                "constituency_address": None,
+                "website": None,
+                "social_links": [],
+            },
+        )
+        raw = [
+            None,
+            {
+                "type": "Parliamentary office",
+                "typeId": 1,
+                "isWebAddress": False,
+                "line1": "House of Commons",
+                "postcode": "SW1A 0AA",
+                "phone": "020 7219 3000",
+                "email": "jane.doe.mp@parliament.uk",
+            },
+            {
+                "type": "Constituency office",
+                "typeId": 4,
+                "isWebAddress": False,
+                "line1": "10 High Street",
+                "line2": "Exampleton",
+                "line3": None,
+                "postcode": "EX1 2AB",
+                "phone": "01234 567890",
+            },
+            {
+                "type": "Website",
+                "typeId": 6,
+                "isWebAddress": True,
+                "line1": "janedoemp.uk",
+            },
+            {
+                "type": "Twitter",
+                "typeId": 7,
+                "isWebAddress": True,
+                "line1": "twitter.com/janedoemp",
+            },
+        ]
+        parsed = parse_member_contacts(raw)
+        self.assertEqual(parsed["parliamentary_email"], "jane.doe.mp@parliament.uk")
+        self.assertEqual(parsed["constituency_phone"], "01234 567890")
+        self.assertEqual(parsed["constituency_address"], "10 High Street, Exampleton, EX1 2AB")
+        self.assertEqual(parsed["website"], "https://janedoemp.uk")
+        self.assertEqual(parsed["social_links"], [{"platform": "X (Twitter)", "url": "https://twitter.com/janedoemp"}])
 
 
 if __name__ == "__main__":

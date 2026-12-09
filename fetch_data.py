@@ -29,11 +29,13 @@ from pipeline.emissions import estimate_mp_emissions
 from pipeline.expenses import aggregate_mp_expenses
 from pipeline.interests_analysis import analyze_member_interests
 from pipeline.peer_analysis import run_peer_comparison
+from pipeline.rss import write_all_mp_rss_feeds
 from pipeline.seo import write_seo_files, write_seo_index
 from pipeline.sources import (
     SnapshotRecorder,
     check_standards_source,
     fetch_commons_votes,
+    fetch_constituency_context,
     fetch_constituency_coordinates,
     fetch_financial_interests,
     fetch_ipsa_multi_year,
@@ -71,6 +73,7 @@ def run_pipeline(
     mps_meta_by_id = {int(m["member_id"]): m for m in members}
 
     coords_map, coords_fallback = fetch_constituency_coordinates(members, cfg, snapshot, offline=offline)
+    const_ctx_by_id, _const_ctx_fallback = fetch_constituency_context(members, cfg, snapshot, offline=offline)
     ipsa_data = fetch_ipsa_multi_year(cfg, snapshot, offline=offline)
     raw_interests, interests_fallback = fetch_financial_interests(
         cfg, snapshot, member_ids=member_ids if limit else None, offline=offline
@@ -104,6 +107,7 @@ def run_pipeline(
     for m in members:
         mid = int(m["member_id"])
         coord = coords_map.get(m["constituency"])
+        const_ctx = const_ctx_by_id.get(mid) or {}
         sal_row = salaries_by_member.get(mid)
         if sal_row:
             salary_obj = {
@@ -145,6 +149,10 @@ def run_pipeline(
             "party_abbreviation": m.get("party_abbreviation", ""),
             "constituency": m["constituency"],
             "constituency_id": m.get("constituency_id"),
+            "gssCode": const_ctx.get("gssCode"),
+            "electorate": const_ctx.get("electorate"),
+            "areaKm2": const_ctx.get("areaKm2"),
+            "electorDensityKm2": const_ctx.get("electorDensityKm2"),
             "postcode": (coord or {}).get("postcode"),
             "coordinates": (
                 {"latitude": coord["latitude"], "longitude": coord["longitude"]}
@@ -240,6 +248,7 @@ def run_pipeline(
             lastmod=retrieved_at,
         )
         write_seo_index(mp_records, pub_dir)
+        write_all_mp_rss_feeds(mp_records, pub_dir, generated_at=retrieved_at)
     saved_meth = save_methodology_json(
         cfg=cfg,
         peer_summary=peer_summary,

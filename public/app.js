@@ -191,6 +191,7 @@
     discretionary: "MP office running costs, accommodation, and personal parliamentary travel—the IPSA budget lines used for peer-group comparisons.",
     demandLed: "Constituency caseworker payroll, staff travel, security, disability adjustments, dependant travel, and winding-up costs—always shown separately and excluded from peer comparisons.",
     distanceBand: "Groups MPs by how far their constituency sits from Westminster so travel and accommodation allowances are compared fairly among peers with similar geographic needs.",
+    constituencyContext: "Large geographic land areas or high registered electorates can increase constituency travel and casework demand among MPs within the same Westminster distance band.",
   };
 
   function infoTipBtnHtml(label, tipKey) {
@@ -246,6 +247,10 @@
       "Name",
       "Party",
       "Constituency",
+      "gss_code",
+      "electorate",
+      "area_km2",
+      "elector_density_km2",
       "Westminster Distance (miles)",
       "Distance Band",
       "Peer Range Category (2025-26)",
@@ -272,6 +277,10 @@
         mp.name,
         mp.party,
         mp.constituency,
+        mp.gssCode || "",
+        mp.electorate ?? "",
+        mp.areaKm2 != null ? Number(mp.areaKm2).toFixed(2) : "",
+        mp.electorDensityKm2 != null ? Number(mp.electorDensityKm2).toFixed(1) : "",
         mp.distance_from_westminster_miles ?? "",
         comp.assigned_band_label || (comp.comparison_stability === "Unstable" ? "Unstable (withheld)" : comp.primary_band_candidate || ""),
         comp.comparison_category || "",
@@ -1176,6 +1185,9 @@
         `<a href="${escapeHtml(s.url)}" class="mp-social-chip" target="_blank" rel="noopener noreferrer">${escapeHtml(s.platform || "Link")} ↗</a>`
       );
     }
+    linkChips.push(
+      `<a href="/mp/${encodeURIComponent(mp.member_id)}/feed.xml" class="mp-social-chip" target="_blank" rel="noopener noreferrer" title="Subscribe to RSS 2.0 updates for ${escapeHtml(mp.name)}">RSS Feed (XML) ↗</a>`
+    );
     if (linkChips.length > 0) {
       items.push(`
         <div class="mp-contact-item mp-contact-links-item">
@@ -1527,6 +1539,53 @@
           ${renderPercentileBarHtml(mp, true)}
         </div>
 
+        <!-- Post-2024 Constituency Geography & Electorate Context -->
+        <div class="constituency-context-card" aria-label="Constituency geography and electorate context">
+          <div class="constituency-context-grid">
+            <div class="constituency-context-metric">
+              <span class="kpi-label">Westminster Distance${infoTipBtnHtml("Westminster Distance Band", "distanceBand")}</span>
+              <span class="constituency-context-val">${
+                mp.distance_from_westminster_miles != null ? `${mp.distance_from_westminster_miles} mi` : "N/A"
+              }</span>
+              <span class="kpi-sub">${escapeHtml(
+                comp.comparison_stability === "Unstable"
+                  ? "Unstable across band cutoffs"
+                  : comp.assigned_band_label || comp.primary_band_candidate || "Distance band N/A"
+              )}</span>
+            </div>
+            <div class="constituency-context-metric">
+              <span class="kpi-label">Registered Electorate</span>
+              <span class="constituency-context-val">${mp.electorate != null ? formatInt(mp.electorate) : "N/A"}</span>
+              <span class="kpi-sub">${mp.gssCode ? `ONS GSS <code>${escapeHtml(mp.gssCode)}</code>` : "ONS Electoral Statistics"}</span>
+            </div>
+            <div class="constituency-context-metric">
+              <span class="kpi-label">Constituency Area</span>
+              <span class="constituency-context-val">${
+                mp.areaKm2 != null
+                  ? `${Number(mp.areaKm2).toLocaleString("en-GB", { minimumFractionDigits: 1, maximumFractionDigits: 1 })} km²`
+                  : "N/A"
+              }</span>
+              <span class="kpi-sub">Post-2024 boundary land area</span>
+            </div>
+            <div class="constituency-context-metric">
+              <span class="kpi-label">Elector Density${infoTipBtnHtml("Constituency Geography & Electorate", "constituencyContext")}</span>
+              <span class="constituency-context-val">${
+                mp.electorDensityKm2 != null
+                  ? `${
+                      Number(mp.electorDensityKm2) >= 100
+                        ? formatInt(Math.round(Number(mp.electorDensityKm2)))
+                        : Number(mp.electorDensityKm2).toFixed(1)
+                    } / km²`
+                  : "N/A"
+              }</span>
+              <span class="kpi-sub">Registered electors per km²</span>
+            </div>
+          </div>
+          <p class="constituency-context-note">
+            Geographic land area and registered electorate help contextualise constituency travel and casework demand among MPs within the same Westminster distance band.
+          </p>
+        </div>
+
         <!-- How to Read This Data (placed above financial figures) -->
         <div id="sec-context" class="context-box" style="margin-bottom: 1.15rem;">
           <h3>How to Read This Data</h3>
@@ -1859,7 +1918,8 @@
             <a href="https://hansard.parliament.uk/search/MemberContributions?memberId=${encodeURIComponent(mp.member_id)}&amp;type=Spoken" target="_blank" rel="noopener noreferrer">Hansard Spoken Contributions ↗</a> ·
             <a href="${escapeHtml(mp.source_links.financial_interests)}" target="_blank" rel="noopener noreferrer">Register of Interests ↗</a> ·
             <a href="${escapeHtml(mp.source_links.ipsa_publications)}" target="_blank" rel="noopener noreferrer">IPSA Releases ↗</a> ·
-            <a href="${escapeHtml(sal.source_url)}" target="_blank" rel="noopener noreferrer">IPSA Salary ↗</a>
+            <a href="${escapeHtml(sal.source_url)}" target="_blank" rel="noopener noreferrer">IPSA Salary ↗</a> ·
+            <a href="/mp/${encodeURIComponent(mp.member_id)}/feed.xml" target="_blank" rel="noopener noreferrer">RSS Feed (XML) ↗</a>
           </div>
           <div class="profile-footer-row">
             <span>

@@ -1,0 +1,5882 @@
+{
+  "by_gss": {
+    "E14001136": {
+      "gssCode": "E14001136",
+      "name": "Broadland and Fakenham",
+      "electorate": 72907,
+      "areaKm2": 720.77,
+      "electorDensityKm2": 101.2
+    },
+    "E14001256": {
+      "gssCode": "E14001256",
+      "name": "Great Yarmouth",
+      "electorate": 70077,
+      "areaKm2": 182.56,
+      "electorDensityKm2": 383.9
+    },
+    "E14001396": {
+      "gssCode": "E14001396",
+      "name": "North Norfolk",
+      "electorate": 70719,
+      "areaKm2": 792.78,
+      "electorDensityKm2": 89.2
+    },
+    "E14001365": {
+      "gssCode": "E14001365",
+      "name": "Mid Norfolk",
+      "electorate": 71060,
+      "areaKm2": 838.99,
+      "electorDensityKm2": 84.7
+    },
+    "E14001497": {
+      "gssCode": "E14001497",
+      "name": "South West Norfolk",
+      "electorate": 72496,
+      "areaKm2": 1160.87,
+      "electorDensityKm2": 62.4
+    },
+    "E14001405": {
+      "gssCode": "E14001405",
+      "name": "North West Norfolk",
+      "electorate": 75200,
+      "areaKm2": 910.29,
+      "electorDensityKm2": 82.6
+    },
+    "E14001390": {
+      "gssCode": "E14001390",
+      "name": "North East Cambridgeshire",
+      "electorate": 70806,
+      "areaKm2": 547.36,
+      "electorDensityKm2": 129.4
+    },
+    "E14001224": {
+      "gssCode": "E14001224",
+      "name": "Ely and East Cambridgeshire",
+      "electorate": 76279,
+      "areaKm2": 727.16,
+      "electorDensityKm2": 104.9
+    },
+    "E14001481": {
+      "gssCode": "E14001481",
+      "name": "South Cambridgeshire",
+      "electorate": 75484,
+      "areaKm2": 588.95,
+      "electorDensityKm2": 128.2
+    },
+    "E14001149": {
+      "gssCode": "E14001149",
+      "name": "Cambridge",
+      "electorate": 72560,
+      "areaKm2": 32.35,
+      "electorDensityKm2": 2243.1
+    },
+    "E14001512": {
+      "gssCode": "E14001512",
+      "name": "St Neots and Mid Cambridgeshire",
+      "electorate": 74699,
+      "areaKm2": 349.92,
+      "electorDensityKm2": 213.5
+    },
+    "E14001298": {
+      "gssCode": "E14001298",
+      "name": "Huntingdon",
+      "electorate": 75590,
+      "areaKm2": 591.08,
+      "electorDensityKm2": 127.9
+    },
+    "E14001401": {
+      "gssCode": "E14001401",
+      "name": "North West Cambridgeshire",
+      "electorate": 73556,
+      "areaKm2": 388.25,
+      "electorDensityKm2": 189.5
+    },
+    "E14001425": {
+      "gssCode": "E14001425",
+      "name": "Peterborough",
+      "electorate": 72273,
+      "areaKm2": 172.39,
+      "electorDensityKm2": 419.3
+    },
+    "E14001384": {
+      "gssCode": "E14001384",
+      "name": "North Bedfordshire",
+      "electorate": 76319,
+      "areaKm2": 584.84,
+      "electorDensityKm2": 130.5
+    },
+    "E14001084": {
+      "gssCode": "E14001084",
+      "name": "Bedford",
+      "electorate": 70068,
+      "areaKm2": 29.6,
+      "electorDensityKm2": 2367.4
+    },
+    "E14001359": {
+      "gssCode": "E14001359",
+      "name": "Mid Bedfordshire",
+      "electorate": 71748,
+      "areaKm2": 347.47,
+      "electorDensityKm2": 206.5
+    },
+    "E14001206": {
+      "gssCode": "E14001206",
+      "name": "Dunstable and Leighton Buzzard",
+      "electorate": 74069,
+      "areaKm2": 78.56,
+      "electorDensityKm2": 942.8
+    },
+    "E14001346": {
+      "gssCode": "E14001346",
+      "name": "Luton South and South Bedfordshire",
+      "electorate": 70197,
+      "areaKm2": 100.69,
+      "electorDensityKm2": 697.1
+    },
+    "E14001174": {
+      "gssCode": "E14001174",
+      "name": "Clacton",
+      "electorate": 75959,
+      "areaKm2": 216.31,
+      "electorDensityKm2": 351.2
+    },
+    "E14001273": {
+      "gssCode": "E14001273",
+      "name": "Harwich and North Essex",
+      "electorate": 74838,
+      "areaKm2": 353.13,
+      "electorDensityKm2": 211.9
+    },
+    "E14001176": {
+      "gssCode": "E14001176",
+      "name": "Colchester",
+      "electorate": 76843,
+      "areaKm2": 42.26,
+      "electorDensityKm2": 1818.2
+    },
+    "E14001590": {
+      "gssCode": "E14001590",
+      "name": "Witham",
+      "electorate": 75064,
+      "areaKm2": 436.99,
+      "electorDensityKm2": 171.8
+    },
+    "E14001351": {
+      "gssCode": "E14001351",
+      "name": "Maldon",
+      "electorate": 76794,
+      "areaKm2": 443.4,
+      "electorDensityKm2": 173.2
+    },
+    "E14001437": {
+      "gssCode": "E14001437",
+      "name": "Rayleigh and Wickford",
+      "electorate": 76422,
+      "areaKm2": 68.68,
+      "electorDensityKm2": 1112.7
+    },
+    "E14001154": {
+      "gssCode": "E14001154",
+      "name": "Castle Point",
+      "electorate": 70923,
+      "areaKm2": 76.87,
+      "electorDensityKm2": 922.7
+    },
+    "E14001480": {
+      "gssCode": "E14001480",
+      "name": "South Basildon and East Thurrock",
+      "electorate": 73322,
+      "areaKm2": 134.68,
+      "electorDensityKm2": 544.4
+    },
+    "E14001546": {
+      "gssCode": "E14001546",
+      "name": "Thurrock",
+      "electorate": 73347,
+      "areaKm2": 71.34,
+      "electorDensityKm2": 1028.1
+    },
+    "E14001077": {
+      "gssCode": "E14001077",
+      "name": "Basildon and Billericay",
+      "electorate": 76993,
+      "areaKm2": 61.87,
+      "electorDensityKm2": 1244.3
+    },
+    "E14001125": {
+      "gssCode": "E14001125",
+      "name": "Brentwood and Ongar",
+      "electorate": 74937,
+      "areaKm2": 316.21,
+      "electorDensityKm2": 237.0
+    },
+    "E14001226": {
+      "gssCode": "E14001226",
+      "name": "Epping Forest",
+      "electorate": 74553,
+      "areaKm2": 126.25,
+      "electorDensityKm2": 590.5
+    },
+    "E14001267": {
+      "gssCode": "E14001267",
+      "name": "Harlow",
+      "electorate": 73479,
+      "areaKm2": 153.32,
+      "electorDensityKm2": 479.2
+    },
+    "E14001159": {
+      "gssCode": "E14001159",
+      "name": "Chelmsford",
+      "electorate": 76454,
+      "areaKm2": 33.44,
+      "electorDensityKm2": 2286.5
+    },
+    "E14001402": {
+      "gssCode": "E14001402",
+      "name": "North West Essex",
+      "electorate": 76280,
+      "areaKm2": 621.51,
+      "electorDensityKm2": 122.7
+    },
+    "E14001121": {
+      "gssCode": "E14001121",
+      "name": "Braintree",
+      "electorate": 75662,
+      "areaKm2": 516.7,
+      "electorDensityKm2": 146.4
+    },
+    "E14001494": {
+      "gssCode": "E14001494",
+      "name": "South Suffolk",
+      "electorate": 71070,
+      "areaKm2": 611.64,
+      "electorDensityKm2": 116.2
+    },
+    "E14001302": {
+      "gssCode": "E14001302",
+      "name": "Ipswich",
+      "electorate": 75117,
+      "areaKm2": 32.31,
+      "electorDensityKm2": 2325.2
+    },
+    "E14001578": {
+      "gssCode": "E14001578",
+      "name": "West Suffolk",
+      "electorate": 76243,
+      "areaKm2": 761.89,
+      "electorDensityKm2": 100.1
+    },
+    "E14001146": {
+      "gssCode": "E14001146",
+      "name": "Bury St Edmunds and Stowmarket",
+      "electorate": 75655,
+      "areaKm2": 402.47,
+      "electorDensityKm2": 188.0
+    },
+    "E14001156": {
+      "gssCode": "E14001156",
+      "name": "Central Suffolk and North Ipswich",
+      "electorate": 71020,
+      "areaKm2": 548.41,
+      "electorDensityKm2": 129.5
+    },
+    "E14001530": {
+      "gssCode": "E14001530",
+      "name": "Suffolk Coastal",
+      "electorate": 72663,
+      "areaKm2": 699.32,
+      "electorDensityKm2": 103.9
+    },
+    "E14001569": {
+      "gssCode": "E14001569",
+      "name": "Waveney Valley",
+      "electorate": 70540,
+      "areaKm2": 988.92,
+      "electorDensityKm2": 71.3
+    },
+    "E14001344": {
+      "gssCode": "E14001344",
+      "name": "Lowestoft",
+      "electorate": 73967,
+      "areaKm2": 112.92,
+      "electorDensityKm2": 655.0
+    },
+    "E14001489": {
+      "gssCode": "E14001489",
+      "name": "South Norfolk",
+      "electorate": 69837,
+      "areaKm2": 523.24,
+      "electorDensityKm2": 133.5
+    },
+    "E14001409": {
+      "gssCode": "E14001409",
+      "name": "Norwich South",
+      "electorate": 73301,
+      "areaKm2": 30.27,
+      "electorDensityKm2": 2421.7
+    },
+    "E14001408": {
+      "gssCode": "E14001408",
+      "name": "Norwich North",
+      "electorate": 71441,
+      "areaKm2": 42.07,
+      "electorDensityKm2": 1698.2
+    },
+    "E14001345": {
+      "gssCode": "E14001345",
+      "name": "Luton North",
+      "electorate": 73266,
+      "areaKm2": 21.92,
+      "electorDensityKm2": 3341.9
+    },
+    "E14001289": {
+      "gssCode": "E14001289",
+      "name": "Hitchin",
+      "electorate": 72112,
+      "areaKm2": 227.07,
+      "electorDensityKm2": 317.6
+    },
+    "E14001393": {
+      "gssCode": "E14001393",
+      "name": "North East Hertfordshire",
+      "electorate": 76849,
+      "areaKm2": 502.25,
+      "electorDensityKm2": 153.0
+    },
+    "E14001516": {
+      "gssCode": "E14001516",
+      "name": "Stevenage",
+      "electorate": 70370,
+      "areaKm2": 63.42,
+      "electorDensityKm2": 1109.5
+    },
+    "E14001283": {
+      "gssCode": "E14001283",
+      "name": "Hertford and Stortford",
+      "electorate": 75396,
+      "areaKm2": 121.41,
+      "electorDensityKm2": 621.0
+    },
+    "E14001573": {
+      "gssCode": "E14001573",
+      "name": "Welwyn Hatfield",
+      "electorate": 74535,
+      "areaKm2": 107.93,
+      "electorDensityKm2": 690.6
+    },
+    "E14001139": {
+      "gssCode": "E14001139",
+      "name": "Broxbourne",
+      "electorate": 75454,
+      "areaKm2": 86.65,
+      "electorDensityKm2": 870.8
+    },
+    "E14001284": {
+      "gssCode": "E14001284",
+      "name": "Hertsmere",
+      "electorate": 73256,
+      "areaKm2": 119.75,
+      "electorDensityKm2": 611.7
+    },
+    "E14001496": {
+      "gssCode": "E14001496",
+      "name": "South West Hertfordshire",
+      "electorate": 71552,
+      "areaKm2": 97.15,
+      "electorDensityKm2": 736.5
+    },
+    "E14001568": {
+      "gssCode": "E14001568",
+      "name": "Watford",
+      "electorate": 70576,
+      "areaKm2": 24.41,
+      "electorDensityKm2": 2891.5
+    },
+    "E14001278": {
+      "gssCode": "E14001278",
+      "name": "Hemel Hempstead",
+      "electorate": 70496,
+      "areaKm2": 57.38,
+      "electorDensityKm2": 1228.6
+    },
+    "E14001268": {
+      "gssCode": "E14001268",
+      "name": "Harpenden and Berkhamsted",
+      "electorate": 71635,
+      "areaKm2": 248.28,
+      "electorDensityKm2": 288.5
+    },
+    "E14001507": {
+      "gssCode": "E14001507",
+      "name": "St Albans",
+      "electorate": 70881,
+      "areaKm2": 59.69,
+      "electorDensityKm2": 1187.4
+    },
+    "E14001501": {
+      "gssCode": "E14001501",
+      "name": "Southend East and Rochford",
+      "electorate": 70094,
+      "areaKm2": 248.45,
+      "electorDensityKm2": 282.1
+    },
+    "E14001502": {
+      "gssCode": "E14001502",
+      "name": "Southend West and Leigh",
+      "electorate": 76824,
+      "areaKm2": 27.47,
+      "electorDensityKm2": 2796.3
+    },
+    "E14001287": {
+      "gssCode": "E14001287",
+      "name": "High Peak",
+      "electorate": 73960,
+      "areaKm2": 540.25,
+      "electorDensityKm2": 136.9
+    },
+    "E14001195": {
+      "gssCode": "E14001195",
+      "name": "Derbyshire Dales",
+      "electorate": 71435,
+      "areaKm2": 907.68,
+      "electorDensityKm2": 78.7
+    },
+    "E14001483": {
+      "gssCode": "E14001483",
+      "name": "South Derbyshire",
+      "electorate": 71202,
+      "areaKm2": 290.92,
+      "electorDensityKm2": 244.7
+    },
+    "E14001194": {
+      "gssCode": "E14001194",
+      "name": "Derby South",
+      "electorate": 72067,
+      "areaKm2": 31.22,
+      "electorDensityKm2": 2308.3
+    },
+    "E14001193": {
+      "gssCode": "E14001193",
+      "name": "Derby North",
+      "electorate": 71876,
+      "areaKm2": 29.51,
+      "electorDensityKm2": 2435.8
+    },
+    "E14001228": {
+      "gssCode": "E14001228",
+      "name": "Erewash",
+      "electorate": 71986,
+      "areaKm2": 60.04,
+      "electorDensityKm2": 1198.9
+    },
+    "E14001362": {
+      "gssCode": "E14001362",
+      "name": "Mid Derbyshire",
+      "electorate": 70085,
+      "areaKm2": 142.32,
+      "electorDensityKm2": 492.4
+    },
+    "E14001066": {
+      "gssCode": "E14001066",
+      "name": "Amber Valley",
+      "electorate": 70625,
+      "areaKm2": 124.84,
+      "electorDensityKm2": 565.7
+    },
+    "E14001391": {
+      "gssCode": "E14001391",
+      "name": "North East Derbyshire",
+      "electorate": 72344,
+      "areaKm2": 226.32,
+      "electorDensityKm2": 319.6
+    },
+    "E14001165": {
+      "gssCode": "E14001165",
+      "name": "Chesterfield",
+      "electorate": 70722,
+      "areaKm2": 47.36,
+      "electorDensityKm2": 1493.4
+    },
+    "E14001109": {
+      "gssCode": "E14001109",
+      "name": "Bolsover",
+      "electorate": 74680,
+      "areaKm2": 228.31,
+      "electorDensityKm2": 327.1
+    },
+    "E14001458": {
+      "gssCode": "E14001458",
+      "name": "Rutland and Stamford",
+      "electorate": 70864,
+      "areaKm2": 960.06,
+      "electorDensityKm2": 73.8
+    },
+    "E14001253": {
+      "gssCode": "E14001253",
+      "name": "Grantham and Bourne",
+      "electorate": 72071,
+      "areaKm2": 752.0,
+      "electorDensityKm2": 95.8
+    },
+    "E14001476": {
+      "gssCode": "E14001476",
+      "name": "Sleaford and North Hykeham",
+      "electorate": 73380,
+      "areaKm2": 718.88,
+      "electorDensityKm2": 102.1
+    },
+    "E14001336": {
+      "gssCode": "E14001336",
+      "name": "Lincoln",
+      "electorate": 74128,
+      "areaKm2": 63.93,
+      "electorDensityKm2": 1159.5
+    },
+    "E14001243": {
+      "gssCode": "E14001243",
+      "name": "Gainsborough",
+      "electorate": 74750,
+      "areaKm2": 1157.65,
+      "electorDensityKm2": 64.6
+    },
+    "E14001343": {
+      "gssCode": "E14001343",
+      "name": "Louth and Horncastle",
+      "electorate": 75959,
+      "areaKm2": 1336.38,
+      "electorDensityKm2": 56.8
+    },
+    "E14001114": {
+      "gssCode": "E14001114",
+      "name": "Boston and Skegness",
+      "electorate": 75806,
+      "areaKm2": 892.27,
+      "electorDensityKm2": 85.0
+    },
+    "E14001487": {
+      "gssCode": "E14001487",
+      "name": "South Holland and The Deepings",
+      "electorate": 76139,
+      "areaKm2": 844.27,
+      "electorDensityKm2": 90.2
+    },
+    "E14001457": {
+      "gssCode": "E14001457",
+      "name": "Rushcliffe",
+      "electorate": 76171,
+      "areaKm2": 289.71,
+      "electorDensityKm2": 262.9
+    },
+    "E14001412": {
+      "gssCode": "E14001412",
+      "name": "Nottingham South",
+      "electorate": 76076,
+      "areaKm2": 32.3,
+      "electorDensityKm2": 2355.3
+    },
+    "E14001410": {
+      "gssCode": "E14001410",
+      "name": "Nottingham East",
+      "electorate": 75327,
+      "areaKm2": 21.68,
+      "electorDensityKm2": 3475.2
+    },
+    "E14001411": {
+      "gssCode": "E14001411",
+      "name": "Nottingham North and Kimberley",
+      "electorate": 74515,
+      "areaKm2": 40.01,
+      "electorDensityKm2": 1862.4
+    },
+    "E14001140": {
+      "gssCode": "E14001140",
+      "name": "Broxtowe",
+      "electorate": 72461,
+      "areaKm2": 60.73,
+      "electorDensityKm2": 1193.2
+    },
+    "E14001068": {
+      "gssCode": "E14001068",
+      "name": "Ashfield",
+      "electorate": 69819,
+      "areaKm2": 99.26,
+      "electorDensityKm2": 703.4
+    },
+    "E14001355": {
+      "gssCode": "E14001355",
+      "name": "Mansfield",
+      "electorate": 74680,
+      "areaKm2": 70.85,
+      "electorDensityKm2": 1054.1
+    },
+    "E14001245": {
+      "gssCode": "E14001245",
+      "name": "Gedling",
+      "electorate": 75795,
+      "areaKm2": 63.96,
+      "electorDensityKm2": 1185.0
+    },
+    "E14001471": {
+      "gssCode": "E14001471",
+      "name": "Sherwood Forest",
+      "electorate": 76543,
+      "areaKm2": 309.88,
+      "electorDensityKm2": 247.0
+    },
+    "E14001375": {
+      "gssCode": "E14001375",
+      "name": "Newark",
+      "electorate": 76478,
+      "areaKm2": 774.62,
+      "electorDensityKm2": 98.7
+    },
+    "E14001079": {
+      "gssCode": "E14001079",
+      "name": "Bassetlaw",
+      "electorate": 75773,
+      "areaKm2": 398.52,
+      "electorDensityKm2": 190.1
+    },
+    "E14001407": {
+      "gssCode": "E14001407",
+      "name": "Northampton South",
+      "electorate": 71512,
+      "areaKm2": 49.91,
+      "electorDensityKm2": 1432.9
+    },
+    "E14001490": {
+      "gssCode": "E14001490",
+      "name": "South Northamptonshire",
+      "electorate": 76555,
+      "areaKm2": 633.23,
+      "electorDensityKm2": 120.9
+    },
+    "E14001192": {
+      "gssCode": "E14001192",
+      "name": "Daventry",
+      "electorate": 76539,
+      "areaKm2": 780.66,
+      "electorDensityKm2": 98.0
+    },
+    "E14001406": {
+      "gssCode": "E14001406",
+      "name": "Northampton North",
+      "electorate": 75713,
+      "areaKm2": 30.86,
+      "electorDensityKm2": 2453.2
+    },
+    "E14001571": {
+      "gssCode": "E14001571",
+      "name": "Wellingborough and Rushden",
+      "electorate": 76669,
+      "areaKm2": 91.59,
+      "electorDensityKm2": 837.0
+    },
+    "E14001179": {
+      "gssCode": "E14001179",
+      "name": "Corby and East Northamptonshire",
+      "electorate": 76748,
+      "areaKm2": 521.85,
+      "electorDensityKm2": 147.1
+    },
+    "E14001311": {
+      "gssCode": "E14001311",
+      "name": "Kettering",
+      "electorate": 76163,
+      "areaKm2": 258.89,
+      "electorDensityKm2": 294.2
+    },
+    "E14001266": {
+      "gssCode": "E14001266",
+      "name": "Harborough, Oadby and Wigston",
+      "electorate": 74810,
+      "areaKm2": 166.15,
+      "electorDensityKm2": 450.2
+    },
+    "E14001364": {
+      "gssCode": "E14001364",
+      "name": "Mid Leicestershire",
+      "electorate": 76173,
+      "areaKm2": 137.71,
+      "electorDensityKm2": 553.1
+    },
+    "E14001488": {
+      "gssCode": "E14001488",
+      "name": "South Leicestershire",
+      "electorate": 75634,
+      "areaKm2": 331.69,
+      "electorDensityKm2": 228.0
+    },
+    "E14001328": {
+      "gssCode": "E14001328",
+      "name": "Leicester West",
+      "electorate": 72848,
+      "areaKm2": 32.68,
+      "electorDensityKm2": 2229.0
+    },
+    "E14001327": {
+      "gssCode": "E14001327",
+      "name": "Leicester South",
+      "electorate": 71007,
+      "areaKm2": 19.18,
+      "electorDensityKm2": 3701.3
+    },
+    "E14001326": {
+      "gssCode": "E14001326",
+      "name": "Leicester East",
+      "electorate": 76465,
+      "areaKm2": 21.47,
+      "electorDensityKm2": 3560.7
+    },
+    "E14001288": {
+      "gssCode": "E14001288",
+      "name": "Hinckley and Bosworth",
+      "electorate": 75683,
+      "areaKm2": 290.02,
+      "electorDensityKm2": 261.0
+    },
+    "E14001404": {
+      "gssCode": "E14001404",
+      "name": "North West Leicestershire",
+      "electorate": 75373,
+      "areaKm2": 236.88,
+      "electorDensityKm2": 318.2
+    },
+    "E14001342": {
+      "gssCode": "E14001342",
+      "name": "Loughborough",
+      "electorate": 73902,
+      "areaKm2": 122.51,
+      "electorDensityKm2": 603.2
+    },
+    "E14001357": {
+      "gssCode": "E14001357",
+      "name": "Melton and Syston",
+      "electorate": 71615,
+      "areaKm2": 569.68,
+      "electorDensityKm2": 125.7
+    },
+    "E14001221": {
+      "gssCode": "E14001221",
+      "name": "Edmonton and Winchmore Hill",
+      "electorate": 75204,
+      "areaKm2": 21.93,
+      "electorDensityKm2": 3429.4
+    },
+    "E14001225": {
+      "gssCode": "E14001225",
+      "name": "Enfield North",
+      "electorate": 76824,
+      "areaKm2": 40.63,
+      "electorDensityKm2": 1890.7
+    },
+    "E14001290": {
+      "gssCode": "E14001290",
+      "name": "Holborn and St Pancras",
+      "electorate": 75475,
+      "areaKm2": 9.29,
+      "electorDensityKm2": 8126.8
+    },
+    "E14001276": {
+      "gssCode": "E14001276",
+      "name": "Hayes and Harlington",
+      "electorate": 72897,
+      "areaKm2": 45.03,
+      "electorDensityKm2": 1618.9
+    },
+    "E14001208": {
+      "gssCode": "E14001208",
+      "name": "Ealing North",
+      "electorate": 72985,
+      "areaKm2": 22.97,
+      "electorDensityKm2": 3177.5
+    },
+    "E14001209": {
+      "gssCode": "E14001209",
+      "name": "Ealing Southall",
+      "electorate": 75085,
+      "areaKm2": 16.17,
+      "electorDensityKm2": 4643.9
+    },
+    "E14001207": {
+      "gssCode": "E14001207",
+      "name": "Ealing Central and Acton",
+      "electorate": 75399,
+      "areaKm2": 20.49,
+      "electorDensityKm2": 3680.0
+    },
+    "E14001188": {
+      "gssCode": "E14001188",
+      "name": "Croydon West",
+      "electorate": 70812,
+      "areaKm2": 14.48,
+      "electorDensityKm2": 4890.8
+    },
+    "E14001527": {
+      "gssCode": "E14001527",
+      "name": "Streatham and Croydon North",
+      "electorate": 76050,
+      "areaKm2": 13.77,
+      "electorDensityKm2": 5522.0
+    },
+    "E14001186": {
+      "gssCode": "E14001186",
+      "name": "Croydon East",
+      "electorate": 75346,
+      "areaKm2": 26.43,
+      "electorDensityKm2": 2850.3
+    },
+    "E14001175": {
+      "gssCode": "E14001175",
+      "name": "Clapham and Brixton Hill",
+      "electorate": 75460,
+      "areaKm2": 7.61,
+      "electorDensityKm2": 9914.7
+    },
+    "E14001205": {
+      "gssCode": "E14001205",
+      "name": "Dulwich and West Norwood",
+      "electorate": 74314,
+      "areaKm2": 14.47,
+      "electorDensityKm2": 5134.9
+    },
+    "E14001333": {
+      "gssCode": "E14001333",
+      "name": "Lewisham West and East Dulwich",
+      "electorate": 69904,
+      "areaKm2": 11.43,
+      "electorDensityKm2": 6118.0
+    },
+    "E14001559": {
+      "gssCode": "E14001559",
+      "name": "Vauxhall and Camberwell Green",
+      "electorate": 69995,
+      "areaKm2": 7.68,
+      "electorDensityKm2": 9108.6
+    },
+    "E14001085": {
+      "gssCode": "E14001085",
+      "name": "Bermondsey and Old Southwark",
+      "electorate": 70602,
+      "areaKm2": 9.35,
+      "electorDensityKm2": 7547.6
+    },
+    "E14001332": {
+      "gssCode": "E14001332",
+      "name": "Lewisham North",
+      "electorate": 73504,
+      "areaKm2": 12.07,
+      "electorDensityKm2": 6089.8
+    },
+    "E14001421": {
+      "gssCode": "E14001421",
+      "name": "Peckham",
+      "electorate": 71176,
+      "areaKm2": 8.12,
+      "electorDensityKm2": 8761.9
+    },
+    "E14001331": {
+      "gssCode": "E14001331",
+      "name": "Lewisham East",
+      "electorate": 71706,
+      "areaKm2": 15.87,
+      "electorDensityKm2": 4519.0
+    },
+    "E14001257": {
+      "gssCode": "E14001257",
+      "name": "Greenwich and Woolwich",
+      "electorate": 69824,
+      "areaKm2": 17.34,
+      "electorDensityKm2": 4027.8
+    },
+    "E14001223": {
+      "gssCode": "E14001223",
+      "name": "Eltham and Chislehurst",
+      "electorate": 74179,
+      "areaKm2": 30.71,
+      "electorDensityKm2": 2415.6
+    },
+    "E14001229": {
+      "gssCode": "E14001229",
+      "name": "Erith and Thamesmead",
+      "electorate": 76728,
+      "areaKm2": 29.43,
+      "electorDensityKm2": 2607.0
+    },
+    "E14001089": {
+      "gssCode": "E14001089",
+      "name": "Bexleyheath and Crayford",
+      "electorate": 69948,
+      "areaKm2": 23.18,
+      "electorDensityKm2": 3017.5
+    },
+    "E14001167": {
+      "gssCode": "E14001167",
+      "name": "Chingford and Woodford Green",
+      "electorate": 75677,
+      "areaKm2": 22.75,
+      "electorDensityKm2": 3326.3
+    },
+    "E14001563": {
+      "gssCode": "E14001563",
+      "name": "Walthamstow",
+      "electorate": 70867,
+      "areaKm2": 16.18,
+      "electorDensityKm2": 4379.7
+    },
+    "E14001334": {
+      "gssCode": "E14001334",
+      "name": "Leyton and Wanstead",
+      "electorate": 71330,
+      "areaKm2": 17.22,
+      "electorDensityKm2": 4141.2
+    },
+    "E14001300": {
+      "gssCode": "E14001300",
+      "name": "Ilford North",
+      "electorate": 74684,
+      "areaKm2": 27.25,
+      "electorDensityKm2": 2741.1
+    },
+    "E14001301": {
+      "gssCode": "E14001301",
+      "name": "Ilford South",
+      "electorate": 74065,
+      "areaKm2": 15.23,
+      "electorDensityKm2": 4864.2
+    },
+    "E14001073": {
+      "gssCode": "E14001073",
+      "name": "Barking",
+      "electorate": 71822,
+      "areaKm2": 20.41,
+      "electorDensityKm2": 3519.0
+    },
+    "E14001576": {
+      "gssCode": "E14001576",
+      "name": "West Ham and Beckton",
+      "electorate": 70590,
+      "areaKm2": 21.08,
+      "electorDensityKm2": 3348.6
+    },
+    "E14001213": {
+      "gssCode": "E14001213",
+      "name": "East Ham",
+      "electorate": 70902,
+      "areaKm2": 10.02,
+      "electorDensityKm2": 7075.7
+    },
+    "E14001525": {
+      "gssCode": "E14001525",
+      "name": "Stratford and Bow",
+      "electorate": 73849,
+      "areaKm2": 11.29,
+      "electorDensityKm2": 6541.3
+    },
+    "E14001430": {
+      "gssCode": "E14001430",
+      "name": "Poplar and Limehouse",
+      "electorate": 75814,
+      "areaKm2": 10.95,
+      "electorDensityKm2": 6925.8
+    },
+    "E14001086": {
+      "gssCode": "E14001086",
+      "name": "Bethnal Green and Stepney",
+      "electorate": 77000,
+      "areaKm2": 6.82,
+      "electorDensityKm2": 11297.7
+    },
+    "E14001271": {
+      "gssCode": "E14001271",
+      "name": "Harrow West",
+      "electorate": 74060,
+      "areaKm2": 17.48,
+      "electorDensityKm2": 4236.2
+    },
+    "E14001236": {
+      "gssCode": "E14001236",
+      "name": "Feltham and Heston",
+      "electorate": 75226,
+      "areaKm2": 28.02,
+      "electorDensityKm2": 2684.7
+    },
+    "E14001556": {
+      "gssCode": "E14001556",
+      "name": "Twickenham",
+      "electorate": 75889,
+      "areaKm2": 27.78,
+      "electorDensityKm2": 2732.0
+    },
+    "E14001264": {
+      "gssCode": "E14001264",
+      "name": "Hammersmith and Chiswick",
+      "electorate": 74746,
+      "areaKm2": 13.17,
+      "electorDensityKm2": 5673.4
+    },
+    "E14001124": {
+      "gssCode": "E14001124",
+      "name": "Brentford and Isleworth",
+      "electorate": 76354,
+      "areaKm2": 23.08,
+      "electorDensityKm2": 3307.6
+    },
+    "E14001310": {
+      "gssCode": "E14001310",
+      "name": "Kensington and Bayswater",
+      "electorate": 75980,
+      "areaKm2": 11.52,
+      "electorDensityKm2": 6597.8
+    },
+    "E14001414": {
+      "gssCode": "E14001414",
+      "name": "Old Bexley and Sidcup",
+      "electorate": 74317,
+      "areaKm2": 26.99,
+      "electorDensityKm2": 2753.9
+    },
+    "E14001083": {
+      "gssCode": "E14001083",
+      "name": "Beckenham and Penge",
+      "electorate": 76625,
+      "areaKm2": 22.87,
+      "electorDensityKm2": 3350.4
+    },
+    "E14001435": {
+      "gssCode": "E14001435",
+      "name": "Queen's Park and Maida Vale",
+      "electorate": 75256,
+      "areaKm2": 7.62,
+      "electorDensityKm2": 9881.2
+    },
+    "E14001122": {
+      "gssCode": "E14001122",
+      "name": "Brent East",
+      "electorate": 75880,
+      "areaKm2": 18.24,
+      "electorDensityKm2": 4160.6
+    },
+    "E14001123": {
+      "gssCode": "E14001123",
+      "name": "Brent West",
+      "electorate": 76463,
+      "areaKm2": 18.71,
+      "electorDensityKm2": 4087.4
+    },
+    "E14001503": {
+      "gssCode": "E14001503",
+      "name": "Southgate and Wood Green",
+      "electorate": 76034,
+      "areaKm2": 24.74,
+      "electorDensityKm2": 3073.2
+    },
+    "E14001238": {
+      "gssCode": "E14001238",
+      "name": "Finchley and Golders Green",
+      "electorate": 75761,
+      "areaKm2": 20.94,
+      "electorDensityKm2": 3617.8
+    },
+    "E14001279": {
+      "gssCode": "E14001279",
+      "name": "Hendon",
+      "electorate": 71496,
+      "areaKm2": 22.84,
+      "electorDensityKm2": 3129.9
+    },
+    "E14001169": {
+      "gssCode": "E14001169",
+      "name": "Chipping Barnet",
+      "electorate": 76187,
+      "areaKm2": 40.21,
+      "electorDensityKm2": 1894.9
+    },
+    "E14001293": {
+      "gssCode": "E14001293",
+      "name": "Hornsey and Friern Barnet",
+      "electorate": 70565,
+      "areaKm2": 13.92,
+      "electorDensityKm2": 5068.8
+    },
+    "E14001553": {
+      "gssCode": "E14001553",
+      "name": "Tottenham",
+      "electorate": 75968,
+      "areaKm2": 11.93,
+      "electorDensityKm2": 6367.7
+    },
+    "E14001259": {
+      "gssCode": "E14001259",
+      "name": "Hackney North and Stoke Newington",
+      "electorate": 75401,
+      "areaKm2": 9.02,
+      "electorDensityKm2": 8358.1
+    },
+    "E14001434": {
+      "gssCode": "E14001434",
+      "name": "Putney",
+      "electorate": 73041,
+      "areaKm2": 14.14,
+      "electorDensityKm2": 5166.2
+    },
+    "E14001081": {
+      "gssCode": "E14001081",
+      "name": "Battersea",
+      "electorate": 71949,
+      "areaKm2": 9.84,
+      "electorDensityKm2": 7310.8
+    },
+    "E14001550": {
+      "gssCode": "E14001550",
+      "name": "Tooting",
+      "electorate": 76986,
+      "areaKm2": 11.24,
+      "electorDensityKm2": 6851.5
+    },
+    "E14001153": {
+      "gssCode": "E14001153",
+      "name": "Carshalton and Wallington",
+      "electorate": 72755,
+      "areaKm2": 25.57,
+      "electorDensityKm2": 2845.0
+    },
+    "E14001534": {
+      "gssCode": "E14001534",
+      "name": "Sutton and Cheam",
+      "electorate": 71284,
+      "areaKm2": 18.27,
+      "electorDensityKm2": 3901.9
+    },
+    "E14001187": {
+      "gssCode": "E14001187",
+      "name": "Croydon South",
+      "electorate": 71541,
+      "areaKm2": 37.67,
+      "electorDensityKm2": 1899.3
+    },
+    "E14001305": {
+      "gssCode": "E14001305",
+      "name": "Islington North",
+      "electorate": 73970,
+      "areaKm2": 7.38,
+      "electorDensityKm2": 10018.9
+    },
+    "E14001306": {
+      "gssCode": "E14001306",
+      "name": "Islington South and Finsbury",
+      "electorate": 75905,
+      "areaKm2": 8.07,
+      "electorDensityKm2": 9409.7
+    },
+    "E14001260": {
+      "gssCode": "E14001260",
+      "name": "Hackney South and Shoreditch",
+      "electorate": 75197,
+      "areaKm2": 8.07,
+      "electorDensityKm2": 9321.4
+    },
+    "E14001270": {
+      "gssCode": "E14001270",
+      "name": "Harrow East",
+      "electorate": 76299,
+      "areaKm2": 24.98,
+      "electorDensityKm2": 3054.2
+    },
+    "E14001160": {
+      "gssCode": "E14001160",
+      "name": "Chelsea and Fulham",
+      "electorate": 76481,
+      "areaKm2": 10.22,
+      "electorDensityKm2": 7480.8
+    },
+    "E14001417": {
+      "gssCode": "E14001417",
+      "name": "Orpington",
+      "electorate": 71571,
+      "areaKm2": 67.87,
+      "electorDensityKm2": 1054.5
+    },
+    "E14001137": {
+      "gssCode": "E14001137",
+      "name": "Bromley and Biggin Hill",
+      "electorate": 70418,
+      "areaKm2": 46.51,
+      "electorDensityKm2": 1514.0
+    },
+    "E14001189": {
+      "gssCode": "E14001189",
+      "name": "Dagenham and Rainham",
+      "electorate": 73627,
+      "areaKm2": 41.92,
+      "electorDensityKm2": 1756.5
+    },
+    "E14001292": {
+      "gssCode": "E14001292",
+      "name": "Hornchurch and Upminster",
+      "electorate": 76938,
+      "areaKm2": 56.78,
+      "electorDensityKm2": 1354.9
+    },
+    "E14001448": {
+      "gssCode": "E14001448",
+      "name": "Romford",
+      "electorate": 73730,
+      "areaKm2": 29.75,
+      "electorDensityKm2": 2478.6
+    },
+    "E14001371": {
+      "gssCode": "E14001371",
+      "name": "Mitcham and Morden",
+      "electorate": 76877,
+      "areaKm2": 18.68,
+      "electorDensityKm2": 4115.0
+    },
+    "E14001312": {
+      "gssCode": "E14001312",
+      "name": "Kingston and Surbiton",
+      "electorate": 75410,
+      "areaKm2": 26.05,
+      "electorDensityKm2": 2895.2
+    },
+    "E14001586": {
+      "gssCode": "E14001586",
+      "name": "Wimbledon",
+      "electorate": 74641,
+      "areaKm2": 22.91,
+      "electorDensityKm2": 3257.7
+    },
+    "E14001445": {
+      "gssCode": "E14001445",
+      "name": "Richmond Park",
+      "electorate": 75037,
+      "areaKm2": 36.53,
+      "electorDensityKm2": 2054.1
+    },
+    "E14001558": {
+      "gssCode": "E14001558",
+      "name": "Uxbridge and South Ruislip",
+      "electorate": 75042,
+      "areaKm2": 40.38,
+      "electorDensityKm2": 1858.6
+    },
+    "E14001454": {
+      "gssCode": "E14001454",
+      "name": "Ruislip, Northwood and Pinner",
+      "electorate": 72168,
+      "areaKm2": 40.45,
+      "electorDensityKm2": 1784.1
+    },
+    "E14001183": {
+      "gssCode": "E14001183",
+      "name": "Cramlington and Killingworth",
+      "electorate": 73295,
+      "areaKm2": 98.88,
+      "electorDensityKm2": 741.2
+    },
+    "E14001106": {
+      "gssCode": "E14001106",
+      "name": "Blaydon and Consett",
+      "electorate": 70163,
+      "areaKm2": 113.7,
+      "electorDensityKm2": 617.1
+    },
+    "E14001285": {
+      "gssCode": "E14001285",
+      "name": "Hexham",
+      "electorate": 72738,
+      "areaKm2": 2775.49,
+      "electorDensityKm2": 26.2
+    },
+    "E14001107": {
+      "gssCode": "E14001107",
+      "name": "Blyth and Ashington",
+      "electorate": 75452,
+      "areaKm2": 89.2,
+      "electorDensityKm2": 845.9
+    },
+    "E14001244": {
+      "gssCode": "E14001244",
+      "name": "Gateshead Central and Whickham",
+      "electorate": 70994,
+      "areaKm2": 42.26,
+      "electorDensityKm2": 1680.0
+    },
+    "E14001557": {
+      "gssCode": "E14001557",
+      "name": "Tynemouth",
+      "electorate": 73022,
+      "areaKm2": 35.09,
+      "electorDensityKm2": 2081.2
+    },
+    "E14001379": {
+      "gssCode": "E14001379",
+      "name": "Newcastle upon Tyne North",
+      "electorate": 76503,
+      "areaKm2": 32.33,
+      "electorDensityKm2": 2366.3
+    },
+    "E14001377": {
+      "gssCode": "E14001377",
+      "name": "Newcastle upon Tyne Central and West",
+      "electorate": 76460,
+      "areaKm2": 33.3,
+      "electorDensityKm2": 2295.9
+    },
+    "E14001378": {
+      "gssCode": "E14001378",
+      "name": "Newcastle upon Tyne East and Wallsend",
+      "electorate": 76875,
+      "areaKm2": 28.06,
+      "electorDensityKm2": 2740.0
+    },
+    "E14001531": {
+      "gssCode": "E14001531",
+      "name": "Sunderland Central",
+      "electorate": 72688,
+      "areaKm2": 30.63,
+      "electorDensityKm2": 2373.0
+    },
+    "E14001492": {
+      "gssCode": "E14001492",
+      "name": "South Shields",
+      "electorate": 69725,
+      "areaKm2": 37.01,
+      "electorDensityKm2": 1883.9
+    },
+    "E14001307": {
+      "gssCode": "E14001307",
+      "name": "Jarrow and Gateshead East",
+      "electorate": 71106,
+      "areaKm2": 43.65,
+      "electorDensityKm2": 1629.1
+    },
+    "E14001173": {
+      "gssCode": "E14001173",
+      "name": "City of Durham",
+      "electorate": 72878,
+      "areaKm2": 215.55,
+      "electorDensityKm2": 338.1
+    },
+    "E14001211": {
+      "gssCode": "E14001211",
+      "name": "Easington",
+      "electorate": 70043,
+      "areaKm2": 149.78,
+      "electorDensityKm2": 467.6
+    },
+    "E14001272": {
+      "gssCode": "E14001272",
+      "name": "Hartlepool",
+      "electorate": 71228,
+      "areaKm2": 98.35,
+      "electorDensityKm2": 724.3
+    },
+    "E14001389": {
+      "gssCode": "E14001389",
+      "name": "North Durham",
+      "electorate": 73079,
+      "areaKm2": 229.74,
+      "electorDensityKm2": 318.1
+    },
+    "E14001567": {
+      "gssCode": "E14001567",
+      "name": "Washington and Gateshead South",
+      "electorate": 71775,
+      "areaKm2": 69.79,
+      "electorDensityKm2": 1028.4
+    },
+    "E14001295": {
+      "gssCode": "E14001295",
+      "name": "Houghton and Sunderland South",
+      "electorate": 76883,
+      "areaKm2": 69.14,
+      "electorDensityKm2": 1111.9
+    },
+    "E14001101": {
+      "gssCode": "E14001101",
+      "name": "Bishop Auckland",
+      "electorate": 70879,
+      "areaKm2": 1335.61,
+      "electorDensityKm2": 53.1
+    },
+    "E14001382": {
+      "gssCode": "E14001382",
+      "name": "Newton Aycliffe and Spennymoor",
+      "electorate": 71299,
+      "areaKm2": 246.52,
+      "electorDensityKm2": 289.2
+    },
+    "E14001518": {
+      "gssCode": "E14001518",
+      "name": "Stockton North",
+      "electorate": 69779,
+      "areaKm2": 91.96,
+      "electorDensityKm2": 758.8
+    },
+    "E14001367": {
+      "gssCode": "E14001367",
+      "name": "Middlesbrough and Thornaby East",
+      "electorate": 71742,
+      "areaKm2": 36.29,
+      "electorDensityKm2": 1976.7
+    },
+    "E14001368": {
+      "gssCode": "E14001368",
+      "name": "Middlesbrough South and East Cleveland",
+      "electorate": 69967,
+      "areaKm2": 197.13,
+      "electorDensityKm2": 354.9
+    },
+    "E14001440": {
+      "gssCode": "E14001440",
+      "name": "Redcar",
+      "electorate": 71331,
+      "areaKm2": 82.62,
+      "electorDensityKm2": 863.3
+    },
+    "E14001190": {
+      "gssCode": "E14001190",
+      "name": "Darlington",
+      "electorate": 70446,
+      "areaKm2": 113.31,
+      "electorDensityKm2": 621.7
+    },
+    "E14001519": {
+      "gssCode": "E14001519",
+      "name": "Stockton West",
+      "electorate": 70108,
+      "areaKm2": 194.23,
+      "electorDensityKm2": 361.0
+    },
+    "E14001397": {
+      "gssCode": "E14001397",
+      "name": "North Northumberland",
+      "electorate": 72541,
+      "areaKm2": 2185.89,
+      "electorDensityKm2": 33.2
+    },
+    "E14001329": {
+      "gssCode": "E14001329",
+      "name": "Leigh and Atherton",
+      "electorate": 76363,
+      "areaKm2": 53.1,
+      "electorDensityKm2": 1438.1
+    },
+    "E14001350": {
+      "gssCode": "E14001350",
+      "name": "Makerfield",
+      "electorate": 76517,
+      "areaKm2": 56.94,
+      "electorDensityKm2": 1343.7
+    },
+    "E14001152": {
+      "gssCode": "E14001152",
+      "name": "Carlisle",
+      "electorate": 75868,
+      "areaKm2": 916.06,
+      "electorDensityKm2": 82.8
+    },
+    "E14001372": {
+      "gssCode": "E14001372",
+      "name": "Morecambe and Lunesdale",
+      "electorate": 76040,
+      "areaKm2": 903.94,
+      "electorDensityKm2": 84.1
+    },
+    "E14001318": {
+      "gssCode": "E14001318",
+      "name": "Lancaster and Wyre",
+      "electorate": 74992,
+      "areaKm2": 448.95,
+      "electorDensityKm2": 167.0
+    },
+    "E14001443": {
+      "gssCode": "E14001443",
+      "name": "Ribble Valley",
+      "electorate": 75993,
+      "areaKm2": 648.89,
+      "electorDensityKm2": 117.1
+    },
+    "E14001105": {
+      "gssCode": "E14001105",
+      "name": "Blackpool South",
+      "electorate": 76071,
+      "areaKm2": 32.42,
+      "electorDensityKm2": 2346.5
+    },
+    "E14001242": {
+      "gssCode": "E14001242",
+      "name": "Fylde",
+      "electorate": 75114,
+      "areaKm2": 191.23,
+      "electorDensityKm2": 392.8
+    },
+    "E14001433": {
+      "gssCode": "E14001433",
+      "name": "Preston",
+      "electorate": 72946,
+      "areaKm2": 41.03,
+      "electorDensityKm2": 1777.7
+    },
+    "E14001142": {
+      "gssCode": "E14001142",
+      "name": "Burnley",
+      "electorate": 75436,
+      "areaKm2": 119.58,
+      "electorDensityKm2": 630.8
+    },
+    "E14001422": {
+      "gssCode": "E14001422",
+      "name": "Pendle and Clitheroe",
+      "electorate": 76941,
+      "areaKm2": 236.94,
+      "electorDensityKm2": 324.7
+    },
+    "E14001104": {
+      "gssCode": "E14001104",
+      "name": "Blackpool North and Fleetwood",
+      "electorate": 75396,
+      "areaKm2": 52.13,
+      "electorDensityKm2": 1446.2
+    },
+    "E14001102": {
+      "gssCode": "E14001102",
+      "name": "Blackburn",
+      "electorate": 70586,
+      "areaKm2": 39.59,
+      "electorDensityKm2": 1782.8
+    },
+    "E14001299": {
+      "gssCode": "E14001299",
+      "name": "Hyndburn",
+      "electorate": 71145,
+      "areaKm2": 90.26,
+      "electorDensityKm2": 788.2
+    },
+    "E14001450": {
+      "gssCode": "E14001450",
+      "name": "Rossendale and Darwen",
+      "electorate": 74593,
+      "areaKm2": 218.2,
+      "electorDensityKm2": 341.9
+    },
+    "E14001504": {
+      "gssCode": "E14001504",
+      "name": "Southport",
+      "electorate": 74168,
+      "areaKm2": 186.26,
+      "electorDensityKm2": 398.2
+    },
+    "E14001491": {
+      "gssCode": "E14001491",
+      "name": "South Ribble",
+      "electorate": 72029,
+      "areaKm2": 141.84,
+      "electorDensityKm2": 507.8
+    },
+    "E14001577": {
+      "gssCode": "E14001577",
+      "name": "West Lancashire",
+      "electorate": 73652,
+      "areaKm2": 262.36,
+      "electorDensityKm2": 280.7
+    },
+    "E14001463": {
+      "gssCode": "E14001463",
+      "name": "Sefton Central",
+      "electorate": 74746,
+      "areaKm2": 103.82,
+      "electorDensityKm2": 720.0
+    },
+    "E14001113": {
+      "gssCode": "E14001113",
+      "name": "Bootle",
+      "electorate": 75194,
+      "areaKm2": 28.13,
+      "electorDensityKm2": 2673.3
+    },
+    "E14001446": {
+      "gssCode": "E14001446",
+      "name": "Rochdale",
+      "electorate": 71697,
+      "areaKm2": 79.72,
+      "electorDensityKm2": 899.4
+    },
+    "E14001170": {
+      "gssCode": "E14001170",
+      "name": "Chorley",
+      "electorate": 74568,
+      "areaKm2": 136.71,
+      "electorDensityKm2": 545.5
+    },
+    "E14001144": {
+      "gssCode": "E14001144",
+      "name": "Bury North",
+      "electorate": 77009,
+      "areaKm2": 58.08,
+      "electorDensityKm2": 1325.9
+    },
+    "E14001286": {
+      "gssCode": "E14001286",
+      "name": "Heywood and Middleton North",
+      "electorate": 73306,
+      "areaKm2": 71.75,
+      "electorDensityKm2": 1021.7
+    },
+    "E14001145": {
+      "gssCode": "E14001145",
+      "name": "Bury South",
+      "electorate": 74598,
+      "areaKm2": 44.67,
+      "electorDensityKm2": 1670.2
+    },
+    "E14001112": {
+      "gssCode": "E14001112",
+      "name": "Bolton West",
+      "electorate": 72125,
+      "areaKm2": 77.52,
+      "electorDensityKm2": 930.4
+    },
+    "E14001110": {
+      "gssCode": "E14001110",
+      "name": "Bolton North East",
+      "electorate": 77020,
+      "areaKm2": 41.1,
+      "electorDensityKm2": 1873.9
+    },
+    "E14001111": {
+      "gssCode": "E14001111",
+      "name": "Bolton South and Walkden",
+      "electorate": 75716,
+      "areaKm2": 33.48,
+      "electorDensityKm2": 2261.5
+    },
+    "E14001338": {
+      "gssCode": "E14001338",
+      "name": "Liverpool Riverside",
+      "electorate": 70157,
+      "areaKm2": 26.6,
+      "electorDensityKm2": 2637.0
+    },
+    "E14001340": {
+      "gssCode": "E14001340",
+      "name": "Liverpool Wavertree",
+      "electorate": 71076,
+      "areaKm2": 23.56,
+      "electorDensityKm2": 3016.7
+    },
+    "E14001337": {
+      "gssCode": "E14001337",
+      "name": "Liverpool Garston",
+      "electorate": 70372,
+      "areaKm2": 46.39,
+      "electorDensityKm2": 1516.9
+    },
+    "E14001317": {
+      "gssCode": "E14001317",
+      "name": "Knowsley",
+      "electorate": 71228,
+      "areaKm2": 51.21,
+      "electorDensityKm2": 1390.9
+    },
+    "E14001415": {
+      "gssCode": "E14001415",
+      "name": "Oldham East and Saddleworth",
+      "electorate": 72997,
+      "areaKm2": 104.41,
+      "electorDensityKm2": 699.1
+    },
+    "E14001416": {
+      "gssCode": "E14001416",
+      "name": "Oldham West, Chadderton and Royton",
+      "electorate": 74183,
+      "areaKm2": 30.84,
+      "electorDensityKm2": 2405.5
+    },
+    "E14001339": {
+      "gssCode": "E14001339",
+      "name": "Liverpool Walton",
+      "electorate": 71181,
+      "areaKm2": 25.35,
+      "electorDensityKm2": 2807.5
+    },
+    "E14001585": {
+      "gssCode": "E14001585",
+      "name": "Wigan",
+      "electorate": 75607,
+      "areaKm2": 60.51,
+      "electorDensityKm2": 1249.5
+    },
+    "E14001584": {
+      "gssCode": "E14001584",
+      "name": "Widnes and Halewood",
+      "electorate": 70865,
+      "areaKm2": 70.99,
+      "electorDensityKm2": 998.2
+    },
+    "E14001509": {
+      "gssCode": "E14001509",
+      "name": "St Helens North",
+      "electorate": 76082,
+      "areaKm2": 83.81,
+      "electorDensityKm2": 907.8
+    },
+    "E14001103": {
+      "gssCode": "E14001103",
+      "name": "Blackley and Middleton South",
+      "electorate": 71375,
+      "areaKm2": 28.68,
+      "electorDensityKm2": 2488.3
+    },
+    "E14001515": {
+      "gssCode": "E14001515",
+      "name": "Stalybridge and Hyde",
+      "electorate": 73028,
+      "areaKm2": 63.23,
+      "electorDensityKm2": 1155.0
+    },
+    "E14001070": {
+      "gssCode": "E14001070",
+      "name": "Ashton-under-Lyne",
+      "electorate": 72278,
+      "areaKm2": 29.14,
+      "electorDensityKm2": 2480.3
+    },
+    "E14001341": {
+      "gssCode": "E14001341",
+      "name": "Liverpool West Derby",
+      "electorate": 70730,
+      "areaKm2": 18.77,
+      "electorDensityKm2": 3768.3
+    },
+    "E14001459": {
+      "gssCode": "E14001459",
+      "name": "Salford",
+      "electorate": 72169,
+      "areaKm2": 27.73,
+      "electorDensityKm2": 2602.1
+    },
+    "E14001598": {
+      "gssCode": "E14001598",
+      "name": "Worsley and Eccles",
+      "electorate": 76915,
+      "areaKm2": 71.49,
+      "electorDensityKm2": 1075.9
+    },
+    "E14001510": {
+      "gssCode": "E14001510",
+      "name": "St Helens South and Whiston",
+      "electorate": 70937,
+      "areaKm2": 54.92,
+      "electorDensityKm2": 1291.6
+    },
+    "E14001528": {
+      "gssCode": "E14001528",
+      "name": "Stretford and Urmston",
+      "electorate": 73212,
+      "areaKm2": 46.81,
+      "electorDensityKm2": 1564.2
+    },
+    "E14001565": {
+      "gssCode": "E14001565",
+      "name": "Warrington South",
+      "electorate": 76639,
+      "areaKm2": 74.24,
+      "electorDensityKm2": 1032.3
+    },
+    "E14001564": {
+      "gssCode": "E14001564",
+      "name": "Warrington North",
+      "electorate": 72350,
+      "areaKm2": 91.28,
+      "electorDensityKm2": 792.6
+    },
+    "E14001065": {
+      "gssCode": "E14001065",
+      "name": "Altrincham and Sale West",
+      "electorate": 73934,
+      "areaKm2": 50.93,
+      "electorDensityKm2": 1451.7
+    },
+    "E14001602": {
+      "gssCode": "E14001602",
+      "name": "Wythenshawe and Sale East",
+      "electorate": 76971,
+      "areaKm2": 36.54,
+      "electorDensityKm2": 2106.2
+    },
+    "E14001352": {
+      "gssCode": "E14001352",
+      "name": "Manchester Central",
+      "electorate": 75311,
+      "areaKm2": 27.57,
+      "electorDensityKm2": 2731.4
+    },
+    "E14001539": {
+      "gssCode": "E14001539",
+      "name": "Tatton",
+      "electorate": 75538,
+      "areaKm2": 361.81,
+      "electorDensityKm2": 208.8
+    },
+    "E14001251": {
+      "gssCode": "E14001251",
+      "name": "Gorton and Denton",
+      "electorate": 74306,
+      "areaKm2": 22.7,
+      "electorDensityKm2": 3273.1
+    },
+    "E14001589": {
+      "gssCode": "E14001589",
+      "name": "Wirral West",
+      "electorate": 72126,
+      "areaKm2": 148.42,
+      "electorDensityKm2": 486.0
+    },
+    "E14001361": {
+      "gssCode": "E14001361",
+      "name": "Mid Cheshire",
+      "electorate": 69775,
+      "areaKm2": 105.06,
+      "electorDensityKm2": 664.2
+    },
+    "E14001353": {
+      "gssCode": "E14001353",
+      "name": "Manchester Rusholme",
+      "electorate": 70692,
+      "areaKm2": 14.83,
+      "electorDensityKm2": 4768.2
+    },
+    "E14001354": {
+      "gssCode": "E14001354",
+      "name": "Manchester Withington",
+      "electorate": 71614,
+      "areaKm2": 18.17,
+      "electorDensityKm2": 3942.0
+    },
+    "E14001164": {
+      "gssCode": "E14001164",
+      "name": "Chester South and Eddisbury",
+      "electorate": 71975,
+      "areaKm2": 754.94,
+      "electorDensityKm2": 95.3
+    },
+    "E14001185": {
+      "gssCode": "E14001185",
+      "name": "Crewe and Nantwich",
+      "electorate": 76236,
+      "areaKm2": 89.93,
+      "electorDensityKm2": 847.7
+    },
+    "E14001517": {
+      "gssCode": "E14001517",
+      "name": "Stockport",
+      "electorate": 74769,
+      "areaKm2": 25.28,
+      "electorDensityKm2": 2957.4
+    },
+    "E14001561": {
+      "gssCode": "E14001561",
+      "name": "Wallasey",
+      "electorate": 73054,
+      "areaKm2": 38.84,
+      "electorDensityKm2": 1880.9
+    },
+    "E14001178": {
+      "gssCode": "E14001178",
+      "name": "Congleton",
+      "electorate": 69836,
+      "areaKm2": 211.46,
+      "electorDensityKm2": 330.3
+    },
+    "E14001347": {
+      "gssCode": "E14001347",
+      "name": "Macclesfield",
+      "electorate": 75881,
+      "areaKm2": 301.74,
+      "electorDensityKm2": 251.5
+    },
+    "E14001163": {
+      "gssCode": "E14001163",
+      "name": "Chester North and Neston",
+      "electorate": 72327,
+      "areaKm2": 115.58,
+      "electorDensityKm2": 625.8
+    },
+    "E14001158": {
+      "gssCode": "E14001158",
+      "name": "Cheadle",
+      "electorate": 73775,
+      "areaKm2": 39.37,
+      "electorDensityKm2": 1873.8
+    },
+    "E14001222": {
+      "gssCode": "E14001222",
+      "name": "Ellesmere Port and Bromborough",
+      "electorate": 71027,
+      "areaKm2": 59.65,
+      "electorDensityKm2": 1190.8
+    },
+    "E14001091": {
+      "gssCode": "E14001091",
+      "name": "Birkenhead",
+      "electorate": 76271,
+      "areaKm2": 35.29,
+      "electorDensityKm2": 2161.0
+    },
+    "E14001455": {
+      "gssCode": "E14001455",
+      "name": "Runcorn and Helsby",
+      "electorate": 70950,
+      "areaKm2": 203.63,
+      "electorDensityKm2": 348.4
+    },
+    "E14001580": {
+      "gssCode": "E14001580",
+      "name": "Westmorland and Lonsdale",
+      "electorate": 72322,
+      "areaKm2": 2536.44,
+      "electorDensityKm2": 28.5
+    },
+    "E14001076": {
+      "gssCode": "E14001076",
+      "name": "Barrow and Furness",
+      "electorate": 76603,
+      "areaKm2": 727.97,
+      "electorDensityKm2": 105.2
+    },
+    "E14001277": {
+      "gssCode": "E14001277",
+      "name": "Hazel Grove",
+      "electorate": 72941,
+      "areaKm2": 61.39,
+      "electorDensityKm2": 1188.2
+    },
+    "E14001424": {
+      "gssCode": "E14001424",
+      "name": "Penrith and Solway",
+      "electorate": 76720,
+      "areaKm2": 2032.76,
+      "electorDensityKm2": 37.7
+    },
+    "E14001583": {
+      "gssCode": "E14001583",
+      "name": "Whitehaven and Workington",
+      "electorate": 73385,
+      "areaKm2": 550.31,
+      "electorDensityKm2": 133.4
+    },
+    "E14001108": {
+      "gssCode": "E14001108",
+      "name": "Bognor Regis and Littlehampton",
+      "electorate": 76985,
+      "areaKm2": 48.11,
+      "electorDensityKm2": 1600.2
+    },
+    "E14001067": {
+      "gssCode": "E14001067",
+      "name": "Arundel and South Downs",
+      "electorate": 76974,
+      "areaKm2": 835.67,
+      "electorDensityKm2": 92.1
+    },
+    "E14001071": {
+      "gssCode": "E14001071",
+      "name": "Aylesbury",
+      "electorate": 75636,
+      "areaKm2": 196.52,
+      "electorDensityKm2": 384.9
+    },
+    "E14001370": {
+      "gssCode": "E14001370",
+      "name": "Milton Keynes North",
+      "electorate": 70620,
+      "areaKm2": 221.35,
+      "electorDensityKm2": 319.0
+    },
+    "E14001369": {
+      "gssCode": "E14001369",
+      "name": "Milton Keynes Central",
+      "electorate": 76708,
+      "areaKm2": 65.79,
+      "electorDensityKm2": 1165.9
+    },
+    "E14001141": {
+      "gssCode": "E14001141",
+      "name": "Buckingham and Bletchley",
+      "electorate": 73644,
+      "areaKm2": 396.24,
+      "electorDensityKm2": 185.9
+    },
+    "E14001360": {
+      "gssCode": "E14001360",
+      "name": "Mid Buckinghamshire",
+      "electorate": 72240,
+      "areaKm2": 541.63,
+      "electorDensityKm2": 133.4
+    },
+    "E14001600": {
+      "gssCode": "E14001600",
+      "name": "Wycombe",
+      "electorate": 71769,
+      "areaKm2": 141.05,
+      "electorDensityKm2": 508.8
+    },
+    "E14001072": {
+      "gssCode": "E14001072",
+      "name": "Banbury",
+      "electorate": 69943,
+      "areaKm2": 512.61,
+      "electorDensityKm2": 136.4
+    },
+    "E14001090": {
+      "gssCode": "E14001090",
+      "name": "Bicester and Woodstock",
+      "electorate": 70389,
+      "areaKm2": 448.85,
+      "electorDensityKm2": 156.8
+    },
+    "E14001280": {
+      "gssCode": "E14001280",
+      "name": "Henley and Thame",
+      "electorate": 70626,
+      "areaKm2": 548.78,
+      "electorDensityKm2": 128.7
+    },
+    "E14001197": {
+      "gssCode": "E14001197",
+      "name": "Didcot and Wantage",
+      "electorate": 74356,
+      "areaKm2": 402.34,
+      "electorDensityKm2": 184.8
+    },
+    "E14001591": {
+      "gssCode": "E14001591",
+      "name": "Witney",
+      "electorate": 70042,
+      "areaKm2": 557.74,
+      "electorDensityKm2": 125.6
+    },
+    "E14001420": {
+      "gssCode": "E14001420",
+      "name": "Oxford West and Abingdon",
+      "electorate": 72004,
+      "areaKm2": 107.58,
+      "electorDensityKm2": 669.3
+    },
+    "E14001419": {
+      "gssCode": "E14001419",
+      "name": "Oxford East",
+      "electorate": 72371,
+      "areaKm2": 28.05,
+      "electorDensityKm2": 2580.1
+    },
+    "E14001376": {
+      "gssCode": "E14001376",
+      "name": "Newbury",
+      "electorate": 71631,
+      "areaKm2": 396.76,
+      "electorDensityKm2": 180.5
+    },
+    "E14001439": {
+      "gssCode": "E14001439",
+      "name": "Reading West and Mid Berkshire",
+      "electorate": 69999,
+      "areaKm2": 313.71,
+      "electorDensityKm2": 223.1
+    },
+    "E14001438": {
+      "gssCode": "E14001438",
+      "name": "Reading Central",
+      "electorate": 71283,
+      "areaKm2": 25.77,
+      "electorDensityKm2": 2766.4
+    },
+    "E14001210": {
+      "gssCode": "E14001210",
+      "name": "Earley and Woodley",
+      "electorate": 70083,
+      "areaKm2": 48.95,
+      "electorDensityKm2": 1431.6
+    },
+    "E14001593": {
+      "gssCode": "E14001593",
+      "name": "Wokingham",
+      "electorate": 70235,
+      "areaKm2": 138.34,
+      "electorDensityKm2": 507.7
+    },
+    "E14001117": {
+      "gssCode": "E14001117",
+      "name": "Bracknell",
+      "electorate": 70247,
+      "areaKm2": 46.96,
+      "electorDensityKm2": 1495.9
+    },
+    "E14001348": {
+      "gssCode": "E14001348",
+      "name": "Maidenhead",
+      "electorate": 73463,
+      "areaKm2": 182.38,
+      "electorDensityKm2": 402.8
+    },
+    "E14001477": {
+      "gssCode": "E14001477",
+      "name": "Slough",
+      "electorate": 75287,
+      "areaKm2": 24.63,
+      "electorDensityKm2": 3057.2
+    },
+    "E14001588": {
+      "gssCode": "E14001588",
+      "name": "Windsor",
+      "electorate": 74338,
+      "areaKm2": 110.96,
+      "electorDensityKm2": 670.0
+    },
+    "E14001505": {
+      "gssCode": "E14001505",
+      "name": "Spelthorne",
+      "electorate": 72897,
+      "areaKm2": 51.16,
+      "electorDensityKm2": 1424.8
+    },
+    "E14001456": {
+      "gssCode": "E14001456",
+      "name": "Runnymede and Weybridge",
+      "electorate": 73778,
+      "areaKm2": 102.17,
+      "electorDensityKm2": 722.1
+    },
+    "E14001230": {
+      "gssCode": "E14001230",
+      "name": "Esher and Walton",
+      "electorate": 73280,
+      "areaKm2": 47.63,
+      "electorDensityKm2": 1538.6
+    },
+    "E14001227": {
+      "gssCode": "E14001227",
+      "name": "Epsom and Ewell",
+      "electorate": 76844,
+      "areaKm2": 58.2,
+      "electorDensityKm2": 1320.3
+    },
+    "E14001442": {
+      "gssCode": "E14001442",
+      "name": "Reigate",
+      "electorate": 76139,
+      "areaKm2": 87.57,
+      "electorDensityKm2": 869.5
+    },
+    "E14001215": {
+      "gssCode": "E14001215",
+      "name": "East Surrey",
+      "electorate": 73145,
+      "areaKm2": 259.78,
+      "electorDensityKm2": 281.6
+    },
+    "E14001201": {
+      "gssCode": "E14001201",
+      "name": "Dorking and Horley",
+      "electorate": 70317,
+      "areaKm2": 280.55,
+      "electorDensityKm2": 250.6
+    },
+    "E14001258": {
+      "gssCode": "E14001258",
+      "name": "Guildford",
+      "electorate": 71367,
+      "areaKm2": 126.09,
+      "electorDensityKm2": 566.0
+    },
+    "E14001249": {
+      "gssCode": "E14001249",
+      "name": "Godalming and Ash",
+      "electorate": 71399,
+      "areaKm2": 344.99,
+      "electorDensityKm2": 207.0
+    },
+    "E14001592": {
+      "gssCode": "E14001592",
+      "name": "Woking",
+      "electorate": 71737,
+      "areaKm2": 63.6,
+      "electorDensityKm2": 1127.9
+    },
+    "E14001532": {
+      "gssCode": "E14001532",
+      "name": "Surrey Heath",
+      "electorate": 70825,
+      "areaKm2": 130.48,
+      "electorDensityKm2": 542.8
+    },
+    "E14001234": {
+      "gssCode": "E14001234",
+      "name": "Farnham and Bordon",
+      "electorate": 72938,
+      "areaKm2": 169.4,
+      "electorDensityKm2": 430.6
+    },
+    "E14001214": {
+      "gssCode": "E14001214",
+      "name": "East Hampshire",
+      "electorate": 69959,
+      "areaKm2": 513.99,
+      "electorDensityKm2": 136.1
+    },
+    "E14001392": {
+      "gssCode": "E14001392",
+      "name": "North East Hampshire",
+      "electorate": 73306,
+      "areaKm2": 327.35,
+      "electorDensityKm2": 223.9
+    },
+    "E14001078": {
+      "gssCode": "E14001078",
+      "name": "Basingstoke",
+      "electorate": 77050,
+      "areaKm2": 78.61,
+      "electorDensityKm2": 980.2
+    },
+    "E14001403": {
+      "gssCode": "E14001403",
+      "name": "North West Hampshire",
+      "electorate": 76004,
+      "areaKm2": 446.3,
+      "electorDensityKm2": 170.3
+    },
+    "E14001449": {
+      "gssCode": "E14001449",
+      "name": "Romsey and Southampton North",
+      "electorate": 73831,
+      "areaKm2": 535.8,
+      "electorDensityKm2": 137.8
+    },
+    "E14001500": {
+      "gssCode": "E14001500",
+      "name": "Southampton Test",
+      "electorate": 69960,
+      "areaKm2": 23.51,
+      "electorDensityKm2": 2975.4
+    },
+    "E14001499": {
+      "gssCode": "E14001499",
+      "name": "Southampton Itchen",
+      "electorate": 72150,
+      "areaKm2": 25.34,
+      "electorDensityKm2": 2847.1
+    },
+    "E14001373": {
+      "gssCode": "E14001373",
+      "name": "New Forest East",
+      "electorate": 73823,
+      "areaKm2": 415.66,
+      "electorDensityKm2": 177.6
+    },
+    "E14001374": {
+      "gssCode": "E14001374",
+      "name": "New Forest West",
+      "electorate": 71009,
+      "areaKm2": 360.62,
+      "electorDensityKm2": 196.9
+    },
+    "E14001220": {
+      "gssCode": "E14001220",
+      "name": "Eastleigh",
+      "electorate": 69982,
+      "areaKm2": 51.06,
+      "electorDensityKm2": 1370.6
+    },
+    "E14001263": {
+      "gssCode": "E14001263",
+      "name": "Hamble Valley",
+      "electorate": 76902,
+      "areaKm2": 100.64,
+      "electorDensityKm2": 764.1
+    },
+    "E14001587": {
+      "gssCode": "E14001587",
+      "name": "Winchester",
+      "electorate": 76577,
+      "areaKm2": 572.87,
+      "electorDensityKm2": 133.7
+    },
+    "E14001233": {
+      "gssCode": "E14001233",
+      "name": "Fareham and Waterlooville",
+      "electorate": 77036,
+      "areaKm2": 98.9,
+      "electorDensityKm2": 778.9
+    },
+    "E14001252": {
+      "gssCode": "E14001252",
+      "name": "Gosport",
+      "electorate": 73763,
+      "areaKm2": 38.96,
+      "electorDensityKm2": 1893.1
+    },
+    "E14001431": {
+      "gssCode": "E14001431",
+      "name": "Portsmouth North",
+      "electorate": 71844,
+      "areaKm2": 43.15,
+      "electorDensityKm2": 1664.8
+    },
+    "E14001432": {
+      "gssCode": "E14001432",
+      "name": "Portsmouth South",
+      "electorate": 74253,
+      "areaKm2": 16.98,
+      "electorDensityKm2": 4371.8
+    },
+    "E14001275": {
+      "gssCode": "E14001275",
+      "name": "Havant",
+      "electorate": 72766,
+      "areaKm2": 70.79,
+      "electorDensityKm2": 1027.9
+    },
+    "E14001166": {
+      "gssCode": "E14001166",
+      "name": "Chichester",
+      "electorate": 76765,
+      "areaKm2": 317.21,
+      "electorDensityKm2": 242.0
+    },
+    "E14001599": {
+      "gssCode": "E14001599",
+      "name": "Worthing West",
+      "electorate": 76293,
+      "areaKm2": 75.87,
+      "electorDensityKm2": 1005.6
+    },
+    "E14001218": {
+      "gssCode": "E14001218",
+      "name": "East Worthing and Shoreham",
+      "electorate": 75466,
+      "areaKm2": 57.46,
+      "electorDensityKm2": 1313.4
+    },
+    "E14001063": {
+      "gssCode": "E14001063",
+      "name": "Aldershot",
+      "electorate": 76765,
+      "areaKm2": 57.09,
+      "electorDensityKm2": 1344.6
+    },
+    "E14001296": {
+      "gssCode": "E14001296",
+      "name": "Hove and Portslade",
+      "electorate": 73726,
+      "areaKm2": 24.12,
+      "electorDensityKm2": 3057.0
+    },
+    "E14001366": {
+      "gssCode": "E14001366",
+      "name": "Mid Sussex",
+      "electorate": 72255,
+      "areaKm2": 165.95,
+      "electorDensityKm2": 435.4
+    },
+    "E14001294": {
+      "gssCode": "E14001294",
+      "name": "Horsham",
+      "electorate": 76981,
+      "areaKm2": 311.2,
+      "electorDensityKm2": 247.4
+    },
+    "E14001184": {
+      "gssCode": "E14001184",
+      "name": "Crawley",
+      "electorate": 74446,
+      "areaKm2": 44.97,
+      "electorDensityKm2": 1655.4
+    },
+    "E14001219": {
+      "gssCode": "E14001219",
+      "name": "Eastbourne",
+      "electorate": 73322,
+      "areaKm2": 45.33,
+      "electorDensityKm2": 1617.5
+    },
+    "E14001088": {
+      "gssCode": "E14001088",
+      "name": "Bexhill and Battle",
+      "electorate": 70869,
+      "areaKm2": 467.95,
+      "electorDensityKm2": 151.4
+    },
+    "E14001274": {
+      "gssCode": "E14001274",
+      "name": "Hastings and Rye",
+      "electorate": 75581,
+      "areaKm2": 145.71,
+      "electorDensityKm2": 518.7
+    },
+    "E14001555": {
+      "gssCode": "E14001555",
+      "name": "Tunbridge Wells",
+      "electorate": 75213,
+      "areaKm2": 248.07,
+      "electorDensityKm2": 303.2
+    },
+    "E14001254": {
+      "gssCode": "E14001254",
+      "name": "Gravesham",
+      "electorate": 72866,
+      "areaKm2": 104.96,
+      "electorDensityKm2": 694.2
+    },
+    "E14001447": {
+      "gssCode": "E14001447",
+      "name": "Rochester and Strood",
+      "electorate": 72155,
+      "areaKm2": 208.9,
+      "electorDensityKm2": 345.4
+    },
+    "E14001157": {
+      "gssCode": "E14001157",
+      "name": "Chatham and Aylesford",
+      "electorate": 74840,
+      "areaKm2": 56.27,
+      "electorDensityKm2": 1330.1
+    },
+    "E14001246": {
+      "gssCode": "E14001246",
+      "name": "Gillingham and Rainham",
+      "electorate": 73951,
+      "areaKm2": 41.8,
+      "electorDensityKm2": 1769.1
+    },
+    "E14001474": {
+      "gssCode": "E14001474",
+      "name": "Sittingbourne and Sheppey",
+      "electorate": 76818,
+      "areaKm2": 206.22,
+      "electorDensityKm2": 372.5
+    },
+    "E14001069": {
+      "gssCode": "E14001069",
+      "name": "Ashford",
+      "electorate": 73546,
+      "areaKm2": 226.23,
+      "electorDensityKm2": 325.1
+    },
+    "E14001239": {
+      "gssCode": "E14001239",
+      "name": "Folkestone and Hythe",
+      "electorate": 70023,
+      "areaKm2": 240.03,
+      "electorDensityKm2": 291.7
+    },
+    "E14001202": {
+      "gssCode": "E14001202",
+      "name": "Dover and Deal",
+      "electorate": 75855,
+      "areaKm2": 220.93,
+      "electorDensityKm2": 343.3
+    },
+    "E14001151": {
+      "gssCode": "E14001151",
+      "name": "Canterbury",
+      "electorate": 75499,
+      "areaKm2": 242.87,
+      "electorDensityKm2": 310.9
+    },
+    "E14001282": {
+      "gssCode": "E14001282",
+      "name": "Herne Bay and Sandwich",
+      "electorate": 76028,
+      "areaKm2": 249.7,
+      "electorDensityKm2": 304.5
+    },
+    "E14001216": {
+      "gssCode": "E14001216",
+      "name": "East Thanet",
+      "electorate": 73790,
+      "areaKm2": 38.32,
+      "electorDensityKm2": 1925.7
+    },
+    "E14001304": {
+      "gssCode": "E14001304",
+      "name": "Isle of Wight West",
+      "electorate": 54911,
+      "areaKm2": 271.11,
+      "electorDensityKm2": 202.5
+    },
+    "E14001303": {
+      "gssCode": "E14001303",
+      "name": "Isle of Wight East",
+      "electorate": 56805,
+      "areaKm2": 121.71,
+      "electorDensityKm2": 466.7
+    },
+    "E14001082": {
+      "gssCode": "E14001082",
+      "name": "Beaconsfield",
+      "electorate": 72315,
+      "areaKm2": 165.6,
+      "electorDensityKm2": 436.7
+    },
+    "E14001130": {
+      "gssCode": "E14001130",
+      "name": "Brighton Pavilion",
+      "electorate": 75722,
+      "areaKm2": 28.89,
+      "electorDensityKm2": 2621.4
+    },
+    "E14001129": {
+      "gssCode": "E14001129",
+      "name": "Brighton Kemptown and Peacehaven",
+      "electorate": 69865,
+      "areaKm2": 42.87,
+      "electorDensityKm2": 1629.6
+    },
+    "E14001162": {
+      "gssCode": "E14001162",
+      "name": "Chesham and Amersham",
+      "electorate": 74155,
+      "areaKm2": 145.4,
+      "electorDensityKm2": 510.0
+    },
+    "E14001191": {
+      "gssCode": "E14001191",
+      "name": "Dartford",
+      "electorate": 72048,
+      "areaKm2": 65.4,
+      "electorDensityKm2": 1101.7
+    },
+    "E14001212": {
+      "gssCode": "E14001212",
+      "name": "East Grinstead and Uckfield",
+      "electorate": 72356,
+      "areaKm2": 381.96,
+      "electorDensityKm2": 189.4
+    },
+    "E14001235": {
+      "gssCode": "E14001235",
+      "name": "Faversham and Mid Kent",
+      "electorate": 71798,
+      "areaKm2": 384.62,
+      "electorDensityKm2": 186.7
+    },
+    "E14001330": {
+      "gssCode": "E14001330",
+      "name": "Lewes",
+      "electorate": 75091,
+      "areaKm2": 359.1,
+      "electorDensityKm2": 209.1
+    },
+    "E14001349": {
+      "gssCode": "E14001349",
+      "name": "Maidstone and Malling",
+      "electorate": 73084,
+      "areaKm2": 51.89,
+      "electorDensityKm2": 1408.4
+    },
+    "E14001465": {
+      "gssCode": "E14001465",
+      "name": "Sevenoaks",
+      "electorate": 73684,
+      "areaKm2": 253.89,
+      "electorDensityKm2": 290.2
+    },
+    "E14001533": {
+      "gssCode": "E14001533",
+      "name": "Sussex Weald",
+      "electorate": 70075,
+      "areaKm2": 481.41,
+      "electorDensityKm2": 145.6
+    },
+    "E14001549": {
+      "gssCode": "E14001549",
+      "name": "Tonbridge",
+      "electorate": 73692,
+      "areaKm2": 302.94,
+      "electorDensityKm2": 243.3
+    },
+    "E14001570": {
+      "gssCode": "E14001570",
+      "name": "Weald of Kent",
+      "electorate": 70110,
+      "areaKm2": 763.09,
+      "electorDensityKm2": 91.9
+    },
+    "E14001241": {
+      "gssCode": "E14001241",
+      "name": "Frome and East Somerset",
+      "electorate": 70177,
+      "areaKm2": 475.95,
+      "electorDensityKm2": 147.4
+    },
+    "E14001247": {
+      "gssCode": "E14001247",
+      "name": "Glastonbury and Somerton",
+      "electorate": 70015,
+      "areaKm2": 694.25,
+      "electorDensityKm2": 100.9
+    },
+    "E14001363": {
+      "gssCode": "E14001363",
+      "name": "Mid Dorset and North Poole",
+      "electorate": 74305,
+      "areaKm2": 312.3,
+      "electorDensityKm2": 237.9
+    },
+    "E14001485": {
+      "gssCode": "E14001485",
+      "name": "South Dorset",
+      "electorate": 76640,
+      "areaKm2": 367.62,
+      "electorDensityKm2": 208.5
+    },
+    "E14001388": {
+      "gssCode": "E14001388",
+      "name": "North Dorset",
+      "electorate": 72109,
+      "areaKm2": 796.73,
+      "electorDensityKm2": 90.5
+    },
+    "E14001575": {
+      "gssCode": "E14001575",
+      "name": "West Dorset",
+      "electorate": 75390,
+      "areaKm2": 1010.87,
+      "electorDensityKm2": 74.6
+    },
+    "E14001131": {
+      "gssCode": "E14001131",
+      "name": "Bristol Central",
+      "electorate": 70227,
+      "areaKm2": 10.93,
+      "electorDensityKm2": 6422.7
+    },
+    "E14001135": {
+      "gssCode": "E14001135",
+      "name": "Bristol South",
+      "electorate": 74696,
+      "areaKm2": 22.4,
+      "electorDensityKm2": 3335.0
+    },
+    "E14001132": {
+      "gssCode": "E14001132",
+      "name": "Bristol East",
+      "electorate": 75936,
+      "areaKm2": 22.02,
+      "electorDensityKm2": 3448.8
+    },
+    "E14001134": {
+      "gssCode": "E14001134",
+      "name": "Bristol North West",
+      "electorate": 76783,
+      "areaKm2": 166.71,
+      "electorDensityKm2": 460.6
+    },
+    "E14001133": {
+      "gssCode": "E14001133",
+      "name": "Bristol North East",
+      "electorate": 69793,
+      "areaKm2": 21.46,
+      "electorDensityKm2": 3252.6
+    },
+    "E14001237": {
+      "gssCode": "E14001237",
+      "name": "Filton and Bradley Stoke",
+      "electorate": 73598,
+      "areaKm2": 45.3,
+      "electorDensityKm2": 1624.8
+    },
+    "E14001545": {
+      "gssCode": "E14001545",
+      "name": "Thornbury and Yate",
+      "electorate": 74935,
+      "areaKm2": 457.38,
+      "electorDensityKm2": 163.8
+    },
+    "E14001394": {
+      "gssCode": "E14001394",
+      "name": "North East Somerset and Hanham",
+      "electorate": 73113,
+      "areaKm2": 209.45,
+      "electorDensityKm2": 349.1
+    },
+    "E14001080": {
+      "gssCode": "E14001080",
+      "name": "Bath",
+      "electorate": 73241,
+      "areaKm2": 73.49,
+      "electorDensityKm2": 996.7
+    },
+    "E14001581": {
+      "gssCode": "E14001581",
+      "name": "Weston-super-Mare",
+      "electorate": 70722,
+      "areaKm2": 73.69,
+      "electorDensityKm2": 959.7
+    },
+    "E14001572": {
+      "gssCode": "E14001572",
+      "name": "Wells and Mendip Hills",
+      "electorate": 69843,
+      "areaKm2": 672.91,
+      "electorDensityKm2": 103.8
+    },
+    "E14001399": {
+      "gssCode": "E14001399",
+      "name": "North Somerset",
+      "electorate": 73963,
+      "areaKm2": 198.86,
+      "electorDensityKm2": 371.9
+    },
+    "E14001126": {
+      "gssCode": "E14001126",
+      "name": "Bridgwater",
+      "electorate": 71418,
+      "areaKm2": 337.9,
+      "electorDensityKm2": 211.4
+    },
+    "E14001429": {
+      "gssCode": "E14001429",
+      "name": "Poole",
+      "electorate": 72162,
+      "areaKm2": 40.04,
+      "electorDensityKm2": 1802.1
+    },
+    "E14001116": {
+      "gssCode": "E14001116",
+      "name": "Bournemouth West",
+      "electorate": 72094,
+      "areaKm2": 26.57,
+      "electorDensityKm2": 2713.4
+    },
+    "E14001115": {
+      "gssCode": "E14001115",
+      "name": "Bournemouth East",
+      "electorate": 73173,
+      "areaKm2": 26.41,
+      "electorDensityKm2": 2770.5
+    },
+    "E14001171": {
+      "gssCode": "E14001171",
+      "name": "Christchurch",
+      "electorate": 71598,
+      "areaKm2": 114.46,
+      "electorDensityKm2": 625.6
+    },
+    "E14001542": {
+      "gssCode": "E14001542",
+      "name": "Tewkesbury",
+      "electorate": 72426,
+      "areaKm2": 321.82,
+      "electorDensityKm2": 225.1
+    },
+    "E14001386": {
+      "gssCode": "E14001386",
+      "name": "North Cotswolds",
+      "electorate": 70915,
+      "areaKm2": 1032.85,
+      "electorDensityKm2": 68.7
+    },
+    "E14001161": {
+      "gssCode": "E14001161",
+      "name": "Cheltenham",
+      "electorate": 75292,
+      "areaKm2": 35.29,
+      "electorDensityKm2": 2133.4
+    },
+    "E14001248": {
+      "gssCode": "E14001248",
+      "name": "Gloucester",
+      "electorate": 76695,
+      "areaKm2": 36.11,
+      "electorDensityKm2": 2124.0
+    },
+    "E14001240": {
+      "gssCode": "E14001240",
+      "name": "Forest of Dean",
+      "electorate": 71510,
+      "areaKm2": 620.28,
+      "electorDensityKm2": 115.3
+    },
+    "E14001529": {
+      "gssCode": "E14001529",
+      "name": "Stroud",
+      "electorate": 76249,
+      "areaKm2": 281.59,
+      "electorDensityKm2": 270.8
+    },
+    "E14001482": {
+      "gssCode": "E14001482",
+      "name": "South Cotswolds",
+      "electorate": 72865,
+      "areaKm2": 838.35,
+      "electorDensityKm2": 86.9
+    },
+    "E14001536": {
+      "gssCode": "E14001536",
+      "name": "Swindon North",
+      "electorate": 72163,
+      "areaKm2": 102.34,
+      "electorDensityKm2": 705.2
+    },
+    "E14001537": {
+      "gssCode": "E14001537",
+      "name": "Swindon South",
+      "electorate": 72468,
+      "areaKm2": 32.66,
+      "electorDensityKm2": 2218.7
+    },
+    "E14001168": {
+      "gssCode": "E14001168",
+      "name": "Chippenham",
+      "electorate": 71648,
+      "areaKm2": 273.36,
+      "electorDensityKm2": 262.1
+    },
+    "E14001356": {
+      "gssCode": "E14001356",
+      "name": "Melksham and Devizes",
+      "electorate": 71823,
+      "areaKm2": 417.54,
+      "electorDensityKm2": 172.0
+    },
+    "E14001217": {
+      "gssCode": "E14001217",
+      "name": "East Wiltshire",
+      "electorate": 71109,
+      "areaKm2": 1053.01,
+      "electorDensityKm2": 67.5
+    },
+    "E14001460": {
+      "gssCode": "E14001460",
+      "name": "Salisbury",
+      "electorate": 70242,
+      "areaKm2": 692.91,
+      "electorDensityKm2": 101.4
+    },
+    "E14001498": {
+      "gssCode": "E14001498",
+      "name": "South West Wiltshire",
+      "electorate": 71551,
+      "areaKm2": 451.59,
+      "electorDensityKm2": 158.4
+    },
+    "E14001603": {
+      "gssCode": "E14001603",
+      "name": "Yeovil",
+      "electorate": 76056,
+      "areaKm2": 335.55,
+      "electorDensityKm2": 226.7
+    },
+    "E14001540": {
+      "gssCode": "E14001540",
+      "name": "Taunton and Wellington",
+      "electorate": 76049,
+      "areaKm2": 287.77,
+      "electorDensityKm2": 264.3
+    },
+    "E14001548": {
+      "gssCode": "E14001548",
+      "name": "Tiverton and Minehead",
+      "electorate": 70829,
+      "areaKm2": 1300.8,
+      "electorDensityKm2": 54.5
+    },
+    "E14001291": {
+      "gssCode": "E14001291",
+      "name": "Honiton and Sidmouth",
+      "electorate": 74365,
+      "areaKm2": 648.56,
+      "electorDensityKm2": 114.7
+    },
+    "E14001232": {
+      "gssCode": "E14001232",
+      "name": "Exmouth and Exeter East",
+      "electorate": 74502,
+      "areaKm2": 252.67,
+      "electorDensityKm2": 294.9
+    },
+    "E14001231": {
+      "gssCode": "E14001231",
+      "name": "Exeter",
+      "electorate": 71713,
+      "areaKm2": 33.88,
+      "electorDensityKm2": 2116.7
+    },
+    "E14001381": {
+      "gssCode": "E14001381",
+      "name": "Newton Abbot",
+      "electorate": 72956,
+      "areaKm2": 201.93,
+      "electorDensityKm2": 361.3
+    },
+    "E14001551": {
+      "gssCode": "E14001551",
+      "name": "Torbay",
+      "electorate": 75742,
+      "areaKm2": 92.57,
+      "electorDensityKm2": 818.2
+    },
+    "E14001484": {
+      "gssCode": "E14001484",
+      "name": "South Devon",
+      "electorate": 71691,
+      "areaKm2": 648.85,
+      "electorDensityKm2": 110.5
+    },
+    "E14001426": {
+      "gssCode": "E14001426",
+      "name": "Plymouth Moor View",
+      "electorate": 73378,
+      "areaKm2": 35.2,
+      "electorDensityKm2": 2084.4
+    },
+    "E14001427": {
+      "gssCode": "E14001427",
+      "name": "Plymouth Sutton and Devonport",
+      "electorate": 73495,
+      "areaKm2": 21.82,
+      "electorDensityKm2": 3367.5
+    },
+    "E14001387": {
+      "gssCode": "E14001387",
+      "name": "North Devon",
+      "electorate": 76455,
+      "areaKm2": 1104.72,
+      "electorDensityKm2": 69.2
+    },
+    "E14001552": {
+      "gssCode": "E14001552",
+      "name": "Torridge and Tavistock",
+      "electorate": 74802,
+      "areaKm2": 1644.17,
+      "electorDensityKm2": 45.5
+    },
+    "E14001495": {
+      "gssCode": "E14001495",
+      "name": "South West Devon",
+      "electorate": 75371,
+      "areaKm2": 399.75,
+      "electorDensityKm2": 188.5
+    },
+    "E14001155": {
+      "gssCode": "E14001155",
+      "name": "Central Devon",
+      "electorate": 73491,
+      "areaKm2": 1374.81,
+      "electorDensityKm2": 53.5
+    },
+    "E14001385": {
+      "gssCode": "E14001385",
+      "name": "North Cornwall",
+      "electorate": 75034,
+      "areaKm2": 1295.61,
+      "electorDensityKm2": 57.9
+    },
+    "E14001486": {
+      "gssCode": "E14001486",
+      "name": "South East Cornwall",
+      "electorate": 71734,
+      "areaKm2": 727.53,
+      "electorDensityKm2": 98.6
+    },
+    "E14001508": {
+      "gssCode": "E14001508",
+      "name": "St Austell and Newquay",
+      "electorate": 74585,
+      "areaKm2": 298.72,
+      "electorDensityKm2": 249.7
+    },
+    "E14001554": {
+      "gssCode": "E14001554",
+      "name": "Truro and Falmouth",
+      "electorate": 73326,
+      "areaKm2": 444.46,
+      "electorDensityKm2": 165.0
+    },
+    "E14001511": {
+      "gssCode": "E14001511",
+      "name": "St Ives",
+      "electorate": 70107,
+      "areaKm2": 592.93,
+      "electorDensityKm2": 118.2
+    },
+    "E14001148": {
+      "gssCode": "E14001148",
+      "name": "Camborne and Redruth",
+      "electorate": 73568,
+      "areaKm2": 275.34,
+      "electorDensityKm2": 267.2
+    },
+    "E14001098": {
+      "gssCode": "E14001098",
+      "name": "Birmingham Perry Barr",
+      "electorate": 74048,
+      "areaKm2": 24.71,
+      "electorDensityKm2": 2997.0
+    },
+    "E14001093": {
+      "gssCode": "E14001093",
+      "name": "Birmingham Erdington",
+      "electorate": 76856,
+      "areaKm2": 25.17,
+      "electorDensityKm2": 3053.1
+    },
+    "E14001309": {
+      "gssCode": "E14001309",
+      "name": "Kenilworth and Southam",
+      "electorate": 71451,
+      "areaKm2": 665.03,
+      "electorDensityKm2": 107.4
+    },
+    "E14001566": {
+      "gssCode": "E14001566",
+      "name": "Warwick and Leamington",
+      "electorate": 75440,
+      "areaKm2": 89.4,
+      "electorDensityKm2": 843.9
+    },
+    "E14001203": {
+      "gssCode": "E14001203",
+      "name": "Droitwich and Evesham",
+      "electorate": 74345,
+      "areaKm2": 401.49,
+      "electorDensityKm2": 185.2
+    },
+    "E14001453": {
+      "gssCode": "E14001453",
+      "name": "Rugby",
+      "electorate": 72603,
+      "areaKm2": 244.63,
+      "electorDensityKm2": 296.8
+    },
+    "E14001413": {
+      "gssCode": "E14001413",
+      "name": "Nuneaton",
+      "electorate": 70335,
+      "areaKm2": 83.02,
+      "electorDensityKm2": 847.2
+    },
+    "E14001400": {
+      "gssCode": "E14001400",
+      "name": "North Warwickshire and Bedworth",
+      "electorate": 70245,
+      "areaKm2": 266.48,
+      "electorDensityKm2": 263.6
+    },
+    "E14001535": {
+      "gssCode": "E14001535",
+      "name": "Sutton Coldfield",
+      "electorate": 74584,
+      "areaKm2": 57.65,
+      "electorDensityKm2": 1293.7
+    },
+    "E14001095": {
+      "gssCode": "E14001095",
+      "name": "Birmingham Hodge Hill and Solihull North",
+      "electorate": 76922,
+      "areaKm2": 24.67,
+      "electorDensityKm2": 3118.3
+    },
+    "E14001096": {
+      "gssCode": "E14001096",
+      "name": "Birmingham Ladywood",
+      "electorate": 76585,
+      "areaKm2": 25.68,
+      "electorDensityKm2": 2981.9
+    },
+    "E14001092": {
+      "gssCode": "E14001092",
+      "name": "Birmingham Edgbaston",
+      "electorate": 71354,
+      "areaKm2": 29.58,
+      "electorDensityKm2": 2412.1
+    },
+    "E14001097": {
+      "gssCode": "E14001097",
+      "name": "Birmingham Northfield",
+      "electorate": 73483,
+      "areaKm2": 24.92,
+      "electorDensityKm2": 2948.4
+    },
+    "E14001099": {
+      "gssCode": "E14001099",
+      "name": "Birmingham Selly Oak",
+      "electorate": 76285,
+      "areaKm2": 21.67,
+      "electorDensityKm2": 3521.1
+    },
+    "E14001094": {
+      "gssCode": "E14001094",
+      "name": "Birmingham Hall Green and Moseley",
+      "electorate": 75781,
+      "areaKm2": 19.35,
+      "electorDensityKm2": 3916.9
+    },
+    "E14001100": {
+      "gssCode": "E14001100",
+      "name": "Birmingham Yardley",
+      "electorate": 71912,
+      "areaKm2": 19.83,
+      "electorDensityKm2": 3626.6
+    },
+    "E14001479": {
+      "gssCode": "E14001479",
+      "name": "Solihull West and Shirley",
+      "electorate": 70537,
+      "areaKm2": 39.2,
+      "electorDensityKm2": 1799.6
+    },
+    "E14001281": {
+      "gssCode": "E14001281",
+      "name": "Hereford and South Herefordshire",
+      "electorate": 71125,
+      "areaKm2": 741.04,
+      "electorDensityKm2": 96.0
+    },
+    "E14001579": {
+      "gssCode": "E14001579",
+      "name": "West Worcestershire",
+      "electorate": 76638,
+      "areaKm2": 705.29,
+      "electorDensityKm2": 108.7
+    },
+    "E14001597": {
+      "gssCode": "E14001597",
+      "name": "Worcester",
+      "electorate": 73928,
+      "areaKm2": 33.28,
+      "electorDensityKm2": 2221.5
+    },
+    "E14001601": {
+      "gssCode": "E14001601",
+      "name": "Wyre Forest",
+      "electorate": 77015,
+      "areaKm2": 195.4,
+      "electorDensityKm2": 394.1
+    },
+    "E14001441": {
+      "gssCode": "E14001441",
+      "name": "Redditch",
+      "electorate": 69921,
+      "areaKm2": 188.08,
+      "electorDensityKm2": 371.8
+    },
+    "E14001180": {
+      "gssCode": "E14001180",
+      "name": "Coventry East",
+      "electorate": 73389,
+      "areaKm2": 28.77,
+      "electorDensityKm2": 2550.9
+    },
+    "E14001181": {
+      "gssCode": "E14001181",
+      "name": "Coventry North West",
+      "electorate": 73431,
+      "areaKm2": 38.52,
+      "electorDensityKm2": 1906.1
+    },
+    "E14001493": {
+      "gssCode": "E14001493",
+      "name": "South Shropshire",
+      "electorate": 77034,
+      "areaKm2": 1822.69,
+      "electorDensityKm2": 42.3
+    },
+    "E14001473": {
+      "gssCode": "E14001473",
+      "name": "Shrewsbury",
+      "electorate": 75139,
+      "areaKm2": 333.88,
+      "electorDensityKm2": 225.0
+    },
+    "E14001541": {
+      "gssCode": "E14001541",
+      "name": "Telford",
+      "electorate": 70768,
+      "areaKm2": 51.51,
+      "electorDensityKm2": 1374.0
+    },
+    "E14001543": {
+      "gssCode": "E14001543",
+      "name": "The Wrekin",
+      "electorate": 76143,
+      "areaKm2": 506.9,
+      "electorDensityKm2": 150.2
+    },
+    "E14001398": {
+      "gssCode": "E14001398",
+      "name": "North Shropshire",
+      "electorate": 77052,
+      "areaKm2": 772.62,
+      "electorDensityKm2": 99.7
+    },
+    "E14001596": {
+      "gssCode": "E14001596",
+      "name": "Wolverhampton West",
+      "electorate": 75592,
+      "areaKm2": 30.35,
+      "electorDensityKm2": 2490.9
+    },
+    "E14001064": {
+      "gssCode": "E14001064",
+      "name": "Aldridge-Brownhills",
+      "electorate": 73122,
+      "areaKm2": 53.23,
+      "electorDensityKm2": 1373.7
+    },
+    "E14001562": {
+      "gssCode": "E14001562",
+      "name": "Walsall and Bloxwich",
+      "electorate": 74866,
+      "areaKm2": 32.05,
+      "electorDensityKm2": 2335.9
+    },
+    "E14001204": {
+      "gssCode": "E14001204",
+      "name": "Dudley",
+      "electorate": 71083,
+      "areaKm2": 28.34,
+      "electorDensityKm2": 2508.6
+    },
+    "E14001261": {
+      "gssCode": "E14001261",
+      "name": "Halesowen",
+      "electorate": 69907,
+      "areaKm2": 30.79,
+      "electorDensityKm2": 2270.2
+    },
+    "E14001524": {
+      "gssCode": "E14001524",
+      "name": "Stourbridge",
+      "electorate": 69840,
+      "areaKm2": 29.28,
+      "electorDensityKm2": 2384.9
+    },
+    "E14001478": {
+      "gssCode": "E14001478",
+      "name": "Smethwick",
+      "electorate": 71195,
+      "areaKm2": 21.79,
+      "electorDensityKm2": 3267.2
+    },
+    "E14001316": {
+      "gssCode": "E14001316",
+      "name": "Kingswinford and South Staffordshire",
+      "electorate": 71896,
+      "areaKm2": 185.94,
+      "electorDensityKm2": 386.7
+    },
+    "E14001538": {
+      "gssCode": "E14001538",
+      "name": "Tamworth",
+      "electorate": 73644,
+      "areaKm2": 191.7,
+      "electorDensityKm2": 384.2
+    },
+    "E14001335": {
+      "gssCode": "E14001335",
+      "name": "Lichfield",
+      "electorate": 74942,
+      "areaKm2": 317.06,
+      "electorDensityKm2": 236.4
+    },
+    "E14001143": {
+      "gssCode": "E14001143",
+      "name": "Burton and Uttoxeter",
+      "electorate": 75460,
+      "areaKm2": 243.38,
+      "electorDensityKm2": 310.1
+    },
+    "E14001380": {
+      "gssCode": "E14001380",
+      "name": "Newcastle-under-Lyme",
+      "electorate": 70025,
+      "areaKm2": 102.74,
+      "electorDensityKm2": 681.6
+    },
+    "E14001514": {
+      "gssCode": "E14001514",
+      "name": "Staffordshire Moorlands",
+      "electorate": 70113,
+      "areaKm2": 532.74,
+      "electorDensityKm2": 131.6
+    },
+    "E14001521": {
+      "gssCode": "E14001521",
+      "name": "Stoke-on-Trent North",
+      "electorate": 69821,
+      "areaKm2": 47.9,
+      "electorDensityKm2": 1457.6
+    },
+    "E14001520": {
+      "gssCode": "E14001520",
+      "name": "Stoke-on-Trent Central",
+      "electorate": 70550,
+      "areaKm2": 36.77,
+      "electorDensityKm2": 1918.8
+    },
+    "E14001522": {
+      "gssCode": "E14001522",
+      "name": "Stoke-on-Trent South",
+      "electorate": 69831,
+      "areaKm2": 158.83,
+      "electorDensityKm2": 439.7
+    },
+    "E14001150": {
+      "gssCode": "E14001150",
+      "name": "Cannock Chase",
+      "electorate": 75582,
+      "areaKm2": 78.88,
+      "electorDensityKm2": 958.2
+    },
+    "E14001523": {
+      "gssCode": "E14001523",
+      "name": "Stone, Great Wyrley and Penkridge",
+      "electorate": 70701,
+      "areaKm2": 415.01,
+      "electorDensityKm2": 170.4
+    },
+    "E14001513": {
+      "gssCode": "E14001513",
+      "name": "Stafford",
+      "electorate": 70537,
+      "areaKm2": 416.32,
+      "electorDensityKm2": 169.4
+    },
+    "E14001594": {
+      "gssCode": "E14001594",
+      "name": "Wolverhampton North East",
+      "electorate": 70449,
+      "areaKm2": 27.05,
+      "electorDensityKm2": 2604.4
+    },
+    "E14001595": {
+      "gssCode": "E14001595",
+      "name": "Wolverhampton South East",
+      "electorate": 75685,
+      "areaKm2": 30.73,
+      "electorDensityKm2": 2462.7
+    },
+    "E14001547": {
+      "gssCode": "E14001547",
+      "name": "Tipton and Wednesbury",
+      "electorate": 73820,
+      "areaKm2": 27.45,
+      "electorDensityKm2": 2689.0
+    },
+    "E14001526": {
+      "gssCode": "E14001526",
+      "name": "Stratford-on-Avon",
+      "electorate": 72388,
+      "areaKm2": 628.96,
+      "electorDensityKm2": 115.1
+    },
+    "E14001395": {
+      "gssCode": "E14001395",
+      "name": "North Herefordshire",
+      "electorate": 70894,
+      "areaKm2": 1438.67,
+      "electorDensityKm2": 49.3
+    },
+    "E14001358": {
+      "gssCode": "E14001358",
+      "name": "Meriden and Solihull East",
+      "electorate": 74211,
+      "areaKm2": 133.65,
+      "electorDensityKm2": 555.3
+    },
+    "E14001182": {
+      "gssCode": "E14001182",
+      "name": "Coventry South",
+      "electorate": 70998,
+      "areaKm2": 31.34,
+      "electorDensityKm2": 2265.1
+    },
+    "E14001138": {
+      "gssCode": "E14001138",
+      "name": "Bromsgrove",
+      "electorate": 75305,
+      "areaKm2": 216.97,
+      "electorDensityKm2": 347.1
+    },
+    "E14001574": {
+      "gssCode": "E14001574",
+      "name": "West Bromwich",
+      "electorate": 72206,
+      "areaKm2": 35.37,
+      "electorDensityKm2": 2041.6
+    },
+    "E14001250": {
+      "gssCode": "E14001250",
+      "name": "Goole and Pocklington",
+      "electorate": 76337,
+      "areaKm2": 739.08,
+      "electorDensityKm2": 103.3
+    },
+    "E14001127": {
+      "gssCode": "E14001127",
+      "name": "Bridlington and The Wolds",
+      "electorate": 72501,
+      "areaKm2": 952.5,
+      "electorDensityKm2": 76.1
+    },
+    "E14001468": {
+      "gssCode": "E14001468",
+      "name": "Sheffield Hallam",
+      "electorate": 76637,
+      "areaKm2": 136.43,
+      "electorDensityKm2": 561.7
+    },
+    "E14001467": {
+      "gssCode": "E14001467",
+      "name": "Sheffield Central",
+      "electorate": 70453,
+      "areaKm2": 12.67,
+      "electorDensityKm2": 5559.9
+    },
+    "E14001466": {
+      "gssCode": "E14001466",
+      "name": "Sheffield Brightside and Hillsborough",
+      "electorate": 71154,
+      "areaKm2": 28.34,
+      "electorDensityKm2": 2510.4
+    },
+    "E14001469": {
+      "gssCode": "E14001469",
+      "name": "Sheffield Heeley",
+      "electorate": 74614,
+      "areaKm2": 27.94,
+      "electorDensityKm2": 2670.5
+    },
+    "E14001470": {
+      "gssCode": "E14001470",
+      "name": "Sheffield South East",
+      "electorate": 76223,
+      "areaKm2": 47.05,
+      "electorDensityKm2": 1620.1
+    },
+    "E14001423": {
+      "gssCode": "E14001423",
+      "name": "Penistone and Stocksbridge",
+      "electorate": 71377,
+      "areaKm2": 293.79,
+      "electorDensityKm2": 242.9
+    },
+    "E14001074": {
+      "gssCode": "E14001074",
+      "name": "Barnsley North",
+      "electorate": 76794,
+      "areaKm2": 75.13,
+      "electorDensityKm2": 1022.1
+    },
+    "E14001075": {
+      "gssCode": "E14001075",
+      "name": "Barnsley South",
+      "electorate": 75896,
+      "areaKm2": 75.65,
+      "electorDensityKm2": 1003.3
+    },
+    "E14001436": {
+      "gssCode": "E14001436",
+      "name": "Rawmarsh and Conisbrough",
+      "electorate": 70272,
+      "areaKm2": 100.51,
+      "electorDensityKm2": 699.2
+    },
+    "E14001452": {
+      "gssCode": "E14001452",
+      "name": "Rotherham",
+      "electorate": 75345,
+      "areaKm2": 58.38,
+      "electorDensityKm2": 1290.5
+    },
+    "E14001451": {
+      "gssCode": "E14001451",
+      "name": "Rother Valley",
+      "electorate": 70184,
+      "areaKm2": 159.47,
+      "electorDensityKm2": 440.1
+    },
+    "E14001198": {
+      "gssCode": "E14001198",
+      "name": "Doncaster Central",
+      "electorate": 75007,
+      "areaKm2": 111.79,
+      "electorDensityKm2": 671.0
+    },
+    "E14001200": {
+      "gssCode": "E14001200",
+      "name": "Doncaster North",
+      "electorate": 71739,
+      "areaKm2": 240.55,
+      "electorDensityKm2": 298.2
+    },
+    "E14001199": {
+      "gssCode": "E14001199",
+      "name": "Doncaster East and the Isle of Axholme",
+      "electorate": 70113,
+      "areaKm2": 420.05,
+      "electorDensityKm2": 166.9
+    },
+    "E14001462": {
+      "gssCode": "E14001462",
+      "name": "Scunthorpe",
+      "electorate": 74278,
+      "areaKm2": 298.9,
+      "electorDensityKm2": 248.5
+    },
+    "E14001128": {
+      "gssCode": "E14001128",
+      "name": "Brigg and Immingham",
+      "electorate": 71628,
+      "areaKm2": 505.3,
+      "electorDensityKm2": 141.8
+    },
+    "E14001255": {
+      "gssCode": "E14001255",
+      "name": "Great Grimsby and Cleethorpes",
+      "electorate": 77050,
+      "areaKm2": 41.67,
+      "electorDensityKm2": 1848.9
+    },
+    "E14001315": {
+      "gssCode": "E14001315",
+      "name": "Kingston upon Hull West and Haltemprice",
+      "electorate": 74321,
+      "areaKm2": 43.9,
+      "electorDensityKm2": 1692.9
+    },
+    "E14001314": {
+      "gssCode": "E14001314",
+      "name": "Kingston upon Hull North and Cottingham",
+      "electorate": 76039,
+      "areaKm2": 37.27,
+      "electorDensityKm2": 2040.2
+    },
+    "E14001313": {
+      "gssCode": "E14001313",
+      "name": "Kingston upon Hull East",
+      "electorate": 72622,
+      "areaKm2": 37.77,
+      "electorDensityKm2": 1922.9
+    },
+    "E14001087": {
+      "gssCode": "E14001087",
+      "name": "Beverley and Holderness",
+      "electorate": 71102,
+      "areaKm2": 762.75,
+      "electorDensityKm2": 93.2
+    },
+    "E14001464": {
+      "gssCode": "E14001464",
+      "name": "Selby",
+      "electorate": 74761,
+      "areaKm2": 507.47,
+      "electorDensityKm2": 147.3
+    },
+    "E14001582": {
+      "gssCode": "E14001582",
+      "name": "Wetherby and Easingwold",
+      "electorate": 71455,
+      "areaKm2": 941.84,
+      "electorDensityKm2": 75.9
+    },
+    "E14001269": {
+      "gssCode": "E14001269",
+      "name": "Harrogate and Knaresborough",
+      "electorate": 75800,
+      "areaKm2": 133.52,
+      "electorDensityKm2": 567.7
+    },
+    "E14001475": {
+      "gssCode": "E14001475",
+      "name": "Skipton and Ripon",
+      "electorate": 76758,
+      "areaKm2": 2032.81,
+      "electorDensityKm2": 37.8
+    },
+    "E14001444": {
+      "gssCode": "E14001444",
+      "name": "Richmond and Northallerton",
+      "electorate": 72744,
+      "areaKm2": 1902.2,
+      "electorDensityKm2": 38.2
+    },
+    "E14001544": {
+      "gssCode": "E14001544",
+      "name": "Thirsk and Malton",
+      "electorate": 76623,
+      "areaKm2": 1986.13,
+      "electorDensityKm2": 38.6
+    },
+    "E14001461": {
+      "gssCode": "E14001461",
+      "name": "Scarborough and Whitby",
+      "electorate": 73862,
+      "areaKm2": 746.0,
+      "electorDensityKm2": 99.0
+    },
+    "E14001605": {
+      "gssCode": "E14001605",
+      "name": "York Outer",
+      "electorate": 72720,
+      "areaKm2": 246.84,
+      "electorDensityKm2": 294.6
+    },
+    "E14001604": {
+      "gssCode": "E14001604",
+      "name": "York Central",
+      "electorate": 74854,
+      "areaKm2": 25.18,
+      "electorDensityKm2": 2972.9
+    },
+    "E14001428": {
+      "gssCode": "E14001428",
+      "name": "Pontefract, Castleford and Knottingley",
+      "electorate": 72751,
+      "areaKm2": 73.52,
+      "electorDensityKm2": 989.6
+    },
+    "E14001196": {
+      "gssCode": "E14001196",
+      "name": "Dewsbury and Batley",
+      "electorate": 70226,
+      "areaKm2": 54.26,
+      "electorDensityKm2": 1294.2
+    },
+    "E14001383": {
+      "gssCode": "E14001383",
+      "name": "Normanton and Hemsworth",
+      "electorate": 75388,
+      "areaKm2": 154.82,
+      "electorDensityKm2": 486.9
+    },
+    "E14001262": {
+      "gssCode": "E14001262",
+      "name": "Halifax",
+      "electorate": 74563,
+      "areaKm2": 61.49,
+      "electorDensityKm2": 1212.5
+    },
+    "E14001560": {
+      "gssCode": "E14001560",
+      "name": "Wakefield and Rothwell",
+      "electorate": 73968,
+      "areaKm2": 60.67,
+      "electorDensityKm2": 1219.3
+    },
+    "E14001418": {
+      "gssCode": "E14001418",
+      "name": "Ossett and Denby Dale",
+      "electorate": 71595,
+      "areaKm2": 140.52,
+      "electorDensityKm2": 509.5
+    },
+    "E14001177": {
+      "gssCode": "E14001177",
+      "name": "Colne Valley",
+      "electorate": 71518,
+      "areaKm2": 172.28,
+      "electorDensityKm2": 415.1
+    },
+    "E14001297": {
+      "gssCode": "E14001297",
+      "name": "Huddersfield",
+      "electorate": 76044,
+      "areaKm2": 49.09,
+      "electorDensityKm2": 1548.9
+    },
+    "E14001506": {
+      "gssCode": "E14001506",
+      "name": "Spen Valley",
+      "electorate": 72169,
+      "areaKm2": 62.1,
+      "electorDensityKm2": 1162.2
+    },
+    "E14001147": {
+      "gssCode": "E14001147",
+      "name": "Calder Valley",
+      "electorate": 75987,
+      "areaKm2": 302.47,
+      "electorDensityKm2": 251.2
+    },
+    "E14001308": {
+      "gssCode": "E14001308",
+      "name": "Keighley and Ilkley",
+      "electorate": 72954,
+      "areaKm2": 164.56,
+      "electorDensityKm2": 443.3
+    },
+    "E14001118": {
+      "gssCode": "E14001118",
+      "name": "Bradford East",
+      "electorate": 72150,
+      "areaKm2": 27.59,
+      "electorDensityKm2": 2615.3
+    },
+    "E14001472": {
+      "gssCode": "E14001472",
+      "name": "Shipley",
+      "electorate": 74095,
+      "areaKm2": 94.9,
+      "electorDensityKm2": 780.8
+    },
+    "E14001319": {
+      "gssCode": "E14001319",
+      "name": "Leeds Central and Headingley",
+      "electorate": 75396,
+      "areaKm2": 20.42,
+      "electorDensityKm2": 3693.1
+    },
+    "E14001120": {
+      "gssCode": "E14001120",
+      "name": "Bradford West",
+      "electorate": 71258,
+      "areaKm2": 35.24,
+      "electorDensityKm2": 2021.8
+    },
+    "E14001119": {
+      "gssCode": "E14001119",
+      "name": "Bradford South",
+      "electorate": 70890,
+      "areaKm2": 44.13,
+      "electorDensityKm2": 1606.5
+    },
+    "E14001324": {
+      "gssCode": "E14001324",
+      "name": "Leeds South West and Morley",
+      "electorate": 71376,
+      "areaKm2": 56.79,
+      "electorDensityKm2": 1256.7
+    },
+    "E14001325": {
+      "gssCode": "E14001325",
+      "name": "Leeds West and Pudsey",
+      "electorate": 70270,
+      "areaKm2": 35.18,
+      "electorDensityKm2": 1997.5
+    },
+    "E14001321": {
+      "gssCode": "E14001321",
+      "name": "Leeds North East",
+      "electorate": 70976,
+      "areaKm2": 39.41,
+      "electorDensityKm2": 1801.2
+    },
+    "E14001320": {
+      "gssCode": "E14001320",
+      "name": "Leeds East",
+      "electorate": 75330,
+      "areaKm2": 58.07,
+      "electorDensityKm2": 1297.2
+    },
+    "E14001322": {
+      "gssCode": "E14001322",
+      "name": "Leeds North West",
+      "electorate": 71607,
+      "areaKm2": 85.55,
+      "electorDensityKm2": 837.0
+    },
+    "E14001323": {
+      "gssCode": "E14001323",
+      "name": "Leeds South",
+      "electorate": 74726,
+      "areaKm2": 38.42,
+      "electorDensityKm2": 1944.9
+    },
+    "E14001172": {
+      "gssCode": "E14001172",
+      "name": "Cities of London and Westminster",
+      "electorate": 73140,
+      "areaKm2": 19.41,
+      "electorDensityKm2": 3768.0
+    },
+    "E14001265": {
+      "gssCode": "E14001265",
+      "name": "Hampstead and Highgate",
+      "electorate": 74222,
+      "areaKm2": 15.27,
+      "electorDensityKm2": 4861.3
+    },
+    "S14000108": {
+      "gssCode": "S14000108",
+      "name": "Berwickshire, Roxburgh and Selkirk",
+      "electorate": 74687,
+      "areaKm2": 3841.93,
+      "electorDensityKm2": 19.4
+    },
+    "S14000066": {
+      "gssCode": "S14000066",
+      "name": "Arbroath and Broughty Ferry",
+      "electorate": 76810,
+      "areaKm2": 421.7,
+      "electorDensityKm2": 182.1
+    },
+    "S14000076": {
+      "gssCode": "S14000076",
+      "name": "Dunfermline and Dollar",
+      "electorate": 70725,
+      "areaKm2": 279.16,
+      "electorDensityKm2": 253.4
+    },
+    "S14000063": {
+      "gssCode": "S14000063",
+      "name": "Airdrie and Shotts",
+      "electorate": 70420,
+      "areaKm2": 238.26,
+      "electorDensityKm2": 295.6
+    },
+    "S14000077": {
+      "gssCode": "S14000077",
+      "name": "East Kilbride and Strathaven",
+      "electorate": 75161,
+      "areaKm2": 304.6,
+      "electorDensityKm2": 246.8
+    },
+    "S14000021": {
+      "gssCode": "S14000021",
+      "name": "East Renfrewshire",
+      "electorate": 72959,
+      "areaKm2": 174.25,
+      "electorDensityKm2": 418.7
+    },
+    "S14000078": {
+      "gssCode": "S14000078",
+      "name": "Edinburgh East and Musselburgh",
+      "electorate": 75705,
+      "areaKm2": 33.84,
+      "electorDensityKm2": 2236.8
+    },
+    "S14000079": {
+      "gssCode": "S14000079",
+      "name": "Edinburgh North and Leith",
+      "electorate": 76770,
+      "areaKm2": 20.16,
+      "electorDensityKm2": 3808.6
+    },
+    "S14000081": {
+      "gssCode": "S14000081",
+      "name": "Edinburgh South West",
+      "electorate": 73315,
+      "areaKm2": 90.38,
+      "electorDensityKm2": 811.2
+    },
+    "S14000064": {
+      "gssCode": "S14000064",
+      "name": "Alloa and Grangemouth",
+      "electorate": 72265,
+      "areaKm2": 184.8,
+      "electorDensityKm2": 391.1
+    },
+    "S14000088": {
+      "gssCode": "S14000088",
+      "name": "Glasgow South West",
+      "electorate": 70431,
+      "areaKm2": 29.99,
+      "electorDensityKm2": 2348.4
+    },
+    "S14000093": {
+      "gssCode": "S14000093",
+      "name": "Inverclyde and Renfrewshire West",
+      "electorate": 70418,
+      "areaKm2": 207.81,
+      "electorDensityKm2": 338.9
+    },
+    "S14000110": {
+      "gssCode": "S14000110",
+      "name": "Kilmarnock and Loudoun",
+      "electorate": 74801,
+      "areaKm2": 701.83,
+      "electorDensityKm2": 106.6
+    },
+    "S14000095": {
+      "gssCode": "S14000095",
+      "name": "Livingston",
+      "electorate": 75454,
+      "areaKm2": 243.97,
+      "electorDensityKm2": 309.3
+    },
+    "S14000045": {
+      "gssCode": "S14000045",
+      "name": "Midlothian",
+      "electorate": 71210,
+      "areaKm2": 355.27,
+      "electorDensityKm2": 200.4
+    },
+    "S14000099": {
+      "gssCode": "S14000099",
+      "name": "Motherwell, Wishaw and Carluke",
+      "electorate": 72318,
+      "areaKm2": 214.6,
+      "electorDensityKm2": 337.0
+    },
+    "S14000102": {
+      "gssCode": "S14000102",
+      "name": "Paisley and Renfrewshire South",
+      "electorate": 69813,
+      "areaKm2": 149.51,
+      "electorDensityKm2": 467.0
+    },
+    "S14000065": {
+      "gssCode": "S14000065",
+      "name": "Angus and Perthshire Glens",
+      "electorate": 77006,
+      "areaKm2": 5531.82,
+      "electorDensityKm2": 13.9
+    },
+    "S14000105": {
+      "gssCode": "S14000105",
+      "name": "Stirling and Strathallan",
+      "electorate": 77008,
+      "areaKm2": 2492.09,
+      "electorDensityKm2": 30.9
+    },
+    "S14000106": {
+      "gssCode": "S14000106",
+      "name": "West Dunbartonshire",
+      "electorate": 70286,
+      "areaKm2": 183.41,
+      "electorDensityKm2": 383.2
+    },
+    "S14000098": {
+      "gssCode": "S14000098",
+      "name": "Moray West, Nairn and Strathspey",
+      "electorate": 76237,
+      "areaKm2": 4748.2,
+      "electorDensityKm2": 16.1
+    },
+    "S14000067": {
+      "gssCode": "S14000067",
+      "name": "Argyll, Bute and South Lochaber",
+      "electorate": 71707,
+      "areaKm2": 9303.99,
+      "electorDensityKm2": 7.7
+    },
+    "S14000111": {
+      "gssCode": "S14000111",
+      "name": "West Aberdeenshire and Kincardine",
+      "electorate": 73634,
+      "areaKm2": 3271.9,
+      "electorDensityKm2": 22.5
+    },
+    "S14000091": {
+      "gssCode": "S14000091",
+      "name": "Gordon and Buchan",
+      "electorate": 70238,
+      "areaKm2": 2083.32,
+      "electorDensityKm2": 33.7
+    },
+    "S14000071": {
+      "gssCode": "S14000071",
+      "name": "Cowdenbeath and Kirkcaldy",
+      "electorate": 70329,
+      "areaKm2": 153.68,
+      "electorDensityKm2": 457.6
+    },
+    "S14000061": {
+      "gssCode": "S14000061",
+      "name": "Aberdeen South",
+      "electorate": 76560,
+      "areaKm2": 102.02,
+      "electorDensityKm2": 750.5
+    },
+    "S14000082": {
+      "gssCode": "S14000082",
+      "name": "Edinburgh West",
+      "electorate": 76723,
+      "areaKm2": 107.1,
+      "electorDensityKm2": 716.4
+    },
+    "S14000096": {
+      "gssCode": "S14000096",
+      "name": "Lothian East",
+      "electorate": 71287,
+      "areaKm2": 689.78,
+      "electorDensityKm2": 103.3
+    },
+    "S14000107": {
+      "gssCode": "S14000107",
+      "name": "Ayr, Carrick and Cumnock",
+      "electorate": 72057,
+      "areaKm2": 1635.98,
+      "electorDensityKm2": 44.0
+    },
+    "S14000109": {
+      "gssCode": "S14000109",
+      "name": "Central Ayrshire",
+      "electorate": 69779,
+      "areaKm2": 237.38,
+      "electorDensityKm2": 294.0
+    },
+    "S14000051": {
+      "gssCode": "S14000051",
+      "name": "Orkney and Shetland",
+      "electorate": 34824,
+      "areaKm2": 2743.86,
+      "electorDensityKm2": 12.7
+    },
+    "S14000027": {
+      "gssCode": "S14000027",
+      "name": "Na h-Eileanan an Iar",
+      "electorate": 21177,
+      "areaKm2": 3270.22,
+      "electorDensityKm2": 6.5
+    },
+    "S14000048": {
+      "gssCode": "S14000048",
+      "name": "North Ayrshire and Arran",
+      "electorate": 73588,
+      "areaKm2": 833.7,
+      "electorDensityKm2": 88.3
+    },
+    "S14000103": {
+      "gssCode": "S14000103",
+      "name": "Perth and Kinross-shire",
+      "electorate": 76320,
+      "areaKm2": 1453.47,
+      "electorDensityKm2": 52.5
+    },
+    "S14000075": {
+      "gssCode": "S14000075",
+      "name": "Dundee Central",
+      "electorate": 75298,
+      "areaKm2": 41.96,
+      "electorDensityKm2": 1794.6
+    },
+    "S14000083": {
+      "gssCode": "S14000083",
+      "name": "Falkirk",
+      "electorate": 75067,
+      "areaKm2": 201.93,
+      "electorDensityKm2": 371.8
+    },
+    "S14000068": {
+      "gssCode": "S14000068",
+      "name": "Bathgate and Linlithgow",
+      "electorate": 71650,
+      "areaKm2": 220.97,
+      "electorDensityKm2": 324.3
+    },
+    "S14000094": {
+      "gssCode": "S14000094",
+      "name": "Inverness, Skye and West Ross-shire",
+      "electorate": 76903,
+      "areaKm2": 9688.22,
+      "electorDensityKm2": 7.9
+    },
+    "S14000080": {
+      "gssCode": "S14000080",
+      "name": "Edinburgh South",
+      "electorate": 70980,
+      "areaKm2": 31.11,
+      "electorDensityKm2": 2281.3
+    },
+    "S14000073": {
+      "gssCode": "S14000073",
+      "name": "Dumfries and Galloway",
+      "electorate": 76863,
+      "areaKm2": 4109.88,
+      "electorDensityKm2": 18.7
+    },
+    "S14000101": {
+      "gssCode": "S14000101",
+      "name": "Paisley and Renfrewshire North",
+      "electorate": 69941,
+      "areaKm2": 89.33,
+      "electorDensityKm2": 783.0
+    },
+    "S14000062": {
+      "gssCode": "S14000062",
+      "name": "Aberdeenshire North and Moray East",
+      "electorate": 71485,
+      "areaKm2": 1343.23,
+      "electorDensityKm2": 53.2
+    },
+    "S14000069": {
+      "gssCode": "S14000069",
+      "name": "Caithness, Sutherland and Easter Ross",
+      "electorate": 75173,
+      "areaKm2": 11797.5,
+      "electorDensityKm2": 6.4
+    },
+    "S14000084": {
+      "gssCode": "S14000084",
+      "name": "Glasgow East",
+      "electorate": 69748,
+      "areaKm2": 28.44,
+      "electorDensityKm2": 2452.6
+    },
+    "S14000097": {
+      "gssCode": "S14000097",
+      "name": "Mid Dunbartonshire",
+      "electorate": 75099,
+      "areaKm2": 153.73,
+      "electorDensityKm2": 488.5
+    },
+    "S14000085": {
+      "gssCode": "S14000085",
+      "name": "Glasgow North",
+      "electorate": 73210,
+      "areaKm2": 28.04,
+      "electorDensityKm2": 2611.3
+    },
+    "S14000087": {
+      "gssCode": "S14000087",
+      "name": "Glasgow South",
+      "electorate": 71344,
+      "areaKm2": 26.74,
+      "electorDensityKm2": 2668.0
+    },
+    "S14000089": {
+      "gssCode": "S14000089",
+      "name": "Glasgow West",
+      "electorate": 72449,
+      "areaKm2": 19.12,
+      "electorDensityKm2": 3788.5
+    },
+    "S14000072": {
+      "gssCode": "S14000072",
+      "name": "Cumbernauld and Kirkintilloch",
+      "electorate": 70579,
+      "areaKm2": 142.5,
+      "electorDensityKm2": 495.3
+    },
+    "S14000070": {
+      "gssCode": "S14000070",
+      "name": "Coatbridge and Bellshill",
+      "electorate": 72507,
+      "areaKm2": 68.82,
+      "electorDensityKm2": 1053.6
+    },
+    "S14000092": {
+      "gssCode": "S14000092",
+      "name": "Hamilton and Clyde Valley",
+      "electorate": 74577,
+      "areaKm2": 257.47,
+      "electorDensityKm2": 289.7
+    },
+    "S14000104": {
+      "gssCode": "S14000104",
+      "name": "Rutherglen",
+      "electorate": 71612,
+      "areaKm2": 41.47,
+      "electorDensityKm2": 1727.0
+    },
+    "S14000086": {
+      "gssCode": "S14000086",
+      "name": "Glasgow North East",
+      "electorate": 75236,
+      "areaKm2": 39.61,
+      "electorDensityKm2": 1899.6
+    },
+    "S14000060": {
+      "gssCode": "S14000060",
+      "name": "Aberdeen North",
+      "electorate": 76895,
+      "areaKm2": 103.57,
+      "electorDensityKm2": 742.4
+    },
+    "S14000074": {
+      "gssCode": "S14000074",
+      "name": "Dumfriesshire, Clydesdale and Tweeddale",
+      "electorate": 70738,
+      "areaKm2": 4465.5,
+      "electorDensityKm2": 15.8
+    },
+    "S14000100": {
+      "gssCode": "S14000100",
+      "name": "North East Fife",
+      "electorate": 70452,
+      "areaKm2": 824.41,
+      "electorDensityKm2": 85.5
+    },
+    "S14000090": {
+      "gssCode": "S14000090",
+      "name": "Glenrothes and Mid Fife",
+      "electorate": 69734,
+      "areaKm2": 173.95,
+      "electorDensityKm2": 400.9
+    },
+    "W07000081": {
+      "gssCode": "W07000081",
+      "name": "Aberafan Maesteg",
+      "electorate": 69817,
+      "areaKm2": 249.51,
+      "electorDensityKm2": 279.8
+    },
+    "W07000082": {
+      "gssCode": "W07000082",
+      "name": "Alyn and Deeside",
+      "electorate": 75695,
+      "areaKm2": 206.03,
+      "electorDensityKm2": 367.4
+    },
+    "W07000083": {
+      "gssCode": "W07000083",
+      "name": "Bangor Aberconwy",
+      "electorate": 70468,
+      "areaKm2": 1439.76,
+      "electorDensityKm2": 48.9
+    },
+    "W07000084": {
+      "gssCode": "W07000084",
+      "name": "Blaenau Gwent and Rhymney",
+      "electorate": 71079,
+      "areaKm2": 166.72,
+      "electorDensityKm2": 426.3
+    },
+    "W07000085": {
+      "gssCode": "W07000085",
+      "name": "Brecon, Radnor and Cwm Tawe",
+      "electorate": 72113,
+      "areaKm2": 3098.23,
+      "electorDensityKm2": 23.3
+    },
+    "W07000086": {
+      "gssCode": "W07000086",
+      "name": "Bridgend",
+      "electorate": 70770,
+      "areaKm2": 123.83,
+      "electorDensityKm2": 571.5
+    },
+    "W07000087": {
+      "gssCode": "W07000087",
+      "name": "Caerfyrddin",
+      "electorate": 72683,
+      "areaKm2": 2040.77,
+      "electorDensityKm2": 35.6
+    },
+    "W07000088": {
+      "gssCode": "W07000088",
+      "name": "Caerphilly",
+      "electorate": 72458,
+      "areaKm2": 140.55,
+      "electorDensityKm2": 515.5
+    },
+    "W07000089": {
+      "gssCode": "W07000089",
+      "name": "Cardiff East",
+      "electorate": 72463,
+      "areaKm2": 32.94,
+      "electorDensityKm2": 2199.7
+    },
+    "W07000090": {
+      "gssCode": "W07000090",
+      "name": "Cardiff North",
+      "electorate": 71143,
+      "areaKm2": 49.45,
+      "electorDensityKm2": 1438.6
+    },
+    "W07000091": {
+      "gssCode": "W07000091",
+      "name": "Cardiff South and Penarth",
+      "electorate": 72269,
+      "areaKm2": 60.48,
+      "electorDensityKm2": 1195.0
+    },
+    "W07000092": {
+      "gssCode": "W07000092",
+      "name": "Cardiff West",
+      "electorate": 73947,
+      "areaKm2": 62.88,
+      "electorDensityKm2": 1176.0
+    },
+    "W07000093": {
+      "gssCode": "W07000093",
+      "name": "Ceredigion Preseli",
+      "electorate": 74063,
+      "areaKm2": 2467.08,
+      "electorDensityKm2": 30.0
+    },
+    "W07000094": {
+      "gssCode": "W07000094",
+      "name": "Clwyd East",
+      "electorate": 76395,
+      "areaKm2": 677.8,
+      "electorDensityKm2": 112.7
+    },
+    "W07000095": {
+      "gssCode": "W07000095",
+      "name": "Clwyd North",
+      "electorate": 76150,
+      "areaKm2": 170.99,
+      "electorDensityKm2": 445.3
+    },
+    "W07000096": {
+      "gssCode": "W07000096",
+      "name": "Dwyfor Meirionnydd",
+      "electorate": 72533,
+      "areaKm2": 2622.43,
+      "electorDensityKm2": 27.7
+    },
+    "W07000097": {
+      "gssCode": "W07000097",
+      "name": "Gower",
+      "electorate": 76801,
+      "areaKm2": 345.94,
+      "electorDensityKm2": 222.0
+    },
+    "W07000098": {
+      "gssCode": "W07000098",
+      "name": "Llanelli",
+      "electorate": 69895,
+      "areaKm2": 398.18,
+      "electorDensityKm2": 175.5
+    },
+    "W07000099": {
+      "gssCode": "W07000099",
+      "name": "Merthyr Tydfil and Aberdare",
+      "electorate": 74805,
+      "areaKm2": 245.25,
+      "electorDensityKm2": 305.0
+    },
+    "W07000100": {
+      "gssCode": "W07000100",
+      "name": "Mid and South Pembrokeshire",
+      "electorate": 76820,
+      "areaKm2": 988.97,
+      "electorDensityKm2": 77.7
+    },
+    "W07000101": {
+      "gssCode": "W07000101",
+      "name": "Monmouthshire",
+      "electorate": 72681,
+      "areaKm2": 886.05,
+      "electorDensityKm2": 82.0
+    },
+    "W07000102": {
+      "gssCode": "W07000102",
+      "name": "Montgomeryshire and Glyndŵr",
+      "electorate": 74223,
+      "areaKm2": 2386.94,
+      "electorDensityKm2": 31.1
+    },
+    "W07000103": {
+      "gssCode": "W07000103",
+      "name": "Neath and Swansea East",
+      "electorate": 74705,
+      "areaKm2": 220.04,
+      "electorDensityKm2": 339.5
+    },
+    "W07000104": {
+      "gssCode": "W07000104",
+      "name": "Newport East",
+      "electorate": 76159,
+      "areaKm2": 142.2,
+      "electorDensityKm2": 535.6
+    },
+    "W07000105": {
+      "gssCode": "W07000105",
+      "name": "Newport West and Islwyn",
+      "electorate": 76234,
+      "areaKm2": 154.41,
+      "electorDensityKm2": 493.7
+    },
+    "W07000106": {
+      "gssCode": "W07000106",
+      "name": "Pontypridd",
+      "electorate": 73743,
+      "areaKm2": 141.74,
+      "electorDensityKm2": 520.3
+    },
+    "W07000107": {
+      "gssCode": "W07000107",
+      "name": "Rhondda and Ogmore",
+      "electorate": 73557,
+      "areaKm2": 199.83,
+      "electorDensityKm2": 368.1
+    },
+    "W07000108": {
+      "gssCode": "W07000108",
+      "name": "Swansea West",
+      "electorate": 74612,
+      "areaKm2": 35.14,
+      "electorDensityKm2": 2123.1
+    },
+    "W07000109": {
+      "gssCode": "W07000109",
+      "name": "Torfaen",
+      "electorate": 70591,
+      "areaKm2": 126.24,
+      "electorDensityKm2": 559.2
+    },
+    "W07000110": {
+      "gssCode": "W07000110",
+      "name": "Vale of Glamorgan",
+      "electorate": 70426,
+      "areaKm2": 302.06,
+      "electorDensityKm2": 233.1
+    },
+    "W07000111": {
+      "gssCode": "W07000111",
+      "name": "Wrexham",
+      "electorate": 70964,
+      "areaKm2": 293.01,
+      "electorDensityKm2": 242.2
+    },
+    "W07000112": {
+      "gssCode": "W07000112",
+      "name": "Ynys Môn",
+      "electorate": 52415,
+      "areaKm2": 749.02,
+      "electorDensityKm2": 70.0
+    },
+    "N05000005": {
+      "gssCode": "N05000005",
+      "name": "East Antrim",
+      "electorate": 69936,
+      "areaKm2": 848.37,
+      "electorDensityKm2": 82.4
+    },
+    "N05000014": {
+      "gssCode": "N05000014",
+      "name": "South Antrim",
+      "electorate": 71646,
+      "areaKm2": 795.49,
+      "electorDensityKm2": 90.1
+    },
+    "N05000009": {
+      "gssCode": "N05000009",
+      "name": "Lagan Valley",
+      "electorate": 76332,
+      "areaKm2": 543.21,
+      "electorDensityKm2": 140.5
+    },
+    "N05000017": {
+      "gssCode": "N05000017",
+      "name": "Upper Bann",
+      "electorate": 76969,
+      "areaKm2": 381.78,
+      "electorDensityKm2": 201.6
+    },
+    "N05000002": {
+      "gssCode": "N05000002",
+      "name": "Belfast North",
+      "electorate": 71372,
+      "areaKm2": 54.18,
+      "electorDensityKm2": 1317.2
+    },
+    "N05000006": {
+      "gssCode": "N05000006",
+      "name": "East Londonderry",
+      "electorate": 72213,
+      "areaKm2": 1291.54,
+      "electorDensityKm2": 55.9
+    },
+    "N05000018": {
+      "gssCode": "N05000018",
+      "name": "West Tyrone",
+      "electorate": 70614,
+      "areaKm2": 2119.51,
+      "electorDensityKm2": 33.3
+    },
+    "N05000008": {
+      "gssCode": "N05000008",
+      "name": "Foyle",
+      "electorate": 69890,
+      "areaKm2": 121.21,
+      "electorDensityKm2": 576.6
+    },
+    "N05000012": {
+      "gssCode": "N05000012",
+      "name": "North Antrim",
+      "electorate": 71165,
+      "areaKm2": 1137.15,
+      "electorDensityKm2": 62.6
+    },
+    "N05000010": {
+      "gssCode": "N05000010",
+      "name": "Mid Ulster",
+      "electorate": 70094,
+      "areaKm2": 1311.4,
+      "electorDensityKm2": 53.4
+    },
+    "N05000007": {
+      "gssCode": "N05000007",
+      "name": "Fermanagh and South Tyrone",
+      "electorate": 74643,
+      "areaKm2": 2566.41,
+      "electorDensityKm2": 29.1
+    },
+    "N05000015": {
+      "gssCode": "N05000015",
+      "name": "South Down",
+      "electorate": 71772,
+      "areaKm2": 1122.08,
+      "electorDensityKm2": 64.0
+    },
+    "N05000013": {
+      "gssCode": "N05000013",
+      "name": "North Down",
+      "electorate": 70412,
+      "areaKm2": 118.87,
+      "electorDensityKm2": 592.4
+    },
+    "N05000016": {
+      "gssCode": "N05000016",
+      "name": "Strangford",
+      "electorate": 70070,
+      "areaKm2": 786.74,
+      "electorDensityKm2": 89.1
+    },
+    "N05000001": {
+      "gssCode": "N05000001",
+      "name": "Belfast East",
+      "electorate": 70076,
+      "areaKm2": 55.55,
+      "electorDensityKm2": 1261.5
+    },
+    "N05000004": {
+      "gssCode": "N05000004",
+      "name": "Belfast West",
+      "electorate": 71921,
+      "areaKm2": 39.16,
+      "electorDensityKm2": 1836.7
+    },
+    "N05000003": {
+      "gssCode": "N05000003",
+      "name": "Belfast South and Mid Down",
+      "electorate": 71978,
+      "areaKm2": 118.83,
+      "electorDensityKm2": 605.7
+    },
+    "N05000011": {
+      "gssCode": "N05000011",
+      "name": "Newry and Armagh",
+      "electorate": 74585,
+      "areaKm2": 921.79,
+      "electorDensityKm2": 80.9
+    }
+  },
+  "by_norm_name": {
+    "broadland and fakenham": "E14001136",
+    "great yarmouth": "E14001256",
+    "north norfolk": "E14001396",
+    "mid norfolk": "E14001365",
+    "south west norfolk": "E14001497",
+    "north west norfolk": "E14001405",
+    "north east cambridgeshire": "E14001390",
+    "ely and east cambridgeshire": "E14001224",
+    "south cambridgeshire": "E14001481",
+    "cambridge": "E14001149",
+    "st neots and mid cambridgeshire": "E14001512",
+    "huntingdon": "E14001298",
+    "north west cambridgeshire": "E14001401",
+    "peterborough": "E14001425",
+    "north bedfordshire": "E14001384",
+    "bedford": "E14001084",
+    "mid bedfordshire": "E14001359",
+    "dunstable and leighton buzzard": "E14001206",
+    "luton south and south bedfordshire": "E14001346",
+    "clacton": "E14001174",
+    "harwich and north essex": "E14001273",
+    "colchester": "E14001176",
+    "witham": "E14001590",
+    "maldon": "E14001351",
+    "rayleigh and wickford": "E14001437",
+    "castle point": "E14001154",
+    "south basildon and east thurrock": "E14001480",
+    "thurrock": "E14001546",
+    "basildon and billericay": "E14001077",
+    "brentwood and ongar": "E14001125",
+    "epping forest": "E14001226",
+    "harlow": "E14001267",
+    "chelmsford": "E14001159",
+    "north west essex": "E14001402",
+    "braintree": "E14001121",
+    "south suffolk": "E14001494",
+    "ipswich": "E14001302",
+    "west suffolk": "E14001578",
+    "bury st edmunds and stowmarket": "E14001146",
+    "central suffolk and north ipswich": "E14001156",
+    "suffolk coastal": "E14001530",
+    "waveney valley": "E14001569",
+    "lowestoft": "E14001344",
+    "south norfolk": "E14001489",
+    "norwich south": "E14001409",
+    "norwich north": "E14001408",
+    "luton north": "E14001345",
+    "hitchin": "E14001289",
+    "north east hertfordshire": "E14001393",
+    "stevenage": "E14001516",
+    "hertford and stortford": "E14001283",
+    "welwyn hatfield": "E14001573",
+    "broxbourne": "E14001139",
+    "hertsmere": "E14001284",
+    "south west hertfordshire": "E14001496",
+    "watford": "E14001568",
+    "hemel hempstead": "E14001278",
+    "harpenden and berkhamsted": "E14001268",
+    "st albans": "E14001507",
+    "southend east and rochford": "E14001501",
+    "southend west and leigh": "E14001502",
+    "high peak": "E14001287",
+    "derbyshire dales": "E14001195",
+    "south derbyshire": "E14001483",
+    "derby south": "E14001194",
+    "derby north": "E14001193",
+    "erewash": "E14001228",
+    "mid derbyshire": "E14001362",
+    "amber valley": "E14001066",
+    "north east derbyshire": "E14001391",
+    "chesterfield": "E14001165",
+    "bolsover": "E14001109",
+    "rutland and stamford": "E14001458",
+    "grantham and bourne": "E14001253",
+    "sleaford and north hykeham": "E14001476",
+    "lincoln": "E14001336",
+    "gainsborough": "E14001243",
+    "louth and horncastle": "E14001343",
+    "boston and skegness": "E14001114",
+    "south holland and the deepings": "E14001487",
+    "rushcliffe": "E14001457",
+    "nottingham south": "E14001412",
+    "nottingham east": "E14001410",
+    "nottingham north and kimberley": "E14001411",
+    "broxtowe": "E14001140",
+    "ashfield": "E14001068",
+    "mansfield": "E14001355",
+    "gedling": "E14001245",
+    "sherwood forest": "E14001471",
+    "newark": "E14001375",
+    "bassetlaw": "E14001079",
+    "northampton south": "E14001407",
+    "south northamptonshire": "E14001490",
+    "daventry": "E14001192",
+    "northampton north": "E14001406",
+    "wellingborough and rushden": "E14001571",
+    "corby and east northamptonshire": "E14001179",
+    "kettering": "E14001311",
+    "harborough oadby and wigston": "E14001266",
+    "mid leicestershire": "E14001364",
+    "south leicestershire": "E14001488",
+    "leicester west": "E14001328",
+    "leicester south": "E14001327",
+    "leicester east": "E14001326",
+    "hinckley and bosworth": "E14001288",
+    "north west leicestershire": "E14001404",
+    "loughborough": "E14001342",
+    "melton and syston": "E14001357",
+    "edmonton and winchmore hill": "E14001221",
+    "enfield north": "E14001225",
+    "holborn and st pancras": "E14001290",
+    "hayes and harlington": "E14001276",
+    "ealing north": "E14001208",
+    "ealing southall": "E14001209",
+    "ealing central and acton": "E14001207",
+    "croydon west": "E14001188",
+    "streatham and croydon north": "E14001527",
+    "croydon east": "E14001186",
+    "clapham and brixton hill": "E14001175",
+    "dulwich and west norwood": "E14001205",
+    "lewisham west and east dulwich": "E14001333",
+    "vauxhall and camberwell green": "E14001559",
+    "bermondsey and old southwark": "E14001085",
+    "lewisham north": "E14001332",
+    "peckham": "E14001421",
+    "lewisham east": "E14001331",
+    "greenwich and woolwich": "E14001257",
+    "eltham and chislehurst": "E14001223",
+    "erith and thamesmead": "E14001229",
+    "bexleyheath and crayford": "E14001089",
+    "chingford and woodford green": "E14001167",
+    "walthamstow": "E14001563",
+    "leyton and wanstead": "E14001334",
+    "ilford north": "E14001300",
+    "ilford south": "E14001301",
+    "barking": "E14001073",
+    "west ham and beckton": "E14001576",
+    "east ham": "E14001213",
+    "stratford and bow": "E14001525",
+    "poplar and limehouse": "E14001430",
+    "bethnal green and stepney": "E14001086",
+    "harrow west": "E14001271",
+    "feltham and heston": "E14001236",
+    "twickenham": "E14001556",
+    "hammersmith and chiswick": "E14001264",
+    "brentford and isleworth": "E14001124",
+    "kensington and bayswater": "E14001310",
+    "old bexley and sidcup": "E14001414",
+    "beckenham and penge": "E14001083",
+    "queens park and maida vale": "E14001435",
+    "brent east": "E14001122",
+    "brent west": "E14001123",
+    "southgate and wood green": "E14001503",
+    "finchley and golders green": "E14001238",
+    "hendon": "E14001279",
+    "chipping barnet": "E14001169",
+    "hornsey and friern barnet": "E14001293",
+    "tottenham": "E14001553",
+    "hackney north and stoke newington": "E14001259",
+    "putney": "E14001434",
+    "battersea": "E14001081",
+    "tooting": "E14001550",
+    "carshalton and wallington": "E14001153",
+    "sutton and cheam": "E14001534",
+    "croydon south": "E14001187",
+    "islington north": "E14001305",
+    "islington south and finsbury": "E14001306",
+    "hackney south and shoreditch": "E14001260",
+    "harrow east": "E14001270",
+    "chelsea and fulham": "E14001160",
+    "orpington": "E14001417",
+    "bromley and biggin hill": "E14001137",
+    "dagenham and rainham": "E14001189",
+    "hornchurch and upminster": "E14001292",
+    "romford": "E14001448",
+    "mitcham and morden": "E14001371",
+    "kingston and surbiton": "E14001312",
+    "wimbledon": "E14001586",
+    "richmond park": "E14001445",
+    "uxbridge and south ruislip": "E14001558",
+    "ruislip northwood and pinner": "E14001454",
+    "cramlington and killingworth": "E14001183",
+    "blaydon and consett": "E14001106",
+    "hexham": "E14001285",
+    "blyth and ashington": "E14001107",
+    "gateshead central and whickham": "E14001244",
+    "tynemouth": "E14001557",
+    "newcastle upon tyne north": "E14001379",
+    "newcastle upon tyne central and west": "E14001377",
+    "newcastle upon tyne east and wallsend": "E14001378",
+    "sunderland central": "E14001531",
+    "south shields": "E14001492",
+    "jarrow and gateshead east": "E14001307",
+    "city of durham": "E14001173",
+    "easington": "E14001211",
+    "hartlepool": "E14001272",
+    "north durham": "E14001389",
+    "washington and gateshead south": "E14001567",
+    "houghton and sunderland south": "E14001295",
+    "bishop auckland": "E14001101",
+    "newton aycliffe and spennymoor": "E14001382",
+    "stockton north": "E14001518",
+    "middlesbrough and thornaby east": "E14001367",
+    "middlesbrough south and east cleveland": "E14001368",
+    "redcar": "E14001440",
+    "darlington": "E14001190",
+    "stockton west": "E14001519",
+    "north northumberland": "E14001397",
+    "leigh and atherton": "E14001329",
+    "makerfield": "E14001350",
+    "carlisle": "E14001152",
+    "morecambe and lunesdale": "E14001372",
+    "lancaster and wyre": "E14001318",
+    "ribble valley": "E14001443",
+    "blackpool south": "E14001105",
+    "fylde": "E14001242",
+    "preston": "E14001433",
+    "burnley": "E14001142",
+    "pendle and clitheroe": "E14001422",
+    "blackpool north and fleetwood": "E14001104",
+    "blackburn": "E14001102",
+    "hyndburn": "E14001299",
+    "rossendale and darwen": "E14001450",
+    "southport": "E14001504",
+    "south ribble": "E14001491",
+    "west lancashire": "E14001577",
+    "sefton central": "E14001463",
+    "bootle": "E14001113",
+    "rochdale": "E14001446",
+    "chorley": "E14001170",
+    "bury north": "E14001144",
+    "heywood and middleton north": "E14001286",
+    "bury south": "E14001145",
+    "bolton west": "E14001112",
+    "bolton north east": "E14001110",
+    "bolton south and walkden": "E14001111",
+    "liverpool riverside": "E14001338",
+    "liverpool wavertree": "E14001340",
+    "liverpool garston": "E14001337",
+    "knowsley": "E14001317",
+    "oldham east and saddleworth": "E14001415",
+    "oldham west chadderton and royton": "E14001416",
+    "liverpool walton": "E14001339",
+    "wigan": "E14001585",
+    "widnes and halewood": "E14001584",
+    "st helens north": "E14001509",
+    "blackley and middleton south": "E14001103",
+    "stalybridge and hyde": "E14001515",
+    "ashton under lyne": "E14001070",
+    "liverpool west derby": "E14001341",
+    "salford": "E14001459",
+    "worsley and eccles": "E14001598",
+    "st helens south and whiston": "E14001510",
+    "stretford and urmston": "E14001528",
+    "warrington south": "E14001565",
+    "warrington north": "E14001564",
+    "altrincham and sale west": "E14001065",
+    "wythenshawe and sale east": "E14001602",
+    "manchester central": "E14001352",
+    "tatton": "E14001539",
+    "gorton and denton": "E14001251",
+    "wirral west": "E14001589",
+    "mid cheshire": "E14001361",
+    "manchester rusholme": "E14001353",
+    "manchester withington": "E14001354",
+    "chester south and eddisbury": "E14001164",
+    "crewe and nantwich": "E14001185",
+    "stockport": "E14001517",
+    "wallasey": "E14001561",
+    "congleton": "E14001178",
+    "macclesfield": "E14001347",
+    "chester north and neston": "E14001163",
+    "cheadle": "E14001158",
+    "ellesmere port and bromborough": "E14001222",
+    "birkenhead": "E14001091",
+    "runcorn and helsby": "E14001455",
+    "westmorland and lonsdale": "E14001580",
+    "barrow and furness": "E14001076",
+    "hazel grove": "E14001277",
+    "penrith and solway": "E14001424",
+    "whitehaven and workington": "E14001583",
+    "bognor regis and littlehampton": "E14001108",
+    "arundel and south downs": "E14001067",
+    "aylesbury": "E14001071",
+    "milton keynes north": "E14001370",
+    "milton keynes central": "E14001369",
+    "buckingham and bletchley": "E14001141",
+    "mid buckinghamshire": "E14001360",
+    "wycombe": "E14001600",
+    "banbury": "E14001072",
+    "bicester and woodstock": "E14001090",
+    "henley and thame": "E14001280",
+    "didcot and wantage": "E14001197",
+    "witney": "E14001591",
+    "oxford west and abingdon": "E14001420",
+    "oxford east": "E14001419",
+    "newbury": "E14001376",
+    "reading west and mid berkshire": "E14001439",
+    "reading central": "E14001438",
+    "earley and woodley": "E14001210",
+    "wokingham": "E14001593",
+    "bracknell": "E14001117",
+    "maidenhead": "E14001348",
+    "slough": "E14001477",
+    "windsor": "E14001588",
+    "spelthorne": "E14001505",
+    "runnymede and weybridge": "E14001456",
+    "esher and walton": "E14001230",
+    "epsom and ewell": "E14001227",
+    "reigate": "E14001442",
+    "east surrey": "E14001215",
+    "dorking and horley": "E14001201",
+    "guildford": "E14001258",
+    "godalming and ash": "E14001249",
+    "woking": "E14001592",
+    "surrey heath": "E14001532",
+    "farnham and bordon": "E14001234",
+    "east hampshire": "E14001214",
+    "north east hampshire": "E14001392",
+    "basingstoke": "E14001078",
+    "north west hampshire": "E14001403",
+    "romsey and southampton north": "E14001449",
+    "southampton test": "E14001500",
+    "southampton itchen": "E14001499",
+    "new forest east": "E14001373",
+    "new forest west": "E14001374",
+    "eastleigh": "E14001220",
+    "hamble valley": "E14001263",
+    "winchester": "E14001587",
+    "fareham and waterlooville": "E14001233",
+    "gosport": "E14001252",
+    "portsmouth north": "E14001431",
+    "portsmouth south": "E14001432",
+    "havant": "E14001275",
+    "chichester": "E14001166",
+    "worthing west": "E14001599",
+    "east worthing and shoreham": "E14001218",
+    "aldershot": "E14001063",
+    "hove and portslade": "E14001296",
+    "mid sussex": "E14001366",
+    "horsham": "E14001294",
+    "crawley": "E14001184",
+    "eastbourne": "E14001219",
+    "bexhill and battle": "E14001088",
+    "hastings and rye": "E14001274",
+    "tunbridge wells": "E14001555",
+    "gravesham": "E14001254",
+    "rochester and strood": "E14001447",
+    "chatham and aylesford": "E14001157",
+    "gillingham and rainham": "E14001246",
+    "sittingbourne and sheppey": "E14001474",
+    "ashford": "E14001069",
+    "folkestone and hythe": "E14001239",
+    "dover and deal": "E14001202",
+    "canterbury": "E14001151",
+    "herne bay and sandwich": "E14001282",
+    "east thanet": "E14001216",
+    "isle of wight west": "E14001304",
+    "isle of wight east": "E14001303",
+    "beaconsfield": "E14001082",
+    "brighton pavilion": "E14001130",
+    "brighton kemptown and peacehaven": "E14001129",
+    "chesham and amersham": "E14001162",
+    "dartford": "E14001191",
+    "east grinstead and uckfield": "E14001212",
+    "faversham and mid kent": "E14001235",
+    "lewes": "E14001330",
+    "maidstone and malling": "E14001349",
+    "sevenoaks": "E14001465",
+    "sussex weald": "E14001533",
+    "tonbridge": "E14001549",
+    "weald of kent": "E14001570",
+    "frome and east somerset": "E14001241",
+    "glastonbury and somerton": "E14001247",
+    "mid dorset and north poole": "E14001363",
+    "south dorset": "E14001485",
+    "north dorset": "E14001388",
+    "west dorset": "E14001575",
+    "bristol central": "E14001131",
+    "bristol south": "E14001135",
+    "bristol east": "E14001132",
+    "bristol north west": "E14001134",
+    "bristol north east": "E14001133",
+    "filton and bradley stoke": "E14001237",
+    "thornbury and yate": "E14001545",
+    "north east somerset and hanham": "E14001394",
+    "bath": "E14001080",
+    "weston super mare": "E14001581",
+    "wells and mendip hills": "E14001572",
+    "north somerset": "E14001399",
+    "bridgwater": "E14001126",
+    "poole": "E14001429",
+    "bournemouth west": "E14001116",
+    "bournemouth east": "E14001115",
+    "christchurch": "E14001171",
+    "tewkesbury": "E14001542",
+    "north cotswolds": "E14001386",
+    "cheltenham": "E14001161",
+    "gloucester": "E14001248",
+    "forest of dean": "E14001240",
+    "stroud": "E14001529",
+    "south cotswolds": "E14001482",
+    "swindon north": "E14001536",
+    "swindon south": "E14001537",
+    "chippenham": "E14001168",
+    "melksham and devizes": "E14001356",
+    "east wiltshire": "E14001217",
+    "salisbury": "E14001460",
+    "south west wiltshire": "E14001498",
+    "yeovil": "E14001603",
+    "taunton and wellington": "E14001540",
+    "tiverton and minehead": "E14001548",
+    "honiton and sidmouth": "E14001291",
+    "exmouth and exeter east": "E14001232",
+    "exeter": "E14001231",
+    "newton abbot": "E14001381",
+    "torbay": "E14001551",
+    "south devon": "E14001484",
+    "plymouth moor view": "E14001426",
+    "plymouth sutton and devonport": "E14001427",
+    "north devon": "E14001387",
+    "torridge and tavistock": "E14001552",
+    "south west devon": "E14001495",
+    "central devon": "E14001155",
+    "north cornwall": "E14001385",
+    "south east cornwall": "E14001486",
+    "st austell and newquay": "E14001508",
+    "truro and falmouth": "E14001554",
+    "st ives": "E14001511",
+    "camborne and redruth": "E14001148",
+    "birmingham perry barr": "E14001098",
+    "birmingham erdington": "E14001093",
+    "kenilworth and southam": "E14001309",
+    "warwick and leamington": "E14001566",
+    "droitwich and evesham": "E14001203",
+    "rugby": "E14001453",
+    "nuneaton": "E14001413",
+    "north warwickshire and bedworth": "E14001400",
+    "sutton coldfield": "E14001535",
+    "birmingham hodge hill and solihull north": "E14001095",
+    "birmingham ladywood": "E14001096",
+    "birmingham edgbaston": "E14001092",
+    "birmingham northfield": "E14001097",
+    "birmingham selly oak": "E14001099",
+    "birmingham hall green and moseley": "E14001094",
+    "birmingham yardley": "E14001100",
+    "solihull west and shirley": "E14001479",
+    "hereford and south herefordshire": "E14001281",
+    "west worcestershire": "E14001579",
+    "worcester": "E14001597",
+    "wyre forest": "E14001601",
+    "redditch": "E14001441",
+    "coventry east": "E14001180",
+    "coventry north west": "E14001181",
+    "south shropshire": "E14001493",
+    "shrewsbury": "E14001473",
+    "telford": "E14001541",
+    "wrekin": "E14001543",
+    "north shropshire": "E14001398",
+    "wolverhampton west": "E14001596",
+    "aldridge brownhills": "E14001064",
+    "walsall and bloxwich": "E14001562",
+    "dudley": "E14001204",
+    "halesowen": "E14001261",
+    "stourbridge": "E14001524",
+    "smethwick": "E14001478",
+    "kingswinford and south staffordshire": "E14001316",
+    "tamworth": "E14001538",
+    "lichfield": "E14001335",
+    "burton and uttoxeter": "E14001143",
+    "newcastle under lyme": "E14001380",
+    "staffordshire moorlands": "E14001514",
+    "stoke on trent north": "E14001521",
+    "stoke on trent central": "E14001520",
+    "stoke on trent south": "E14001522",
+    "cannock chase": "E14001150",
+    "stone great wyrley and penkridge": "E14001523",
+    "stafford": "E14001513",
+    "wolverhampton north east": "E14001594",
+    "wolverhampton south east": "E14001595",
+    "tipton and wednesbury": "E14001547",
+    "stratford on avon": "E14001526",
+    "north herefordshire": "E14001395",
+    "meriden and solihull east": "E14001358",
+    "coventry south": "E14001182",
+    "bromsgrove": "E14001138",
+    "west bromwich": "E14001574",
+    "goole and pocklington": "E14001250",
+    "bridlington and the wolds": "E14001127",
+    "sheffield hallam": "E14001468",
+    "sheffield central": "E14001467",
+    "sheffield brightside and hillsborough": "E14001466",
+    "sheffield heeley": "E14001469",
+    "sheffield south east": "E14001470",
+    "penistone and stocksbridge": "E14001423",
+    "barnsley north": "E14001074",
+    "barnsley south": "E14001075",
+    "rawmarsh and conisbrough": "E14001436",
+    "rotherham": "E14001452",
+    "rother valley": "E14001451",
+    "doncaster central": "E14001198",
+    "doncaster north": "E14001200",
+    "doncaster east and the isle of axholme": "E14001199",
+    "scunthorpe": "E14001462",
+    "brigg and immingham": "E14001128",
+    "great grimsby and cleethorpes": "E14001255",
+    "kingston upon hull west and haltemprice": "E14001315",
+    "kingston upon hull north and cottingham": "E14001314",
+    "kingston upon hull east": "E14001313",
+    "beverley and holderness": "E14001087",
+    "selby": "E14001464",
+    "wetherby and easingwold": "E14001582",
+    "harrogate and knaresborough": "E14001269",
+    "skipton and ripon": "E14001475",
+    "richmond and northallerton": "E14001444",
+    "thirsk and malton": "E14001544",
+    "scarborough and whitby": "E14001461",
+    "york outer": "E14001605",
+    "york central": "E14001604",
+    "pontefract castleford and knottingley": "E14001428",
+    "dewsbury and batley": "E14001196",
+    "normanton and hemsworth": "E14001383",
+    "halifax": "E14001262",
+    "wakefield and rothwell": "E14001560",
+    "ossett and denby dale": "E14001418",
+    "colne valley": "E14001177",
+    "huddersfield": "E14001297",
+    "spen valley": "E14001506",
+    "calder valley": "E14001147",
+    "keighley and ilkley": "E14001308",
+    "bradford east": "E14001118",
+    "shipley": "E14001472",
+    "leeds central and headingley": "E14001319",
+    "bradford west": "E14001120",
+    "bradford south": "E14001119",
+    "leeds south west and morley": "E14001324",
+    "leeds west and pudsey": "E14001325",
+    "leeds north east": "E14001321",
+    "leeds east": "E14001320",
+    "leeds north west": "E14001322",
+    "leeds south": "E14001323",
+    "cities of london and westminster": "E14001172",
+    "hampstead and highgate": "E14001265",
+    "berwickshire roxburgh and selkirk": "S14000108",
+    "arbroath and broughty ferry": "S14000066",
+    "dunfermline and dollar": "S14000076",
+    "airdrie and shotts": "S14000063",
+    "east kilbride and strathaven": "S14000077",
+    "east renfrewshire": "S14000021",
+    "edinburgh east and musselburgh": "S14000078",
+    "edinburgh north and leith": "S14000079",
+    "edinburgh south west": "S14000081",
+    "alloa and grangemouth": "S14000064",
+    "glasgow south west": "S14000088",
+    "inverclyde and renfrewshire west": "S14000093",
+    "kilmarnock and loudoun": "S14000110",
+    "livingston": "S14000095",
+    "midlothian": "S14000045",
+    "motherwell wishaw and carluke": "S14000099",
+    "paisley and renfrewshire south": "S14000102",
+    "angus and perthshire glens": "S14000065",
+    "stirling and strathallan": "S14000105",
+    "west dunbartonshire": "S14000106",
+    "moray west nairn and strathspey": "S14000098",
+    "argyll bute and south lochaber": "S14000067",
+    "west aberdeenshire and kincardine": "S14000111",
+    "gordon and buchan": "S14000091",
+    "cowdenbeath and kirkcaldy": "S14000071",
+    "aberdeen south": "S14000061",
+    "edinburgh west": "S14000082",
+    "lothian east": "S14000096",
+    "ayr carrick and cumnock": "S14000107",
+    "central ayrshire": "S14000109",
+    "orkney and shetland": "S14000051",
+    "na h eileanan an iar": "S14000027",
+    "north ayrshire and arran": "S14000048",
+    "perth and kinross shire": "S14000103",
+    "dundee central": "S14000075",
+    "falkirk": "S14000083",
+    "bathgate and linlithgow": "S14000068",
+    "inverness skye and west ross shire": "S14000094",
+    "edinburgh south": "S14000080",
+    "dumfries and galloway": "S14000073",
+    "paisley and renfrewshire north": "S14000101",
+    "aberdeenshire north and moray east": "S14000062",
+    "caithness sutherland and easter ross": "S14000069",
+    "glasgow east": "S14000084",
+    "mid dunbartonshire": "S14000097",
+    "glasgow north": "S14000085",
+    "glasgow south": "S14000087",
+    "glasgow west": "S14000089",
+    "cumbernauld and kirkintilloch": "S14000072",
+    "coatbridge and bellshill": "S14000070",
+    "hamilton and clyde valley": "S14000092",
+    "rutherglen": "S14000104",
+    "glasgow north east": "S14000086",
+    "aberdeen north": "S14000060",
+    "dumfriesshire clydesdale and tweeddale": "S14000074",
+    "north east fife": "S14000100",
+    "glenrothes and mid fife": "S14000090",
+    "aberafan maesteg": "W07000081",
+    "alyn and deeside": "W07000082",
+    "alun a glannau dyfrdwy": "W07000082",
+    "bangor aberconwy": "W07000083",
+    "blaenau gwent and rhymney": "W07000084",
+    "blaenau gwent a rhymni": "W07000084",
+    "brecon radnor and cwm tawe": "W07000085",
+    "aberhonddu maesyfed a chwm tawe": "W07000085",
+    "bridgend": "W07000086",
+    "pen y bont": "W07000086",
+    "caerfyrddin": "W07000087",
+    "carmarthen": "W07000087",
+    "caerphilly": "W07000088",
+    "caerffili": "W07000088",
+    "cardiff east": "W07000089",
+    "dwyrain caerdydd": "W07000089",
+    "cardiff north": "W07000090",
+    "gogledd caerdydd": "W07000090",
+    "cardiff south and penarth": "W07000091",
+    "de caerdydd a phenarth": "W07000091",
+    "cardiff west": "W07000092",
+    "gorllewin caerdydd": "W07000092",
+    "ceredigion preseli": "W07000093",
+    "clwyd east": "W07000094",
+    "dwyrain clwyd": "W07000094",
+    "clwyd north": "W07000095",
+    "gogledd clwyd": "W07000095",
+    "dwyfor meirionnydd": "W07000096",
+    "gower": "W07000097",
+    "gwyr": "W07000097",
+    "llanelli": "W07000098",
+    "merthyr tydfil and aberdare": "W07000099",
+    "merthyr tydfil ac aberdar": "W07000099",
+    "mid and south pembrokeshire": "W07000100",
+    "canol a de sir benfro": "W07000100",
+    "monmouthshire": "W07000101",
+    "sir fynwy": "W07000101",
+    "montgomeryshire and glyndwr": "W07000102",
+    "maldwyn a glyndwr": "W07000102",
+    "neath and swansea east": "W07000103",
+    "castell nedd a dwyrain abertawe": "W07000103",
+    "newport east": "W07000104",
+    "dwyrain casnewydd": "W07000104",
+    "newport west and islwyn": "W07000105",
+    "gorllewin casnewydd ac islwyn": "W07000105",
+    "pontypridd": "W07000106",
+    "rhondda and ogmore": "W07000107",
+    "rhondda ac ogwr": "W07000107",
+    "swansea west": "W07000108",
+    "gorllewin abertawe": "W07000108",
+    "torfaen": "W07000109",
+    "vale of glamorgan": "W07000110",
+    "bro morgannwg": "W07000110",
+    "wrexham": "W07000111",
+    "wrecsam": "W07000111",
+    "ynys mon": "W07000112",
+    "east antrim": "N05000005",
+    "south antrim": "N05000014",
+    "lagan valley": "N05000009",
+    "upper bann": "N05000017",
+    "belfast north": "N05000002",
+    "east londonderry": "N05000006",
+    "west tyrone": "N05000018",
+    "foyle": "N05000008",
+    "north antrim": "N05000012",
+    "mid ulster": "N05000010",
+    "fermanagh and south tyrone": "N05000007",
+    "south down": "N05000015",
+    "north down": "N05000013",
+    "strangford": "N05000016",
+    "belfast east": "N05000001",
+    "belfast west": "N05000004",
+    "belfast south and mid down": "N05000003",
+    "newry and armagh": "N05000011"
+  },
+  "by_constituency_id": {
+    "4282": "E14001467",
+    "4418": "E14001603",
+    "4195": "E14001380",
+    "4043": "E14001228",
+    "4384": "E14001569",
+    "4168": "E14001353",
+    "3914": "E14001099",
+    "4441": "S14000109",
+    "4090": "E14001275",
+    "4197": "E14001382",
+    "4303": "E14001488",
+    "3878": "E14001063",
+    "4076": "E14001261",
+    "4207": "E14001392",
+    "3940": "E14001125",
+    "4521": "W07000106",
+    "4433": "N05000013",
+    "4021": "E14001206",
+    "4063": "E14001248",
+    "4226": "E14001411",
+    "4134": "E14001319",
+    "4223": "E14001408",
+    "4273": "E14001458",
+    "4181": "E14001366",
+    "3923": "E14001108",
+    "4276": "E14001461",
+    "3906": "E14001091",
+    "4490": "S14000101",
+    "4104": "E14001289",
+    "4219": "E14001404",
+    "4246": "E14001431",
+    "4448": "S14000111",
+    "4176": "E14001361",
+    "4326": "E14001511",
+    "3882": "E14001067",
+    "4388": "E14001573",
+    "4240": "E14001425",
+    "4526": "W07000111",
+    "4263": "E14001448",
+    "4343": "E14001528",
+    "4165": "E14001350",
+    "4265": "E14001450",
+    "4182": "E14001367",
+    "4079": "E14001264",
+    "3885": "E14001070",
+    "4502": "W07000087",
+    "4287": "E14001472",
+    "4301": "E14001486",
+    "4505": "W07000090",
+    "4056": "E14001241",
+    "4255": "E14001440",
+    "4234": "E14001419",
+    "4132": "E14001317",
+    "4362": "E14001547",
+    "3979": "E14001164",
+    "4245": "E14001430",
+    "4392": "E14001577",
+    "3913": "E14001098",
+    "4009": "E14001194",
+    "4318": "E14001503",
+    "3938": "E14001123",
+    "4509": "W07000094",
+    "3990": "E14001175",
+    "3975": "E14001160",
+    "4304": "E14001489",
+    "4508": "W07000093",
+    "4200": "E14001385",
+    "4113": "E14001298",
+    "4278": "E14001463",
+    "4442": "S14000021",
+    "4174": "E14001359",
+    "4085": "E14001270",
+    "3968": "E14001153",
+    "3953": "E14001138",
+    "4456": "S14000067",
+    "4453": "S14000064",
+    "4171": "E14001356",
+    "4110": "E14001295",
+    "3956": "E14001141",
+    "3905": "E14001090",
+    "4357": "E14001542",
+    "3946": "E14001131",
+    "4437": "N05000017",
+    "4264": "E14001449",
+    "4299": "E14001484",
+    "4518": "W07000103",
+    "4339": "E14001524",
+    "4133": "E14001318",
+    "4008": "E14001193",
+    "4516": "W07000101",
+    "4194": "E14001379",
+    "4108": "E14001293",
+    "3942": "E14001127",
+    "4406": "E14001591",
+    "4039": "E14001224",
+    "4379": "E14001564",
+    "4256": "E14001441",
+    "4522": "W07000107",
+    "4016": "E14001201",
+    "4185": "E14001370",
+    "4501": "W07000086",
+    "4503": "W07000088",
+    "4435": "N05000015",
+    "4208": "E14001393",
+    "4494": "S14000105",
+    "4464": "S14000075",
+    "4333": "E14001518",
+    "4467": "S14000078",
+    "4002": "E14001187",
+    "4082": "E14001267",
+    "3944": "E14001129",
+    "3920": "E14001105",
+    "3960": "E14001145",
+    "4471": "S14000082",
+    "4030": "E14001215",
+    "4423": "N05000003",
+    "4052": "E14001237",
+    "4498": "W07000083",
+    "4360": "E14001545",
+    "4038": "E14001223",
+    "4408": "E14001593",
+    "4224": "E14001409",
+    "4428": "N05000008",
+    "4000": "E14001185",
+    "4322": "E14001507",
+    "4376": "E14001561",
+    "4067": "E14001252",
+    "4192": "E14001377",
+    "4129": "E14001314",
+    "4394": "E14001579",
+    "4329": "E14001514",
+    "4075": "E14001260",
+    "4513": "W07000098",
+    "4186": "E14001371",
+    "4029": "E14001214",
+    "3948": "E14001133",
+    "4396": "E14001581",
+    "4154": "E14001339",
+    "3889": "E14001074",
+    "4209": "E14001394",
+    "3984": "E14001169",
+    "3904": "E14001089",
+    "3964": "E14001149",
+    "4373": "E14001558",
+    "4032": "E14001217",
+    "3949": "E14001134",
+    "4314": "E14001499",
+    "4454": "S14000065",
+    "4150": "E14001335",
+    "4324": "E14001509",
+    "4317": "E14001502",
+    "4500": "W07000085",
+    "4065": "E14001250",
+    "4463": "S14000074",
+    "4094": "E14001279",
+    "4047": "E14001232",
+    "4269": "E14001454",
+    "4212": "E14001397",
+    "4093": "E14001278",
+    "4336": "E14001521",
+    "3937": "E14001122",
+    "4230": "E14001415",
+    "4024": "E14001209",
+    "4399": "E14001584",
+    "4450": "S14000061",
+    "4495": "S14000106",
+    "4347": "E14001532",
+    "4337": "E14001522",
+    "4313": "E14001498",
+    "4414": "E14001599",
+    "4271": "E14001456",
+    "4291": "E14001476",
+    "4402": "E14001587",
+    "4210": "E14001395",
+    "4157": "E14001342",
+    "3903": "E14001088",
+    "4069": "E14001254",
+    "4103": "E14001288",
+    "4238": "E14001423",
+    "4041": "E14001226",
+    "4294": "E14001479",
+    "3961": "E14001146",
+    "4365": "E14001550",
+    "4297": "E14001482",
+    "4022": "E14001207",
+    "3916": "E14001101",
+    "4470": "S14000081",
+    "4344": "E14001529",
+    "4477": "S14000088",
+    "4431": "N05000011",
+    "4127": "E14001312",
+    "4015": "E14001200",
+    "4172": "E14001357",
+    "4390": "E14001575",
+    "4439": "S14000107",
+    "4148": "E14001333",
+    "4184": "E14001369",
+    "4121": "E14001306",
+    "3998": "E14001183",
+    "4130": "E14001315",
+    "4307": "E14001492",
+    "4415": "E14001600",
+    "4354": "E14001539",
+    "4472": "S14000083",
+    "4136": "E14001321",
+    "4040": "E14001225",
+    "4249": "E14001434",
+    "4374": "E14001559",
+    "4459": "S14000070",
+    "4241": "E14001426",
+    "4095": "E14001280",
+    "4232": "E14001417",
+    "4068": "E14001253",
+    "4335": "E14001520",
+    "4086": "E14001271",
+    "4421": "N05000001",
+    "4386": "E14001571",
+    "4180": "E14001365",
+    "4250": "E14001435",
+    "4514": "W07000099",
+    "4355": "E14001540",
+    "4281": "E14001466",
+    "4510": "W07000095",
+    "4476": "S14000087",
+    "4465": "S14000076",
+    "4487": "S14000098",
+    "3918": "E14001103",
+    "3902": "E14001087",
+    "4026": "E14001211",
+    "4175": "E14001360",
+    "4484": "S14000095",
+    "4049": "E14001234",
+    "4293": "E14001478",
+    "4066": "E14001251",
+    "4112": "E14001297",
+    "4480": "S14000091",
+    "4352": "E14001537",
+    "4164": "E14001349",
+    "4020": "E14001205",
+    "4042": "E14001227",
+    "4213": "E14001398",
+    "4050": "E14001235",
+    "4089": "E14001274",
+    "4515": "W07000100",
+    "4138": "E14001323",
+    "4156": "E14001341",
+    "3922": "E14001107",
+    "4469": "S14000080",
+    "4202": "E14001387",
+    "4327": "E14001512",
+    "4481": "S14000092",
+    "3933": "E14001118",
+    "4011": "E14001196",
+    "4446": "S14000048",
+    "4117": "E14001302",
+    "4403": "E14001588",
+    "3958": "E14001143",
+    "4233": "E14001418",
+    "4266": "E14001451",
+    "4391": "E14001576",
+    "4309": "E14001494",
+    "4145": "E14001330",
+    "4295": "E14001480",
+    "4023": "E14001208",
+    "4272": "E14001457",
+    "4220": "E14001405",
+    "4458": "S14000069",
+    "4146": "E14001331",
+    "4116": "E14001301",
+    "4369": "E14001554",
+    "4169": "E14001354",
+    "4361": "E14001546",
+    "4345": "E14001530",
+    "4120": "E14001305",
+    "3951": "E14001136",
+    "4159": "E14001344",
+    "3981": "E14001166",
+    "3915": "E14001100",
+    "4096": "E14001281",
+    "4519": "W07000104",
+    "3931": "E14001116",
+    "4432": "N05000012",
+    "4006": "E14001191",
+    "4231": "E14001416",
+    "4436": "N05000016",
+    "4144": "E14001329",
+    "4504": "W07000089",
+    "3894": "E14001079",
+    "4466": "S14000077",
+    "4228": "E14001413",
+    "4100": "E14001285",
+    "4125": "E14001310",
+    "4118": "E14001303",
+    "4491": "S14000102",
+    "4462": "S14000073",
+    "4422": "N05000002",
+    "4275": "E14001460",
+    "4473": "S14000084",
+    "4251": "E14001436",
+    "4440": "S14000108",
+    "4091": "E14001276",
+    "4109": "E14001294",
+    "4268": "E14001453",
+    "4010": "E14001195",
+    "4102": "E14001287",
+    "4198": "E14001383",
+    "4177": "E14001362",
+    "4237": "E14001422",
+    "4330": "E14001515",
+    "4034": "E14001219",
+    "4098": "E14001283",
+    "3962": "E14001147",
+    "4398": "E14001583",
+    "3965": "E14001150",
+    "3897": "E14001082",
+    "3934": "E14001119",
+    "4288": "E14001473",
+    "4107": "E14001292",
+    "3955": "E14001140",
+    "4037": "E14001222",
+    "4525": "W07000110",
+    "3950": "E14001135",
+    "4128": "E14001313",
+    "4077": "E14001262",
+    "4036": "E14001221",
+    "4122": "E14001307",
+    "4385": "E14001570",
+    "4137": "E14001322",
+    "4461": "S14000072",
+    "4279": "E14001464",
+    "4452": "S14000063",
+    "3947": "E14001132",
+    "4331": "E14001516",
+    "4359": "E14001544",
+    "4289": "E14001474",
+    "4153": "E14001338",
+    "4321": "E14001506",
+    "3925": "E14001110",
+    "4457": "S14000068",
+    "4449": "S14000060",
+    "4445": "S14000045",
+    "4218": "E14001403",
+    "4455": "S14000066",
+    "3886": "E14001071",
+    "4280": "E14001465",
+    "4262": "E14001447",
+    "3912": "E14001097",
+    "4235": "E14001420",
+    "3883": "E14001068",
+    "3994": "E14001179",
+    "4014": "E14001199",
+    "4328": "E14001513",
+    "4346": "E14001531",
+    "3954": "E14001139",
+    "3910": "E14001095",
+    "3898": "E14001083",
+    "4227": "E14001412",
+    "4444": "S14000110",
+    "4320": "E14001505",
+    "3881": "E14001066",
+    "4400": "E14001585",
+    "4092": "E14001277",
+    "4035": "E14001220",
+    "4143": "E14001328",
+    "4511": "W07000096",
+    "3921": "E14001106",
+    "4187": "E14001372",
+    "4527": "W07000112",
+    "4300": "E14001485",
+    "4005": "E14001190",
+    "3919": "E14001104",
+    "4284": "E14001469",
+    "4206": "E14001391",
+    "4167": "E14001352",
+    "4221": "E14001406",
+    "4204": "E14001389",
+    "3893": "E14001078",
+    "4183": "E14001368",
+    "4242": "E14001427",
+    "4349": "E14001534",
+    "4341": "E14001526",
+    "4004": "E14001189",
+    "4152": "E14001337",
+    "3974": "E14001159",
+    "4059": "E14001244",
+    "4416": "E14001601",
+    "4358": "E14001543",
+    "4139": "E14001324",
+    "4239": "E14001424",
+    "3896": "E14001081",
+    "4482": "S14000093",
+    "4474": "S14000085",
+    "3943": "E14001128",
+    "4196": "E14001381",
+    "3995": "E14001180",
+    "4193": "E14001378",
+    "3988": "E14001173",
+    "4055": "E14001240",
+    "4253": "E14001438",
+    "4383": "E14001568",
+    "4334": "E14001519",
+    "4381": "E14001566",
+    "4404": "E14001589",
+    "4072": "E14001257",
+    "4475": "S14000086",
+    "3976": "E14001161",
+    "4258": "E14001443",
+    "4070": "E14001255",
+    "4460": "S14000071",
+    "4236": "E14001421",
+    "4060": "E14001245",
+    "4493": "S14000104",
+    "4413": "E14001598",
+    "3891": "E14001076",
+    "4286": "E14001471",
+    "4417": "E14001602",
+    "4370": "E14001555",
+    "4222": "E14001407",
+    "4017": "E14001202",
+    "4131": "E14001316",
+    "4027": "E14001212",
+    "3899": "E14001084",
+    "4045": "E14001230",
+    "3917": "E14001102",
+    "4507": "W07000092",
+    "4447": "S14000051",
+    "4057": "E14001242",
+    "4483": "S14000094",
+    "4316": "E14001501",
+    "4149": "E14001334",
+    "4430": "N05000010",
+    "4285": "E14001470",
+    "3880": "E14001065",
+    "4368": "E14001553",
+    "4485": "S14000096",
+    "4311": "E14001496",
+    "4426": "N05000006",
+    "4151": "E14001336",
+    "3959": "E14001144",
+    "4087": "E14001272",
+    "4163": "E14001348",
+    "4191": "E14001376",
+    "4229": "E14001414",
+    "4420": "E14001605",
+    "4252": "E14001437",
+    "4306": "E14001491",
+    "4401": "E14001586",
+    "4179": "E14001364",
+    "3892": "E14001077",
+    "4292": "E14001477",
+    "3980": "E14001165",
+    "4407": "E14001592",
+    "4101": "E14001286",
+    "4217": "E14001402",
+    "4382": "E14001567",
+    "4044": "E14001229",
+    "4074": "E14001259",
+    "3967": "E14001152",
+    "4325": "E14001510",
+    "4348": "E14001533",
+    "4031": "E14001216",
+    "4378": "E14001563",
+    "4371": "E14001556",
+    "4225": "E14001410",
+    "3924": "E14001109",
+    "4001": "E14001186",
+    "4061": "E14001246",
+    "4332": "E14001517",
+    "3935": "E14001120",
+    "3900": "E14001085",
+    "4244": "E14001429",
+    "4081": "E14001266",
+    "3888": "E14001073",
+    "4499": "W07000084",
+    "4524": "W07000109",
+    "4393": "E14001578",
+    "3989": "E14001174",
+    "4018": "E14001203",
+    "4323": "E14001508",
+    "3957": "E14001142",
+    "4254": "E14001439",
+    "4283": "E14001468",
+    "4012": "E14001197",
+    "3991": "E14001176",
+    "4488": "S14000099",
+    "4427": "N05000007",
+    "4410": "E14001595",
+    "4478": "S14000089",
+    "4319": "E14001504",
+    "3971": "E14001156",
+    "3992": "E14001177",
+    "4078": "E14001263",
+    "4424": "N05000004",
+    "4261": "E14001446",
+    "4155": "E14001340",
+    "3908": "E14001093",
+    "3963": "E14001148",
+    "4492": "S14000103",
+    "3928": "E14001113",
+    "3952": "E14001137",
+    "4111": "E14001296",
+    "3999": "E14001184",
+    "3932": "E14001117",
+    "3927": "E14001112",
+    "4296": "E14001481",
+    "3907": "E14001092",
+    "4405": "E14001590",
+    "4419": "E14001604",
+    "3987": "E14001172",
+    "4363": "E14001548",
+    "4161": "E14001346",
+    "4140": "E14001325",
+    "4215": "E14001400",
+    "3969": "E14001154",
+    "4274": "E14001459",
+    "4257": "E14001442",
+    "4310": "E14001495",
+    "4479": "S14000090",
+    "4135": "E14001320",
+    "4106": "E14001291",
+    "4199": "E14001384",
+    "4119": "E14001304",
+    "3929": "E14001114",
+    "4259": "E14001444",
+    "4123": "E14001308",
+    "4190": "E14001375",
+    "4434": "N05000014",
+    "3966": "E14001151",
+    "4126": "E14001311",
+    "4071": "E14001256",
+    "3901": "E14001086",
+    "3939": "E14001124",
+    "4520": "W07000105",
+    "4214": "E14001399",
+    "4105": "E14001290",
+    "4013": "E14001198",
+    "4216": "E14001401",
+    "3978": "E14001163",
+    "4298": "E14001483",
+    "4425": "N05000005",
+    "4173": "E14001358",
+    "4305": "E14001490",
+    "4267": "E14001452",
+    "4389": "E14001574",
+    "4062": "E14001247",
+    "4353": "E14001538",
+    "3983": "E14001168",
+    "3977": "E14001162",
+    "4380": "E14001565",
+    "4003": "E14001188",
+    "4260": "E14001445",
+    "4160": "E14001345",
+    "4270": "E14001455",
+    "3993": "E14001178",
+    "4053": "E14001238",
+    "4114": "E14001299",
+    "4315": "E14001500",
+    "4451": "S14000062",
+    "3887": "E14001072",
+    "4051": "E14001236",
+    "3911": "E14001096",
+    "4356": "E14001541",
+    "4141": "E14001326",
+    "4142": "E14001327",
+    "4203": "E14001388",
+    "4375": "E14001560",
+    "4372": "E14001557",
+    "4397": "E14001582",
+    "4350": "E14001535",
+    "3941": "E14001126",
+    "4088": "E14001273",
+    "3986": "E14001171",
+    "4189": "E14001374",
+    "4058": "E14001243",
+    "4338": "E14001523",
+    "4201": "E14001386",
+    "4367": "E14001552",
+    "3982": "E14001167",
+    "3936": "E14001121",
+    "4064": "E14001249",
+    "4124": "E14001309",
+    "4302": "E14001487",
+    "4166": "E14001351",
+    "4188": "E14001373",
+    "4290": "E14001475",
+    "3985": "E14001170",
+    "4248": "E14001433",
+    "4497": "W07000082",
+    "3970": "E14001155",
+    "4277": "E14001462",
+    "4099": "E14001284",
+    "4097": "E14001282",
+    "4028": "E14001213",
+    "3945": "E14001130",
+    "3884": "E14001069",
+    "4019": "E14001204",
+    "4429": "N05000009",
+    "4211": "E14001396",
+    "3890": "E14001075",
+    "4506": "W07000091",
+    "4496": "W07000081",
+    "4247": "E14001432",
+    "4205": "E14001390",
+    "4366": "E14001551",
+    "4046": "E14001231",
+    "4342": "E14001527",
+    "4517": "W07000102",
+    "4170": "E14001355",
+    "4308": "E14001493",
+    "4007": "E14001192",
+    "4048": "E14001233",
+    "4409": "E14001594",
+    "4486": "S14000097",
+    "3909": "E14001094",
+    "3996": "E14001181",
+    "4312": "E14001497",
+    "4387": "E14001572",
+    "4395": "E14001580",
+    "4162": "E14001347",
+    "4412": "E14001597",
+    "4084": "E14001269",
+    "3930": "E14001115",
+    "3973": "E14001158",
+    "4033": "E14001218",
+    "4364": "E14001549",
+    "4512": "W07000097",
+    "4054": "E14001239",
+    "4443": "S14000027",
+    "4523": "W07000108",
+    "4468": "S14000079",
+    "3972": "E14001157",
+    "4080": "E14001265",
+    "4340": "E14001525",
+    "4377": "E14001562",
+    "4147": "E14001332",
+    "4158": "E14001343",
+    "4083": "E14001268",
+    "4178": "E14001363",
+    "4411": "E14001596",
+    "4489": "S14000100",
+    "3879": "E14001064",
+    "3895": "E14001080",
+    "4115": "E14001300",
+    "4351": "E14001536",
+    "3926": "E14001111",
+    "4025": "E14001210",
+    "4243": "E14001428",
+    "3997": "E14001182",
+    "4073": "E14001258",
+    "4438": "N05000018"
+  }
+}

@@ -23,6 +23,7 @@
     "members_api_search": "https://members-api.parliament.uk/api/Members/Search",
     "members_api_base": "https://members-api.parliament.uk/api/Members",
     "constituency_geometry": "https://members-api.parliament.uk/api/Location/Constituency/{constituency_id}/Geometry",
+    "constituency_context_csv": "https://pages.mysociety.org/2025-constituencies/data/parliament_con_2025/latest/parl_constituencies_2025.csv",
     "interests_api": "https://interests-api.parliament.uk/api/v1/Interests",
     "commons_votes_api": "https://commonsvotes-api.parliament.uk/data/divisions.json/search",
     "commons_division_detail": "https://commonsvotes-api.parliament.uk/data/division/{division_id}.json",

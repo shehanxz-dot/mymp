@@ -8,6 +8,8 @@ from pathlib import Path
 from typing import Any
 from xml.sax.saxutils import escape
 
+from .rss import write_all_mp_rss_feeds
+
 SITE_URL = "https://mpcheck.uk"
 
 
@@ -85,6 +87,12 @@ def generate_from_existing_dataset(mps_json_path: Path, public_dir: Path) -> dic
     doc = json.loads(mps_json_path.read_text(encoding="utf-8"))
     mps = doc["mps"]
     ids = [int(m["member_id"]) for m in mps]
-    write_seo_files(ids, public_dir, lastmod=doc.get("metadata", {}).get("generated_at"))
+    gen_at = doc.get("metadata", {}).get("generated_at")
+    write_seo_files(ids, public_dir, lastmod=gen_at)
     seo_idx = write_seo_index(mps, public_dir)
-    return {"urls": len(ids) + 1, "seo_index_bytes": seo_idx.stat().st_size}
+    rss_stats = write_all_mp_rss_feeds(mps, public_dir, generated_at=gen_at)
+    return {
+        "urls": len(ids) + 1,
+        "seo_index_bytes": seo_idx.stat().st_size,
+        "rss_feeds": rss_stats["feeds_written"],
+    }

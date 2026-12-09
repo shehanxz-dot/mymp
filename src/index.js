@@ -93,6 +93,42 @@ function buildMpMeta(mid, mp) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+
+    // Stateless Per-MP RSS 2.0 Feeds: /mp/{id}/feed.xml (with strict 404 on unknown/invalid Member IDs)
+    const feedMatch = url.pathname.match(/^\/mp\/([^/]+)\/feed\.xml$/);
+    if (feedMatch) {
+      const rawFeedId = feedMatch[1];
+      if (!/^\d+$/.test(rawFeedId)) {
+        return new Response("404 Not Found — Invalid Parliament Member ID\n", {
+          status: 404,
+          headers: { "Content-Type": "text/plain; charset=utf-8" },
+        });
+      }
+      const seoIndex = await getSeoIndex(env, url.origin);
+      if (!seoIndex || !seoIndex[rawFeedId]) {
+        return new Response("404 Not Found — Unknown Parliament Member ID\n", {
+          status: 404,
+          headers: { "Content-Type": "text/plain; charset=utf-8" },
+        });
+      }
+      const method = request.method === "HEAD" ? "HEAD" : "GET";
+      const feedResp = await env.ASSETS.fetch(new Request(`${url.origin}/mp/${rawFeedId}/feed.xml`, { method }));
+      const ct = feedResp.headers.get("Content-Type") || "";
+      if (!feedResp.ok || ct.includes("text/html")) {
+        return new Response("404 Not Found — RSS feed unavailable\n", {
+          status: 404,
+          headers: { "Content-Type": "text/plain; charset=utf-8" },
+        });
+      }
+      return new Response(method === "HEAD" ? null : feedResp.body, {
+        status: 200,
+        headers: {
+          "Content-Type": "application/rss+xml; charset=utf-8",
+          "Cache-Control": "public, max-age=3600",
+        },
+      });
+    }
+
     const mpMatch = url.pathname.match(/^\/mp\/(\d+)\/?$/);
 
     // Fetch root HTML from static assets (requesting /index.html triggers a 307 redirect to /)
@@ -109,9 +145,12 @@ export default {
     }
 
     const meta = buildMpMeta(mid, mp);
+    const feedUrl = `${SITE_ORIGIN}/mp/${mid}/feed.xml`;
+    const feedTitle = `${mp.n} — MPCheckUK Updates`;
     const safeJsonLd = JSON.stringify(meta.jsonLd).replace(/</g, "\\u003c");
     const injectedTags = [
       `<link rel="canonical" href="${escapeAttr(meta.canonicalUrl)}" />`,
+      `<link rel="alternate" type="application/rss+xml" title="${escapeAttr(feedTitle)}" href="${escapeAttr(feedUrl)}" />`,
       `<meta property="og:type" content="profile" />`,
       `<meta property="og:site_name" content="MPCheckUK" />`,
       `<meta property="og:title" content="${escapeAttr(meta.title)}" />`,

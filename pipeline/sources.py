@@ -9,6 +9,7 @@ import json
 import logging
 import re
 import time
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -577,6 +578,205 @@ def _geojson_centroid(geometry_obj: dict[str, Any]) -> tuple[float, float] | Non
     lats = [p[0] for p in points]
     lons = [p[1] for p in points]
     return round((min(lats) + max(lats)) / 2.0, 5), round((min(lons) + max(lons)) / 2.0, 5)
+
+
+# Explicit fallback alias map for normalised UK constituency name variants -> canonical ONS PCON24CD or normalised name
+CONSTITUENCY_NAME_ALIASES: dict[str, str] = {
+    "montgomeryshire and glyndwr": "W07000102",
+    "ynys mon": "W07000112",
+    "na h eileanan an iar": "S14000027",
+    "western isles": "S14000027",
+    "kingston upon hull east": "E14001313",
+    "hull east": "E14001313",
+    "kingston upon hull north and cottingham": "E14001314",
+    "hull north and cottingham": "E14001314",
+    "kingston upon hull west and haltemprice": "E14001315",
+    "hull west and haltemprice": "E14001315",
+}
+
+
+def normalize_constituency_name(name: str | None) -> str:
+    """Normalise constituency name (handling accents, ampersands, hyphens, apostrophes, commas, and spacing)."""
+    raw = unicodedata.normalize("NFKD", str(name or ""))
+    ascii_text = "".join(ch for ch in raw if not unicodedata.combining(ch)).lower()
+    ascii_text = ascii_text.replace("&", " and ")
+    ascii_text = re.sub(r"['’`]", "", ascii_text)
+    ascii_text = re.sub(r"[^a-z0-9]+", " ", ascii_text)
+    cleaned = re.sub(r"\s+", " ", ascii_text).strip()
+    if cleaned.startswith("the "):
+        cleaned = cleaned[4:].strip()
+    return cleaned
+
+
+def parse_constituency_context_csv(csv_text: str) -> dict[str, Any]:
+    """Parse ONS / Boundary Commission consolidated constituency CSV (PCON24CD, electorate, area km², density)."""
+    by_gss: dict[str, dict[str, Any]] = {}
+    by_norm_name: dict[str, str] = {}
+
+    reader = csv.DictReader(io.StringIO(csv_text))
+    for row in reader:
+        gss = str(row.get("gss_code") or row.get("PCON24CD") or "").strip().upper()
+        name = str(row.get("name") or row.get("PCON24NM") or "").strip()
+        name_cy = str(row.get("name_cy") or row.get("PCON24NMW") or "").strip()
+        if not gss or not name:
+            continue
+        try:
+            elec_raw = float(row.get("electorate") or 0)
+            area_raw = float(row.get("area") or row.get("area_km2") or 0)
+        except (TypeError, ValueError):
+            continue
+        if elec_raw <= 0 or area_raw <= 0:
+            continue
+
+        electorate = int(round(elec_raw))
+        area_km2 = round(area_raw, 2)
+        density_km2 = round(electorate / area_raw, 1)
+
+        rec = {
+            "gssCode": gss,
+            "name": name,
+            "electorate": electorate,
+            "areaKm2": area_km2,
+            "electorDensityKm2": density_km2,
+        }
+        by_gss[gss] = rec
+        by_norm_name[normalize_constituency_name(name)] = gss
+        if name_cy:
+            by_norm_name[normalize_constituency_name(name_cy)] = gss
+
+    return {"by_gss": by_gss, "by_norm_name": by_norm_name, "by_constituency_id": {}}
+
+
+def resolve_mp_constituency_context(mp: dict[str, Any], lookup: dict[str, Any]) -> dict[str, Any] | None:
+    """Deterministically resolve constituency context:
+    1. Official ONS GSS code (PCON24CD) if present
+    2. Official UK Parliament constituency_id mapping
+    3. Normalised constituency name + explicit alias fallback map
+    """
+    by_gss: dict[str, dict[str, Any]] = lookup.get("by_gss") or {}
+    by_cid: dict[str, str] = lookup.get("by_constituency_id") or {}
+    by_norm: dict[str, str] = lookup.get("by_norm_name") or {}
+
+    raw_gss = str(mp.get("gssCode") or mp.get("gss_code") or "").strip().upper()
+    if raw_gss and raw_gss in by_gss:
+        hit = by_gss[raw_gss]
+        return {
+            "gssCode": hit["gssCode"],
+            "electorate": hit["electorate"],
+            "areaKm2": hit["areaKm2"],
+            "electorDensityKm2": hit["electorDensityKm2"],
+        }
+
+    cid = mp.get("constituency_id")
+    if cid is not None and str(cid) in by_cid:
+        mapped_gss = by_cid[str(cid)]
+        if mapped_gss in by_gss:
+            hit = by_gss[mapped_gss]
+            return {
+                "gssCode": hit["gssCode"],
+                "electorate": hit["electorate"],
+                "areaKm2": hit["areaKm2"],
+                "electorDensityKm2": hit["electorDensityKm2"],
+            }
+
+    norm_name = normalize_constituency_name(mp.get("constituency"))
+    if norm_name:
+        if norm_name in by_norm and by_norm[norm_name] in by_gss:
+            hit = by_gss[by_norm[norm_name]]
+            return {
+                "gssCode": hit["gssCode"],
+                "electorate": hit["electorate"],
+                "areaKm2": hit["areaKm2"],
+                "electorDensityKm2": hit["electorDensityKm2"],
+            }
+        alias_target = CONSTITUENCY_NAME_ALIASES.get(norm_name)
+        if alias_target:
+            if alias_target in by_gss:
+                hit = by_gss[alias_target]
+                return {
+                    "gssCode": hit["gssCode"],
+                    "electorate": hit["electorate"],
+                    "areaKm2": hit["areaKm2"],
+                    "electorDensityKm2": hit["electorDensityKm2"],
+                }
+            if alias_target in by_norm and by_norm[alias_target] in by_gss:
+                hit = by_gss[by_norm[alias_target]]
+                return {
+                    "gssCode": hit["gssCode"],
+                    "electorate": hit["electorate"],
+                    "areaKm2": hit["areaKm2"],
+                    "electorDensityKm2": hit["electorDensityKm2"],
+                }
+
+    return None
+
+
+def fetch_constituency_context(
+    mps: list[dict[str, Any]],
+    cfg: dict[str, Any],
+    snapshot: SnapshotRecorder,
+    offline: bool = False,
+) -> tuple[dict[int, dict[str, Any]], bool]:
+    """Ingest ONS / Boundary Commission constituency context (PCON24CD, electorate, area km², density)."""
+    cache_path = DEFAULT_SNAPSHOTS_DIR.parent / "constituency_context_cache.json"
+    cached_lookup: dict[str, Any] = {"by_gss": {}, "by_norm_name": {}, "by_constituency_id": {}}
+    if cache_path.exists():
+        try:
+            cached_lookup = json.loads(cache_path.read_text(encoding="utf-8"))
+        except (ValueError, OSError):
+            cached_lookup = {"by_gss": {}, "by_norm_name": {}, "by_constituency_id": {}}
+
+    used_fallback = offline
+    lookup = cached_lookup
+
+    if not offline:
+        csv_url = cfg.get("sources", {}).get(
+            "constituency_context_csv",
+            "https://pages.mysociety.org/2025-constituencies/data/parliament_con_2025/latest/parl_constituencies_2025.csv",
+        )
+        try:
+            raw_bytes = _http_get_bytes(csv_url, timeout=25)
+            snapshot.record_bytes(
+                "parl_constituencies_2025.csv",
+                raw_bytes,
+                source_name="ONS / UK Boundary Commissions Consolidated Constituency Dataset (2024)",
+                source_url=csv_url,
+                financial_year="2024 Parliament",
+                licence="Open Government Licence v3.0 / ONS",
+            )
+            parsed = parse_constituency_context_csv(raw_bytes.decode("utf-8-sig", "replace"))
+            if len(parsed["by_gss"]) >= 650:
+                parsed["by_constituency_id"] = dict(cached_lookup.get("by_constituency_id") or {})
+                lookup = parsed
+                used_fallback = False
+            else:
+                used_fallback = True
+        except (urllib.error.URLError, TimeoutError, ValueError, OSError) as exc:
+            logger.warning("Constituency context CSV unavailable (%s); using committed cache.", exc)
+            used_fallback = True
+
+    resolved_by_member: dict[int, dict[str, Any]] = {}
+    cache_dirty = False
+    by_cid = lookup.setdefault("by_constituency_id", {})
+
+    for m in mps:
+        mid = int(m["member_id"])
+        ctx = resolve_mp_constituency_context(m, lookup)
+        if ctx:
+            resolved_by_member[mid] = ctx
+            cid = m.get("constituency_id")
+            if cid is not None and by_cid.get(str(cid)) != ctx["gssCode"]:
+                by_cid[str(cid)] = ctx["gssCode"]
+                cache_dirty = True
+
+    if (not offline) and lookup.get("by_gss") and (cache_dirty or not cache_path.exists()):
+        try:
+            cache_path.parent.mkdir(parents=True, exist_ok=True)
+            cache_path.write_text(json.dumps(lookup, indent=2, ensure_ascii=False), encoding="utf-8")
+        except OSError:
+            pass
+
+    return resolved_by_member, used_fallback
 
 
 def fetch_constituency_coordinates(

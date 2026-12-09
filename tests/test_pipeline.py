@@ -6,6 +6,7 @@ import json
 import sqlite3
 import tempfile
 import unittest
+import xml.etree.ElementTree as ET
 from datetime import date
 from pathlib import Path
 
@@ -21,7 +22,14 @@ from pipeline.peer_analysis import (
     run_peer_comparison,
     was_in_parliament_on_date,
 )
-from pipeline.sources import normalize_contact_platform, normalize_contact_url, parse_member_contacts
+from pipeline.rss import build_mp_rss_xml, escape_rss_text
+from pipeline.sources import (
+    normalize_constituency_name,
+    normalize_contact_platform,
+    normalize_contact_url,
+    parse_member_contacts,
+    resolve_mp_constituency_context,
+)
 from pipeline.validation import validate_pilot_sample
 
 
@@ -428,6 +436,145 @@ class MemberContactHygieneTests(unittest.TestCase):
         self.assertEqual(parsed["constituency_address"], "10 High Street, Exampleton, EX1 2AB")
         self.assertEqual(parsed["website"], "https://janedoemp.uk")
         self.assertEqual(parsed["social_links"], [{"platform": "X (Twitter)", "url": "https://twitter.com/janedoemp"}])
+
+
+class ConstituencyContextAndRssFeedTests(unittest.TestCase):
+    def test_all_650_constituencies_resolve_gss_electorate_area_and_density(self) -> None:
+        root_dir = Path(__file__).resolve().parent.parent
+        mps_doc = json.loads((root_dir / "public" / "data" / "mps.json").read_text(encoding="utf-8"))
+        cache_doc = json.loads((root_dir / "data" / "constituency_context_cache.json").read_text(encoding="utf-8"))
+        mps = mps_doc["mps"]
+        self.assertEqual(len(mps), 650)
+
+        gss_codes = set()
+        for mp in mps:
+            gss = mp.get("gssCode")
+            self.assertIsInstance(gss, str)
+            self.assertRegex(gss, r"^[EWSN]\d{8}$")
+            gss_codes.add(gss)
+            self.assertIsInstance(mp.get("electorate"), int)
+            self.assertGreater(mp["electorate"], 15000)
+            self.assertIsInstance(mp.get("areaKm2"), (int, float))
+            self.assertGreater(mp["areaKm2"], 1.0)
+            self.assertIsInstance(mp.get("electorDensityKm2"), (int, float))
+            self.assertGreater(mp["electorDensityKm2"], 0.5)
+
+        self.assertEqual(len(gss_codes), 650)
+
+        # Verify normalised constituency fallback handles punctuation, accents, and ampersands
+        self.assertEqual(normalize_constituency_name("Montgomeryshire & Glyndŵr"), "montgomeryshire and glyndwr")
+        self.assertEqual(normalize_constituency_name("Weston-super-Mare"), "weston super mare")
+        self.assertEqual(normalize_constituency_name("Queen's Park & Maida Vale"), "queens park and maida vale")
+        resolved = resolve_mp_constituency_context({"constituency": "Montgomeryshire & Glyndŵr"}, cache_doc)
+        self.assertIsNotNone(resolved)
+        self.assertEqual(resolved["gssCode"], "W07000102")
+        alias_resolved = resolve_mp_constituency_context({"constituency": "Western Isles"}, cache_doc)
+        self.assertIsNotNone(alias_resolved)
+        self.assertEqual(alias_resolved["gssCode"], "S14000027")
+
+    def test_rss_xml_escaping_and_valid_rss20_structure(self) -> None:
+        escaped = escape_rss_text("R&D <Budget> \"2025\" 'Test'\x00\x07")
+        self.assertEqual(escaped, "R&amp;D &lt;Budget&gt; &quot;2025&quot; &apos;Test&apos;")
+
+        sample_mp = {
+            "member_id": 9001,
+            "name": "Jane O'Connor & Co",
+            "party": "Labour & Co-operative",
+            "constituency": "Cities of <London> & Westminster",
+            "expenses": {
+                "primary_year": "2025-26",
+                "primary_year_summary": {
+                    "in_office": True,
+                    "discretionary_gbp": 24500.5,
+                    "staffing_gbp": 198000.0,
+                    "demand_led_gbp": 1200.0,
+                    "claim_count": 48,
+                    "latest_claim_date": "2026-03-15",
+                },
+            },
+            "comparison": {
+                "comparison_category": "Within interquartile range",
+                "assigned_band_label": "London",
+            },
+            "edge_cases": {"is_non_sitting": False},
+            "interests": {
+                "items": [
+                    {
+                        "interest_id": 7712,
+                        "is_parent_container": False,
+                        "category": "Gifts & Hospitality",
+                        "summary": "Lecture fee <£500> & travel \"quoted\"",
+                        "amount_gbp": 500.0,
+                        "registration_date": "2026-06-10",
+                        "source_url": "https://members.parliament.uk/member/9001/registeredinterests",
+                    }
+                ]
+            },
+            "votes": [],
+        }
+        sample_act = {
+            "divisions": {
+                "recent": [
+                    {
+                        "division_id": 2501,
+                        "date": "2026-11-20",
+                        "title": "Finance & Budget <No. 2> Bill",
+                        "vote": "Aye",
+                        "aye_count": 320,
+                        "no_count": 180,
+                        "source_url": "https://votes.parliament.uk/votes/commons/division/2501",
+                    }
+                ]
+            },
+            "written_questions": {
+                "recent": [
+                    {
+                        "id": 884422,
+                        "uin": "90123",
+                        "date_tabled": "2026-11-25",
+                        "answering_body": "Department for Science, Innovation & Technology",
+                        "heading": "AI & Open Data <Standards>",
+                        "question_text": "To ask the Secretary of State what assessment has been made of R&D.",
+                        "answer_text": "We publish open datasets under OGL & OPL v3.0.",
+                        "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/90123",
+                    }
+                ]
+            },
+        }
+
+        xml_a = build_mp_rss_xml(sample_mp, activity_doc=sample_act, generated_at="2026-12-09T12:00:00Z")
+        xml_b = build_mp_rss_xml(sample_mp, activity_doc=sample_act, generated_at="2026-12-09T12:00:00Z")
+        self.assertEqual(xml_a, xml_b)
+
+        root = ET.fromstring(xml_a)
+        self.assertEqual(root.tag, "rss")
+        self.assertEqual(root.attrib.get("version"), "2.0")
+        channel = root.find("channel")
+        self.assertIsNotNone(channel)
+
+        items = channel.findall("item")
+        self.assertEqual(len(items), 4)
+        guids = [it.findtext("guid") for it in items]
+        self.assertEqual(
+            set(guids),
+            {
+                "mpcheck-9001-ipsa-2025-26",
+                "mpcheck-9001-interest-7712",
+                "mpcheck-9001-vote-2501",
+                "mpcheck-9001-wq-884422",
+            },
+        )
+        for it in items:
+            guid_el = it.find("guid")
+            self.assertIsNotNone(guid_el)
+            self.assertEqual(guid_el.attrib.get("isPermaLink"), "false")
+            self.assertTrue((it.findtext("pubDate") or "").strip())
+
+        # Spot-check real generated static feeds on disk
+        feed_file = Path(__file__).resolve().parent.parent / "public" / "mp" / "1427" / "feed.xml"
+        self.assertTrue(feed_file.exists())
+        live_root = ET.fromstring(feed_file.read_text(encoding="utf-8"))
+        self.assertEqual(live_root.tag, "rss")
 
 
 if __name__ == "__main__":

@@ -359,6 +359,11 @@
             <tbody>
               <tr>
                 <td><code>2026-12-09</code></td>
+                <td><strong>v2.4</strong></td>
+                <td>Added official constituency context (<strong>registered electorate</strong>, <strong>land area in km&sup2;</strong>, and <strong>elector density</strong>) to every MP profile and spreadsheet export, plus individual <strong>RSS feeds</strong> so readers and journalists can follow updates for any MP in their preferred feed reader.</td>
+              </tr>
+              <tr>
+                <td><code>2026-12-09</code></td>
                 <td><strong>v2.3</strong></td>
                 <td>Added an official <strong>Contact Your MP</strong> card on every MP profile with parliamentary email, constituency office phone and address, and verified website and social links; tucked specialist edge-case filters into a tidy <strong>Advanced filters</strong> drawer; and rewrote release notes in plain English.</td>
               </tr>
@@ -449,6 +454,12 @@
             <tbody>
               <tr>
                 <td><code>2026-12-09</code></td>
+                <td><strong>v2.4</strong></td>
+                <td>Added official post-2024 constituency context (registered electorate, land area in km&sup2;, and elector density) on every MP profile and CSV export, plus per-MP RSS feeds for subscribing to expense, interest, voting, and written-question updates.</td>
+                <td>Published</td>
+              </tr>
+              <tr>
+                <td><code>2026-12-09</code></td>
                 <td><strong>v2.3</strong></td>
                 <td>Added official Contact Your MP cards (email, constituency phone/address, website, and verified social links), moved specialist edge-case filters into a collapsible Advanced filters drawer, and separated plain-English release notes from developer audit notes.</td>
                 <td>Published</td>
@@ -482,6 +493,7 @@
               Full implementation and data-reconciliation log preserved for researchers, journalists, and auditors:
             </p>
             <ul>
+              <li><strong>v2.4 ONS Constituency Join &amp; Stateless RSS 2.0 Feeds:</strong> Deterministically joins post-July 2024 ONS / Boundary Commission constituency records (<code>parliament_con_2025</code>: <code>PCON24CD</code> / <code>gssCode</code>, <code>electorate</code>, <code>areaKm2</code>, and <code>electorDensityKm2</code>) across all 650 sitting MPs via GSS code, Parliament <code>constituency_id</code>, and normalised constituency-name fallback; pre-generates 650 stateless RSS 2.0 XML feeds at <code>/mp/{id}/feed.xml</code> (<code>application/rss+xml; charset=utf-8</code>) with deterministic <code>mpcheck-{id}-{type}-{recordId}</code> GUIDs, Worker <code>&lt;link rel="alternate"&gt;</code> autodiscovery, and strict HTTP 404 handling for invalid Member IDs.</li>
               <li><strong>v2.3 Official Contact Ingestion &amp; Hygiene:</strong> Fetches <code>https://members-api.parliament.uk/api/Members/{id}/Contact</code> strictly by numeric Parliament Member ID; prepends <code>https://</code> when public website/social URLs omit a protocol; maps <code>Twitter</code> / <code>X (formerly Twitter)</code> contact types to <code>X (Twitter)</code>; and enriches Cloudflare Worker <code>Person</code> JSON-LD with cleaned <code>email</code>, <code>telephone</code>, and <code>url</code> properties when published.</li>
               <li><strong>v2.2 Edge SSR &amp; Structured Data:</strong> Cloudflare Worker <code>HTMLRewriter</code> injects server-rendered <code>&lt;title&gt;</code>, <code>&lt;meta name="description"&gt;</code>, canonical tags, Open Graph metadata, header <code>&lt;h1&gt;</code> context, and <code>Person</code> / <code>BreadcrumbList</code> JSON-LD across all 650 <code>/mp/{id}</code> routes, alongside homepage <code>WebSite</code> + <code>FAQPage</code> JSON-LD, <code>/sitemap.xml</code> (651 URLs), <code>/llms.txt</code>, and <code>/.well-known/ard.json</code> (ARD v0.91).</li>
               <li><strong>v2.1 Parliamentary Activity Joins:</strong> Joined strictly on numeric Member ID across <code>commonsvotes-api.parliament.uk</code> (eligible division windows bounded by continuous Commons service start), <code>questions-statements-api.parliament.uk</code> (with HTML-sanitised ministerial answer text), and <code>committees-api.parliament.uk</code>.</li>

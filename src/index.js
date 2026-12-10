@@ -438,7 +438,8 @@ export default {
       }
       const isHead = request.method === "HEAD";
       const accept = request.headers.get("Accept") || "";
-      const wantsHtmlPreview = accept.includes("text/html");
+      const formatParam = (url.searchParams.get("format") || "").toLowerCase();
+      const wantsHtmlPreview = accept.includes("text/html") && formatParam !== "xml";
 
       // Fetch static feed.xml via GET when rendering HTML preview, or preserve HEAD for RSS readers
       const assetMethod = wantsHtmlPreview ? "GET" : isHead ? "HEAD" : "GET";

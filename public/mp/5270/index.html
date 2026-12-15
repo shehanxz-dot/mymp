@@ -645,29 +645,27 @@
       </div>
       <div class="footer-meta">
         <span>MPCheckUK &mdash; MP Spending in Context &middot; Non-partisan UK civic transparency reference</span>
-        <span>Last Sync: 15 Dec 2026 UTC</span>
+        <span>Data Updated: 15 Dec 2026 UTC</span>
         <span>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 &middot; IPSA Publication Terms &middot; <a href="/#contact">Corrections &amp; Contact</a></span>
       </div>
     </div>
   </footer>
 
-  <div id="shareCardModal" class="modal-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="shareCardModalTitle">
-    <div class="modal-card">
-      <div class="modal-head">
-        <h2 id="shareCardModalTitle" style="margin: 0;">MP Context Share Card (1200×630 PNG)</h2>
-        <button type="button" id="closeShareModalBtn" class="btn-secondary" aria-label="Close share card modal">✕ Close</button>
-      </div>
-      <p class="kpi-sub" style="margin-top: 0;">Neutral graphic summary derived from official IPSA &amp; UK Parliament data.</p>
-      <div class="share-canvas-wrap">
-        <canvas id="shareCardCanvas" width="1200" height="630"></canvas>
-      </div>
+  <dialog id="shareModal" class="civic-modal" aria-labelledby="shareModalTitle">
+    <div class="modal-header">
+      <h2 id="shareModalTitle">MPCheckUK Neutral Summary Card (1200&times;630 PNG)</h2>
+      <button type="button" id="closeShareModalBtn" class="btn-secondary" aria-label="Close dialog">Close</button>
+    </div>
+    <div class="modal-body">
+      <img id="sharePreviewImg" class="share-preview-img" alt="Neutral factual summary card preview for the selected MP" />
+      <canvas id="shareCanvas" width="1200" height="630" hidden></canvas>
       <div class="modal-actions">
-        <button type="button" id="downloadSharePngBtn" class="btn-primary">Download PNG</button>
-        <button type="button" id="copyShareImageBtn" class="btn-secondary">Copy Image to Clipboard</button>
-        <button type="button" id="copyShareLinkBtn" class="btn-secondary">Copy MP Permalink</button>
+        <button type="button" id="downloadSharePngBtn" class="btn-secondary">Download PNG Card</button>
+        <button type="button" id="copyShareImageBtn" class="btn-secondary">Copy Card Image</button>
+        <button type="button" id="copyShareTextBtn" class="btn-secondary">Copy Factual Summary Text</button>
       </div>
     </div>
-  </div>
+  </dialog>
 
   <div id="infoTipPopover" class="info-tip-popover" role="tooltip" hidden></div>
   <div id="toast" class="toast" hidden role="status" aria-live="polite"></div>

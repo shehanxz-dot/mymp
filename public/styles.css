@@ -2341,4 +2341,9 @@ dialog.civic-modal::backdrop {
   .search-form {
     flex-direction: column;
   }
+  .data-banner-line,
+  pre.api-examples-pre {
+    overflow-x: auto;
+    max-width: 100%;
+  }
 }

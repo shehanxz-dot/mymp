@@ -1207,10 +1207,10 @@
             <ul>
               <li><strong>v2.4 ONS Constituency Join &amp; Stateless RSS 2.0 Feeds:</strong> Deterministically joins post-July 2024 ONS / Boundary Commission constituency records (<code>parliament_con_2025</code>: <code>PCON24CD</code> / <code>gssCode</code>, <code>electorate</code>, <code>areaKm2</code>, and <code>electorDensityKm2</code>) across all sitting MPs via GSS code, Parliament <code>constituency_id</code>, and normalised constituency-name fallback; pre-generates individual stateless RSS 2.0 XML feeds at <code>/mp/{id}/feed.xml</code> (<code>application/rss+xml; charset=utf-8</code>) with deterministic <code>mpcheck-{id}-{type}-{recordId}</code> GUIDs, Worker <code>&lt;link rel="alternate"&gt;</code> autodiscovery, and strict HTTP 404 handling for invalid Member IDs.</li>
               <li><strong>v2.3 Official Contact Ingestion &amp; Hygiene:</strong> Fetches <code>https://members-api.parliament.uk/api/Members/{id}/Contact</code> strictly by numeric Parliament Member ID; prepends <code>https://</code> when public website/social URLs omit a protocol; maps <code>Twitter</code> / <code>X (formerly Twitter)</code> contact types to <code>X (Twitter)</code>; and enriches Cloudflare Worker <code>Person</code> JSON-LD with cleaned <code>email</code>, <code>telephone</code>, and <code>url</code> properties when published.</li>
-              <li><strong>v2.2 Edge SSR &amp; Structured Data:</strong> Cloudflare Worker <code>HTMLRewriter</code> injects server-rendered <code>&lt;title&gt;</code>, <code>&lt;meta name="description"&gt;</code>, canonical tags, Open Graph metadata, header <code>&lt;h1&gt;</code> context, and <code>Person</code> / <code>BreadcrumbList</code> JSON-LD across all sitting <code>/mp/{id}</code> routes, alongside homepage <code>WebSite</code> + <code>FAQPage</code> JSON-LD, <code>/sitemap.xml</code>, <code>/llms.txt</code>, and <code>/.well-known/ard.json</code> (ARD v0.91).</li>
+              <li><strong>v2.2–v2.7.1 Pre-Rendered Static Architecture &amp; Structured Data:</strong> Build-time static pre-rendering generates full HTML for <code>/</code>, <code>/methodology.html</code>, <code>/directory/</code> (A–Z, party, and distance-band hubs), and all sitting <code>/mp/{id}</code> profiles with canonical tags, Open Graph metadata (1200&times;630 PNGs), and <code>Person</code> / <code>BreadcrumbList</code> JSON-LD, alongside homepage <code>WebSite</code> + <code>FAQPage</code> JSON-LD, <code>/sitemap.xml</code>, <code>/llms.txt</code>, and <code>/.well-known/ard.json</code> (ARD v0.91).</li>
               <li><strong>v2.1 Parliamentary Activity Joins:</strong> Joined strictly on numeric Member ID across <code>commonsvotes-api.parliament.uk</code> (eligible division windows bounded by continuous Commons service start), <code>questions-statements-api.parliament.uk</code> (with HTML-sanitised ministerial answer text), and <code>committees-api.parliament.uk</code>.</li>
               <li><strong>v2.0 IPSA Reconciliation &amp; Sensitivity Checks:</strong> Multi-year IPSA claim rows reconciled to &le; &pound;0.01 against annual <code>totalSpend</code> CSV releases; distance-band sensitivity re-tested at 20 / 85 / 220 miles to flag boundary-unstable constituencies; £0.00 drawn salary verified for abstentionist Sinn F&eacute;in MPs; and <code>www.parliament.uk</code> HTML HTTP 403 scraping blocks documented with official rectifications sourced via <code>interests-api.parliament.uk</code>.</li>
-              <li><strong>Zero-Tracking Static Architecture &amp; Monthly CI:</strong> Zero cookies, analytics beacons, or third-party tracking scripts; a scheduled automated workflow runs on the 1st of each month at 04:00 UTC, executes unit tests, deploys static assets, and commits refreshed JSON snapshots.</li>
+              <li><strong>Zero-Tracking Static Architecture &amp; Daily CI:</strong> Zero cookies, analytics beacons, or third-party tracking scripts; a scheduled automated workflow checks upstream UK Parliament and IPSA release markers daily at 04:00 UTC (with weekly Monday contact checks) and only rebuilds, runs tests, deploys static assets, and commits refreshed JSON snapshots when data changes.</li>
             </ul>
           </div>
         </details>
@@ -1331,15 +1331,15 @@
     </div>
   </footer>
 
-  <!-- Neutral 1200x675 PNG Share Card Modal -->
+  <!-- Neutral 1200x630 PNG Share Card Modal -->
   <dialog id="shareModal" class="civic-modal" aria-labelledby="shareModalTitle">
     <div class="modal-header">
-      <h2 id="shareModalTitle">MPCheckUK Neutral Summary Card (1200&times;675 PNG)</h2>
+      <h2 id="shareModalTitle">MPCheckUK Neutral Summary Card (1200&times;630 PNG)</h2>
       <button type="button" id="closeShareModalBtn" class="btn-secondary" aria-label="Close dialog">Close</button>
     </div>
     <div class="modal-body">
       <img id="sharePreviewImg" class="share-preview-img" alt="Neutral factual summary card preview for the selected MP" />
-      <canvas id="shareCanvas" width="1200" height="675" hidden></canvas>
+      <canvas id="shareCanvas" width="1200" height="630" hidden></canvas>
       <div class="modal-actions">
         <button type="button" id="downloadSharePngBtn" class="btn-secondary">Download PNG Card</button>
         <button type="button" id="copyShareImageBtn" class="btn-secondary">Copy Card Image</button>

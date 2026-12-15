@@ -1,0 +1,98 @@
+/**
+ * Reusable headless Playwright end-to-end smoke test for MPCheckUK.
+ * Usage: node scripts/smoke_e2e.mjs [baseUrl]
+ * Defaults to https://mpcheck.uk
+ */
+
+import assert from "node:assert/strict";
+
+const BASE_URL = (process.argv[2] || "https://mpcheck.uk").replace(/\/+$/, "");
+
+let chromium;
+try {
+  ({ chromium } = await import("playwright"));
+} catch {
+  console.log("SKIP: playwright is not installed (install with `npm i -D playwright && npx playwright install chromium`).");
+  process.exit(0);
+}
+
+const errors = [];
+const browser = await chromium.launch({ headless: true });
+
+try {
+  const context = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+  const page = await context.newPage();
+  page.on("pageerror", (err) => errors.push(`pageerror: ${err.message}`));
+  page.on("console", (msg) => {
+    if (msg.type() === "error") errors.push(`console.error: ${msg.text()}`);
+  });
+
+  // 1. Homepage: leader cards (#1427, #467), main-grid MP card, and View MP Profile link
+  await page.goto(`${BASE_URL}/`, { waitUntil: "networkidle" });
+  assert.equal(await page.locator("#featuredLeadersGrid .leader-card").count(), 8);
+  await page.locator('#featuredLeadersGrid .leader-card[data-member-id="1427"]').click();
+  await page.waitForSelector("#view-profile:not([hidden])");
+  await page.locator("#backToDirectoryBtn").click();
+  await page.waitForSelector("#view-directory:not([hidden])");
+
+  await page.locator('#featuredLeadersGrid .leader-card[data-member-id="467"] .card-profile-link').click();
+  await page.waitForSelector("#view-profile:not([hidden])");
+  await page.locator("#backToDirectoryBtn").click();
+
+  await page.locator("#mpGrid .mp-card").first().click();
+  await page.waitForSelector("#view-profile:not([hidden])");
+  await page.locator("#backToDirectoryBtn").click();
+
+  // 2. Postcode search (NW6, M2 5DB)
+  for (const pc of ["NW6", "M2 5DB"]) {
+    await page.fill("#searchInput", pc);
+    await page.click('#searchForm button[type="submit"]');
+    await page.waitForTimeout(400);
+    await page.click("#clearSearchBtn");
+  }
+
+  // 3. Direct /mp/1427 controls: Show All interests, activity tabs, expandable WQ answer, Copy RSS URL, share modal, theme toggle
+  await page.goto(`${BASE_URL}/mp/1427`, { waitUntil: "networkidle" });
+  const showAllBtn = page.locator("#toggleInterestsBtn");
+  if ((await showAllBtn.count()) > 0) await showAllBtn.click();
+
+  const wqTab = page.locator('[data-activity-tab="questions"]');
+  if ((await wqTab.count()) > 0) {
+    await wqTab.click();
+    const firstAns = page.locator("#activityTabPanel details summary").first();
+    if ((await firstAns.count()) > 0) await firstAns.click();
+  }
+  const commTab = page.locator('[data-activity-tab="committees"]');
+  if ((await commTab.count()) > 0) await commTab.click();
+  const votesTab = page.locator('[data-activity-tab="votes"]');
+  if ((await votesTab.count()) > 0) await votesTab.click();
+
+  const copyRssBtn = page.locator("#copyRssFeedBtn");
+  if ((await copyRssBtn.count()) > 0) await copyRssBtn.click();
+
+  await page.locator("#openShareCardBtn").click();
+  await page.waitForSelector("#shareModal[open]");
+  await page.keyboard.press("Escape");
+  assert.equal(await page.locator("#shareModal[open]").count(), 0);
+
+  await page.locator("#themeToggleBtn").click();
+
+  // 4. /directory/ -> Compare MPs
+  await page.goto(`${BASE_URL}/directory/`, { waitUntil: "networkidle" });
+  await page.locator('a.nav-btn[href="/#compare"]').click();
+  await page.waitForSelector("#view-compare:not([hidden])");
+  assert.equal(await page.locator("#view-directory:not([hidden])").count(), 0);
+
+  // 5. 375x812 mobile horizontal overflow check
+  await page.setViewportSize({ width: 375, height: 812 });
+  for (const route of ["/", "/directory/", "/mp/1427", "/methodology.html"]) {
+    await page.goto(`${BASE_URL}${route}`, { waitUntil: "networkidle" });
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth > 375);
+    assert.equal(overflow, false, `Horizontal overflow detected at 375px on ${route}`);
+  }
+
+  assert.deepEqual(errors, [], `Console/page errors detected:\n${errors.join("\n")}`);
+  console.log(`PASS: Headless smoke suite succeeded against ${BASE_URL}`);
+} finally {
+  await browser.close();
+}

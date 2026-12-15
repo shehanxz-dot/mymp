@@ -192,11 +192,15 @@
     pop.style.left = `${Math.round(left)}px`;
   }
 
-  function hideInfoTip() {
+  function hideInfoTip(restoreFocus = false) {
     const pop = els.infoTipPopover;
     if (!pop) return;
+    const trigger = pop._trigger;
     pop.hidden = true;
     pop._trigger = null;
+    if (restoreFocus && trigger && typeof trigger.focus === "function") {
+      trigger.focus();
+    }
   }
 
   function csvEscape(val) {
@@ -1843,7 +1847,7 @@
   }
 
   function renderCompareView() {
-    if (!state.dataset) return;
+    if (!state.dataset || !els.compareSelectA || !els.compareSelectB || !els.compareResult) return;
     const mpA = state.dataset.mps.find((m) => String(m.member_id) === els.compareSelectA.value);
     const mpB = state.dataset.mps.find((m) => String(m.member_id) === els.compareSelectB.value);
     if (!mpA || !mpB) return;
@@ -2022,7 +2026,7 @@
     `;
   }
 
-  /* Neutral 1200x675 PNG Share Card */
+  /* Neutral 1200x630 PNG Share Card */
   function wrapText(ctx, text, x, y, maxW, lineH) {
     const words = text.split(/\s+/);
     let line = "";
@@ -2188,9 +2192,9 @@
       history.replaceState(null, "", "/#about-methodology");
     });
 
-    els.searchInput.addEventListener("input", () => {
+    els.searchInput?.addEventListener("input", () => {
       const val = els.searchInput.value;
-      els.clearSearchBtn.hidden = val.length === 0;
+      if (els.clearSearchBtn) els.clearSearchBtn.hidden = val.length === 0;
       state.filters.query = val;
       state.currentPage = 1;
       if (state.currentView !== "directory" && !UK_FULL_POSTCODE_REGEX.test(val.trim()) && !UK_OUTCODE_REGEX.test(val.trim())) {
@@ -2200,20 +2204,20 @@
       renderDirectory();
     });
 
-    els.clearSearchBtn.addEventListener("click", () => {
-      els.searchInput.value = "";
+    els.clearSearchBtn?.addEventListener("click", () => {
+      if (els.searchInput) els.searchInput.value = "";
       els.clearSearchBtn.hidden = true;
-      els.postcodeStatus.hidden = true;
+      if (els.postcodeStatus) els.postcodeStatus.hidden = true;
       state.filters.query = "";
       state.currentPage = 1;
       syncFiltersToUrl();
       renderDirectory();
-      els.searchInput.focus();
+      els.searchInput?.focus();
     });
 
-    els.searchForm.addEventListener("submit", async (e) => {
+    els.searchForm?.addEventListener("submit", async (e) => {
       e.preventDefault();
-      const q = els.searchInput.value.trim();
+      const q = (els.searchInput?.value || "").trim();
       if (!q) return;
       const handled = await handlePostcodeLookup(q);
       if (!handled) {
@@ -2226,24 +2230,24 @@
     document.querySelectorAll(".postcode-chip").forEach((chip) => {
       chip.addEventListener("click", () => {
         const pc = chip.dataset.postcode || "";
-        els.searchInput.value = pc;
-        els.clearSearchBtn.hidden = false;
+        if (els.searchInput) els.searchInput.value = pc;
+        if (els.clearSearchBtn) els.clearSearchBtn.hidden = false;
         handlePostcodeLookup(pc);
       });
     });
 
     const onFilterChange = () => {
-      state.filters.peerState = els.stateFilter.value;
-      state.filters.band = els.bandFilter.value;
-      state.filters.party = els.partyFilter.value;
+      state.filters.peerState = els.stateFilter?.value || "All";
+      state.filters.band = els.bandFilter?.value || "All";
+      state.filters.party = els.partyFilter?.value || "All";
       state.currentPage = 1;
       updateFilterControlsUi();
       syncFiltersToUrl();
       renderDirectory();
     };
-    els.stateFilter.addEventListener("change", onFilterChange);
-    els.bandFilter.addEventListener("change", onFilterChange);
-    els.partyFilter.addEventListener("change", onFilterChange);
+    els.stateFilter?.addEventListener("change", onFilterChange);
+    els.bandFilter?.addEventListener("change", onFilterChange);
+    els.partyFilter?.addEventListener("change", onFilterChange);
 
     const bindToggleFilter = (btn, key) => {
       btn?.addEventListener("click", () => {
@@ -2261,7 +2265,7 @@
       bindToggleFilter(btn, btn.dataset.advFilter);
     });
 
-    els.resetFiltersBtn.addEventListener("click", () => {
+    els.resetFiltersBtn?.addEventListener("click", () => {
       state.filters = {
         query: "",
         peerState: "All",
@@ -2275,7 +2279,7 @@
         highCo2: false,
       };
       state.currentPage = 1;
-      els.postcodeStatus.hidden = true;
+      if (els.postcodeStatus) els.postcodeStatus.hidden = true;
       updateFilterControlsUi();
       if (els.advancedFiltersDrawer) {
         els.advancedFiltersDrawer.open = false;
@@ -2334,28 +2338,33 @@
       if (card) openProfile(card.dataset.memberId);
     });
 
-    els.backToDirectoryBtn.addEventListener("click", () => showView("directory"));
+    els.backToDirectoryBtn?.addEventListener("click", () => showView("directory"));
 
-    els.compareThisMpBtn.addEventListener("click", () => {
-      if (state.selectedMp) {
+    els.compareThisMpBtn?.addEventListener("click", () => {
+      if (state.selectedMp && els.compareSelectA) {
         els.compareSelectA.value = String(state.selectedMp.member_id);
       }
       showView("compare");
     });
 
-    els.openShareCardBtn.addEventListener("click", () => {
+    els.openShareCardBtn?.addEventListener("click", () => {
       if (state.selectedMp) openShareModal(state.selectedMp);
     });
 
-    els.compareSelectA.addEventListener("change", renderCompareView);
-    els.compareSelectB.addEventListener("change", renderCompareView);
+    els.compareSelectA?.addEventListener("change", renderCompareView);
+    els.compareSelectB?.addEventListener("change", renderCompareView);
 
-    els.closeShareModalBtn.addEventListener("click", () => els.shareModal.close());
-    els.shareModal.addEventListener("click", (e) => {
+    els.closeShareModalBtn?.addEventListener("click", () => els.shareModal?.close());
+    els.shareModal?.addEventListener("click", (e) => {
       if (e.target === els.shareModal) els.shareModal.close();
     });
+    els.shareModal?.addEventListener("close", () => {
+      if (typeof els.openShareCardBtn?.focus === "function") {
+        els.openShareCardBtn.focus();
+      }
+    });
 
-    els.downloadSharePngBtn.addEventListener("click", () => {
+    els.downloadSharePngBtn?.addEventListener("click", () => {
       if (!state.lastShareBlob) return;
       const url = URL.createObjectURL(state.lastShareBlob);
       const a = document.createElement("a");
@@ -2368,7 +2377,7 @@
       showToast(`Downloaded ${state.lastShareFilename}`);
     });
 
-    els.copyShareImageBtn.addEventListener("click", async () => {
+    els.copyShareImageBtn?.addEventListener("click", async () => {
       if (!state.lastShareBlob) return;
       try {
         if (navigator.clipboard && window.ClipboardItem) {
@@ -2385,7 +2394,7 @@
       }
     });
 
-    els.copyShareTextBtn.addEventListener("click", async () => {
+    els.copyShareTextBtn?.addEventListener("click", async () => {
       if (!state.selectedMp) return;
       await navigator.clipboard?.writeText(state.selectedMp.templated_summary);
       showToast("Copied factual summary text to clipboard.");
@@ -2424,7 +2433,7 @@
       if (e.target.closest(".info-tip-btn")) hideInfoTip();
     });
     document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") hideInfoTip();
+      if (e.key === "Escape") hideInfoTip(true);
     });
     window.addEventListener("scroll", hideInfoTip, { passive: true });
 
@@ -2595,9 +2604,13 @@
 
       routeFromLocation(true);
     } catch (err) {
-      els.dataBannerText.textContent = `Unable to load official dataset (${err.message}).`;
-      els.directoryEmpty.hidden = false;
-      els.directoryEmpty.textContent = "Failed to load /data/mps.json. Ensure serve.py is running.";
+      if (els.dataBannerText) {
+        els.dataBannerText.textContent = `Unable to load official dataset (${err.message}).`;
+      }
+      if (els.directoryEmpty) {
+        els.directoryEmpty.hidden = false;
+        els.directoryEmpty.textContent = "Failed to load /data/mps.json. Ensure serve.py is running.";
+      }
     }
   }
 

@@ -160,6 +160,12 @@ def build_methodology_html(
         f"<strong>{_esc(lbl)}:</strong> {_esc(str(ts)[:10])}" for lbl, ts in source_dates if ts
     )
 
+    def _fmt_gbp(val: Any) -> str:
+        num = float(val or 0)
+        if num < 0:
+            return f"-&pound;{abs(num):,.2f}"
+        return f"&pound;{num:,.2f}"
+
     by_year = recon.get("by_year") or {}
     recon_rows_list = []
     for fy in sorted(by_year.keys()):
@@ -167,13 +173,13 @@ def build_methodology_html(
         recon_rows_list.append(
             "<tr>"
             f"<td><strong>{_esc(fy)}</strong></td>"
-            f"<td class=\"num-cell\">{int(r.get('members_in_total_spend') or 0):,}</td>"
-            f"<td class=\"num-cell\">&pound;{float(r.get('official_office_gbp') or 0):,.2f}</td>"
-            f"<td class=\"num-cell\">&pound;{float(r.get('office_diff_gbp') or 0):,.2f}</td>"
-            f"<td class=\"num-cell\">&pound;{float(r.get('official_accommodation_gbp') or 0):,.2f}</td>"
-            f"<td class=\"num-cell\">&pound;{float(r.get('accommodation_diff_gbp') or 0):,.2f}</td>"
-            f"<td class=\"num-cell\">&pound;{float(r.get('official_staffing_gbp') or 0):,.2f}</td>"
-            f"<td class=\"num-cell\">&pound;{float(r.get('staffing_diff_gbp') or 0):,.2f}</td>"
+            f"<td class=\"num-cell\">{int(r.get('total_spend_mp_count') or 0):,}</td>"
+            f"<td class=\"num-cell\">{_fmt_gbp(r.get('office_spend_total_spend_gbp'))}</td>"
+            f"<td class=\"num-cell\">{_fmt_gbp(r.get('office_diff_gbp'))}</td>"
+            f"<td class=\"num-cell\">{_fmt_gbp(r.get('accommodation_spend_total_spend_gbp'))}</td>"
+            f"<td class=\"num-cell\">{_fmt_gbp(r.get('accommodation_diff_gbp'))}</td>"
+            f"<td class=\"num-cell\">{_fmt_gbp(r.get('staffing_total_spend_gbp'))}</td>"
+            f"<td class=\"num-cell\">{_fmt_gbp(r.get('staffing_diff_gbp'))}</td>"
             "</tr>"
         )
     recon_rows_html = "\n              ".join(recon_rows_list)

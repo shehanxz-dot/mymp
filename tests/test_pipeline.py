@@ -727,6 +727,41 @@ class PrerenderMethodologyAndSitemapV25Tests(unittest.TestCase):
             self.assertNotIn(forbidden, self.methodology_html.lower())
             self.assertNotIn(forbidden, self.index_html.lower())
 
+    def test_methodology_reconciliation_matches_json(self) -> None:
+        meth_doc = json.loads((self.public_dir / "data" / "methodology.json").read_text(encoding="utf-8"))
+        by_year = (meth_doc.get("reconciliation_against_ipsa_total_spend") or {}).get("by_year") or {}
+        self.assertGreater(len(by_year), 0)
+
+        tbl_m = re.search(
+            r"Official IPSA Total Spend Reconciliation.*?<tbody>(.*?)</tbody>",
+            self.methodology_html,
+            re.S,
+        )
+        self.assertIsNotNone(tbl_m)
+        tbody = tbl_m.group(1)
+        self.assertNotIn("&pound;-", tbody)
+
+        def fmt_gbp(val: float) -> str:
+            num = float(val or 0)
+            return f"-&pound;{abs(num):,.2f}" if num < 0 else f"&pound;{num:,.2f}"
+
+        rows = re.findall(r"<tr>(.*?)</tr>", tbody, re.S)
+        self.assertEqual(len(rows), len(by_year))
+        for fy, r in sorted(by_year.items()):
+            mp_count = int(r["total_spend_mp_count"])
+            self.assertGreater(mp_count, 0)
+            expected_row = (
+                f"<td><strong>{fy}</strong></td>"
+                f'<td class="num-cell">{mp_count:,}</td>'
+                f'<td class="num-cell">{fmt_gbp(r["office_spend_total_spend_gbp"])}</td>'
+                f'<td class="num-cell">{fmt_gbp(r["office_diff_gbp"])}</td>'
+                f'<td class="num-cell">{fmt_gbp(r["accommodation_spend_total_spend_gbp"])}</td>'
+                f'<td class="num-cell">{fmt_gbp(r["accommodation_diff_gbp"])}</td>'
+                f'<td class="num-cell">{fmt_gbp(r["staffing_total_spend_gbp"])}</td>'
+                f'<td class="num-cell">{fmt_gbp(r["staffing_diff_gbp"])}</td>'
+            )
+            self.assertIn(expected_row, tbody)
+
     def test_sitemap_matches_derived_url_count_and_includes_directory(self) -> None:
         mps_doc = json.loads((self.public_dir / "data" / "mps.json").read_text(encoding="utf-8"))
         dir_urls = get_directory_urls(mps_doc)

@@ -923,3 +923,203 @@ test("Initial /#compare route hint prevents Browse MPs flash before data loads",
   for (const res of fetchResolvers) res({ ok: false, status: 500 });
   await initPromise;
 });
+
+test("Clicking leader cards, directory MP cards, and View MP Profile links opens MP profile without throwing", async () => {
+  const speakerMp = {
+    member_id: 467,
+    name: "Sir Lindsay Hoyle",
+    party: "Speaker",
+    constituency: "Chorley",
+    distance_from_westminster_miles: 185,
+    thumbnail_url: "",
+    salary: { salary_year: "2025-26", base_salary_gbp: 98599, additional_salary_gbp: 75000, is_standard_default: false },
+    edge_cases: { current_seat_start_date: "1997-05-01", eligible_for_peer_comparison: false, is_speaker_or_deputy: true },
+    comparison: {
+      comparison_category: "Not enough data to compare",
+      assigned_band_label: null,
+      primary_band_candidate: "100–250 Miles",
+      percentile_rank: null,
+      peer_group_stats: null,
+      note: "Speaker or Deputy Speaker (separate parliamentary office arrangements; excluded from standard MP peer comparison)",
+    },
+    expenses: {
+      primary_year: "2025-26",
+      primary_year_summary: { financial_year: "2025-26", discretionary_gbp: 20000, staffing_gbp: 150000, demand_led_gbp: 0, claim_count: 5, in_office: true, is_complete_year: true },
+      multi_year: [{ financial_year: "2025-26", discretionary_gbp: 20000, staffing_gbp: 150000, demand_led_gbp: 0, claim_count: 5, in_office: true, is_complete_year: true }],
+      one_off_drivers: [],
+    },
+    interests: { total_declared_gbp: 0, entry_count_counted: 0, register_period: "2024-26", items: [] },
+    activity_summary: { divisions_participated: 0, eligible_divisions: 0, written_questions_total: 0, active_committee_count: 0 },
+    committee_memberships: [],
+    votes: [],
+    source_links: { parliament_profile: "https://members.parliament.uk/member/467", financial_interests: "https://members.parliament.uk/member/467/registeredinterests" },
+  };
+  const gridMp = {
+    ...speakerMp,
+    member_id: 5142,
+    name: "Abtisam Mohamed",
+    party: "Labour",
+    constituency: "Sheffield Central",
+    edge_cases: { current_seat_start_date: "2024-07-04", eligible_for_peer_comparison: true, is_speaker_or_deputy: false },
+    comparison: {
+      comparison_category: "Within interquartile range",
+      assigned_band_label: "100–250 Miles",
+      primary_band_candidate: "100–250 Miles",
+      percentile_rank: 67,
+      peer_group_stats: { peer_count: 100, q25_gbp: 20000, median_gbp: 25000, q75_gbp: 30000, iqr_gbp: 10000, min_gbp: 5000, max_gbp: 45000, p90_gbp: 38000 },
+    },
+  };
+
+  // Verify Speaker leader card markup
+  const speakerCardHtml = tpl.renderLeaderCardHtml(speakerMp);
+  assert.ok(speakerCardHtml.includes("Speaker of the House"));
+  assert.ok(speakerCardHtml.includes("party-speaker"));
+  assert.ok(speakerCardHtml.includes("Speaker (excluded)"));
+  assert.ok(speakerCardHtml.includes('href="/mp/467"'));
+
+  const listeners = new Map();
+  const makeSimpleEl = (id) => {
+    const el = {
+      id,
+      hidden: id === "view-profile",
+      disabled: false,
+      open: false,
+      value: "All",
+      textContent: "",
+      innerHTML: "",
+      options: [],
+      dataset: {},
+      style: {},
+      classList: { add() {}, remove() {}, toggle() {}, contains: () => false },
+      setAttribute() {},
+      removeAttribute() {},
+      querySelector: () => null,
+      querySelectorAll: () => [],
+      addEventListener(evt, fn) {
+        if (!listeners.has(id)) listeners.set(id, new Map());
+        listeners.get(id).set(evt, fn);
+      },
+    };
+    return el;
+  };
+  const elMap = new Map();
+  const getEl = (id) => {
+    if (!elMap.has(id)) elMap.set(id, makeSimpleEl(id));
+    return elMap.get(id);
+  };
+
+  let domReadyCb;
+  const ctx = {
+    window: {
+      location: { pathname: "/", search: "", hash: "" },
+      MPCheckTemplates: tpl,
+      matchMedia: () => ({ matches: false }),
+      addEventListener() {},
+      scrollTo() {},
+    },
+    document: {
+      documentElement: { setAttribute() {}, getAttribute: () => "light", removeAttribute() {} },
+      title: "MPCheckUK",
+      getElementById: getEl,
+      querySelector: () => null,
+      querySelectorAll: () => [],
+      addEventListener(evt, cb) {
+        if (evt === "DOMContentLoaded") domReadyCb = cb;
+      },
+    },
+    MPCheckTemplates: tpl,
+    history: { replaceState() {}, pushState() {} },
+    localStorage: { getItem: () => "light", setItem() {} },
+    navigator: {},
+    fetch: async (url) => ({
+      ok: true,
+      status: 200,
+      json: async () =>
+        url.includes("mps.json")
+          ? {
+              metadata: {
+                generated_at: "2026-12-15T14:00:00Z",
+                financial_years: ["2023-24", "2024-25", "2025-26", "2026-27"],
+                mp_count: 2,
+                claim_count: 10,
+                interest_count: 0,
+                activity_division_count_since_2024: 682,
+              },
+              mps: [speakerMp, gridMp],
+            }
+          : { featured_officeholders: [{ member_id: 467 }] },
+    }),
+    URLSearchParams,
+    Intl,
+    Map,
+    Set,
+    Date,
+    setTimeout,
+    clearTimeout,
+    requestAnimationFrame: (fn) => fn(),
+  };
+
+  vm.runInNewContext(fs.readFileSync(path.join(ROOT, "public", "app.js"), "utf8"), ctx);
+  await domReadyCb();
+
+  const leadersClick = listeners.get("featuredLeadersGrid")?.get("click");
+  const mpGridClick = listeners.get("mpGrid")?.get("click");
+  assert.ok(leadersClick, "featuredLeadersGrid click listener must be bound");
+  assert.ok(mpGridClick, "mpGrid click listener must be bound");
+
+  // 1. Click "View MP Profile ->" link inside featuredLeadersGrid
+  let prevented = false;
+  leadersClick({
+    preventDefault() { prevented = true; },
+    target: {
+      closest(sel) {
+        if (sel === ".card-profile-link") return { dataset: { memberId: "467" } };
+        return null;
+      },
+    },
+  });
+  assert.equal(prevented, true);
+  assert.equal(getEl("view-profile").hidden, false);
+  assert.ok(getEl("profileContainer").innerHTML.includes("Sir Lindsay Hoyle"));
+
+  // 2. Click leader card body
+  getEl("view-profile").hidden = true;
+  leadersClick({
+    preventDefault() {},
+    target: {
+      closest(sel) {
+        if (sel === ".leader-card") return { dataset: { memberId: "467" } };
+        return null;
+      },
+    },
+  });
+  assert.equal(getEl("view-profile").hidden, false);
+
+  // 3. Click main-grid MP card (#5142) and its View MP Profile link
+  getEl("view-profile").hidden = true;
+  mpGridClick({
+    preventDefault() {},
+    target: {
+      closest(sel) {
+        if (sel === ".mp-card") return { dataset: { memberId: "5142" } };
+        return null;
+      },
+    },
+  });
+  assert.equal(getEl("view-profile").hidden, false);
+  assert.ok(getEl("profileContainer").innerHTML.includes("Abtisam Mohamed"));
+
+  getEl("view-profile").hidden = true;
+  let gridLinkPrevented = false;
+  mpGridClick({
+    preventDefault() { gridLinkPrevented = true; },
+    target: {
+      closest(sel) {
+        if (sel === ".card-profile-link") return { dataset: { memberId: "5142" } };
+        return null;
+      },
+    },
+  });
+  assert.equal(gridLinkPrevented, true);
+  assert.equal(getEl("view-profile").hidden, false);
+});

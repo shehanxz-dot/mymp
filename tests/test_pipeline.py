@@ -611,8 +611,10 @@ class PrerenderMethodologyAndSitemapV25Tests(unittest.TestCase):
 
         leaders_m = re.search(r'<div id="featuredLeadersGrid"[^>]*>(.*?)</div>\s*</section>', self.index_html, re.S)
         self.assertIsNotNone(leaders_m)
-        self.assertEqual(len(re.findall(r'class="leader-card"', leaders_m.group(1))), 7)
-        self.assertEqual(len(re.findall(r'<a href="/mp/\d+" class="card-profile-link"', leaders_m.group(1))), 7)
+        self.assertEqual(len(re.findall(r'class="leader-card"', leaders_m.group(1))), 8)
+        self.assertEqual(len(re.findall(r'<a href="/mp/\d+" class="card-profile-link"', leaders_m.group(1))), 8)
+        self.assertIn('href="/mp/467"', leaders_m.group(1))
+        self.assertIn("Sir Lindsay Hoyle", leaders_m.group(1))
 
         mp_grid_m = re.search(r'<div id="mpGrid"[^>]*>(.*?)</div>\s*<nav id="paginationBar"', self.index_html, re.S)
         self.assertIsNotNone(mp_grid_m)

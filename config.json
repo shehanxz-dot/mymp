@@ -172,7 +172,7 @@
     "Railways Bill"
   ],
   "featured_officeholders": {
-    "selection_policy": "Front-page Quick Access cards feature the Prime Minister, Leader of the Opposition, and sitting House of Commons leaders of national political parties active across Great Britain. All featured profiles are matched strictly by official Parliament Member ID and are never selected based on spending figures.",
+    "selection_policy": "Front-page Quick Access cards feature the Prime Minister, Leader of the Opposition, sitting House of Commons leaders of national political parties active across Great Britain, and the sitting Speaker of the House of Commons. All featured profiles are matched strictly by official Parliament Member ID and are never selected based on spending figures.",
     "members": [
       {
         "member_id": 1427,
@@ -201,6 +201,10 @@
       {
         "member_id": 5158,
         "office_title": "Restore Britain Leader"
+      },
+      {
+        "member_id": 467,
+        "office_title": "Speaker of the House of Commons"
       }
     ]
   }

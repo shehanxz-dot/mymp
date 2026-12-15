@@ -968,6 +968,7 @@ html[data-initial-view="profile"] #view-profile {
 .party-snp { background: #fdf38e; color: #111827; }
 .party-plaid { background: #005b54; color: #ffffff; }
 .party-restore { background: #061d3f; color: #ffffff; border-color: rgba(255, 255, 255, 0.22); }
+.party-speaker { background: #334155; color: #ffffff; }
 .party-other { background: #475569; color: #ffffff; }
 
 /* Single-Direction Colour-Blind-Safe Percentile Bar */

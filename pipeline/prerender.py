@@ -26,6 +26,7 @@ FALLBACK_FEATURED_LEADERS = [
     {"member_id": 5249, "office_title": "Green Party Commons Leader"},
     {"member_id": 4736, "office_title": "SNP Westminster Leader"},
     {"member_id": 5158, "office_title": "Restore Britain Leader"},
+    {"member_id": 467, "office_title": "Speaker of the House of Commons"},
 ]
 
 

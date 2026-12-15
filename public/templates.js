@@ -1424,11 +1424,16 @@
     const comp = mp.comparison || {};
     const stateLabel = comp.comparison_category || "Not enough data to compare";
     const isUnstable = comp.comparison_stability === "Unstable";
+    const isSpeaker = Boolean(mp.edge_cases?.is_speaker_or_deputy) || mp.party === "Speaker";
     const bandNote = isUnstable
       ? "Band withheld (Unstable)"
-      : comp.assigned_band_label || (stateLabel === "Not enough data to compare" ? "Part-year / excluded" : "");
+      : comp.assigned_band_label ||
+        (stateLabel === "Not enough data to compare"
+          ? (isSpeaker ? "Speaker (excluded)" : "Part-year / excluded")
+          : "");
     const rawId = String(mp.member_id);
     const isPm = Number(mp.member_id) === 1427;
+    const roleKicker = isPm ? "Prime Minister" : mp.party === "Speaker" ? "Speaker of the House" : "";
     const hrefAttr = escapeHtml(`/mp/${encodeURIComponent(rawId)}`);
     const idAttr = escapeHtml(rawId);
 
@@ -1444,7 +1449,7 @@
             <span aria-hidden="true">${escapeHtml(getInitials(mp.name))}</span>
           </div>
           <div>
-            ${isPm ? `<div class="leader-pm-label">Prime Minister</div>` : ""}
+            ${roleKicker ? `<div class="leader-pm-label">${escapeHtml(roleKicker)}</div>` : ""}
             <h3 class="mp-name">${escapeHtml(mp.name)}</h3>
             <div class="mp-sub">${escapeHtml(mp.constituency)} · ID #${idAttr}</div>
           </div>

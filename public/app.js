@@ -40,6 +40,7 @@
     { member_id: 5249, office_title: "Green Party Commons Leader" },
     { member_id: 4736, office_title: "SNP Westminster Leader" },
     { member_id: 5158, office_title: "Restore Britain Leader" },
+    { member_id: 467, office_title: "Speaker of the House of Commons" },
   ];
 
   const state = {
@@ -1189,6 +1190,7 @@
     const primarySum = exp.primary_year_summary;
     const comp = mp.comparison;
     const ints = mp.interests;
+    const interestItems = ints?.items || [];
     const primaryNotInOffice = isYearNotInOffice(primarySum);
     const latestInOfficeYearObj = primaryNotInOffice
       ? [...exp.multi_year].reverse().find((y) => !isYearNotInOffice(y)) || null
@@ -1331,14 +1333,7 @@
       `;
       document.getElementById("toggleInterestsBtn")?.addEventListener("click", () => {
         showAllInterests = !showAllInterests;
-        if (!hydrateOnly) {
-      renderInterestsTable();
-    } else {
-      document.getElementById("toggleInterestsBtn")?.addEventListener("click", () => {
-        showAllInterests = !showAllInterests;
         renderInterestsTable();
-      });
-    }
       });
     };
 
@@ -2322,7 +2317,7 @@
       if (card) openProfile(card.dataset.memberId);
     });
 
-    els.mpGrid.addEventListener("click", (e) => {
+    els.mpGrid?.addEventListener("click", (e) => {
       const cmpBtn = e.target.closest(".card-compare-btn");
       if (cmpBtn) {
         e.stopPropagation();

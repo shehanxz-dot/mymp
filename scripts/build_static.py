@@ -19,6 +19,15 @@ from pipeline.seo import generate_from_existing_dataset, verify_sitemap_and_stat
 def main() -> int:
     public_dir = ROOT_DIR / "public"
     mps_path = public_dir / "data" / "mps.json"
+    meth_path = public_dir / "data" / "methodology.json"
+    cfg_path = ROOT_DIR / "config.json"
+    if meth_path.exists() and cfg_path.exists():
+        cfg_doc = json.loads(cfg_path.read_text(encoding="utf-8"))
+        meth_doc = json.loads(meth_path.read_text(encoding="utf-8"))
+        featured_cfg = (cfg_doc.get("featured_officeholders") or {}).get("members")
+        if featured_cfg:
+            meth_doc["featured_officeholders"] = featured_cfg
+            meth_path.write_text(json.dumps(meth_doc, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     mps_doc = json.loads(mps_path.read_text(encoding="utf-8"))
 
     api_stats = write_v1_api_and_slugs(

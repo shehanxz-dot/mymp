@@ -1,0 +1,103 @@
+name: Daily Upstream Data Check & Conditional Deploy
+
+on:
+  schedule:
+    # Check daily at 04:00 UTC; only rebuild, deploy, and commit when upstream data changes
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+    inputs:
+      force_refresh:
+        description: "Force full data ingestion, static build, and Cloudflare deploy even if upstream markers are unchanged"
+        required: false
+        default: false
+        type: boolean
+
+concurrency:
+  group: mpcheckuk-daily-refresh
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  check-and-deploy:
+    name: Check Upstream Data & Deploy If Changed
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Probe lightweight upstream release markers
+        id: probe
+        run: |
+          FORCE_FLAG=""
+          if [[ "${{ inputs.force_refresh }}" == "true" ]]; then
+            FORCE_FLAG="--force"
+          fi
+          python scripts/check_upstream.py --state data/upstream_state.json ${FORCE_FLAG}
+
+      - name: Set up Node.js 20
+        if: steps.probe.outputs.changed == 'true' || inputs.force_refresh == true
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install build-only Node dependencies (Resvg + fonts)
+        if: steps.probe.outputs.changed == 'true' || inputs.force_refresh == true
+        run: npm ci
+
+      - name: Refresh core UK Parliament, Register & IPSA dataset
+        if: steps.probe.outputs.core_changed == 'true' || inputs.force_refresh == true
+        run: python fetch_data.py --no-snapshots
+
+      - name: Refresh Parliamentary Activity (Votes, Written Questions & Committees)
+        if: steps.probe.outputs.activity_changed == 'true' || steps.probe.outputs.core_changed == 'true' || inputs.force_refresh == true
+        run: python scripts/fetch_activity.py
+
+      - name: Refresh MP Contact details (weekly Monday or member change)
+        if: steps.probe.outputs.contacts_refresh == 'true' || inputs.force_refresh == true
+        run: python scripts/fetch_contacts.py
+
+      - name: Regenerate v1 JSON API, seo-index.json, sitemap.xml, RSS feeds, OG cards, and static HTML pages
+        if: steps.probe.outputs.changed == 'true' || inputs.force_refresh == true
+        run: python scripts/build_static.py
+
+      - name: Verify JavaScript syntax and run unit tests
+        if: steps.probe.outputs.changed == 'true' || inputs.force_refresh == true
+        run: |
+          node --check public/templates.js
+          node --check public/app.js
+          node --check src/index.js
+          TZ=UTC node --test tests/test_v25.mjs
+          python -m unittest discover -s tests
+
+      - name: Deploy updated Worker and static assets to Cloudflare
+        if: steps.probe.outputs.changed == 'true' || inputs.force_refresh == true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx --yes wrangler deploy
+
+      - name: Run live post-deploy verification checks
+        if: steps.probe.outputs.changed == 'true' || inputs.force_refresh == true
+        run: bash scripts/post_deploy_check.sh https://mpcheck.uk
+
+      - name: Commit refreshed dataset and state files back to main
+        if: steps.probe.outputs.changed == 'true' || inputs.force_refresh == true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/ public/api/ public/directory/ public/mp/ public/party/ public/feed.xml public/index.html public/methodology.html public/sitemap.xml public/robots.txt src/slug_map.json data/constituency_context_cache.json data/og_cards_manifest.json data/upstream_state.json
+          if git diff --cached --quiet; then
+            echo "No dataset changes to commit."
+          else
+            git commit -m "chore(data): daily UK Parliament & IPSA refresh [skip ci]"
+            git push origin HEAD:main
+          fi

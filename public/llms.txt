@@ -11,7 +11,7 @@ All records are matched strictly by official UK Parliament numeric Member ID and
 - [Contact & Right-of-Reply](https://mpcheck.uk/#contact): Report data corrections, IPSA repayments, or right-of-reply notes.
 
 ## Open Data API & Feeds
-Static, CORS-enabled JSON endpoints (`v1` envelope with `meta.source`, `meta.license`, `meta.api_version`, `meta.last_sync`, and `meta.ipsa_period`) and RSS 2.0 XML feeds. Data refreshes automatically on the 1st of each month at 04:00 UTC. Clean human-readable URLs (`/mp/{name-slug}` and `/constituency/{constituency-slug}`) issue 301 redirects to canonical `/mp/{member_id}` pages.
+Static, CORS-enabled JSON endpoints (`v1` envelope with `meta.source`, `meta.license`, `meta.api_version`, `meta.last_sync`, and `meta.ipsa_period`) and RSS 2.0 XML feeds. Upstream UK Parliament and IPSA sources are checked daily at 04:00 UTC and redeployed automatically when official data changes. Clean human-readable URLs (`/mp/{name-slug}` and `/constituency/{constituency-slug}`) issue 301 redirects to canonical `/mp/{member_id}` pages.
 
 ```bash
 # All 650 sitting MPs index
@@ -34,7 +34,7 @@ curl -s "https://mpcheck.uk/mp/1427/feed.xml?format=xml"
 - [Open Data API v1 Index](https://mpcheck.uk/api/v1/mps.json): Lightweight index of all 650 sitting MPs with Member ID, slugs, party, constituency, distance band, and headline totals.
 - [All 650 MPs Full Dataset](https://mpcheck.uk/data/mps.json): Full dataset with multi-year IPSA summaries, peer-group percentiles, Register of Interests items, and parliamentary activity summaries.
 - [Methodology & Reconciliation Metadata](https://mpcheck.uk/data/methodology.json): Committed config thresholds, peer-band statistics, IPSA totalSpend reconciliation, and pilot validation results.
-- [Global RSS 2.0 Feed](https://mpcheck.uk/feed.xml): Monthly sync updates and recent Register of Financial Interests declarations across all 650 MPs.
+- [Global RSS 2.0 Feed](https://mpcheck.uk/feed.xml): Dataset sync updates and recent Register of Financial Interests declarations across all 650 MPs.
 - [Sitemap](https://mpcheck.uk/sitemap.xml): Canonical URLs for the homepage, methodology page, directory pages, global feed, and all 650 `/mp/{member_id}` profiles.
 
 ## Official Licences & Attribution

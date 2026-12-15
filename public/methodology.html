@@ -28,7 +28,7 @@
 
   <div id="dataBanner" class="data-banner" role="region" aria-label="Dataset status and official sources">
     <div class="container data-banner-inner">
-      <div id="dataBannerText" class="data-banner-line" title="650 MPs · 195,306 IPSA claims · 3,949 registered interests · 676 Commons divisions · IPSA Period: 2023–27 · Last Sync: 8 Dec 2026 · Next Sync: 1 Jan 2027 · Open Parliament Licence v3.0 &amp; IPSA">650 MPs · 195,306 IPSA claims · 3,949 registered interests · 676 Commons divisions · IPSA Period: 2023–27 · Last Sync: 8 Dec 2026 · Next Sync: 1 Jan 2027 · Open Parliament Licence v3.0 &amp; IPSA</div>
+      <div id="dataBannerText" class="data-banner-line" title="650 MPs · 195,306 IPSA claims · 3,949 registered interests · 676 Commons divisions · IPSA Period: 2023–27 · Data Updated: 8 Dec 2026 · Checked Daily (04:00 UTC) · Open Parliament Licence v3.0 &amp; IPSA | Official sources — IPSA: 8 Dec 2026, Register: 8 Dec 2026, Members: 8 Dec 2026, Activity: 8 Dec 2026, Contacts: 9 Dec 2026">650 MPs · 195,306 IPSA claims · 3,949 registered interests · 676 Commons divisions · IPSA Period: 2023–27 · Data Updated: 8 Dec 2026 · Checked Daily (04:00 UTC) · Open Parliament Licence v3.0 &amp; IPSA</div>
     </div>
   </div>
 
@@ -93,7 +93,8 @@
         MPCheckUK applies one fixed, transparent rulebook identically across all <strong>650</strong> sitting Members of the House of Commons. No editorial scoring, traffic-light labels, or manual exceptions are ever used.
       </p>
       <div class="context-box" style="margin-top: 0.85rem;">
-        <p><strong>IPSA Period Covered:</strong> 2023–27 &middot; <strong>Last Sync:</strong> 8 Dec 2026 &middot; <strong>Next Scheduled Sync:</strong> 1 Jan 2027 (monthly on the 1st of the month at 04:00 UTC).</p>
+        <p><strong>IPSA Period Covered:</strong> 2023–27 &middot; <strong>Data Updated:</strong> 8 Dec 2026 &middot; <strong>Update Schedule:</strong> Checked daily at 04:00 UTC (deploys automatically when official UK Parliament or IPSA data changes).</p>
+        <p class="kpi-sub"><strong>Official Source Refresh Dates (UTC):</strong> <strong>IPSA:</strong> 2026-12-08 &middot; <strong>Register of Interests:</strong> 2026-12-08 &middot; <strong>Members:</strong> 2026-12-08 &middot; <strong>Activity &amp; Votes:</strong> 2026-12-08 &middot; <strong>Contacts:</strong> 2026-12-09</p>
       </div>
     </section>
 
@@ -168,7 +169,7 @@
         <li><strong>ONS &amp; Boundary Commissions:</strong> Post-July 2024 parliamentary constituency codes, registered electorates, and land area measurements.</li>
       </ul>
       <p>
-        <strong>Update schedule &amp; verification:</strong> Data refreshes run automatically once a month on the <strong>1st of the month at 04:00 UTC</strong> via a scheduled automated workflow. Before any update is published, automated checks verify all 650 Member IDs, reconcile summed IPSA claim lines to within &pound;0.01 against official annual totals, validate a 50-MP stratified pilot sample, and run unit tests.
+        <strong>Update schedule &amp; verification:</strong> Upstream UK Parliament and IPSA release markers are checked automatically every day at <strong>04:00 UTC</strong>; a full refresh and deploy runs whenever official data changes (with weekly contact checks on Mondays). Before any update is published, automated checks verify all 650 Member IDs, reconcile summed IPSA claim lines to within &pound;0.01 against official annual totals, validate a 50-MP stratified pilot sample, and run unit tests.
       </p>
       <p>
         <strong>Privacy &amp; third-party requests:</strong> MPCheckUK uses <strong>no cookies, no analytics, no ads, and no trackers</strong> (including no Cloudflare Web Analytics beacon). MP portrait photos load directly from UK Parliament's servers (<code>members-api.parliament.uk</code>) and typography loads from Google Fonts (<code>fonts.googleapis.com</code>).
@@ -202,7 +203,7 @@
       <div class="section-kicker">6. Open Data &amp; Subscriptions</div>
       <h2 id="meth-api">Open Data API &amp; Feeds</h2>
       <p>
-        All public datasets are served as static, CORS-enabled JSON (<code>v1</code> envelope) and RSS 2.0 XML feeds, updated monthly on the <strong>1st of the month at 04:00 UTC</strong> under the <a href="https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/" target="_blank" rel="noopener noreferrer">Open Parliament Licence v3.0 &nearr;</a>. Every JSON response includes <code>meta.source</code>, <code>meta.license</code>, <code>meta.api_version</code>, <code>meta.last_sync</code>, and <code>meta.ipsa_period</code>.
+        All public datasets are served as static, CORS-enabled JSON (<code>v1</code> envelope) and RSS 2.0 XML feeds, checked daily at <strong>04:00 UTC</strong> and updated automatically whenever official UK Parliament or IPSA data changes under the <a href="https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/" target="_blank" rel="noopener noreferrer">Open Parliament Licence v3.0 &nearr;</a>. Every JSON response includes <code>meta.source</code>, <code>meta.license</code>, <code>meta.api_version</code>, <code>meta.last_sync</code>, and <code>meta.ipsa_period</code>.
       </p>
       <p>
         Human-readable URLs such as <code>/mp/andy-burnham</code> and <code>/constituency/makerfield</code> issue permanent <code>301</code> redirects to canonical <code>/mp/&#123;member_id&#125;</code> profile pages.

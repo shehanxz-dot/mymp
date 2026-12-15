@@ -600,8 +600,8 @@ class PrerenderMethodologyAndSitemapV25Tests(unittest.TestCase):
         self.assertIsNotNone(banner_m)
         banner_text = banner_m.group(1)
         self.assertNotIn("Loading", banner_text)
-        self.assertIn("Last Sync: 8 Dec 2026", banner_text)
-        self.assertIn("Next Sync: 1 Jan 2027", banner_text)
+        self.assertIn("Data Updated: 8 Dec 2026", banner_text)
+        self.assertIn("Checked Daily (04:00 UTC)", banner_text)
         self.assertIn("IPSA Period: 2023–27", banner_text)
 
         leaders_m = re.search(r'<div id="featuredLeadersGrid"[^>]*>(.*?)</div>\s*</section>', self.index_html, re.S)
@@ -712,7 +712,7 @@ class PrerenderMethodologyAndSitemapV25Tests(unittest.TestCase):
             "Discretionary Spending vs. Demand-Led Staffing Budgets",
             "Exclusion Rules",
             "Official Data Sources, Reconciliation &amp; Update Schedule",
-            "1st of the month at 04:00 UTC",
+            "Checked daily at 04:00 UTC",
         ):
             self.assertIn(required, self.methodology_html)
 
@@ -1012,6 +1012,33 @@ class PrerenderedMpProfilesAndDirectoryV27Tests(unittest.TestCase):
             low = html.lower()
             for tracker in ("cloudflareinsights", "gtag(", "plausible", "matomo"):
                 self.assertNotIn(tracker, low)
+
+    def test_live_ingestion_baseline_guards(self) -> None:
+        from pipeline.validation import validate_live_ingestion_baseline
+
+        fake_mps = [
+            {"expenses": {"multi_year": [{"claim_count": 300}]}, "interests": {"entry_count_counted": 6}}
+            for _ in range(650)
+        ]
+        # Passes when no fallbacks and counts are healthy
+        validate_live_ingestion_baseline(
+            fake_mps,
+            {"parliament_members": False, "financial_interests": False, "ipsa_expenses": False},
+            previous_metadata={"mp_count": 650, "claim_count": 195000, "interest_count": 3900},
+        )
+        # Fails on any fallback
+        with self.assertRaises(RuntimeError):
+            validate_live_ingestion_baseline(fake_mps, {"ipsa_expenses": True})
+        # Fails on MP count below 640
+        with self.assertRaises(RuntimeError):
+            validate_live_ingestion_baseline(fake_mps[:630], {"ipsa_expenses": False})
+        # Fails on >5% claim drop
+        with self.assertRaises(RuntimeError):
+            validate_live_ingestion_baseline(
+                fake_mps,
+                {"ipsa_expenses": False},
+                previous_metadata={"mp_count": 650, "claim_count": 250000, "interest_count": 3900},
+            )
 
 
 if __name__ == "__main__":

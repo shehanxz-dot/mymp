@@ -47,7 +47,11 @@ from pipeline.sources import (
     parse_member_contacts,
 )
 from pipeline.storage import save_methodology_json, save_mps_json, save_sqlite
-from pipeline.validation import compute_confounder_distributions, validate_pilot_sample
+from pipeline.validation import (
+    compute_confounder_distributions,
+    validate_live_ingestion_baseline,
+    validate_pilot_sample,
+)
 
 logger = logging.getLogger("mp_spending_in_context")
 
@@ -201,6 +205,25 @@ def run_pipeline(
     # Confounder checks & pilot sample validation BEFORE exporting public JSON
     confounders = compute_confounder_distributions(mp_records)
     pilot_validation = validate_pilot_sample(mp_records, cfg)
+
+    if not offline and limit is None:
+        prev_meta = None
+        if Path(json_path).exists():
+            try:
+                prev_meta = json.loads(Path(json_path).read_text(encoding="utf-8")).get("metadata")
+            except (OSError, ValueError):
+                prev_meta = None
+        validate_live_ingestion_baseline(
+            mp_records=mp_records,
+            fallback_flags={
+                "parliament_members": members_fallback,
+                "financial_interests": interests_fallback,
+                "ipsa_expenses": bool(ipsa_data.get("used_fallback")),
+                "constituency_coordinates": coords_fallback,
+            },
+            previous_metadata=prev_meta,
+        )
+
     manifest_path = snapshot.write_manifest()
 
     mode = "offline" if offline else (
@@ -243,6 +266,17 @@ def run_pipeline(
 
     saved_db = save_sqlite(mp_records, peer_summary, mode=mode, retrieved_at=retrieved_at, db_path=db_path)
     saved_json = save_mps_json(mp_records, peer_summary, cfg=cfg, data_sources=data_sources, retrieved_at=retrieved_at, json_path=json_path)
+    saved_meth = save_methodology_json(
+        cfg=cfg,
+        peer_summary=peer_summary,
+        reconciliation=reconciliation,
+        confounders=confounders,
+        pilot_validation=pilot_validation,
+        standards_status=standards_status,
+        snapshot_manifest_path=str(manifest_path) if manifest_path else None,
+        retrieved_at=retrieved_at,
+        methodology_path=methodology_path,
+    )
     # SEO files are only written for the real public/ build (not temp test outputs)
     if Path(json_path) == Path(DEFAULT_JSON_PATH):
         pub_dir = Path(DEFAULT_JSON_PATH).parent.parent
@@ -262,19 +296,8 @@ def run_pipeline(
         write_all_mp_rss_feeds(mp_records, pub_dir, generated_at=retrieved_at)
         write_global_and_party_rss_feeds(mps_doc_for_export, pub_dir)
         generate_og_pngs(mps_doc_for_export, public_dir=pub_dir)
-        prerender_static_pages(public_dir=pub_dir, mps_json_path=saved_json, methodology_path=saved_meth)
+        prerender_static_pages(public_dir=pub_dir, mps_json_path=saved_json, methodology_json_path=saved_meth)
         check_static_file_budget(pub_dir)
-    saved_meth = save_methodology_json(
-        cfg=cfg,
-        peer_summary=peer_summary,
-        reconciliation=reconciliation,
-        confounders=confounders,
-        pilot_validation=pilot_validation,
-        standards_status=standards_status,
-        snapshot_manifest_path=str(manifest_path) if manifest_path else None,
-        retrieved_at=retrieved_at,
-        methodology_path=methodology_path,
-    )
 
     return {
         "mode": mode,

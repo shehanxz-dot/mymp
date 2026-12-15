@@ -413,6 +413,12 @@ def main(argv: list[str] | None = None) -> int:
             "retrieved_at": retrieved_at,
         }
 
+    prev_divs = int((mps_doc.get("metadata") or {}).get("activity_division_count_since_2024") or 0)
+    if prev_divs > 0 and len(divisions) < prev_divs:
+        raise RuntimeError(
+            f"Activity ingestion aborted: Commons division count {len(divisions)} dropped below previous {prev_divs}."
+        )
+
     mps_doc.setdefault("metadata", {})["activity_retrieved_at"] = retrieved_at
     mps_doc["metadata"]["activity_division_count_since_2024"] = len(divisions)
     MPS_JSON_PATH.write_text(json.dumps(mps_doc, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

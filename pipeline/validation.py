@@ -126,3 +126,46 @@ def validate_pilot_sample(
         "full_dataset_checked": len(mp_records),
         "all_invariants_passed": True,
     }
+
+
+def validate_live_ingestion_baseline(
+    mp_records: list[dict[str, Any]],
+    fallback_flags: dict[str, bool],
+    previous_metadata: dict[str, Any] | None = None,
+) -> None:
+    """Abort live ingestion if any source fell back to sample data or counts dropped unexpectedly."""
+    failed_sources = [name for name, used in fallback_flags.items() if used]
+    if failed_sources:
+        raise RuntimeError(
+            f"Live ingestion aborted: upstream fallback triggered for {', '.join(sorted(failed_sources))}."
+        )
+
+    mp_count = len(mp_records)
+    if mp_count < 640:
+        raise RuntimeError(f"Live ingestion aborted: MP count {mp_count} is below minimum safety floor (640).")
+
+    if not previous_metadata:
+        return
+
+    prev_mps = int(previous_metadata.get("mp_count") or 0)
+    if prev_mps > 0 and abs(mp_count - prev_mps) > 15:
+        raise RuntimeError(
+            f"Live ingestion aborted: MP count {mp_count} shifted by >15 from previous {prev_mps}."
+        )
+
+    cur_claims = sum(
+        sum(int(y.get("claim_count") or 0) for y in ((m.get("expenses") or {}).get("multi_year") or []))
+        for m in mp_records
+    )
+    prev_claims = int(previous_metadata.get("claim_count") or 0)
+    if prev_claims > 0 and cur_claims < int(prev_claims * 0.95):
+        raise RuntimeError(
+            f"Live ingestion aborted: claim count {cur_claims} dropped >5% from previous {prev_claims}."
+        )
+
+    cur_interests = sum(int((m.get("interests") or {}).get("entry_count_counted") or 0) for m in mp_records)
+    prev_interests = int(previous_metadata.get("interest_count") or 0)
+    if prev_interests > 0 and cur_interests < int(prev_interests * 0.85):
+        raise RuntimeError(
+            f"Live ingestion aborted: interest count {cur_interests} dropped >15% from previous {prev_interests}."
+        )

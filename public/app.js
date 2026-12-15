@@ -650,12 +650,15 @@
     if (!meta || !meta.generated_at) return;
     try {
       const lineText = T.buildFreshnessBannerText(meta);
+      const tipText = T.buildFreshnessBannerTooltip(meta);
       if (els.dataBannerText && els.dataBannerText.textContent.trim() !== lineText) {
         els.dataBannerText.textContent = lineText;
-        els.dataBannerText.title = lineText;
+      }
+      if (els.dataBannerText && els.dataBannerText.title !== tipText) {
+        els.dataBannerText.title = tipText;
       }
       const syncInfo = T.parseSnapshotTimestamp(meta.generated_at);
-      const footerSync = `Last Sync: ${T.formatUtcDateDMonY(syncInfo.dateUtc)} UTC`;
+      const footerSync = `Data Updated: ${T.formatUtcDateDMonY(syncInfo.dateUtc)} UTC`;
       if (els.footerGeneratedAt && els.footerGeneratedAt.textContent.trim() !== footerSync) {
         els.footerGeneratedAt.textContent = footerSync;
       }

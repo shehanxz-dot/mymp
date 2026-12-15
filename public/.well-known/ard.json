@@ -8,7 +8,7 @@
   },
   "documentation": {
     "section": "Open Data API & Feeds",
-    "schedule": "Monthly on the 1st of the month at 04:00 UTC",
+    "schedule": "Checked daily at 04:00 UTC; deploys automatically when official UK Parliament or IPSA data changes",
     "license": "Open Parliament Licence v3.0",
     "envelope_fields": [
       "meta.source",
@@ -61,7 +61,7 @@
     {
       "identifier": "urn:air:mpcheck:feed:global",
       "displayName": "MPCheckUK Global RSS 2.0 Feed",
-      "description": "RSS 2.0 XML feed of monthly dataset syncs and major Register of Financial Interests declarations across all 650 MPs.",
+      "description": "RSS 2.0 XML feed of official dataset syncs and major Register of Financial Interests declarations across all 650 MPs.",
       "type": "dataset",
       "url": "https://mpcheck.uk/feed.xml",
       "mediaType": "application/rss+xml",

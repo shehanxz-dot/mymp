@@ -63,9 +63,10 @@ def _render_via_node(
         "const meta = input.metadata;\n"
         "if (!meta || typeof meta !== 'object') throw new Error('Snapshot metadata is missing.');\n"
         "const bannerText = tpl.buildFreshnessBannerText(meta);\n"
+        "const bannerTooltip = tpl.buildFreshnessBannerTooltip(meta);\n"
         "const syncInfo = tpl.parseSnapshotTimestamp(meta.generated_at);\n"
         "const lastSyncStr = tpl.formatUtcDateDMonY(syncInfo.dateUtc);\n"
-        "const nextSyncStr = tpl.formatUtcDateDMonY(tpl.computeNextScheduledSync(meta.generated_at));\n"
+        "const nextSyncStr = 'Checked Daily (04:00 UTC)';\n"
         "const ipsaPeriod = tpl.formatIpsaPeriodCovered(meta.financial_years);\n"
         "const mpById = new Map(input.mps.map((m) => [Number(m.member_id), m]));\n"
         "const leadersHtml = input.roster.map((entry) => {\n"
@@ -76,9 +77,10 @@ def _render_via_node(
         "const mpGridHtml = visible.map((mp) => tpl.renderMpCardHtml(mp)).join('');\n"
         "const totalCount = input.mps.length;\n"
         "const dirCountText = `Showing 1–${visible.length} of ${tpl.formatInt(totalCount)} matching MPs (${tpl.formatInt(totalCount)} total)`;\n"
-        "const footerSyncText = `Last Sync: ${lastSyncStr} UTC`;\n"
+        "const footerSyncText = `Data Updated: ${lastSyncStr} UTC`;\n"
         "process.stdout.write(JSON.stringify({\n"
         "  bannerText,\n"
+        "  bannerTooltip,\n"
         "  lastSyncStr,\n"
         "  nextSyncStr,\n"
         "  ipsaPeriod,\n"
@@ -141,9 +143,21 @@ def build_methodology_html(
     pilot_count = int(pilot.get("pilot_sample_count") or 20)
 
     banner_html = _esc(rendered["bannerText"])
+    banner_title = _esc(rendered.get("bannerTooltip") or rendered["bannerText"])
     last_sync = _esc(rendered["lastSyncStr"])
     next_sync = _esc(rendered["nextSyncStr"])
     ipsa_period = _esc(rendered["ipsaPeriod"])
+    ds = meta.get("data_sources") or {}
+    source_dates = [
+        ("IPSA", (ds.get("ipsa_expenses") or {}).get("retrieved_at")),
+        ("Register of Interests", (ds.get("financial_interests") or {}).get("retrieved_at")),
+        ("Members", (ds.get("parliament_members") or {}).get("retrieved_at")),
+        ("Activity & Votes", meta.get("activity_retrieved_at") or (ds.get("commons_votes") or {}).get("retrieved_at")),
+        ("Contacts", meta.get("contacts_retrieved_at")),
+    ]
+    source_dates_html = " &middot; ".join(
+        f"<strong>{_esc(lbl)}:</strong> {_esc(str(ts)[:10])}" for lbl, ts in source_dates if ts
+    )
 
     by_year = recon.get("by_year") or {}
     recon_rows_list = []
@@ -200,7 +214,7 @@ def build_methodology_html(
 
   <div id="dataBanner" class="data-banner" role="region" aria-label="Dataset status and official sources">
     <div class="container data-banner-inner">
-      <div id="dataBannerText" class="data-banner-line" title="{banner_html}">{banner_html}</div>
+      <div id="dataBannerText" class="data-banner-line" title="{banner_title}">{banner_html}</div>
     </div>
   </div>
 
@@ -265,7 +279,8 @@ def build_methodology_html(
         MPCheckUK applies one fixed, transparent rulebook identically across all <strong>{mp_count:,}</strong> sitting Members of the House of Commons. No editorial scoring, traffic-light labels, or manual exceptions are ever used.
       </p>
       <div class="context-box" style="margin-top: 0.85rem;">
-        <p><strong>IPSA Period Covered:</strong> {ipsa_period} &middot; <strong>Last Sync:</strong> {last_sync} &middot; <strong>Next Scheduled Sync:</strong> {next_sync} (monthly on the 1st of the month at 04:00 UTC).</p>
+        <p><strong>IPSA Period Covered:</strong> {ipsa_period} &middot; <strong>Data Updated:</strong> {last_sync} &middot; <strong>Update Schedule:</strong> Checked daily at 04:00 UTC (deploys automatically when official UK Parliament or IPSA data changes).</p>
+        {f'<p class="kpi-sub"><strong>Official Source Refresh Dates (UTC):</strong> {source_dates_html}</p>' if source_dates_html else ''}
       </div>
     </section>
 
@@ -340,7 +355,7 @@ def build_methodology_html(
         <li><strong>ONS &amp; Boundary Commissions:</strong> Post-July 2024 parliamentary constituency codes, registered electorates, and land area measurements.</li>
       </ul>
       <p>
-        <strong>Update schedule &amp; verification:</strong> Data refreshes run automatically once a month on the <strong>1st of the month at 04:00 UTC</strong> via a scheduled automated workflow. Before any update is published, automated checks verify all {mp_count:,} Member IDs, reconcile summed IPSA claim lines to within &pound;0.01 against official annual totals, validate a {pilot_count}-MP stratified pilot sample, and run unit tests.
+        <strong>Update schedule &amp; verification:</strong> Upstream UK Parliament and IPSA release markers are checked automatically every day at <strong>04:00 UTC</strong>; a full refresh and deploy runs whenever official data changes (with weekly contact checks on Mondays). Before any update is published, automated checks verify all {mp_count:,} Member IDs, reconcile summed IPSA claim lines to within &pound;0.01 against official annual totals, validate a {pilot_count}-MP stratified pilot sample, and run unit tests.
       </p>
       <p>
         <strong>Privacy &amp; third-party requests:</strong> MPCheckUK uses <strong>no cookies, no analytics, no ads, and no trackers</strong> (including no Cloudflare Web Analytics beacon). MP portrait photos load directly from UK Parliament's servers (<code>members-api.parliament.uk</code>) and typography loads from Google Fonts (<code>fonts.googleapis.com</code>).
@@ -372,7 +387,7 @@ def build_methodology_html(
       <div class="section-kicker">6. Open Data &amp; Subscriptions</div>
       <h2 id="meth-api">Open Data API &amp; Feeds</h2>
       <p>
-        All public datasets are served as static, CORS-enabled JSON (<code>v1</code> envelope) and RSS 2.0 XML feeds, updated monthly on the <strong>1st of the month at 04:00 UTC</strong> under the <a href="https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/" target="_blank" rel="noopener noreferrer">Open Parliament Licence v3.0 &nearr;</a>. Every JSON response includes <code>meta.source</code>, <code>meta.license</code>, <code>meta.api_version</code>, <code>meta.last_sync</code>, and <code>meta.ipsa_period</code>.
+        All public datasets are served as static, CORS-enabled JSON (<code>v1</code> envelope) and RSS 2.0 XML feeds, checked daily at <strong>04:00 UTC</strong> and updated automatically whenever official UK Parliament or IPSA data changes under the <a href="https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/" target="_blank" rel="noopener noreferrer">Open Parliament Licence v3.0 &nearr;</a>. Every JSON response includes <code>meta.source</code>, <code>meta.license</code>, <code>meta.api_version</code>, <code>meta.last_sync</code>, and <code>meta.ipsa_period</code>.
       </p>
       <p>
         Human-readable URLs such as <code>/mp/andy-burnham</code> and <code>/constituency/makerfield</code> issue permanent <code>301</code> redirects to canonical <code>/mp/&#123;member_id&#125;</code> profile pages.
@@ -488,7 +503,7 @@ def write_llms_and_ard(mp_count: int, public_dir: Path) -> None:
         "- [Methodology & Verification Rules](https://mpcheck.uk/methodology.html): Full peer-group thresholds, quartile math, budget separation, exclusion rules, and verification checks.\n"
         "- [Contact & Right-of-Reply](https://mpcheck.uk/#contact): Report data corrections, IPSA repayments, or right-of-reply notes.\n\n"
         "## Open Data API & Feeds\n"
-        "Static, CORS-enabled JSON endpoints (`v1` envelope with `meta.source`, `meta.license`, `meta.api_version`, `meta.last_sync`, and `meta.ipsa_period`) and RSS 2.0 XML feeds. Data refreshes automatically on the 1st of each month at 04:00 UTC. Clean human-readable URLs (`/mp/{name-slug}` and `/constituency/{constituency-slug}`) issue 301 redirects to canonical `/mp/{member_id}` pages.\n\n"
+        "Static, CORS-enabled JSON endpoints (`v1` envelope with `meta.source`, `meta.license`, `meta.api_version`, `meta.last_sync`, and `meta.ipsa_period`) and RSS 2.0 XML feeds. Upstream UK Parliament and IPSA sources are checked daily at 04:00 UTC and redeployed automatically when official data changes. Clean human-readable URLs (`/mp/{name-slug}` and `/constituency/{constituency-slug}`) issue 301 redirects to canonical `/mp/{member_id}` pages.\n\n"
         "```bash\n"
         f"# All {mp_count:,} sitting MPs index\n"
         "curl -s https://mpcheck.uk/api/v1/mps.json\n\n"
@@ -505,7 +520,7 @@ def write_llms_and_ard(mp_count: int, public_dir: Path) -> None:
         f"- [Open Data API v1 Index](https://mpcheck.uk/api/v1/mps.json): Lightweight index of all {mp_count:,} sitting MPs with Member ID, slugs, party, constituency, distance band, and headline totals.\n"
         f"- [All {mp_count:,} MPs Full Dataset](https://mpcheck.uk/data/mps.json): Full dataset with multi-year IPSA summaries, peer-group percentiles, Register of Interests items, and parliamentary activity summaries.\n"
         "- [Methodology & Reconciliation Metadata](https://mpcheck.uk/data/methodology.json): Committed config thresholds, peer-band statistics, IPSA totalSpend reconciliation, and pilot validation results.\n"
-        f"- [Global RSS 2.0 Feed](https://mpcheck.uk/feed.xml): Monthly sync updates and recent Register of Financial Interests declarations across all {mp_count:,} MPs.\n"
+        f"- [Global RSS 2.0 Feed](https://mpcheck.uk/feed.xml): Dataset sync updates and recent Register of Financial Interests declarations across all {mp_count:,} MPs.\n"
         f"- [Sitemap](https://mpcheck.uk/sitemap.xml): Canonical URLs for the homepage, methodology page, directory pages, global feed, and all {mp_count:,} `/mp/{{member_id}}` profiles.\n\n"
         "## Official Licences & Attribution\n"
         "- [Open Parliament Licence v3.0](https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/): UK Parliament Members, Interests, Commons Votes, Written Questions, Committees, and Contact APIs.\n"
@@ -523,7 +538,7 @@ def write_llms_and_ard(mp_count: int, public_dir: Path) -> None:
         },
         "documentation": {
             "section": "Open Data API & Feeds",
-            "schedule": "Monthly on the 1st of the month at 04:00 UTC",
+            "schedule": "Checked daily at 04:00 UTC; deploys automatically when official UK Parliament or IPSA data changes",
             "license": "Open Parliament Licence v3.0",
             "envelope_fields": [
                 "meta.source",
@@ -576,7 +591,7 @@ def write_llms_and_ard(mp_count: int, public_dir: Path) -> None:
             {
                 "identifier": "urn:air:mpcheck:feed:global",
                 "displayName": "MPCheckUK Global RSS 2.0 Feed",
-                "description": f"RSS 2.0 XML feed of monthly dataset syncs and major Register of Financial Interests declarations across all {mp_count} MPs.",
+                "description": f"RSS 2.0 XML feed of official dataset syncs and major Register of Financial Interests declarations across all {mp_count} MPs.",
                 "type": "dataset",
                 "url": "https://mpcheck.uk/feed.xml",
                 "mediaType": "application/rss+xml",
@@ -704,6 +719,7 @@ def build_mp_profile_page_html(
     json_ld_str = _build_mp_jsonld(mp, canonical_url, og_image_url, page_desc)
 
     banner_html = _esc(rendered["bannerText"])
+    banner_title = _esc(rendered.get("bannerTooltip") or rendered["bannerText"])
     last_sync = _esc(rendered["lastSyncStr"])
     has_contact = bool(profile_res.get("hasContactCard"))
     is_limited = bool(profile_res.get("isLimitedNoClaimsMp"))
@@ -774,7 +790,7 @@ def build_mp_profile_page_html(
 
   <div id="dataBanner" class="data-banner" role="region" aria-label="Dataset status and official sources">
     <div class="container data-banner-inner">
-      <div id="dataBannerText" class="data-banner-line" title="{banner_html}">{banner_html}</div>
+      <div id="dataBannerText" class="data-banner-line" title="{banner_title}">{banner_html}</div>
     </div>
   </div>
 
@@ -915,6 +931,7 @@ def _build_directory_shell(
     rendered: dict[str, Any],
 ) -> str:
     banner_html = _esc(rendered["bannerText"])
+    banner_title = _esc(rendered.get("bannerTooltip") or rendered["bannerText"])
     last_sync = _esc(rendered["lastSyncStr"])
     return f"""<!DOCTYPE html>
 <html lang="en" data-theme="light">
@@ -943,7 +960,7 @@ def _build_directory_shell(
 
   <div id="dataBanner" class="data-banner" role="region" aria-label="Dataset status and official sources">
     <div class="container data-banner-inner">
-      <div id="dataBannerText" class="data-banner-line" title="{banner_html}">{banner_html}</div>
+      <div id="dataBannerText" class="data-banner-line" title="{banner_title}">{banner_html}</div>
     </div>
   </div>
 

@@ -1319,13 +1319,30 @@
     }
     const rawSync = meta.generated_at;
     const { dateUtc: syncDt } = parseSnapshotTimestamp(rawSync);
-    const nextSyncDt = computeNextScheduledSync(rawSync);
     const lastSyncStr = formatUtcDateDMonY(syncDt);
-    const nextSyncStr = formatUtcDateDMonY(nextSyncDt);
     const ipsaPeriod = formatIpsaPeriodCovered(meta.financial_years);
     const divCount = Number(meta.activity_division_count_since_2024 || 676);
 
-    return `${formatInt(meta.mp_count)} MPs · ${formatInt(meta.claim_count)} IPSA claims · ${formatInt(meta.interest_count)} registered interests · ${formatInt(divCount)} Commons divisions · IPSA Period: ${ipsaPeriod} · Last Sync: ${lastSyncStr} · Next Sync: ${nextSyncStr} · Open Parliament Licence v3.0 & IPSA`;
+    return `${formatInt(meta.mp_count)} MPs · ${formatInt(meta.claim_count)} IPSA claims · ${formatInt(meta.interest_count)} registered interests · ${formatInt(divCount)} Commons divisions · IPSA Period: ${ipsaPeriod} · Data Updated: ${lastSyncStr} · Checked Daily (04:00 UTC) · Open Parliament Licence v3.0 & IPSA`;
+  }
+
+  function buildFreshnessBannerTooltip(meta) {
+    const base = buildFreshnessBannerText(meta);
+    const ds = meta.data_sources || {};
+    const parts = [];
+    const addSourceDate = (label, raw) => {
+      if (!raw) return;
+      try {
+        const { dateUtc } = parseSnapshotTimestamp(raw);
+        parts.push(`${label}: ${formatUtcDateDMonY(dateUtc)}`);
+      } catch (_) {}
+    };
+    addSourceDate("IPSA", ds.ipsa_expenses?.retrieved_at);
+    addSourceDate("Register", ds.financial_interests?.retrieved_at);
+    addSourceDate("Members", ds.parliament_members?.retrieved_at);
+    addSourceDate("Activity", meta.activity_retrieved_at || ds.commons_votes?.retrieved_at);
+    addSourceDate("Contacts", meta.contacts_retrieved_at);
+    return parts.length ? `${base} | Official sources — ${parts.join(", ")}` : base;
   }
 
   function renderPercentileBarHtml(mp, compact) {
@@ -1523,6 +1540,7 @@
     computeNextScheduledSync,
     formatIpsaPeriodCovered,
     buildFreshnessBannerText,
+    buildFreshnessBannerTooltip,
     renderPercentileBarHtml,
     renderLeaderCardHtml,
     renderMpCardHtml,

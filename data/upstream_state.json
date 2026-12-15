@@ -1,0 +1,82 @@
+{
+  "last_checked_at": "2026-12-15T13:50:21.691728+00:00",
+  "last_changed_at": "2026-12-15T13:50:21.691728+00:00",
+  "overall_hash": "520fe095e24dd21bac862100d67aac60b58c5038047f7110e548d4e02cbd1f98",
+  "markers": {
+    "ipsa": {
+      "2023-24:individual": {
+        "status": 200,
+        "etag": "\"149jy3bza8yamvoq\"",
+        "last_modified": "",
+        "content_length": "17864817"
+      },
+      "2023-24:totalSpend": {
+        "status": 200,
+        "etag": "\"uw15ggum5o4kzm\"",
+        "last_modified": "",
+        "content_length": "223141"
+      },
+      "2024-25:individual": {
+        "status": 200,
+        "etag": "\"6d3ib3vtiyckh37\"",
+        "last_modified": "",
+        "content_length": "21112311"
+      },
+      "2024-25:totalSpend": {
+        "status": 200,
+        "etag": "\"hotqhpo9ny88fe\"",
+        "last_modified": "",
+        "content_length": "395651"
+      },
+      "2025-26:individual": {
+        "status": 200,
+        "etag": "\"136vhfhjlfe7dk0n\"",
+        "last_modified": "",
+        "content_length": "12403084"
+      },
+      "2025-26:totalSpend": {
+        "status": 200,
+        "etag": "\"ex7s28jbl14qbb\"",
+        "last_modified": "",
+        "content_length": "228386"
+      },
+      "2026-27:individual": {
+        "status": 200,
+        "etag": "\"nr4f8u78yz1cx48\"",
+        "last_modified": "",
+        "content_length": "2282610"
+      },
+      "primary:otherInfo": {
+        "status": 200,
+        "etag": "\"wwyb1n9n2f7uyf\"",
+        "last_modified": "",
+        "content_length": "375128"
+      }
+    },
+    "interests": {
+      "total_results": 4085,
+      "top_id": 17758,
+      "top_last_updated": "2026-12-04"
+    },
+    "votes": {
+      "latest_division_id": 2530,
+      "latest_date": "2026-12-14"
+    },
+    "written_questions": {
+      "total_results": 59779,
+      "top_id": 1968860,
+      "top_date_tabled": "2026-12-07",
+      "top_date_answered": "2026-12-15"
+    },
+    "committees": {
+      "total_results": 154,
+      "top_id": 2
+    },
+    "members": {
+      "total_results": 650,
+      "top_id": 172,
+      "top_membership_start": "1987-06-11"
+    },
+    "weekly_contact_bucket": ""
+  }
+}

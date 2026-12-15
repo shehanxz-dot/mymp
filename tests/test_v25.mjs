@@ -12,19 +12,32 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
 const tpl = require(path.join(ROOT, "public", "templates.js"));
 
-test("Next Sync UTC table-driven boundary cases", () => {
-  const cases = [
-    ["2026-12-13T12:00:00Z", "1 Jan 2027"],
-    ["2026-12-31T23:59:59Z", "1 Jan 2027"],
-    ["2027-01-01T03:59:59Z", "1 Jan 2027"],
-    ["2027-01-01T04:00:00Z", "1 Feb 2027"],
-    ["2027-01-01", "1 Feb 2027"],
-    ["2026-12-01T04:00:12Z", "1 Jan 2027"],
-  ];
-  for (const [input, expected] of cases) {
-    const actual = tpl.formatUtcDateDMonY(tpl.computeNextScheduledSync(input));
-    assert.equal(actual, expected, `Failed for snapshot=${input}`);
-  }
+test("Daily freshness banner & per-source tooltip formatting", () => {
+  const banner = tpl.buildFreshnessBannerText({
+    generated_at: "2026-12-08T10:20:24Z",
+    financial_years: ["2023-24", "2024-25", "2025-26", "2026-27"],
+    mp_count: 650,
+    claim_count: 195306,
+    interest_count: 3949,
+    activity_division_count_since_2024: 676,
+  });
+  assert.ok(banner.includes("Data Updated: 8 Dec 2026"));
+  assert.ok(banner.includes("Checked Daily (04:00 UTC)"));
+  assert.ok(!banner.includes("Next Sync:"));
+
+  const tip = tpl.buildFreshnessBannerTooltip({
+    generated_at: "2026-12-08T10:20:24Z",
+    financial_years: ["2023-24", "2024-25", "2025-26", "2026-27"],
+    mp_count: 650,
+    claim_count: 195306,
+    interest_count: 3949,
+    data_sources: {
+      ipsa_expenses: { retrieved_at: "2026-12-08T09:50:00Z" },
+      financial_interests: { retrieved_at: "2026-12-07T04:00:00Z" },
+    },
+  });
+  assert.ok(tip.includes("IPSA: 8 Dec 2026"));
+  assert.ok(tip.includes("Register: 7 Dec 2026"));
 });
 
 test("Missing or unparseable metadata throws and never falls back to current date", () => {

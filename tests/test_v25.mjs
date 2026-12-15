@@ -1251,3 +1251,35 @@ test("Every party in mps.json maps to a styled .party-* pill in styles.css (incl
     assert.ok(css.includes(`.party-${slug}`), `Missing .party-${slug} CSS rule for party "${party}"`);
   }
 });
+
+test("v2.9 Interest category breakdown sums to total_declared_gbp and £0.00 cards stay compact", () => {
+  const mps = JSON.parse(fs.readFileSync(path.join(ROOT, "public", "data", "mps.json"), "utf8")).mps;
+  let checkedNonZero = false;
+  let checkedZero = false;
+
+  for (const m of mps) {
+    const total = Number(m.interests?.total_declared_gbp || 0);
+    const breakdown = tpl.getInterestCategoryBreakdown(m.interests);
+    if (total === 0) {
+      assert.equal(breakdown.length, 0);
+      if (!checkedZero) {
+        const html = tpl.renderMpCardHtml(m);
+        assert.equal(html.includes("card-interest-breakdown"), false);
+        checkedZero = true;
+      }
+    } else {
+      const summed = Math.round(breakdown.reduce((acc, it) => acc + it.amount_gbp, 0) * 100) / 100;
+      assert.equal(summed, Math.round(total * 100) / 100, `Sum mismatch for MP #${m.member_id}`);
+      for (const it of breakdown) {
+        assert.ok(it.amount_gbp > 0, "Zero sub-lines should be hidden");
+      }
+      if (!checkedNonZero) {
+        const html = tpl.renderMpCardHtml(m);
+        assert.ok(html.includes("card-interest-breakdown"));
+        assert.ok(!html.includes(": £0.00"));
+        checkedNonZero = true;
+      }
+    }
+  }
+  assert.ok(checkedNonZero && checkedZero);
+});

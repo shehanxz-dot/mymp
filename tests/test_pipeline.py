@@ -727,6 +727,34 @@ class PrerenderMethodologyAndSitemapV25Tests(unittest.TestCase):
             self.assertNotIn(forbidden, self.methodology_html.lower())
             self.assertNotIn(forbidden, self.index_html.lower())
 
+    def test_v29_net_repayment_note_and_interest_category_reconciliation(self) -> None:
+        mps = json.loads((self.public_dir / "data" / "mps.json").read_text(encoding="utf-8"))["mps"]
+        for m in mps:
+            ints = m.get("interests") or {}
+            total = float(ints.get("total_declared_gbp") or 0.0)
+            cats = ints.get("totals_by_category_gbp") or {}
+            grouped = {"donations": 0.0, "paid": 0.0, "gifts": 0.0, "other": 0.0}
+            for cat, raw_val in cats.items():
+                val = float(raw_val or 0.0)
+                low = cat.lower()
+                if low.startswith("donations and other support"):
+                    grouped["donations"] += val
+                elif low.startswith("employment and earnings"):
+                    grouped["paid"] += val
+                elif low.startswith("gifts") or low.startswith("visits outside the uk"):
+                    grouped["gifts"] += val
+                else:
+                    grouped["other"] += val
+            self.assertAlmostEqual(
+                round(sum(grouped.values()), 2),
+                round(total, 2),
+                places=2,
+                msg=f"Interest category breakdown mismatch for MP #{m['member_id']}",
+            )
+
+        mp_4597_html = (self.public_dir / "mp" / "4597" / "index.html").read_text(encoding="utf-8")
+        self.assertIn("Net paid after recorded repayments &amp; amendments in IPSA CSVs", mp_4597_html)
+
     def test_methodology_reconciliation_matches_json(self) -> None:
         meth_doc = json.loads((self.public_dir / "data" / "methodology.json").read_text(encoding="utf-8"))
         by_year = (meth_doc.get("reconciliation_against_ipsa_total_spend") or {}).get("by_year") or {}

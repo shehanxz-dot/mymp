@@ -680,7 +680,7 @@
         ? `Seat started ${seatStartMonthYr} · IPSA publishes with a reporting lag`
         : isZeroDiscWithStaffing
           ? "No discretionary claims recorded; staffing costs are published separately."
-          : "Office, Accommodation &amp; MP Travel";
+          : "Office, Accommodation &amp; MP Travel · Net paid after recorded repayments &amp; amendments in IPSA CSVs";
 
     const staffHeadlineVal = nonSittingNoClaims ? "Not applicable (seat not taken)" : primaryNotInOffice
       ? headlineNoClaimsYet
@@ -1473,6 +1473,34 @@
     `;
   }
 
+  function getInterestCategoryBreakdown(interests) {
+    const cats = (interests && interests.totals_by_category_gbp) || {};
+    let donations = 0;
+    let paid = 0;
+    let gifts = 0;
+    let other = 0;
+    for (const [cat, rawVal] of Object.entries(cats)) {
+      const val = Number(rawVal || 0);
+      if (!val) continue;
+      const lower = String(cat).toLowerCase();
+      if (lower.startsWith("donations and other support")) {
+        donations += val;
+      } else if (lower.startsWith("employment and earnings")) {
+        paid += val;
+      } else if (lower.startsWith("gifts") || lower.startsWith("visits outside the uk")) {
+        gifts += val;
+      } else {
+        other += val;
+      }
+    }
+    const items = [];
+    if (Math.round(donations * 100) > 0) items.push({ label: "Donations & support", amount_gbp: Math.round(donations * 100) / 100 });
+    if (Math.round(paid * 100) > 0) items.push({ label: "Paid work", amount_gbp: Math.round(paid * 100) / 100 });
+    if (Math.round(gifts * 100) > 0) items.push({ label: "Gifts & visits", amount_gbp: Math.round(gifts * 100) / 100 });
+    if (Math.round(other * 100) > 0) items.push({ label: "Other", amount_gbp: Math.round(other * 100) / 100 });
+    return items;
+  }
+
   function renderMpCardHtml(mp) {
     const expYr = (mp.expenses && mp.expenses.primary_year_summary) || {};
     const comp = mp.comparison || {};
@@ -1484,6 +1512,13 @@
     const rawId = String(mp.member_id);
     const hrefAttr = escapeHtml(`/mp/${encodeURIComponent(rawId)}`);
     const idAttr = escapeHtml(rawId);
+    const totalInterests = Number((mp.interests && mp.interests.total_declared_gbp) || 0);
+    const interestCats = totalInterests > 0 ? getInterestCategoryBreakdown(mp.interests) : [];
+    const interestSubHtml = interestCats.length > 0
+      ? `<div class="card-interest-breakdown">${interestCats
+          .map((c) => `<span>${escapeHtml(c.label)}: ${formatGBP(c.amount_gbp)}</span>`)
+          .join("")}</div>`
+      : "";
 
     return `
       <article class="mp-card" data-member-id="${idAttr}">
@@ -1519,6 +1554,7 @@
           <div>
             <div class="kpi-label">Declared Interests &amp; Support</div>
             <div style="font-family: var(--font-mono); font-weight: 700;">${formatGBP(mp.interests && mp.interests.total_declared_gbp)}</div>
+            ${interestSubHtml}
           </div>
         </div>
 
@@ -1552,6 +1588,7 @@
     renderPercentileBarHtml,
     renderLeaderCardHtml,
     renderMpCardHtml,
+    getInterestCategoryBreakdown,
     INFO_TIPS,
     infoTipBtnHtml,
     getDistanceBandSlug,

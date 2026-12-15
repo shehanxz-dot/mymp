@@ -1241,3 +1241,13 @@ test("v2.8 Shareable /#compare=1427,4597 routing, invalid-ID fallback, and defau
   assert.ok(getEl("toast").textContent.includes("not found"));
   assert.equal(replacedUrl, "/#compare=1427,4597");
 });
+
+test("Every party in mps.json maps to a styled .party-* pill in styles.css (including Restore Britain)", () => {
+  const mps = JSON.parse(fs.readFileSync(path.join(ROOT, "public", "data", "mps.json"), "utf8")).mps;
+  const css = fs.readFileSync(path.join(ROOT, "public", "styles.css"), "utf8");
+  assert.equal(tpl.getPartySlug("Restore Britain"), "restore");
+  for (const party of new Set(mps.map((m) => m.party))) {
+    const slug = tpl.getPartySlug(party);
+    assert.ok(css.includes(`.party-${slug}`), `Missing .party-${slug} CSS rule for party "${party}"`);
+  }
+});

@@ -957,7 +957,9 @@ html[data-initial-view="profile"] #view-profile {
   letter-spacing: 0.01em;
   line-height: 1.3;
   white-space: nowrap;
-  border: 1px solid rgba(15, 23, 42, 0.12);
+  background: #475569;
+  color: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.16);
 }
 
 .party-labour { background: #d40036; color: #ffffff; }
@@ -967,8 +969,12 @@ html[data-initial-view="profile"] #view-profile {
 .party-green { background: #007a3d; color: #ffffff; }
 .party-snp { background: #fdf38e; color: #111827; }
 .party-plaid { background: #005b54; color: #ffffff; }
-.party-restore { background: #061d3f; color: #ffffff; border-color: rgba(255, 255, 255, 0.22); }
+.party-restore { background: #0b2a5b; color: #ffffff; border-color: rgba(147, 197, 253, 0.35); }
+.party-sinnfein { background: #1e5631; color: #ffffff; }
+.party-dup { background: #b84b30; color: #ffffff; }
+.party-sdlp { background: #00703c; color: #ffffff; }
 .party-speaker { background: #334155; color: #ffffff; }
+.party-independent { background: #475569; color: #ffffff; }
 .party-other { background: #475569; color: #ffffff; }
 
 /* Single-Direction Colour-Blind-Safe Percentile Bar */

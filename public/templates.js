@@ -79,6 +79,7 @@
 
   function getPartySlug(partyName) {
     const p = String(partyName || "").toLowerCase();
+    if (p.includes("social democratic")) return "sdlp";
     if (p.includes("labour")) return "labour";
     if (p.includes("conservative")) return "conservative";
     if (p.includes("liberal democrat")) return "libdem";
@@ -89,7 +90,8 @@
     if (p.includes("sinn f")) return "sinnfein";
     if (p.includes("democratic unionist") || p === "dup") return "dup";
     if (p.includes("speaker")) return "speaker";
-    if (p.includes("independent") || p.includes("restore")) return "independent";
+    if (p.includes("restore")) return "restore";
+    if (p.includes("independent")) return "independent";
     return "other";
   }
 

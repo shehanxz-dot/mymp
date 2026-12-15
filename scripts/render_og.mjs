@@ -39,6 +39,7 @@ function getPartyColor(partyName) {
   if (p.includes("plaid cymru")) return "#3f8428";
   if (p.includes("sinn f")) return "#326760";
   if (p.includes("democratic unionist") || p === "dup") return "#d46a4c";
+  if (p.includes("restore")) return "#0b2a5b";
   if (p.includes("speaker")) return "#475569";
   return "#475569";
 }

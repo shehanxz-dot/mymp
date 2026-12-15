@@ -801,3 +801,125 @@ test("v2.7.1 Wrangler local dev production-assets integration test", { timeout: 
     proc.kill("SIGTERM");
   }
 });
+
+test("Initial /#compare route hint prevents Browse MPs flash before data loads", async () => {
+  const indexHtml = fs.readFileSync(path.join(ROOT, "public", "index.html"), "utf8");
+  const hintMatch = indexHtml.match(/<script id="initialRouteHint">([\s\S]*?)<\/script>/);
+  assert.ok(hintMatch, "Missing #initialRouteHint inline script in public/index.html");
+
+  for (const [hash, pathname, expected] of [
+    ["#compare", "/", "compare"],
+    ["#contact", "/", "contact"],
+    ["#methodology", "/", "methodology"],
+    ["", "/mp/1427", "profile"],
+    ["", "/", null],
+  ]) {
+    const attrs = new Map();
+    const ctx = {
+      window: { location: { hash, pathname } },
+      document: {
+        documentElement: {
+          setAttribute: (k, v) => attrs.set(k, v),
+        },
+      },
+    };
+    vm.runInNewContext(hintMatch[1], ctx);
+    assert.equal(attrs.get("data-initial-view") ?? null, expected, `Failed for hash=${hash} pathname=${pathname}`);
+  }
+
+  const stylesCss = fs.readFileSync(path.join(ROOT, "public", "styles.css"), "utf8");
+  assert.ok(stylesCss.includes("html[data-initial-view] #view-directory"));
+  assert.ok(stylesCss.includes('html[data-initial-view="compare"] #view-compare'));
+
+  // Verify app.js switches view-compare before fetch() resolves
+  const compareSection = { id: "view-compare", hidden: true };
+  const dirSection = { id: "view-directory", hidden: false };
+  const dummyEl = () => ({
+    hidden: false,
+    disabled: false,
+    open: false,
+    value: "",
+    textContent: "",
+    innerHTML: "",
+    options: [],
+    dataset: {},
+    style: {},
+    classList: { add() {}, remove() {}, toggle() {}, contains: () => false },
+    setAttribute() {},
+    removeAttribute() {},
+    addEventListener() {},
+    querySelector: () => null,
+    querySelectorAll: () => [],
+  });
+  const elMap = new Map([
+    ["view-compare", compareSection],
+    ["view-directory", dirSection],
+  ]);
+  const compareNavBtn = {
+    dataset: { view: "compare" },
+    attrs: new Map(),
+    setAttribute(k, v) { this.attrs.set(k, v); },
+    removeAttribute(k) { this.attrs.delete(k); },
+    addEventListener() {},
+  };
+  const dirNavBtn = {
+    dataset: { view: "directory" },
+    attrs: new Map([["aria-current", "page"]]),
+    setAttribute(k, v) { this.attrs.set(k, v); },
+    removeAttribute(k) { this.attrs.delete(k); },
+    addEventListener() {},
+  };
+
+  const fetchResolvers = [];
+  let domReadyCb;
+  const ctx = {
+    window: {
+      location: { pathname: "/", search: "", hash: "#compare" },
+      matchMedia: () => ({ matches: false }),
+      addEventListener() {},
+      scrollTo() {},
+    },
+    document: {
+      documentElement: {
+        setAttribute() {},
+        getAttribute: () => "light",
+        removeAttribute() {},
+      },
+      title: "MPCheckUK",
+      getElementById(id) {
+        if (!elMap.has(id)) elMap.set(id, dummyEl());
+        return elMap.get(id);
+      },
+      querySelector: () => null,
+      querySelectorAll: (sel) => (sel === ".nav-btn[data-view]" ? [dirNavBtn, compareNavBtn] : []),
+      addEventListener(evt, cb) {
+        if (evt === "DOMContentLoaded") domReadyCb = cb;
+      },
+    },
+    MPCheckTemplates: tpl,
+    history: { replaceState() {}, pushState() {} },
+    localStorage: { getItem: () => "light", setItem() {} },
+    navigator: {},
+    fetch: () => new Promise((res) => { fetchResolvers.push(res); }),
+    URLSearchParams,
+    Intl,
+    Map,
+    Set,
+    Date,
+    setTimeout,
+    clearTimeout,
+    requestAnimationFrame: (fn) => fn(),
+  };
+
+  vm.runInNewContext(fs.readFileSync(path.join(ROOT, "public", "app.js"), "utf8"), ctx);
+  const initPromise = domReadyCb();
+
+  // Immediately before fetch resolves, #view-directory is hidden and #view-compare is visible
+  assert.equal(dirSection.hidden, true, "#view-directory must be hidden immediately for /#compare");
+  assert.equal(compareSection.hidden, false, "#view-compare must be visible immediately for /#compare");
+  assert.equal(compareNavBtn.attrs.get("aria-current"), "page");
+  assert.equal(dirNavBtn.attrs.has("aria-current"), false);
+
+  for (const res of fetchResolvers) res({ ok: false, status: 500 });
+  await initPromise;
+});

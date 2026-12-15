@@ -513,6 +513,17 @@ select {
   display: none;
 }
 
+html[data-initial-view] #view-directory {
+  display: none;
+}
+
+html[data-initial-view="compare"] #view-compare,
+html[data-initial-view="methodology"] #view-methodology,
+html[data-initial-view="contact"] #view-contact,
+html[data-initial-view="profile"] #view-profile {
+  display: block;
+}
+
 /* Featured Officeholders & Commons Party Leaders Strip */
 .featured-leaders-section {
   background: var(--bg-surface);

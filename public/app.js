@@ -596,6 +596,9 @@
   /* Navigation & View Switching */
   function showView(viewName, updateHash = true) {
     const resolvedView = viewName === "corrections" ? "contact" : viewName;
+    if (typeof document.documentElement?.removeAttribute === "function") {
+      document.documentElement.removeAttribute("data-initial-view");
+    }
     state.currentView = resolvedView;
     if (resolvedView === "profile") {
       syncPageHeaderAndTitle(state.selectedMp || null);
@@ -2537,8 +2540,31 @@
     }
   }
 
+  function applyInitialViewShell() {
+    const hash = window.location.hash || "";
+    const path = window.location.pathname || "";
+    let initial = null;
+    if (/^\/mp\/\d+\/?$/.test(path) || /^#mp-\d+$/.test(hash)) initial = "profile";
+    else if (hash === "#compare") initial = "compare";
+    else if (hash === "#methodology") initial = "methodology";
+    else if (hash === "#contact" || hash === "#corrections") initial = "contact";
+    if (!initial) return;
+    for (const v of ["directory", "profile", "compare", "methodology", "contact"]) {
+      const sec = document.getElementById(`view-${v}`);
+      if (sec) sec.hidden = v !== initial;
+    }
+    document.querySelectorAll(".nav-btn[data-view]").forEach((btn) => {
+      if (btn.dataset.view === initial) btn.setAttribute("aria-current", "page");
+      else btn.removeAttribute("aria-current");
+    });
+    if (typeof document.documentElement?.removeAttribute === "function") {
+      document.documentElement.removeAttribute("data-initial-view");
+    }
+  }
+
   async function init() {
     initTheme();
+    applyInitialViewShell();
     bindEvents();
     window.addEventListener("popstate", routeFromLocation);
 

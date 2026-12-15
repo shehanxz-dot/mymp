@@ -59,6 +59,9 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: npx --yes wrangler deploy
 
+      - name: Run live post-deploy verification
+        run: bash scripts/post_deploy_check.sh https://mpcheck.uk
+
       - name: Commit refreshed dataset files back to main
         run: |
           git config user.name "github-actions[bot]"

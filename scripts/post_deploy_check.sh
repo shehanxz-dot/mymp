@@ -66,11 +66,18 @@ og_ct=$(curl -s -o /dev/null -w "%{http_code} %{content_type}" "${BASE_URL}/mp/1
 sitemap=$(curl -sS "${BASE_URL}/sitemap.xml")
 urls=$(echo "${sitemap}" | grep -oE '<loc>[^<]+</loc>' | sed -E 's/<\/?loc>//g')
 count=0
+mp_idx=0
 for u in ${urls}; do
   path="${u#https://mpcheck.uk}"
-  if [[ "${path}" != /mp/* || "${path}" == "/mp/1427" ]]; then
+  if [[ "${path}" != /mp/* ]]; then
     check_status "${BASE_URL}${path}" "200"
     count=$((count + 1))
+  else
+    if [[ "${path}" == "/mp/1427" || $((mp_idx % 65)) -eq 0 ]]; then
+      check_status "${BASE_URL}${path}" "200"
+      count=$((count + 1))
+    fi
+    mp_idx=$((mp_idx + 1))
   fi
 done
 

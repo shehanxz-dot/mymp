@@ -70,12 +70,24 @@ try {
   const copyRssBtn = page.locator("#copyRssFeedBtn");
   if ((await copyRssBtn.count()) > 0) await copyRssBtn.click();
 
+  assert.equal(await page.locator("#openShareCardBtn").isDisabled(), true);
+  assert.ok((await page.locator("#openShareCardBtn").textContent()).includes("Share Card Unavailable"));
+
+  await page.locator("#themeToggleBtn").click();
+
+  // 3b. Full-year MP (/mp/4597): share modal open/close via Escape & Close button + focus return
+  await page.goto(`${BASE_URL}/mp/4597`, { waitUntil: "networkidle" });
   await page.locator("#openShareCardBtn").click();
   await page.waitForSelector("#shareModal[open]");
   await page.keyboard.press("Escape");
   assert.equal(await page.locator("#shareModal[open]").count(), 0);
+  assert.equal(await page.evaluate(() => document.activeElement?.id), "openShareCardBtn");
 
-  await page.locator("#themeToggleBtn").click();
+  await page.locator("#openShareCardBtn").click();
+  await page.waitForSelector("#shareModal[open]");
+  await page.locator("#closeShareModalBtn").click();
+  assert.equal(await page.locator("#shareModal[open]").count(), 0);
+  assert.equal(await page.evaluate(() => document.activeElement?.id), "openShareCardBtn");
 
   // 4. /directory/ -> Compare MPs & shareable /#compare=1427,4597
   await page.goto(`${BASE_URL}/directory/`, { waitUntil: "networkidle" });

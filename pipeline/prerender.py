@@ -397,6 +397,9 @@ def build_methodology_html(
           </tbody>
         </table>
       </div>
+      <p class="kpi-sub" style="margin-top: 0.65rem;">
+        <strong>Note:</strong> <em>MPs in Release</em> counts every Member ID in IPSA&#39;s annual <code>totalSpend</code> file (including former, outgoing, and newly elected MPs across election cycles, which is why counts exceed {mp_count:,}). The <em>Diff</em> columns equal summed individual IPSA claim CSV rows minus IPSA&#39;s published <code>totalSpend</code> category totals across that full release; positive or negative variances reflect publication timing, adjustments, or rounding between the two official IPSA files.
+      </p>
     </section>
 
     <section id="open-data-api" class="profile-section" aria-labelledby="meth-api">

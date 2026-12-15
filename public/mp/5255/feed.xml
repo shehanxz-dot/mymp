@@ -6,9 +6,57 @@
     <atom:link href="https://mpcheck.uk/mp/5255/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Joe Robertson (Conservative, Isle of Wight East): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5255-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5255-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5255-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5255-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5255-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5255-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,52 +90,28 @@
       <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5255-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 397, Noes 116.</description>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Flats: Fire Prevention</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49822</link>
+      <guid isPermaLink="false">mpcheck-5255-wq-1968411</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what support is available to Responsible Persons and building management companies who cannot afford internal fire safety works in buildings converted into flats, and whether tha — Official answer: Building owners may be able to recover the costs of remediating defects arising from the conversion of buildings into flats from those responsible for the works. The Building Safety Act 2022 extended the limitation period for claims under the Defective Pr...</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5255-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 116, Noes 400.</description>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Buildings: Fire Prevention</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49820</link>
+      <guid isPermaLink="false">mpcheck-5255-wq-1968409</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, whether the Department plans to extend grant funding for the remediation of internal fire safety defects beyond eligible collectively owned and enfranchised buildings. — Official answer: The Government does not expect to extend grant funding towards the remediation of internal high-risk, high-cost fire safety defects beyond eligible collectively owned and enfranchised buildings. This funding was announced at Second Reading of the Remediat...</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5255-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5255-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5255-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5255-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 60, Noes 373.</description>
+      <title>Written Question (Wales Office): Visitor Levy: Wales</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/902465</link>
+      <guid isPermaLink="false">mpcheck-5255-wq-1969948</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Wales Office: To ask the Secretary of State for Wales, whether he has had discussions with the Welsh Government on the potential impact of the proposed visitor levy on the Welsh economy. — Official answer: I am pleased that the UK Government has followed the lead of the previous Labour Welsh Government by giving local leaders in England powers to introduce an overnight visitor levy. The visitor levy empowers councils in Wales to strengthen the visitor econo...</description>
     </item>
     <item>
       <title>Written Question (Department for Energy Security and Net Zero): Energy: Meters</title>
@@ -139,35 +163,11 @@
     </item>
     <item>
       <title>Written Question (Home Office): Undocumented Migrants: English Channel</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45108</link>
-      <guid isPermaLink="false">mpcheck-5255-wq-1962315</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what steps her Department plans to take with regard to the use of Eastney and Haslar for the disembarkation of people arriving in the UK by small boat, and whether this is a temporary arrangement or p — Official answer: The Government does not intend to establish Eastney or Haslar as routine or permanent locations for small boat disembarkations, nor are there plans to establish permanent processing functions for small boat arrivals in Hampshire.The Border Security Comman...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Undocumented Migrants: English Channel</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45107</link>
       <guid isPermaLink="false">mpcheck-5255-wq-1962314</guid>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Home Office: To ask the Secretary of State for the Home Department, whether she is taking steps to clarify or reform the application of the SAR and SOLAS conventions to small boat crossings in the English Channel. — Official answer: International maritime law provides a well-established framework for responding to incidents at sea. Under the International Convention on Maritime Search and Rescue (SAR) and the International Convention for the Safety of Life at Sea (SOLAS), there are c...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Undocumented Migrants: English Channel</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45106</link>
-      <guid isPermaLink="false">mpcheck-5255-wq-1962313</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what changes to operational arrangements she is seeking with French authorities to ensure that small boats are intercepted and returned to France before entering the wider English Channel. — Official answer: We continue to work closely with France to prevent dangerous small boat crossings. This includes new French maritime tactics to intercept boats on the water before they can progress into the Channel. The French authorities have successfully carried out 15...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Housing: Sales</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44687</link>
-      <guid isPermaLink="false">mpcheck-5255-wq-1961760</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, whether her Department has made an assessment of the potential effect of the long-term empty homes Council Tax premium on the willingness of purchasers to acquire and restore lon — Official answer: It is for individual councils to consider local circumstances, decide whether to apply the premium, and assess its effectiveness at a local level. The Government has not made a specific assessment of the effect of the long-term empty homes council tax pre...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Joe Robertson</title>
@@ -208,14 +208,6 @@
       <pubDate>Wed, 07 Jan 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £1,888.74 — East Wight Patrons Club - £1,888.74 (for MP Christmas cards 2024 and 2025, MP Office Christmas lunch 2024 and 2025, MP website annual licence fee, MP small business survey online software license)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Joe Robertson</title>
-      <link>https://members.parliament.uk/member/5255/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5255-interest-13743</guid>
-      <pubDate>Tue, 04 Nov 2025 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £307.70 — Classic FM - £307.70 (Two Classic FM Live Concert tickets and hospitality at the Royal Albert Hall, representing the shadow Culture, Media and Sport team)</description>
     </item>
     <item>
       <title>Register of Interests (Employment and earnings - Ongoing paid employment) — Joe Robertson</title>

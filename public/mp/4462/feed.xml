@@ -6,9 +6,57 @@
     <atom:link href="https://mpcheck.uk/mp/4462/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Tom Tugendhat (Conservative, Tonbridge): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-4462-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-4462-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-4462-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-4462-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-4462-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-4462-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,52 +90,12 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-4462-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 397, Noes 116.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-4462-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-4462-vote-2517</guid>
+      <title>Register of Interests (Visits outside the UK) — Tom Tugendhat</title>
+      <link>https://members.parliament.uk/member/4462/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4462-interest-17740</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-4462-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-4462-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-4462-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 60, Noes 373.</description>
+      <category>Declared Interests</category>
+      <description>International visit to Austria on 05 November 2026 (Speaking at the Global Peter Drucker Forum)</description>
     </item>
     <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Green Belt</title>
@@ -130,6 +138,14 @@
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps she is taking to help prevent the loss of frontline hospice care for adults and children. — Official answer: I refer the Hon Member to the answer provided on 19 October in response to Question 33165, and to the speech I gave to the Hospice UK National Conference on 17 November, which is available at the following link:https://www.gov.uk/government/speeches/the-f...</description>
     </item>
     <item>
+      <title>Written Question (Cabinet Office): Comprehensive and Progressive Agreement for Trans-Pacific Partnership</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/47129</link>
+      <guid isPermaLink="false">mpcheck-4462-wq-1964678</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, whether she has made an assessment of the compatibility of UK membership of the European Union with continued UK membership of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership. — Official answer: The Government will evaluate options for the UK’s longer-term relationship with the EU. As part of this, we will of course consider what implications those options have for our wider international agreements.</description>
+    </item>
+    <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Comprehensive and Progressive Agreement for Trans-Pacific Partnership</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/47126</link>
       <guid isPermaLink="false">mpcheck-4462-wq-1964675</guid>
@@ -144,6 +160,14 @@
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, which Government officials were due to attend the eighth meeting of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Sanitary and Phytosanitary Committee which — Official answer: The UK has participated in all previous meetings of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP) SPS Committee. The UK was unable to attend the eighth meeting due to the scheduling of the meeting but engaged with Membe...</description>
+    </item>
+    <item>
+      <title>Register of Interests (Visits outside the UK) — Tom Tugendhat</title>
+      <link>https://members.parliament.uk/member/4462/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4462-interest-17659</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to France between 28 October 2026 and 29 October 2026 (Visit for the purpose of attending a board meeting.)</description>
     </item>
     <item>
       <title>Written Question (Treasury): Treasury: Staff</title>
@@ -222,36 +246,12 @@ This is £4,530 per month, estimated £54,300 annually, based on the exchange ra
       <description>Declared value £598.20 — Payment received on 22 October 2026 - £598.20</description>
     </item>
     <item>
-      <title>Register of Interests (Visits outside the UK) — Tom Tugendhat</title>
-      <link>https://members.parliament.uk/member/4462/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4462-interest-17314</guid>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>International visit to United States between 17 September 2024 and 24 September 2024 (Attending geopolitical meetings and to give a speech on foreign affairs and defence.)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Visits outside the UK) — Tom Tugendhat</title>
-      <link>https://members.parliament.uk/member/4462/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4462-interest-17108</guid>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>International visit to Taiwan between 27 August 2026 and 02 September 2026 (Speaking at a geopolitical conference.)</description>
-    </item>
-    <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Planning Permission</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-09-07/27485</link>
       <guid isPermaLink="false">mpcheck-4462-wq-1938653</guid>
       <pubDate>Mon, 07 Sep 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, which local planning authorities have been subject to Government intervention under Section 27 of the Planning and Compulsory Purchase Act 2004 since July 2024. — Official answer: Since July 2024, six local planning authorities have been subject to local plan intervention under Section 27 of the Planning and Compulsory Purchase Act 2004: South Tyneside Council, Three Rivers District Council, Torbay Council, Basildon Borough Council...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Local Government: Kent</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-09-07/27484</link>
-      <guid isPermaLink="false">mpcheck-4462-wq-1938652</guid>
-      <pubDate>Mon, 07 Sep 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, how much her Department has spent on Local Government Reorganisation in Kent since December 2024. — Official answer: The Department provided funding to councils to support the development of local government reorganisation proposals. Details of allocations, including for Kent and Medway, are available at: Proposal development contributions: Proposal development contribu...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Tom Tugendhat</title>

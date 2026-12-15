@@ -6,9 +6,97 @@
     <atom:link href="https://mpcheck.uk/mp/4918/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Sarah Green (Liberal Democrat, Chesham and Amersham): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-4918-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-4918-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-4918-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Electronic Surveillance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52327</link>
+      <guid isPermaLink="false">mpcheck-4918-wq-1971253</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, what steps she is taking to increase transparency over the use of Technical Capability Notices. — Official answer: I refer the Member to the answers given on 30 November (UIN: 45282,45277, 45281)</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-4918-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-4918-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-4918-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): NHS 111: Standards</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/51038</link>
+      <guid isPermaLink="false">mpcheck-4918-wq-1969620</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, how her Department ensures that NHS 111 clinical callbacks are being made within clinically appropriate timeframes. — Official answer: The Government is committed to continuing to improve NHS 111 so that patients can access the right care first time, in a timely manner, and only attend accident and emergency where clinically necessary.NHS 111 uses nationally approved clinical decision-su...</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): NHS: Disclosure of Information</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/51034</link>
+      <guid isPermaLink="false">mpcheck-4918-wq-1969616</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps her Department is taking to ensure that the roles of the Care Quality Commission and the Parliamentary and Health Service Ombudsman are examined as part of its investigation into NHS com — Official answer: The Public Service Ombudsman operates independently of the Government, and it is for them to decide on the issues raised by the Hon. Member. Ministers cannot intervene in its operational management, its handling of individual complaints, its investigative...</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): NHS: Disclosure of Information</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/51033</link>
+      <guid isPermaLink="false">mpcheck-4918-wq-1969615</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether she has had discussions with the Parliamentary and Health Service Ombudsman on establishing an independent panel to oversee its investigation into NHS compliance with the statutory duty of — Official answer: The Public Service Ombudsman operates independently of the Government, and it is for them to decide on the issues raised by the Hon. Member. Ministers cannot intervene in its operational management, its handling of individual complaints, its investigative...</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): Folic Acid: Flour</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/51030</link>
+      <guid isPermaLink="false">mpcheck-4918-wq-1969612</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment she has made of the potential health risks of mandatory fortification of white flour with folic acid. — Official answer: I refer the Hon. Member to the answer provided on 10 July in response to Question 15320.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,132 +130,44 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-4918-vote-2519</guid>
+      <title>Written Question (Department of Health and Social Care): Social Services: Emergencies</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50139</link>
+      <guid isPermaLink="false">mpcheck-4918-wq-1968854</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 397, Noes 116.</description>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, when her Department plans to publish emergency preparedness guidance for care providers, such as the Epilepsy Society, following the publication of the Be Ready campaign in October. — Official answer: Since the launch of Be Ready, the Department has engaged with adult social care (ASC) representatives and other health stakeholders to support the campaign and build awareness of its messaging around the needs of vulnerable people, including those with me...</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-4918-vote-2518</guid>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Inland Waterways: Per- and Polyfluorinated Alkyl Substances</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50128</link>
+      <guid isPermaLink="false">mpcheck-4918-wq-1968843</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-4918-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-4918-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-4918-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-4918-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 60, Noes 373.</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Financial Services: Misconduct</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47940</link>
-      <guid isPermaLink="false">mpcheck-4918-wq-1966001</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, what regulatory measures he is considering to prevent developers from misleading investors about the secured status of investments through corporate structuring. — Official answer: The Financial Conduct Authority’s rules require firms within its remit to communicate financial promotions fairly, clearly and not misleadingly. Whether and to what extent an investment is secured depends on the legal rights created by the relevant securi...</description>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment she has made of the prevalence of per- and polyfluoroalkyl substances (PFAS) in waterways served by Thames Water. — Official answer: The Environment Agency’s updated assessment found PFAS remain widespread in English watercourses. Since 2021, freshwater monitoring has expanded to over 60 PFAS. Actions under the government’s PFAS Plan will improve our understanding.</description>
     </item>
     <item>
-      <title>Written Question (Treasury): Financial Services: Misconduct</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47938</link>
-      <guid isPermaLink="false">mpcheck-4918-wq-1965999</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Electoral Register: Domestic Abuse</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49720</link>
+      <guid isPermaLink="false">mpcheck-4918-wq-1968509</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, whether he has assessed the risk of misuse of property security arrangements in the investment and development sector. — Official answer: The Financial Conduct Authority’s rules require firms within its remit to communicate financial promotions fairly, clearly and not misleadingly. Whether and to what extent an investment is secured depends on the legal rights created by the relevant securi...</description>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, if she will reassess the evidentiary requirements for anonymous registration to make them more suitable and accessible for survivors of domestic abuse. — Official answer: The Government recognises the importance of ensuring that survivors of domestic abuse can register to vote safely, without placing unnecessary barriers in their way. The current requirements allow applicants to provide evidence from a prescribed list of c...</description>
     </item>
     <item>
-      <title>Written Question (Department for Transport): Housing: Parking</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46570</link>
-      <guid isPermaLink="false">mpcheck-4918-wq-1964297</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Electoral Register: Domestic Abuse</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49719</link>
+      <guid isPermaLink="false">mpcheck-4918-wq-1968508</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, whether she plans to improve the enforcement of dropped kerbs for household driveways, including banning the imposition of levies by local councils for access protection markings. — Official answer: Local authorities with the appropriate civil enforcement powers can already take enforcement action against vehicles parked adjacent to dropped footways, including those provided for access to residential premises. The enforcement approach is entirely a m...</description>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, whether she has made an assessment of the potential impact of the criteria for anonymous registration on the electoral register on survivors of domestic abuse. — Official answer: The Government recognises the importance of ensuring that survivors of domestic abuse can register to vote safely, without placing unnecessary barriers in their way. The current requirements allow applicants to provide evidence from a prescribed list of c...</description>
     </item>
     <item>
-      <title>Written Question (Department for Energy Security and Net Zero): Data Centres: Climate Change</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46665</link>
-      <guid isPermaLink="false">mpcheck-4918-wq-1964194</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Home Office): Animal Experiments: Dogs</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49718</link>
+      <guid isPermaLink="false">mpcheck-4918-wq-1968507</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what assessment she has made of the compatibility of on-site fossil fuel-powered energy generation at data centres with the UK’s climate targets. — Official answer: The Government is committed to ensuring that data centre growth is consistent with the UK’s carbon budgets and net zero target. Its priority is for data centres to connect to the decarbonising electricity grid. Any on-site generation would only be for exc...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Data Centres: Buckinghamshire</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46664</link>
-      <guid isPermaLink="false">mpcheck-4918-wq-1964193</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what assessment her Department made of the economic and infrastructure impact of the proposed SDC M40 Campus at Wapseys Wood, Buckinghamshire, when determining that it should be — Official answer: I refer the hon. Member to the Secretary of State’s Direction, which is available on gov.uk here. A decision whether to designate a business and commercial proposal as a Nationally Significant Infrastructure Project is assessed against a 2013 policy sta...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Pre-school Education: Employment</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46662</link>
-      <guid isPermaLink="false">mpcheck-4918-wq-1964191</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what assessment she makes of the adequacy of accessibility within childcare and early years buildings to facilitate employment opportunities for childcare and early years workers — Official answer: The Building Regulations 2010 apply to new building work, or where existing buildings are undergoing a material alteration, extension or change of use. Part M of the Regulations requires that reasonable provision is made for people to gain access to and u...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Data Centres: Construction</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46686</link>
-      <guid isPermaLink="false">mpcheck-4918-wq-1964165</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment the Environment Agency has made of the potential impact of deep piling through former landfill sites for data centre developments in areas classed as seriously water st — Official answer: The Environment Agency provides advice on relevant development proposals. This includes assessing the site-specific risks from piling through landfill materials, including contaminant movement and effects on groundwater.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Energy Security and Net Zero): Data Centres: Natural Gas</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46685</link>
-      <guid isPermaLink="false">mpcheck-4918-wq-1964164</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what the maximum period is for which on-site gas generation at a data centre would be considered temporary for the purposes of paragraph 159 of the draft National Policy Statement for Data Ce — Official answer: Our priority is connecting data centres to the grid so that they benefit from our rapidly decarbonising power sector. For exceptionally strategic data centre projects only, behind the meter power generation may be available on a temporary basis until a gr...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Chiltern Railways: Overcrowding</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46689</link>
-      <guid isPermaLink="false">mpcheck-4918-wq-1964115</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, what assessment she has made of the potential impact of the additional Chiltern Railways services calling at Amersham from 13 December 2026 on crowding on peak services between Amersham and London Marylebone. — Official answer: The December 2026 timetable has been designed to increase capacity and reduce crowding across the Chiltern network. On the Aylesbury to London Marylebone route via Amersham, additional morning and evening peak services will provide passengers with more ch...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Data Centres: Noise</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46687</link>
-      <guid isPermaLink="false">mpcheck-4918-wq-1964113</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, whether he plans to set limits on continuous low-frequency noise from data centres and their on-site gas generation near homes in the draft National Policy Statement for Data Centr — Official answer: The Government is clear that Britain’s data centre infrastructure must be developed on terms that protect the interests of local communities. The impact of noise cannot be determined by its volume alone. Its frequency, duration and relationship to existin...</description>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, what steps she is taking to (a) reduce the use of dogs in scientific procedures, (b) promote the adoption of non-animal alternatives and (c) improve transparency in the licensing and inspection of est — Official answer: The Government is working towards replacing animals in science and maintains strict safeguards where no scientifically satisfactory alternatives are available.The Replacing Animals in Science Strategy, backed by £75 million of funding, aims to accelerate ...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Sarah Green</title>

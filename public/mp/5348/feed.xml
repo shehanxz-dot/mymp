@@ -6,9 +6,57 @@
     <atom:link href="https://mpcheck.uk/mp/5348/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for David Taylor (Labour, Hemel Hempstead): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5348-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5348-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5348-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5348-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5348-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5348-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,52 +90,12 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5348-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 397, Noes 116.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5348-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5348-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5348-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5348-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5348-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 60, Noes 373.</description>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Telecommunications: Infrastructure</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48590</link>
+      <guid isPermaLink="false">mpcheck-5348-wq-1966482</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what progress her Department has made on stakeholder engagement regarding the commencement of Section 70 of the Product Security and Telecommunications Infrastructure Act 2022; and what — Official answer: We continue to engage with stakeholders and Ofcom on options for implementing section 70 of the Product Security and Telecommunications Infrastructure Act 2022 (“PSTI Act”) which, when commenced, will require Ofcom to update its Code of Practice with new,...</description>
     </item>
     <item>
       <title>Written Question (Foreign, Commonwealth and Development Office): Syria: Embassies</title>
@@ -162,14 +170,6 @@
       <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether he has made an assessment of the potential merits of (a) the expanded use of financial guarantees modelled on the International Finance Facility on Education and (b) — Official answer: Guarantees can be an effective way for shareholders to expand lending from the Multilateral Development Banks (MDBs).The UK has committed guarantees, including through the International Finance Facility for Education (IFFEd), that are unlocking $6 billion...</description>
     </item>
     <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Knives: Regulation</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-21/37071</link>
-      <guid isPermaLink="false">mpcheck-5348-wq-1951807</guid>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what consideration has been given by his Department to the adequacy of safety standards for consumers using kitchen knives. — Official answer: The Department has not specifically considered regulations on kitchen knife design. However, all consumer products must be safe under normal or reasonably foreseeable conditions of use. Manufacturers, importers and businesses must ensure kitchen knives ar...</description>
-    </item>
-    <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — David Taylor</title>
       <link>https://members.parliament.uk/member/5348/registeredinterests</link>
       <guid isPermaLink="false">mpcheck-5348-interest-17226</guid>
@@ -217,14 +217,6 @@ Senior Policy Advisor for 1 day per week from 3rd June 2026 to 20 September 2026
       <pubDate>Wed, 25 Mar 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £3,900.00 — The Coalition for Global Prosperity (CGP) - £3,900.00 (The services of a policy advisor for one day per week)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Visits outside the UK) — David Taylor</title>
-      <link>https://members.parliament.uk/member/5348/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5348-interest-13864</guid>
-      <pubDate>Thu, 13 Nov 2025 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>International visit to Japan between 09 October 2025 and 19 October 2025 (The purpose of the trip to Japan was to foster a deeper understanding between the British and Japanese parliaments and cultures, while also promoting trade between the two countries. The group of MPs worked cross-party to develop and improve links between the two parliaments and encourage economic ties.)</description>
     </item>
     <item>
       <title>Register of Interests (Miscellaneous) — David Taylor</title>

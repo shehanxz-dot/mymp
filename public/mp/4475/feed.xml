@@ -6,9 +6,57 @@
     <atom:link href="https://mpcheck.uk/mp/4475/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Suella Braverman (Reform UK, Fareham and Waterlooville): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-4475-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-4475-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-4475-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-4475-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-4475-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-4475-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,132 +90,84 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-4475-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 397, Noes 116.</description>
+      <title>Written Question (Department for Education): University Technical Colleges</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48898</link>
+      <guid isPermaLink="false">mpcheck-4475-wq-1967442</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, what plans her Department has to open more University Technical Colleges and UTC sleeves as recommended in the Milburn Review. — Official answer: Alan Milburn has undertaken a hugely important piece of work, which will lay the foundations for a new settlement for young people in our country. The department will carefully consider the whole report and come back with the government’s response to the ...</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-4475-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 116, Noes 400.</description>
+      <title>Written Question (Department for Education): Adoption</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48949</link>
+      <guid isPermaLink="false">mpcheck-4475-wq-1967393</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, what steps the Department is taking to ensure that the roles and responsibilities of the placing authority, the host authority and the regional adoption agency are clearly defined. — Official answer: Regional adoption agencies (RAAs) have day-to-day responsibility for making arrangements for the adoption of looked after children, including assessing prospective adopters and making placements. The placing local authority maintains corporate parenting r...</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-4475-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-4475-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 81, Noes 256.</description>
+      <title>Written Question (Department for Education): Adoption</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48948</link>
+      <guid isPermaLink="false">mpcheck-4475-wq-1967392</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, what oversight the Department has of regional adoption agencies in matching, assessing and supporting adopters; and what recent assessment she has made of the adequacy of that oversight. — Official answer: Regional adoption agencies (RAAs) have day-to-day responsibility for making arrangements for the adoption of looked after children, including assessing prospective adopters and making placements. The placing local authority maintains corporate parenting r...</description>
     </item>
     <item>
       <title>Written Question (Department for Education): Preston Davey</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48946</link>
-      <guid isPermaLink="false">mpcheck-4475-wq-1967390</guid>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48947</link>
+      <guid isPermaLink="false">mpcheck-4475-wq-1967391</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what assessment her Department has made of the circumstances of the death of Preston Davey; and whether it plans to commission a national review or inquiry into the adoption and safeguarding processes in this c — Official answer: Preston Davey&apos;s death was a devastating tragedy, and our thoughts remain with his family, friends and everyone who knew and loved him.An independent reviewer is undertaking a local child safeguarding practice review, which will be shared with the Child Sa...</description>
+      <description>To Department for Education: To ask the Secretary of State for Education, whether the Department will publish the findings of the Oldham Safeguarding Children Partnership review into Preston Davey&apos;s death, and by what date they are expected. — Official answer: The death of Preston Davey was a horrific tragedy, and our thoughts remain with all those who loved and knew him.The local child safeguarding practice review by Oldham Safeguarding Children’s Partnership was paused during criminal proceedings and has now ...</description>
     </item>
     <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-4475-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-4475-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 60, Noes 373.</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Offences against Children: Ethnic Groups and Nationality</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45313</link>
-      <guid isPermaLink="false">mpcheck-4475-wq-1962524</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Defence): Aquind: Electricity Interconnectors</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48433</link>
+      <guid isPermaLink="false">mpcheck-4475-wq-1966648</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, whether she plans to publish annual data on the ethnicity and nationality of suspects, defendants and convicted offenders in child sexual abuse and exploitation cases. — Official answer: In July 2025, the then Home Secretary wrote to all Chief Constables making clear that ethnicity data should be collected from all suspects in child sexual exploitation (CSE) cases and to urge them to make sure they are fulfilling this obligation. We are a...</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what assessment his Department has made of potential national security and operational implications of the proposed AQUIND cable route through Portsmouth; and whether his Department&apos;s considerations on this matte — Official answer: Aquind&apos;s application for a development consent order in respect of their proposed project is subject to an ongoing re-determination process led by the Department for Energy Security and Net Zero, to which the Ministry of Defence is contributing. It would ...</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Offences against Children: Ethnic Groups and Nationality</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45311</link>
-      <guid isPermaLink="false">mpcheck-4475-wq-1962522</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Energy Security and Net Zero): Aquind: Electricity Interconnectors</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48432</link>
+      <guid isPermaLink="false">mpcheck-4475-wq-1966647</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what proportion of recorded child sexual abuse and exploitation suspects in each of the last five years had (a) ethnicity and (b) nationality recorded. — Official answer: In July 2025, the then Home Secretary wrote to all Chief Constables making clear that ethnicity data should be collected from all suspects in child sexual exploitation (CSE) cases and to urge them to make sure they are fulfilling this obligation. We are a...</description>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, whether her Department has undertaken consultation with Portsmouth City Council and Havant Borough Council since the last round of evidence submissions on the cumulative impact of constructio — Official answer: The Planning Inspectorate’s webpage for the proposed AQUIND project confirms these councils were last consulted in 2023, prior to the Ministry of Defence representations regarding national security. As part of the ongoing redetermination of the developmen...</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Offences against Children: Ethnic Groups and Nationality</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45310</link>
-      <guid isPermaLink="false">mpcheck-4475-wq-1962521</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Energy Security and Net Zero): Aquind</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48431</link>
+      <guid isPermaLink="false">mpcheck-4475-wq-1966646</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, how many of the 43 police forces in England and Wales are currently recording suspect ethnicity and nationality in child sexual abuse and exploitation cases on a consistent basis. — Official answer: In July 2025, the then Home Secretary wrote to all Chief Constables making clear that ethnicity data should be collected from all suspects in child sexual exploitation (CSE) cases and to urge them to make sure they are fulfilling this obligation. We are a...</description>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, whether any Ministers or officials have recused themselves from the AQUIND decision since July 2026; and what arrangements are in place to ensure the decision is handled impartially. — Official answer: No Ministers or officials have recused themselves from the redetermination of the AQUIND planning case since July 2026. All planning decisions are quasi-judicial in nature and taken on planning matters alone. The decision-maker and those involved in advis...</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Offences against Children: Ethnic Groups</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45309</link>
-      <guid isPermaLink="false">mpcheck-4475-wq-1962520</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Energy Security and Net Zero): Aquind: Electricity Interconnectors</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48430</link>
+      <guid isPermaLink="false">mpcheck-4475-wq-1966645</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, when the power to mandate the collection of ethnicity data by police, as referred to in the Westminster Hall debate on 1 June 2026, column 74WH, will come into force, and from what date forces will be — Official answer: In July 2025, the then Home Secretary wrote to all Chief Constables making clear that ethnicity data should be collected from all suspects in child sexual exploitation (CSE) cases and to urge them to make sure they are fulfilling this obligation. We are a...</description>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what assessment she has made of the potential impact on the need for the AQUIND Interconnector of (a) Ofgem&apos;s decision not to grant it cap and floor support and (b) current UK-France intercon — Official answer: All relevant planning considerations will be assessed in the redetermination of the AQUIND development consent application. Under propriety rules, Ministers do not comment on their assessments while the case is live.</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Offences against Children: Ethnic Groups and Nationality</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45308</link>
-      <guid isPermaLink="false">mpcheck-4475-wq-1962519</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Energy Security and Net Zero): Aquind</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48428</link>
+      <guid isPermaLink="false">mpcheck-4475-wq-1966643</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what progress has been made on making it a formal requirement for police forces to record the ethnicity and nationality of suspects in all child sexual abuse and exploitation cases. — Official answer: In July 2025, the then Home Secretary wrote to all Chief Constables making clear that ethnicity data should be collected from all suspects in child sexual exploitation (CSE) cases and to urge them to make sure they are fulfilling this obligation. We are a...</description>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, whether her Department has received representations from AQUIND Limited since 1 January 2026; and how many meetings Ministers and officials have had with the company or its representatives in — Official answer: Details of Ministers&apos; and Permanent Secretaries&apos; meetings with external individuals and organisations are published quarterly in arrears on GOV.UK. This department has received two representations from AQUIND since 1 January 2026. At the point of decision...</description>
     </item>
     <item>
-      <title>Written Question (Department for Education): Schools: Transgender People</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45304</link>
-      <guid isPermaLink="false">mpcheck-4475-wq-1962515</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Energy Security and Net Zero): Aquind: Electricity Interconnectors</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48427</link>
+      <guid isPermaLink="false">mpcheck-4475-wq-1966642</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what steps she is taking to ensure that Keeping Children Safe in Education requirements for schools to be mindful of pupils’ and staff members’ rights relating to religion or belief are applied in cases where a — Official answer: Schools and local authorities in England have the autonomy to make employment decisions. In making these decisions, schools must meet their Equality Act 2010 obligations, including gender reassignment protections.The Equalities Act 2010 requires schools t...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Schools: Transgender People</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45298</link>
-      <guid isPermaLink="false">mpcheck-4475-wq-1962509</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, whether her Department has issued guidance to schools on how a member of staff’s gender transition should be communicated to pupils, including whether parents should be informed before pupils. — Official answer: Schools are responsible for managing individual staff matters and should do so in accordance with their legal duties and the circumstances of each case.</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Justice): Sexual Offences: Foreign Nationals</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45314</link>
-      <guid isPermaLink="false">mpcheck-4475-wq-1962432</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, how many people convicted of sexual offences in each of the last five years were foreign nationals, broken down by nationality and offence type. — Official answer: The data requested can be accessed here: Criminal justice statistics - GOV.UK.However, conviction data held centrally does not include if the offender is a foreign national. This information may be held in the court records but to examine individual court...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Rescue Services: English Channel</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41941</link>
-      <guid isPermaLink="false">mpcheck-4475-wq-1958413</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, what estimate the Maritime and Coastguard Agency has made of the number of occasions which UK search and rescue resources, including RNLI lifeboats, have been tasked to vessels whose condition was apparent befo — Official answer: No information is held as to the condition of a vessel before leaving French waters.</description>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what assessment she has made of the potential impact of the May 2026 French court ruling on the maritime concession for the AQUIND Interconnector on (a) the project&apos;s deliverability and (b) t — Official answer: All relevant planning considerations will be assessed in the redetermination of the AQUIND development consent application. Under propriety rules, Ministers do not comment on their assessments while the case is live.</description>
     </item>
     <item>
       <title>Register of Interests (Employment and earnings - Ad hoc payments) — Suella Braverman</title>

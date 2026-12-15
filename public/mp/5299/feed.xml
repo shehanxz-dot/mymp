@@ -6,9 +6,57 @@
     <atom:link href="https://mpcheck.uk/mp/5299/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Monica Harding (Liberal Democrat, Esher and Walton): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5299-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5299-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5299-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5299-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5299-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5299-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,44 +90,12 @@
       <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5299-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 397, Noes 116.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5299-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5299-vote-2517</guid>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Science and Technology Facilities Council: Finance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49432</link>
+      <guid isPermaLink="false">mpcheck-5299-wq-1967931</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5299-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Breast Cancer: Screening</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48944</link>
-      <guid isPermaLink="false">mpcheck-5299-wq-1967388</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether she will make an assessment of the potential merits of extending routine breast screening invitations to women aged over 71. — Official answer: I refer the Hon Member to the answer provided on 16 March in response to Question 113513.</description>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what steps he is taking to provide long-term funding certainty to the Science and Technology Facilities Council. — Official answer: The Science and Technology Facilities Council (STFC) has undertaken a prioritisation exercise to put its portfolio on a financially sustainable footing while protecting priority scientific capabilities, grant-funded researchers, major facilities and inter...</description>
     </item>
     <item>
       <title>Written Question (Department for Business, Innovation, Science and Trade): Export Controls: United Arab Emirates</title>
@@ -90,6 +106,22 @@
       <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, how many post-shipment end-use checks have been carried out on UK-licensed exports to the United Arab Emirates since 2022. — Official answer: ECJU rigorously conduct checks prior to issuing a licence. Additionally, we investigate all reports of UK-manufactured items potentially being diverted to unauthorised end uses and keep all issued licences under continual review. Licences can be suspended...</description>
     </item>
     <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Arms Trade: United Arab Emirates</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48940</link>
+      <guid isPermaLink="false">mpcheck-5299-wq-1967384</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what the value of exports of controlled items to the United Arab Emirates was under each of the following categories in each year since 2022: (a) electronics, (b) telecommunication — Official answer: Licensing statistics are published by military and non-military goods. Non-military licences primarily cover dual-use items.Between 2022-2025, 1,160 SIELs were issued to the United Arab of Emirates. The value of these licences was £1.4 billion.Between 202...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Export Controls: United Arab Emirates</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48939</link>
+      <guid isPermaLink="false">mpcheck-5299-wq-1967383</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, how many applications for export licences for dual-use items to the United Arab Emirates were refused in each year since 2022, and on which Strategic Export Licensing Criteria. — Official answer: Licensing statistics are published by military and non-military goods. Non-military licences primarily cover dual-use items.Between 2022-2025, 1,160 SIELs were issued to the United Arab of Emirates. The value of these licences was £1.4 billion.Between 202...</description>
+    </item>
+    <item>
       <title>Written Question (Department for Business, Innovation, Science and Trade): Open Individual Export Licences: United Arab Emirates</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48938</link>
       <guid isPermaLink="false">mpcheck-5299-wq-1967382</guid>
@@ -98,76 +130,44 @@
       <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, how many Open Individual Export Licences covering dual-use items to the United Arab Emirates are in force. — Official answer: ECJU rigorously conduct checks prior to issuing a licence. Licensing statistics are published by military goods and non-military goods. Non-military licences primarily cover dual-use items.As part of the Department’s Strategic Export Controls quarterly st...</description>
     </item>
     <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Standard Individual Export Licences: United Arab Emirates</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48937</link>
+      <guid isPermaLink="false">mpcheck-5299-wq-1967381</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, how many Standard Individual Export Licences for dual-use items to the United Arab Emirates were granted in each year since 2022; and what the total value of those licences was. — Official answer: Licensing statistics are published by military and non-military goods. Non-military licences primarily cover dual-use items.Between 2022-2025, 1,160 SIELs were issued to the United Arab of Emirates. The value of these licences was £1.4 billion.Between 202...</description>
+    </item>
+    <item>
+      <title>Written Question (Cabinet Office): Gold: United Arab Emirates</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48935</link>
+      <guid isPermaLink="false">mpcheck-5299-wq-1967379</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, what the value of UK imports of gold from the United Arab Emirates was in each year since 2022. — Official answer: The information requested falls under the remit of the UK Statistics Authority.A response to the Hon Lady’s Parliamentary Question of 2nd November is attached.</description>
+    </item>
+    <item>
+      <title>Written Question (Cabinet Office): Exports: United Arab Emirates</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48933</link>
+      <guid isPermaLink="false">mpcheck-5299-wq-1967377</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, what the five largest categories of UK goods exports to the United Arab Emirates were by value in 2025. — Official answer: The information requested falls under the remit of the UK Statistics Authority.A response to the Hon Lady’s Parliamentary Question of 2nd November is attached.</description>
+    </item>
+    <item>
+      <title>Written Question (Cabinet Office): Exports: United Arab Emirates</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48932</link>
+      <guid isPermaLink="false">mpcheck-5299-wq-1967376</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, what the value of UK goods and services exports to the United Arab Emirates was in each year since 2020. — Official answer: The information requested falls under the remit of the UK Statistics Authority.A response to the Hon Lady’s Parliamentary Question of 2nd November is attached.</description>
+    </item>
+    <item>
       <title>Written Question (Foreign, Commonwealth and Development Office): Economic Crime: Conferences</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48929</link>
       <guid isPermaLink="false">mpcheck-5299-wq-1967373</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what estimate he has made of the cost of staff time spent on preparations for the Illicit Finance Summit. — Official answer: This Government is committed to tackling illicit finance and corruption at home and internationally and will host the Illicit Finance Summit in 2027. As is convention with UK-hosted events we will publish details of who attended after the Summit has taken...</description>
-    </item>
-    <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Economic Crime: Conferences</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48928</link>
-      <guid isPermaLink="false">mpcheck-5299-wq-1967372</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, how many full-time equivalent staff have been assigned to the Illicit Finance Summit in each month since December 2025. — Official answer: This Government is committed to tackling illicit finance and corruption at home and internationally and will host the Illicit Finance Summit in 2027. As is convention with UK-hosted events we will publish details of who attended after the Summit has taken...</description>
-    </item>
-    <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Economic Crime: Conferences</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48927</link>
-      <guid isPermaLink="false">mpcheck-5299-wq-1967371</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what cancellation or rebooking charges have been incurred as a result of the postponement of the Illicit Finance Summit from (a) June 2026 and (b) December 2026. — Official answer: This Government is committed to tackling illicit finance and corruption at home and internationally and will host the Illicit Finance Summit in 2027. As is convention with UK-hosted events we will publish details of who attended after the Summit has taken...</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5299-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5299-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 60, Noes 373.</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Retail Trade: Crime</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/902439</link>
-      <guid isPermaLink="false">mpcheck-5299-wq-1968676</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what steps she is taking to help tackle retail crime on high streets. — Official answer: We are closing the gaps that allowed retail criminals to act with impunity.We have strengthened protections for shopworkers and ended the different treatment of theft below £200.We are going after prolific offenders and organised gangs, backed by £5 milli...</description>
-    </item>
-    <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Economic Crime: Conferences</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47902</link>
-      <guid isPermaLink="false">mpcheck-5299-wq-1966070</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, how many Government Ministers had confirmed attendance at the Illicit Finance Summit before postponement. — Official answer: This Government is committed to tackling illicit finance and corruption at home and internationally and will host the Illicit Finance Summit in 2027. As is convention with UK-hosted events we will publish details of who attended after the Summit has taken...</description>
-    </item>
-    <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Economic Crime: Conferences</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/48035</link>
-      <guid isPermaLink="false">mpcheck-5299-wq-1965896</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what proportion of spending on the Illicit Finance Summit has been classified as Official Development Assistance. — Official answer: This Government is committed to tackling illicit finance and corruption at home and internationally and will host the Illicit Finance Summit in 2027. As is convention with UK-hosted events we will publish details of who attended after the Summit has taken...</description>
-    </item>
-    <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Economic Crime: Conferences</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/48033</link>
-      <guid isPermaLink="false">mpcheck-5299-wq-1965894</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what was the total cost to the public purse of preparations for the Illicit Finance Summit to date. — Official answer: This Government is committed to tackling illicit finance and corruption at home and internationally and will host the Illicit Finance Summit in 2027. As is convention with UK-hosted events we will publish details of who attended after the Summit has taken...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Monica Harding</title>

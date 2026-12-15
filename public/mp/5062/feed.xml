@@ -6,9 +6,81 @@
     <atom:link href="https://mpcheck.uk/mp/5062/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Nick Timothy (Conservative, West Suffolk): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5062-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5062-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5062-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Justice): Compulsorily Detained Psychiatric Patients</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51610</link>
+      <guid isPermaLink="false">mpcheck-5062-wq-1970422</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, further to the Answer of 26 October 2026 to Question 37213, whether Mental Health Casework Section records hold, in a structured field, whether a restricted patient was subject to conditional discharge on the dat — Official answer: The Mental Health Casework Section (MHCS) records the date on which a restricted patient is conditionally discharged and, where it is notified of a subsequent offence committed while the patient is in the community subject to conditions, will record relev...</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Justice): Prison Accommodation</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51609</link>
+      <guid isPermaLink="false">mpcheck-5062-wq-1970421</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, pursuant to the Answer of 20 November 2026 to Question 42088, how many and what proportion of the operational capacity places identified as unavailable because of fire safety works in the Answer of 20 October 202 — Official answer: Of the 2,255 places identified in PQ 35466 as unavailable because of fire safety works, none are currently forecast to return by 31 December 2026. 192 are currently forecast to return by 31 March 2027.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5062-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5062-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5062-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Justice): Prison Accommodation</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/51011</link>
+      <guid isPermaLink="false">mpcheck-5062-wq-1969593</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, pursuant to the Answer of 20 November 2026 to Question 42088, how many of the 2,255 Operational Capacity places identified as unavailable because of fire safety works in the Answer of 20 October 2026 to Question — Official answer: Of the 2,255 places identified in PQ 35466 as unavailable because of fire safety works, none are currently forecast to return by 31 December 2026. 192 are currently forecast to return by 31 March 2027.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,108 +114,60 @@
       <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5062-vote-2519</guid>
+      <title>Written Question (Ministry of Justice): Prison Accommodation</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50543</link>
+      <guid isPermaLink="false">mpcheck-5062-wq-1969008</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 397, Noes 116.</description>
+      <category>Written Questions</category>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, what total payment was made to the operator of each of HMPs Five Wells, Fosse Way and Millsike for Additional Prisoner Places in 2025-26. — Official answer: In 2025-26, payments for additional prisoner places totalling £204,100.30 were made to the operator of HMP Five Wells, and £112,393.20 to the operator of HMP Fosse Way. No payments were made for additional prisoner places at HMP Millsike.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5062-vote-2518</guid>
+      <title>Written Question (Ministry of Justice): Prisoners: Transgender People</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50538</link>
+      <guid isPermaLink="false">mpcheck-5062-wq-1969003</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 116, Noes 400.</description>
+      <category>Written Questions</category>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, with reference to the HMPPS Policy Framework, The Care and Management of Individuals who are Transgender, how many Local Transgender Case Boards were held over the past three years. — Official answer: The information requested could only be obtained at disproportionate cost.</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5062-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 250, Noes 84.</description>
+      <title>Written Question (Ministry of Justice): Compulsorily Detained Psychiatric Patients</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50530</link>
+      <guid isPermaLink="false">mpcheck-5062-wq-1968995</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, further to the Answer of 26 October 2026 to Question 36708 n Compulsorily Detained Psychiatric Patients, what categories the Public Protection Unit Database uses to record the level of security of the hospital in — Official answer: The Public Protection Unit Database (PPUD) records the level of security of the hospital in which a restricted patient is detained using the following categories, in line with NHS specifications:HighMediumLowAdult Psychiatric Intensive Care (PICU)Acute Me...</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5062-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5062-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5062-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 60, Noes 373.</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Ministry of Housing, Communities and Local Government: Written Questions</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48668</link>
-      <guid isPermaLink="false">mpcheck-5062-wq-1966383</guid>
+      <title>Written Question (Department of Health and Social Care): Sexual Offences: Medical Treatments</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48219</link>
+      <guid isPermaLink="false">mpcheck-5062-wq-1966834</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, when she plans to respond to Question 34939 from the hon. Member for West Suffolk. — Official answer: The underlying response dataset will be retained and managed in accordance with the Department&apos;s information management requirements.</description>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, with reference to the Answer of 30 November 2026 to Question 46839, how much has NHS England spent on the initial South West pilot to date per year. — Official answer: The funding for the Medication to Manage Problematic Sexual Arousal (MMPSA) feasibility pilot in the South West was absorbed into an existing NHS Health and Justice commissioned healthcare provider contract, so no discrete expenditure amount can be provid...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Justice): Reoffenders</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47880</link>
-      <guid isPermaLink="false">mpcheck-5062-wq-1966141</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department of Health and Social Care): Sexual Offences: Medical Treatments</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48621</link>
+      <guid isPermaLink="false">mpcheck-5062-wq-1966436</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, what estimate his Department has made of the number of additional offences likely to be committed as a result of (a) the change from SDS50 to SDS40, (b) the change from SDS40 to SDS33 under S23 of the Sentencing — Official answer: This Government inherited a prisons system days from collapse. We had no choice but to take decisive action to stop our prisons overflowing and keep the public safe. Our landmark Sentencing Act 2026 will deliver a more sustainable solution to the prison c...</description>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, pursuant to the Answer of 5 November 2026 to Question 39617 on Sexual Offences: Medical Treatments, which prison healthcare or specialist pilot providers hold separate counts of a) prisoners referr — Official answer: The funding for the Medication to Manage Problematic Sexual Arousal (MMPSA) feasibility pilot in the South West was absorbed into an existing NHS Health and Justice commissioned healthcare provider contract, so no discrete expenditure amount can be provid...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Justice): National Offender Management Information System: Domestic Abuse</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47878</link>
-      <guid isPermaLink="false">mpcheck-5062-wq-1966139</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department of Health and Social Care): Sexual Offences: Medical Treatments</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48611</link>
+      <guid isPermaLink="false">mpcheck-5062-wq-1966426</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, whether a court finding that an offence involved domestic abuse is recorded in a structured field on Prison-NOMIS separately from the offence code. — Official answer: No, NOMIS does not have a structured data field to record whether an offence involved domestic abuse separately from the offence code.</description>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, pursuant to the Answer of 14 September 2026 to Question 27272 on Sexual Offences: Medical Treatments, what aggregate data NHS England routinely receives from prison healthcare providers in England — Official answer: The funding for the Medication to Manage Problematic Sexual Arousal (MMPSA) feasibility pilot in the South West was absorbed into an existing NHS Health and Justice commissioned healthcare provider contract, so no discrete expenditure amount can be provid...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Justice): Prisons: Nature Conservation</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47877</link>
-      <guid isPermaLink="false">mpcheck-5062-wq-1966138</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department of Health and Social Care): Hormone Replacement Therapy</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48709</link>
+      <guid isPermaLink="false">mpcheck-5062-wq-1966363</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, with reference to the Nature recovery section of his Department&apos;s Annual Report and Accounts 2024-25, how much was spent on ponds and orchards in every prison programme in 2025-26. — Official answer: The Environment Act 2021, Environment (Wales) Act 2016, Government’s Environmental Improvement Plan, and Greening Government Commitments all require the Department to show how nature is protected and enhanced on its estate. As outlined in the MoJ Annual R...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Justice): Prison Accommodation</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47875</link>
-      <guid isPermaLink="false">mpcheck-5062-wq-1966136</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, pursuant to the Answer of 26 June 2026 to Question 11070, whether cells at HMP a) Five Wells, b) Fosse Way and c) Millsike are fitted with mechanical cooling. — Official answer: There is no mechanical cooling within cells in new prisons.</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Justice): Prisons: Construction</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47874</link>
-      <guid isPermaLink="false">mpcheck-5062-wq-1966135</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, with reference to the HMPPS Annual Report and Accounts 2020-21, how much of the £97 million of additional spending to meet higher sustainability standards in the New Prisons Programme has been spent to date. — Official answer: The £97 million figure was an estimate of the additional investment required to meet higher sustainability standards across the Four New Prisons Programme, delivering a new generation of more energy efficient prisons. These standards are incorporated into...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Justice): National Offender Management Information System</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/45924</link>
-      <guid isPermaLink="false">mpcheck-5062-wq-1963777</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, what machine-readable fields are present for each prisoner in Prison-NOMIS; and what the possible values are for each field that has pre-defined selectable values. — Official answer: The information requested could be provided only at disproportionate cost.</description>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, with reference to Find a Tender notice 071839-2026, whether NHS England’s service specification makes provision for (a) three and (b) six-month depot injections of gonadotrophin-releasing hormone a — Official answer: The funding for the Medication to Manage Problematic Sexual Arousal (MMPSA) feasibility pilot in the South West was absorbed into an existing NHS Health and Justice commissioned healthcare provider contract, so no discrete expenditure amount can be provid...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Nick Timothy</title>
@@ -162,36 +186,12 @@
       <description>Declared value £5,000.00 — Andrew Sells - £5,000.00</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Justice): HM Prison and Probation Service: Staff</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44291</link>
-      <guid isPermaLink="false">mpcheck-5062-wq-1961232</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, pursuant to the answer of 13 November 2026 to Question 38897 on MoJ: Staffing, whether a full list of job titles of staff employed in HMPPS is internally held by (a) the Department and (b) HMPPS. — Official answer: HMPPS does hold a full list of Job titles. As per PQ 38897, these are routinely made public through Justice Jobs, LinkedIn and our recruitment platforms when roles are advertised.</description>
-    </item>
-    <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Nick Timothy</title>
       <link>https://members.parliament.uk/member/5062/registeredinterests</link>
       <guid isPermaLink="false">mpcheck-5062-interest-17413</guid>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £25,000.00 — Richard Stay - £25,000.00</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Islam: Hate Crime</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-14/34959</link>
-      <guid isPermaLink="false">mpcheck-5062-wq-1949172</guid>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what assessment she has made of the accuracy of the British Muslim Trust statement that one mosque is attacked every five days in the United Kingdom . — Official answer: Muslim communities have faced growing hostility, discrimination and hate. Hate crime statistics published by the Home Office this month showed that the level of hate crimes targeting Muslims recorded by the police are at a record high, with a recorded inc...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Anti-Muslim Hostility</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-14/34939</link>
-      <guid isPermaLink="false">mpcheck-5062-wq-1949152</guid>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, with reference to Question UIN 27587, how long will the underlying dataset be retained by the Department, and are there any plans to delete it. — Official answer: The underlying response dataset will be retained and managed in accordance with the Department&apos;s information management requirements.</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Nick Timothy</title>

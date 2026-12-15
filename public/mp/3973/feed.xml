@@ -6,9 +6,57 @@
     <atom:link href="https://mpcheck.uk/mp/3973/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Grahame Morris (Labour, Easington): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-3973-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-3973-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-3973-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-3973-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-3973-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-3973-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,20 +90,20 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-3973-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 397, Noes 116.</description>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): UK Youth Parliament</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/50008</link>
+      <guid isPermaLink="false">mpcheck-3973-wq-1968297</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment she has made of the potential merits of reconstituting Youth Parliament after March 2027. — Official answer: No decisions have yet been made regarding the future of the UK Youth Parliament (UKYP) beyond March 2027. We are considering a range of options and their respective merits for supporting young people’s democratic participation, informed by engagement with...</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-3973-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 116, Noes 400.</description>
+      <title>Written Question (House of Commons Commission): Parliament&apos;s Education Service</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/50007</link>
+      <guid isPermaLink="false">mpcheck-3973-wq-1968296</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To House of Commons Commission: To ask the hon. Member for Blaenau Gwent and Rhymney, representing the House of Commons Commission, what assessment he has made of the potential impact of abolishing regional outreach teams for Parliamentary education in schools outside London. — Official answer: The Commission considered the proposed changes to the educational outreach model in June 2026. This followed consideration at the Administration Committee in March and June 2026.The Education and Engagement team is focused on the strategic aim to reach ev...</description>
     </item>
     <item>
       <title>Written Question (Department of Health and Social Care): Alcoholic Drinks: Delivery Services</title>
@@ -64,22 +112,6 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment his Department has made of the implications for his policies of the Enabling our isolation report, published by the Institute of Alcohol Studies; and whether he plans to make an ass — Official answer: I refer the Hon Member to the answer provided on 24 November in response to Question 44002.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-3973-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-3973-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 81, Noes 256.</description>
     </item>
     <item>
       <title>Written Question (Department of Health and Social Care): Buprenorphine</title>
@@ -106,36 +138,12 @@
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what data does the Department hold on the number of people receiving each type of opioid substitution medication in England. — Official answer: From 2026/27, through the Public Health Grant, the Department is providing £3.4 billion in ringfenced funding for drug and alcohol treatment and recovery. This is the first multi-year settlement in over a decade and provides the certainty for local govern...</description>
     </item>
     <item>
-      <title>Commons Division: Opposition day: Maternity services (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-3973-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-3973-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 60, Noes 373.</description>
-    </item>
-    <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Councillors: Conduct</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47857</link>
       <guid isPermaLink="false">mpcheck-3973-wq-1966118</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, with reference to the Written Ministerial Statement of 11 November 2025, HCWS1032, on Standards for Local Authorities in England, what progress her Department has made in impleme — Official answer: We remain committed to the reforms set out in our response to the ‘Strengthening the standards and conduct framework for local authorities in England’ consultation. We will bring forward the necessary legislation as soon as parliamentary time allows.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Shipping: Conditions of Employment</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-27/47398</link>
-      <guid isPermaLink="false">mpcheck-3973-wq-1965436</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, what recent discussions she has had with the Department for Business, Innovation, Science and Trade regarding employment standards for (a) directly employed and (b) offshore agency seafarers working on vessels — Official answer: Officials at the Department for Transport and the Department for Business, Innovation, Science and Trade have regular discussions about employment standards for seafarers, including the application of Make Work Pay measures to seafarers. Both departments ...</description>
     </item>
     <item>
       <title>Written Question (Department for Business, Innovation, Science and Trade): Shipping: Minimum Wage</title>
@@ -152,14 +160,6 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what penalties exist for employers who evade National Minimum Wage obligations to seafarers working in the offshore oil and gas supply chain on the UK Continental Shelf. — Official answer: Employers who evade National Minimum Wage obligations are subject to enforcement by the Fair Work Agency (FWA). The FWA’s enforcement powers are set out in its Enforcement Policy Statement, available here: Fair Work Agency enforcement statement - GOV.UK. ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Shipping: Minimum Wage</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-27/47394</link>
-      <guid isPermaLink="false">mpcheck-3973-wq-1965432</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, with reference to the Fair Work Agency&apos;s document entitled Summary of FWA Board meeting September 2026, published on 25 November 2026, whether enforcement of the National Minimum W — Official answer: Employers who evade National Minimum Wage obligations are subject to enforcement by the Fair Work Agency (FWA). The FWA’s enforcement powers are set out in its Enforcement Policy Statement, available here: Fair Work Agency enforcement statement - GOV.UK. ...</description>
     </item>
     <item>
       <title>Written Question (Ministry of Justice): Prisons: Staff</title>

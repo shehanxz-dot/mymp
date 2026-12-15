@@ -6,9 +6,89 @@
     <atom:link href="https://mpcheck.uk/mp/4679/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Neil O&apos;Brien (Conservative, Harborough, Oadby and Wigston): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-4679-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-4679-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-4679-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Asylum: Overseas Students</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51814</link>
+      <guid isPermaLink="false">mpcheck-4679-wq-1970764</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, with reference to Annex B of her Department&apos;s response to Freedom of Information request FOI2026/07636, what was the number of asylum claims made by people whose last grant of leave was a study visa p — Official answer: The Home Office asylum statistics identify asylum claims by people whose most recent recorded visa was a study visa. They do not break those claims down by sponsor or show how many Confirmations of Acceptance for Studies (CAS) were used.The published stat...</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-4679-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-4679-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-4679-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Resettlement: Afghanistan</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50674</link>
+      <guid isPermaLink="false">mpcheck-4679-wq-1969455</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, how her Department monitors and controls spending on the Afghan Resettlement Programme. — Official answer: Funding for the Afghan Resettlement Programme forms part of the Home Office’s annual Main Estimate allocation. The department manages this funding in line with its established financial management arrangements and applies the same monitoring, oversight an...</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Undocumented Workers: Fines</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50673</link>
+      <guid isPermaLink="false">mpcheck-4679-wq-1969454</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, with reference to the Answer of 4 December 2026 to Question 48370, what value of illegal working civil penalty debt was written off in each quarter since Q3 2024. — Official answer: The Home Office currently undertakes a bi-annual write-off and therefore the requested information is not held.Home Office systems do not support the reporting of written-off or outstanding illegal working civil penalty debt by quarterly cohorts. Obtainin...</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Undocumented Workers: Fines</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50672</link>
+      <guid isPermaLink="false">mpcheck-4679-wq-1969453</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, with reference to the Answer of 4 December 2026 to Question 48370, what the value of outstanding illegal working civil penalty debt was at the end of each quarter since Q3 2024. — Official answer: The Home Office currently undertakes a bi-annual write-off and therefore the requested information is not held.Home Office systems do not support the reporting of written-off or outstanding illegal working civil penalty debt by quarterly cohorts. Obtainin...</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,20 +122,12 @@
       <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-4679-vote-2519</guid>
+      <title>Written Question (Department of Health and Social Care): Childbirth</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50097</link>
+      <guid isPermaLink="false">mpcheck-4679-wq-1968912</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 397, Noes 116.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-4679-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 116, Noes 400.</description>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, how many deliveries were recorded in Hospital Episode Statistics in England in each financial year from 2019-20 to 2024-25, broken down by (a) the mother&apos;s ethnic category, using the full set of NH — Official answer: The annual NHS Maternity Statistics publication provides ethnicity breakdowns in five broad ethnic groups plus one &quot;not stated/unknown&quot; category, as well as a breakdown by the mother’s age, in five-year age bands. This data is available at the f...</description>
     </item>
     <item>
       <title>Written Question (Department for Digital, Culture, Media and Sport): National Security: Cryptography</title>
@@ -66,60 +138,12 @@
       <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, whether it is Government policy that National Security Systems operators should accelerate the transition to post-quantum cryptography. — Official answer: Government, including the national security community, is following the recommendations set out by the National Cyber Security Centre (NCSC). The NCSC advises organisations to begin preparations now, prioritising their most critical systems and sensitive ...</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-4679-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-4679-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
       <title>Written Question (Department of Health and Social Care): Cannabis: Medical Treatments</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48887</link>
       <guid isPermaLink="false">mpcheck-4679-wq-1967431</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, how many prescribers issued private prescriptions for cannabis-based products for medicinal use in each calendar year since 2019, broken down by profession. — Official answer: The following table shows by profession, how many active private prescriber identification numbers (PINs) were linked to private prescriptions for cannabis-based products for medicinal use, as defined in the Misuse of Drugs Regulations 2001:YearPrivate Do...</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-4679-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-4679-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 60, Noes 373.</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Migrant Workers: Skilled Workers</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48379</link>
-      <guid isPermaLink="false">mpcheck-4679-wq-1966694</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, with reference to table Se_D01 of the Immigration System Statistics, year ending September 2026, how many main applicants were granted indefinite leave to remain in (a) 2025 and (b) the first nine mon — Official answer: The information requested is not currently available from published statistics, and the relevant data could only be collated and verified for the purpose of answering this question at disproportionate cost.</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Migrant Workers: Skilled Workers</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48378</link>
-      <guid isPermaLink="false">mpcheck-4679-wq-1966693</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what proportion of main applicants first granted a Tier 2 (General) or Skilled Worker visa in (a) 2018 and (b) 2019 had been granted indefinite leave to remain by the end of 2025, broken down by the i — Official answer: The information requested is not currently available from published statistics, and the relevant data could only be collated and verified for the purpose of answering this question at disproportionate cost.</description>
     </item>
     <item>
       <title>Written Question (Home Office): Undocumented Workers: Fines</title>
@@ -144,30 +168,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Home Office: To ask the Secretary of State for the Home Department, how many kilograms of dried cannabis flower were imported into the UK under licence in each calendar year since 2019. — Official answer: Controlled drugs are drugs controlled under the Misuse of Drugs Act 1971 and schedules 1 to 5 of the Misuse of Drugs Regulations 2001. Any company or organisation which intends to import or export controlled drugs (including cannabis), must apply for a li...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Resettlement: Afghanistan</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47811</link>
-      <guid isPermaLink="false">mpcheck-4679-wq-1966171</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, pursuant to the Answer of 11 November 2026 to Question 39306, for what reason her Department does not publish that data. — Official answer: Datasets published by the Home Office are kept under review, taking into account a number of factors including user needs, the resources required to compile the information, as well as quality and availability of data.</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Resettlement: Afghanistan</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47809</link>
-      <guid isPermaLink="false">mpcheck-4679-wq-1966169</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, pursuant to the Answer of 19 November 2026 to Question 43521, whether her Department holds internally, in whole or in part, an estimate of the cost of the Afghan resettlement schemes. — Official answer: The Home Office does not hold an estimate of the cost of the Afghan resettlement schemes on the same basis as ASY_04 and there are currently no plans to publish such an estimate.</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Asylum: Sexuality</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47808</link>
-      <guid isPermaLink="false">mpcheck-4679-wq-1966168</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, with reference to the Answer of 3 December 2025 to Question HL12118, on what date she plans to resume publication of statistics on asylum claims on the basis of sexual orientation. — Official answer: Updated published data on asylum claims on the basis of sexual orientation from 2023 onwards is currently unavailable due to ongoing work as immigration data transitions to a new caseworking system. The data is planned for inclusion in a future edition of...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Neil O&apos;Brien</title>

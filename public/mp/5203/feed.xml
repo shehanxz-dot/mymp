@@ -6,9 +6,57 @@
     <atom:link href="https://mpcheck.uk/mp/5203/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Alison Griffiths (Conservative, Bognor Regis and Littlehampton): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5203-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5203-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5203-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5203-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5203-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5203-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,132 +90,84 @@
       <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5203-vote-2519</guid>
+      <title>Written Question (Department for Transport): Containers: Wrecks</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50525</link>
+      <guid isPermaLink="false">mpcheck-5203-wq-1969048</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 397, Noes 116.</description>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, pursuant to the Answer of 12 January 2026 to Question 103049 on Merchant Shipping: Polluter Pays Principle, what steps the Maritime and Coastguard Agency has provided to West Sussex County Council to recover th — Official answer: The Maritime and Coastguard Agency (MCA) did not provide direct or detailed advice to West Sussex County Council. Where advice on cost recovery was sought, the MCA directed local authorities to the relevant sections of the National Contingency Plan coveri...</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5203-vote-2518</guid>
+      <title>Written Question (Department for Transport): Containers: Wrecks</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50524</link>
+      <guid isPermaLink="false">mpcheck-5203-wq-1969047</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Treasury: Written Questions</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49234</link>
-      <guid isPermaLink="false">mpcheck-5203-wq-1968130</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, when he plans to answer UIN 47506. — Official answer: Departmental spending settlements are determined through Spending Reviews, taking account of the Government’s fiscal position and priorities. The Department for Transport&apos;s annual report and accounts include information relating to amounts payable to the ...</description>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, pursuant to the Answer of 12 January 2026 to Question 103048 on Wrecks: Merchant Shipping, if she will set out (a) what the surveys commissioned by the Baltic Klipper’s insurers found, (b) whether any of the th — Official answer: a) A survey was undertaken within an agreed search area identified in consultation with relevant maritime stakeholders to locate the remaining three containers. Whilst a number of seabed anomalies were identified, no objects consistent with the missing co...</description>
     </item>
     <item>
-      <title>Written Question (Treasury): Public Expenditure</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49233</link>
-      <guid isPermaLink="false">mpcheck-5203-wq-1968129</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Transport): Containers: Wrecks</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50522</link>
+      <guid isPermaLink="false">mpcheck-5203-wq-1969045</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, whether the Office for Budget Responsibility’s October 2026 fiscal forecast includes receipts from Sustainable Aviation Fuel Obligation buy-out payments. — Official answer: Departmental spending settlements are determined through Spending Reviews, taking account of the Government’s fiscal position and priorities. The Department for Transport&apos;s annual report and accounts include information relating to amounts payable to the ...</description>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, with reference to safety recommendation 2026/169 in Marine Accident Investigation Branch report 23/2026 on the Baltic Klipper, (a) whether a deadline has been set for Seatrade Groningen B.V. to respond and (b) — Official answer: Below is the regulation text from the recommendation letter, the date the notice was served to Seatrade Groningen B.V. was 2 December 2026.Regulation 21(4) of the Merchant Shipping (Accident Reporting and Investigation) Regulations 2026, requires recipie...</description>
     </item>
     <item>
-      <title>Written Question (Treasury): Public Expenditure</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49232</link>
-      <guid isPermaLink="false">mpcheck-5203-wq-1968128</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Transport): Containers: Wrecks</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50521</link>
+      <guid isPermaLink="false">mpcheck-5203-wq-1969044</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, whether buy-out payments received under the (a) Renewable Transport Fuel Obligation and (b) Sustainable Aviation Fuel Mandate are classified as public sector receipts for the purposes of the National Accounts; and w — Official answer: Departmental spending settlements are determined through Spending Reviews, taking account of the Government’s fiscal position and priorities. The Department for Transport&apos;s annual report and accounts include information relating to amounts payable to the ...</description>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, pursuant to the Answer of 12 January 2026 to Question 103591, what action the Maritime and Coastguard Agency has taken in response to the finding in Marine Accident Investigation Branch report 23/2026 that carg — Official answer: The MCA is not taking any further action following the issuance of the MAIB report regarding the incident of 6 December 2025. Surveyors inspected the vessel on the 9 December 2025 where 7 defects were raised related to the incident and damage sustained. A...</description>
     </item>
     <item>
-      <title>Written Question (Department for Transport): Department for Transport: Annual Reports</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49230</link>
-      <guid isPermaLink="false">mpcheck-5203-wq-1968126</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Coastal Areas: West Sussex</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50527</link>
+      <guid isPermaLink="false">mpcheck-5203-wq-1968992</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, under which income classifications and accounting headings buy-out payments received under the (a) Renewable Transport Fuel Obligation and (b) Sustainable Aviation Fuel Mandate are recorded in her Department&apos;s — Official answer: The Department for Transport has indicated that it will not be possible to answer this question within the usual time period. An answer is being prepared and will be provided as soon as it is available.</description>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the Answer of 13 January 2026 to Question 103050 on Marine Environment: Pollution Control, what information her Department holds from environmental monitoring on the affect — Official answer: According to the process set out in the National Contingency Plan, the local authority with Environment Agency support completed the operational response to the Baltic Klipper incident. Partners will implement lessons learned following publication of the ...</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5203-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5203-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5203-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5203-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 60, Noes 373.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Shipping: Carbon Emissions</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47566</link>
-      <guid isPermaLink="false">mpcheck-5203-wq-1965808</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Transport): Containers: Wrecks</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50526</link>
+      <guid isPermaLink="false">mpcheck-5203-wq-1968991</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, what estimate her Department has made of the potential cost to UK shipping operators of domestic maritime fuel requirements and obligations under emissions trading schemes. — Official answer: As set out in the 2025 Maritime Decarbonisation Strategy, we have expanded the UK Emissions Trading Scheme (ETS) to domestic maritime and are consulting on future regulations for alternative maritime fuels. Our assessment of the costs and benefits relatin...</description>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what advice the Maritime and Coastguard Agency has given West Sussex County Council on whether documented out-of-pocket expenses incurred by community and voluntary groups supporting the Baltic Klipper shorelin — Official answer: The Maritime and Coastguard Agency (MCA) has not provided direct or detailed advice to West Sussex County Council. Where advice on cost recovery was sought, the MCA directed local authorities to the relevant sections of the National Contingency Plan cover...</description>
     </item>
     <item>
-      <title>Written Question (Department for Transport): Driving Under Influence: Drugs</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47565</link>
-      <guid isPermaLink="false">mpcheck-5203-wq-1965807</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Transport): Railways: Regulation</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49688</link>
+      <guid isPermaLink="false">mpcheck-5203-wq-1968589</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, what estimate her Department has made of the number of people killed and seriously injured in road collisions involving a driver impaired by drugs in the year ending June 2026. — Official answer: The Department for Transport has indicated that it will not be possible to answer this question within the usual time period. An answer is being prepared and will be provided as soon as it is available.</description>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what steps her Department is taking to ensure that Great British Railways and railway operators remaining outside Great British Railways are subject to equivalent regulatory obligations where they undertake com — Official answer: The Government is working closely with the Office of Rail and Road (ORR) to ensure a coherent and consistent licensing framework across the reformed railway. The Department is currently consulting on the proposed Great British Railways (GBR) licence and t...</description>
     </item>
     <item>
       <title>Written Question (Department for Transport): Renewable Transport Fuel Obligation</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47628</link>
-      <guid isPermaLink="false">mpcheck-5203-wq-1965770</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49687</link>
+      <guid isPermaLink="false">mpcheck-5203-wq-1968588</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, whether her Department plans to publish an assessment of the potential impact on retail petrol and diesel prices of changes to Renewable Transport Fuel Obligation targets ahead of its planned consultation in 20 — Official answer: The Department will assess and publish the impacts of any potential changes to the Renewable Transport Fuel Obligation targets as part of the consultation process.</description>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, how many obligated fuel suppliers have entered insolvency with outstanding obligations under the Renewable Transport Fuel Obligation in each of the last five years; and what estimate she has made of the value o — Official answer: Relevant information is in the Department’s published ‘Renewable Transport Fuel Obligation annual report 2024’ Further information will be set out in the 2025 annual report due to be published in spring 2027.</description>
     </item>
     <item>
-      <title>Written Question (Department for Transport): Renewable Transport Fuel Obligation</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47722</link>
-      <guid isPermaLink="false">mpcheck-5203-wq-1965650</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Transport): Department for Transport: Consultants</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49686</link>
+      <guid isPermaLink="false">mpcheck-5203-wq-1968587</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, whether her Department plans to publish an assessment of the potential impact of changes to Renewable Transport Fuel Obligation targets on retail petrol and diesel prices ahead of its planned consultation in 20 — Official answer: The Department will assess and publish the impacts of any potential changes to the Renewable Transport Fuel Obligation targets as part of the consultation process.</description>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, pursuant to the Answer of 30 November 2026 to Question 46345 on Department for Transport: Consultants, what consultancy expenditure cap was set for her Department at Spending Review 2025 in each financial year; — Official answer: The Department for Transport has indicated that it will not be possible to answer this question within the usual time period. An answer is being prepared and will be provided as soon as it is available.</description>
     </item>
     <item>
-      <title>Written Question (Department for Transport): Public Transport: Wheelchairs</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-27/47511</link>
-      <guid isPermaLink="false">mpcheck-5203-wq-1965276</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Flood Control: Bognor Regis and Littlehampton</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41541</link>
+      <guid isPermaLink="false">mpcheck-5203-wq-1957923</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, , pursuant to the Answer of 26 November 2026 to Question 45397 on Public Transport: Wheelchairs, when she expects the Law Commission to complete its review of transport accessibility legislation; and what her p — Official answer: Law Commission reviews are significant undertakings and generally, take 2-3 years to complete. The final recommendation-focused report is expected to be produced in early 2029, which will allow tangible and direct action to be taken.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Aviation: EU Emissions Trading Scheme</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43763</link>
-      <guid isPermaLink="false">mpcheck-5203-wq-1960633</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, what discussions she has had with the Secretary of State for Energy Security and Net Zero on (a) safeguarding the competitiveness of UK airlines under the proposed UK-EU Emissions Trading Schemes linking agreem — Official answer: As announced at the UK-EU Summit on 20 November, the UK and EU have reached an agreement to link the UK Emissions Trading Scheme (UK ETS) and the EU Emissions Trading System (EU ETS) from 2028. Linking ETSs will give airlines access to a larger and more l...</description>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, how many flood and coastal erosion risk management assets maintained by the Environment Agency in Bognor Regis and Littlehampton constituency are below their required target condition — Official answer: The Environment Agency’s Flood and Coastal Risk Management (FCRM) assets are generally assessed against a condition grading scale of 1 to 5 Condition GradeDescription1Very Good2Good3Fair4Poor5Very Poor Most Environment Agency FCRM assets have a target con...</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Alison Griffiths</title>

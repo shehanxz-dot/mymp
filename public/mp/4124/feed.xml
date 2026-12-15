@@ -6,9 +6,113 @@
     <atom:link href="https://mpcheck.uk/mp/4124/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Dame Chi Onwurah (Labour, Newcastle upon Tyne Central and West): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-4124-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-4124-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-4124-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Royal Mail: Surveillance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51894</link>
+      <guid isPermaLink="false">mpcheck-4124-wq-1971094</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, whether he has completed a Data Protection Impact Assessment for all Royal Mail workers using Postal Digital Assistants. — Official answer: The government is not involved in the operational decisions of Royal Mail as an independent business. However, we expect all employers to treat workers fairly and follow applicable data protection and employment laws.I recognise the important role postal ...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Water Supply</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52063</link>
+      <guid isPermaLink="false">mpcheck-4124-wq-1970975</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether her Department has made an assessment of the proportion of water leakage that occurs on the customer-side of the meter point in England and Wales. — Official answer: The Government expects individual water companies to decide how best to tackle customer side leakage, in line with their PR24 plans. The Government is supporting reducing customer side leakage through the delivery of the smart meter rollout. 50% of househ...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Water Supply</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52064</link>
+      <guid isPermaLink="false">mpcheck-4124-wq-1970926</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether her Department has made an estimate of the change in the amount of water saved per year if responsibility for customer-side leakage was transferred from homeowners to water com — Official answer: The Government expects individual water companies to decide how best to tackle customer side leakage, in line with their PR24 plans. The Government is supporting reducing customer side leakage through the delivery of the smart meter rollout. 50% of househ...</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Treasury: Cybersecurity</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51589</link>
+      <guid isPermaLink="false">mpcheck-4124-wq-1970487</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, how many incidents, near misses or adverse events involving an artificial intelligence or algorithmic system were recorded in HM Treasury’s incident reporting system in the last twelve months to 31 August 2026. — Official answer: HM Treasury does not comment on specific cyber security incidents. AI ultimately does not change what good cyber defence looks like, but it does raise the bar, which is why HM Treasury is committed to keep building cyber resilience at pace in line with th...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Education): Overseas Students: Fees and Charges</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51616</link>
+      <guid isPermaLink="false">mpcheck-4124-wq-1970428</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, what assessment she has been made of the potential impact the International Student Levy on the availability of postgraduate funding. — Official answer: I refer my hon. Friend, the member for Newcastle upon Tyne Central and West to the answer of 24 November 2026 to Question 45121.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Fuel Poverty: Newcastle upon Tyne Central</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51612</link>
+      <guid isPermaLink="false">mpcheck-4124-wq-1970424</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what assessment she has made of the implications for her policies of Marie Curie research that has found that, in 2025, 26.6% of the people who died in Newcastle upon Tyne Central and West di — Official answer: We welcome the important work of the Marie Curie organisation in highlighting these serious issues. The Government is engaging with charities representing people who can face particularly high energy costs because of disability, age or ill health. As part...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Work and Pensions): Department for Work and Pensions: Cybersecurity</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51594</link>
+      <guid isPermaLink="false">mpcheck-4124-wq-1970406</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, which group is responsible for identifying the source of the cyberattack which affected his Department this month. — Official answer: Under the Government Cyber Incident Response Plan, NCSC, as the UK&apos;s National Technical Authority for cyber security, is responsible for identifying the threat actor, their motivations and capabilities. This work is undertaken in collaboration with the af...</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-4124-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-4124-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-4124-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,60 +146,12 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-4124-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 397, Noes 116.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-4124-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-4124-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-4124-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-4124-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-4124-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 60, Noes 373.</description>
-    </item>
-    <item>
-      <title>Written Question (Cabinet Office): Youth Mobility Scheme: EU Countries</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-27/47439</link>
-      <guid isPermaLink="false">mpcheck-4124-wq-1965377</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, what steps she will take to ensure that the Youth Experience Scheme for the EU is accessed by young people of all socio economic backgrounds. — Official answer: The UK and EU have concluded negotiations on a new Youth Experience Scheme. This will enable up to 100,000 young people from the UK and the EU respectively, aged between 18 and 31 to live in each other’s territories for up to three years. The scheme will ...</description>
+      <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Dame Chi Onwurah</title>
+      <link>https://members.parliament.uk/member/4124/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4124-interest-17688</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £542.40 — Canada-United Kingdom Council - £542.40 (Two nights hotel accommodation, two dinners and a buffet lunch, for me and my partner, to attend the Canada-UK colloquium in Manchester where I was a guest speaker)</description>
     </item>
     <item>
       <title>Written Question (Department for Digital, Culture, Media and Sport): Government Departments: Digital Technology</title>
@@ -115,22 +171,6 @@
     </item>
     <item>
       <title>Written Question (Home Office): Independent Office for Police Conduct: Complaints</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44813</link>
-      <guid isPermaLink="false">mpcheck-4124-wq-1961886</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, if she will require the IOPC to publish, annually, (a) the number of complaints received about its Complaints and Feedback team and (b) how many were upheld (i) in whole and (ii) in part. — Official answer: This information is already published in the Independent Office for Police Conduct’s (IOPC) annual report and accounts, which is laid in Parliament and published on the IOPC’s website.The most recent annual report can be found here – Annual report and acc...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Independent Office for Police Conduct: Complaints</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44812</link>
-      <guid isPermaLink="false">mpcheck-4124-wq-1961885</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what safeguards apply where the IOPC shares a review applicant&apos;s submission with the police force under review contrary to the applicant&apos;s written request; whether such incidents are recorded as perso — Official answer: The Independent Office for Police Conduct (IOPC) have provided the following response:The disclosure of a review by the IOPC to a police force is not based on consent but on provisions within the Police Reform Act 2002. The IOPC is open and transparent wi...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Independent Office for Police Conduct: Complaints</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44811</link>
       <guid isPermaLink="false">mpcheck-4124-wq-1961884</guid>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
@@ -144,38 +184,6 @@
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Home Office: To ask the Secretary of State for the Home Department, whether the IOPC&apos;s Complaints and Feedback team uses standard wording in decision letters stating or implying that a complainant has used artificial intelligence to prepare correspondence; whether any — Official answer: The Independent Office for Police Conduct (IOPC) have provided the following response:The IOPC does not use standard wording in decision letters stating or implying a complainant has used artificial intelligence to prepare correspondence.</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Independent Office for Police Conduct: Complaints</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44809</link>
-      <guid isPermaLink="false">mpcheck-4124-wq-1961882</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, how many complaints about IOPC staff were dispensed with under regulation 6(1)(d) and 6(1)(e) of the Independent Police Complaints Commission (Staff Conduct) Regulations 2004 in each of the last three — Official answer: The Independent Office for Police Conduct (IOPC) have provided the following response:The IOPC began recording dispensations as a separate category in November 2025. Data for previous years is not held.Between 27 Nov 2025 - 31 March 2026 there were seven ...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Independent Office for Police Conduct: Complaints</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44808</link>
-      <guid isPermaLink="false">mpcheck-4124-wq-1961881</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, to what external body a member of the public may complain about the Independent Office for Police Conduct&apos;s handling of a complaint about the service provided by its own Complaints and Feedback team. — Official answer: There is no general external route for escalating complaints about the service provided by the IOPC once its internal complaints process has been exhausted.The IOPC’s Complaints and Feedback policy, where this is set out, is available online: Complaints a...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Artificial Intelligence: Trade Unions</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44743</link>
-      <guid isPermaLink="false">mpcheck-4124-wq-1961816</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, whether he has made an assessment of the potential merits of trade Union membership within frontier AI and big tech companies. — Official answer: The Government has not made individual assessments of the merits of trade union membership in specific sectors. However, we believe that trade unions play an essential role in giving workers a collective voice and in helping employers and their workers ad...</description>
-    </item>
-    <item>
-      <title>Written Question (Cabinet Office): G20</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44716</link>
-      <guid isPermaLink="false">mpcheck-4124-wq-1961789</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, which Minister is responsible for leading the Government&apos;s priorities for the G20 Presidency. — Official answer: The Prime Minister holds ultimate oversight of the strategic direction and cross-government coordination for the UK&apos;s 2027 Group of Twenty (G20) Presidency, including approving major cross-government policy positioning and leading high-level engagements w...</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Dame Chi Onwurah</title>
@@ -248,14 +256,6 @@
       <pubDate>Fri, 07 Nov 2025 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>International visit to Brunei between 25 May 2025 and 30 May 2025 (Experience the work of the British Army stationed in the Brunei)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Dame Chi Onwurah</title>
-      <link>https://members.parliament.uk/member/4124/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4124-interest-13794</guid>
-      <pubDate>Fri, 07 Nov 2025 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £275.00 — Newcastle City Council - £275.00 (Ticket and hospitality for the Mercury Prize held in Newcastle (exact cost provided))</description>
     </item>
   </channel>
 </rss>

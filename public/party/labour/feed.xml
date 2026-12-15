@@ -4,330 +4,330 @@
     <title>Labour MPs — MPCheckUK Updates</title>
     <link>https://mpcheck.uk/</link>
     <atom:link href="https://mpcheck.uk/party/labour/feed.xml" rel="self" type="application/rss+xml" />
-    <description>Official UK Parliament &amp; IPSA transparency updates for sitting Labour MPs (361 members).</description>
+    <description>Official UK Parliament &amp; IPSA transparency updates for sitting Labour MPs (362 members).</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
-      <title>Labour MPs — Dataset Sync (2026-12-08, IPSA 2023–27)</title>
+      <title>Labour MPs — Dataset Sync (2026-12-15, IPSA 2023–27)</title>
       <link>https://mpcheck.uk/?party=Labour</link>
-      <guid isPermaLink="false">mpcheck-party-labour-sync-2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 10:20:24 +0000</pubDate>
+      <guid isPermaLink="false">mpcheck-party-labour-sync-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 14:34:33 +0000</pubDate>
       <category>Dataset Sync</category>
-      <description>Covers 361 sitting Labour MPs for IPSA period 2023–27.</description>
+      <description>Covers 362 sitting Labour MPs for IPSA period 2023–27.</description>
     </item>
     <item>
-      <title>Sagal Abdi-Wali voted Aye: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5484-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Sagal Abdi-Wali (Holborn and St Pancras) — Recorded position: Aye.</description>
-    </item>
-    <item>
-      <title>Sagal Abdi-Wali voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5484-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Sagal Abdi-Wali voted No: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5484-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Sagal Abdi-Wali (Holborn and St Pancras) — Recorded position: No.</description>
     </item>
     <item>
-      <title>David Pinto-Duschinsky voted Aye: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5360-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Sagal Abdi-Wali voted No: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5484-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>David Pinto-Duschinsky (Hendon) — Recorded position: Aye.</description>
+      <description>Sagal Abdi-Wali (Holborn and St Pancras) — Recorded position: No.</description>
     </item>
     <item>
-      <title>David Pinto-Duschinsky voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5360-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>David Pinto-Duschinsky voted No: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5360-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>David Pinto-Duschinsky (Hendon) — Recorded position: No.</description>
     </item>
     <item>
-      <title>Neil Duncan-Jordan voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5359-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>David Pinto-Duschinsky voted No: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5360-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Neil Duncan-Jordan (Poole) — Recorded position: No Vote Recorded.</description>
+      <description>David Pinto-Duschinsky (Hendon) — Recorded position: No.</description>
     </item>
     <item>
-      <title>Neil Duncan-Jordan voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5359-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Neil Duncan-Jordan voted No: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5359-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Neil Duncan-Jordan (Poole) — Recorded position: No Vote Recorded.</description>
+      <description>Neil Duncan-Jordan (Poole) — Recorded position: No.</description>
     </item>
     <item>
-      <title>Anna Gelderd voted Aye: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5353-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Neil Duncan-Jordan voted No: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5359-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Anna Gelderd (South East Cornwall) — Recorded position: Aye.</description>
+      <description>Neil Duncan-Jordan (Poole) — Recorded position: No.</description>
     </item>
     <item>
-      <title>Anna Gelderd voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5353-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Anna Gelderd voted No: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5353-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Anna Gelderd (South East Cornwall) — Recorded position: No.</description>
     </item>
     <item>
-      <title>Alex McIntyre voted Aye: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5349-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Anna Gelderd voted No: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5353-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Alex McIntyre (Gloucester) — Recorded position: Aye.</description>
+      <description>Anna Gelderd (South East Cornwall) — Recorded position: No.</description>
     </item>
     <item>
-      <title>Alex McIntyre voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5349-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Alex McIntyre voted No: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5349-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Alex McIntyre (Gloucester) — Recorded position: No.</description>
     </item>
     <item>
-      <title>David Taylor voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5348-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Alex McIntyre voted No: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5349-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>David Taylor (Hemel Hempstead) — Recorded position: No Vote Recorded.</description>
+      <description>Alex McIntyre (Gloucester) — Recorded position: No.</description>
     </item>
     <item>
-      <title>David Taylor voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5348-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>David Taylor voted No: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5348-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>David Taylor (Hemel Hempstead) — Recorded position: No Vote Recorded.</description>
+      <description>David Taylor (Hemel Hempstead) — Recorded position: No.</description>
     </item>
     <item>
-      <title>Peter Lamb voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5345-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>David Taylor voted No: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5348-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Peter Lamb (Crawley) — Recorded position: No Vote Recorded.</description>
+      <description>David Taylor (Hemel Hempstead) — Recorded position: No.</description>
     </item>
     <item>
-      <title>Peter Lamb voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5345-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Peter Lamb voted No: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5345-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Peter Lamb (Crawley) — Recorded position: No Vote Recorded.</description>
+      <description>Peter Lamb (Crawley) — Recorded position: No.</description>
     </item>
     <item>
-      <title>Ben Coleman voted Aye: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5344-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Peter Lamb voted No: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5345-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Ben Coleman (Chelsea and Fulham) — Recorded position: Aye.</description>
+      <description>Peter Lamb (Crawley) — Recorded position: No.</description>
     </item>
     <item>
-      <title>Ben Coleman voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5344-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Ben Coleman voted No: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5344-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Ben Coleman (Chelsea and Fulham) — Recorded position: No.</description>
     </item>
     <item>
-      <title>John Whitby voted Aye: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5342-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Ben Coleman voted No: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5344-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>John Whitby (Derbyshire Dales) — Recorded position: Aye.</description>
+      <description>Ben Coleman (Chelsea and Fulham) — Recorded position: No.</description>
     </item>
     <item>
-      <title>John Whitby voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5342-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>John Whitby voted No: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5342-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>John Whitby (Derbyshire Dales) — Recorded position: No.</description>
     </item>
     <item>
-      <title>Laura Kyrke-Smith voted Aye: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5341-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>John Whitby voted No: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5342-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Laura Kyrke-Smith (Aylesbury) — Recorded position: Aye.</description>
+      <description>John Whitby (Derbyshire Dales) — Recorded position: No.</description>
     </item>
     <item>
-      <title>Laura Kyrke-Smith voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5341-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Laura Kyrke-Smith voted No: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5341-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Laura Kyrke-Smith (Aylesbury) — Recorded position: No.</description>
     </item>
     <item>
-      <title>Danny Beales voted Aye: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5339-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Laura Kyrke-Smith voted No: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5341-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Danny Beales (Uxbridge and South Ruislip) — Recorded position: Aye.</description>
+      <description>Laura Kyrke-Smith (Aylesbury) — Recorded position: No.</description>
     </item>
     <item>
-      <title>Danny Beales voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5339-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Danny Beales voted No: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5339-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Danny Beales (Uxbridge and South Ruislip) — Recorded position: No.</description>
     </item>
     <item>
-      <title>Terry Jermy voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5338-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Danny Beales voted No: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5339-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Terry Jermy (South West Norfolk) — Recorded position: No.</description>
+      <description>Danny Beales (Uxbridge and South Ruislip) — Recorded position: No.</description>
     </item>
     <item>
-      <title>Terry Jermy voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5338-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Terry Jermy voted No Vote Recorded: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5338-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Terry Jermy (South West Norfolk) — Recorded position: No.</description>
+      <description>Terry Jermy (South West Norfolk) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Olivia Bailey voted Aye: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5337-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Terry Jermy voted No Vote Recorded: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5338-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Olivia Bailey (Reading West and Mid Berkshire) — Recorded position: Aye.</description>
+      <description>Terry Jermy (South West Norfolk) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Olivia Bailey voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5337-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Olivia Bailey voted No: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5337-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Olivia Bailey (Reading West and Mid Berkshire) — Recorded position: No.</description>
     </item>
     <item>
-      <title>Dr Allison Gardner voted Aye: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5334-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Olivia Bailey voted No: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5337-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Dr Allison Gardner (Stoke-on-Trent South) — Recorded position: Aye.</description>
+      <description>Olivia Bailey (Reading West and Mid Berkshire) — Recorded position: No.</description>
     </item>
     <item>
-      <title>Dr Allison Gardner voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5334-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Dr Allison Gardner voted No: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5334-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Dr Allison Gardner (Stoke-on-Trent South) — Recorded position: No.</description>
     </item>
     <item>
-      <title>Lucy Rigby voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5333-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Dr Allison Gardner voted No: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5334-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Lucy Rigby (Northampton North) — Recorded position: No Vote Recorded.</description>
+      <description>Dr Allison Gardner (Stoke-on-Trent South) — Recorded position: No.</description>
     </item>
     <item>
-      <title>Lucy Rigby voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5333-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Lucy Rigby voted No: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5333-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Lucy Rigby (Northampton North) — Recorded position: No Vote Recorded.</description>
+      <description>Lucy Rigby (Northampton North) — Recorded position: No.</description>
     </item>
     <item>
-      <title>Rosie Wrighting voted Aye: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5331-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Lucy Rigby voted No: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5333-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Rosie Wrighting (Kettering) — Recorded position: Aye.</description>
+      <description>Lucy Rigby (Northampton North) — Recorded position: No.</description>
     </item>
     <item>
-      <title>Rosie Wrighting voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5331-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Rosie Wrighting voted No Vote Recorded: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5331-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Rosie Wrighting (Kettering) — Recorded position: No.</description>
+      <description>Rosie Wrighting (Kettering) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Sean Woodcock voted Aye: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5328-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Rosie Wrighting voted No Vote Recorded: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5331-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Sean Woodcock (Banbury) — Recorded position: Aye.</description>
+      <description>Rosie Wrighting (Kettering) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Sean Woodcock voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5328-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Sean Woodcock voted No Vote Recorded: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5328-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Sean Woodcock (Banbury) — Recorded position: No.</description>
+      <description>Sean Woodcock (Banbury) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Sarah Russell voted Aye: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5324-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Sean Woodcock voted No Vote Recorded: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5328-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Sarah Russell (Congleton) — Recorded position: Aye.</description>
+      <description>Sean Woodcock (Banbury) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Sarah Russell voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5324-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Sarah Russell voted No: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5324-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Sarah Russell (Congleton) — Recorded position: No.</description>
     </item>
     <item>
-      <title>Matt Bishop voted Aye: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5323-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Sarah Russell voted No: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5324-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Matt Bishop (Forest of Dean) — Recorded position: Aye.</description>
+      <description>Sarah Russell (Congleton) — Recorded position: No.</description>
     </item>
     <item>
-      <title>Matt Bishop voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5323-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Matt Bishop voted No Vote Recorded: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5323-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Matt Bishop (Forest of Dean) — Recorded position: No.</description>
+      <description>Matt Bishop (Forest of Dean) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Paul Davies voted Aye: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5317-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Matt Bishop voted No Vote Recorded: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5323-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Paul Davies (Colne Valley) — Recorded position: Aye.</description>
+      <description>Matt Bishop (Forest of Dean) — Recorded position: No Vote Recorded.</description>
+    </item>
+    <item>
+      <title>Paul Davies voted No: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-labour-vote-5317-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Paul Davies (Colne Valley) — Recorded position: No.</description>
     </item>
   </channel>
 </rss>

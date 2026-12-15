@@ -6,78 +6,78 @@
     <atom:link href="https://mpcheck.uk/party/plaid-cymru/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK Parliament &amp; IPSA transparency updates for sitting Plaid Cymru MPs (4 members).</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
-      <title>Plaid Cymru MPs — Dataset Sync (2026-12-08, IPSA 2023–27)</title>
+      <title>Plaid Cymru MPs — Dataset Sync (2026-12-15, IPSA 2023–27)</title>
       <link>https://mpcheck.uk/?party=Plaid Cymru</link>
-      <guid isPermaLink="false">mpcheck-party-plaid-cymru-sync-2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 10:20:24 +0000</pubDate>
+      <guid isPermaLink="false">mpcheck-party-plaid-cymru-sync-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 14:34:33 +0000</pubDate>
       <category>Dataset Sync</category>
       <description>Covers 4 sitting Plaid Cymru MPs for IPSA period 2023–27.</description>
     </item>
     <item>
-      <title>Ann Davies voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-plaid-cymru-vote-5177-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Ann Davies voted No Vote Recorded: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-plaid-cymru-vote-5177-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Ann Davies (Caerfyrddin) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Ann Davies voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-plaid-cymru-vote-5177-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Ann Davies voted No Vote Recorded: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-plaid-cymru-vote-5177-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Ann Davies (Caerfyrddin) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Llinos Medi voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-plaid-cymru-vote-5085-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Llinos Medi voted No Vote Recorded: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-plaid-cymru-vote-5085-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Llinos Medi (Ynys Môn) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Llinos Medi voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-plaid-cymru-vote-5085-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Llinos Medi voted No Vote Recorded: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-plaid-cymru-vote-5085-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Llinos Medi (Ynys Môn) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Ben Lake voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-plaid-cymru-vote-4630-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Ben Lake voted No Vote Recorded: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-plaid-cymru-vote-4630-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Ben Lake (Ceredigion Preseli) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Ben Lake voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-plaid-cymru-vote-4630-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Ben Lake voted No Vote Recorded: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-plaid-cymru-vote-4630-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Ben Lake (Ceredigion Preseli) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Liz Saville Roberts voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-plaid-cymru-vote-4521-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Liz Saville Roberts voted No Vote Recorded: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-plaid-cymru-vote-4521-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Liz Saville Roberts (Dwyfor Meirionnydd) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Liz Saville Roberts voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-plaid-cymru-vote-4521-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Liz Saville Roberts voted No Vote Recorded: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-plaid-cymru-vote-4521-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Liz Saville Roberts (Dwyfor Meirionnydd) — Recorded position: No Vote Recorded.</description>
     </item>
@@ -104,14 +104,6 @@
       <pubDate>Tue, 09 Dec 2025 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £1,530.67 — Payment received on 25 July 2024 - £1,530.67</description>
-    </item>
-    <item>
-      <title>Liz Saville Roberts (Dwyfor Meirionnydd): Gifts, benefits and hospitality from UK sources</title>
-      <link>https://mpcheck.uk/mp/4521#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-party-plaid-cymru-interest-4521-13872</guid>
-      <pubDate>Thu, 13 Nov 2025 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £388.80 — First Trenitalia West Coast Rail Limited, trading as Avanti West Coast - £388.80 (Single first class train ticket including complimentary catering facilities (£194.40) for me and a member of staff travelling between Bangor (Gwynedd) and London Euston. Rail journey included travelling within the driver cab with an Avanti representative to experience and learn about what impacts rail timetable reliability, and the factors causing train cancellations)</description>
     </item>
     <item>
       <title>Liz Saville Roberts (Dwyfor Meirionnydd): Donations and other support (including loans) for activities as an MP</title>
@@ -208,14 +200,6 @@
       <pubDate>Wed, 10 Sep 2025 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>President of Carmarthenshire Farmers&apos; Union of Wales</description>
-    </item>
-    <item>
-      <title>Ann Davies (Caerfyrddin): Shareholdings</title>
-      <link>https://mpcheck.uk/mp/5177#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-party-plaid-cymru-interest-5177-12579</guid>
-      <pubDate>Fri, 13 Jun 2025 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Shares in Teifi Valley Against Pylons Ltd</description>
     </item>
     <item>
       <title>Ann Davies (Caerfyrddin): Miscellaneous</title>

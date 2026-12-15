@@ -6,9 +6,65 @@
     <atom:link href="https://mpcheck.uk/mp/4519/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for James Cartlidge (Conservative, South Suffolk): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-4519-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-4519-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-4519-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): National Wealth Fund</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51390</link>
+      <guid isPermaLink="false">mpcheck-4519-wq-1970002</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, with reference to the Answer of 3 June 2026 to Question 4817 on the National Wealth Fund, what is the most recent figure for (a) the amount of capital the National Wealth Fund has committed to projects and (b) its r — Official answer: As of December 2026, the National Wealth Fund (NWF) has committed £13.5 billion to projects across the UK. Following the uplift at Autumn Budget 2026, NWF’s capitalisation is now £43.2 billion, leaving £29.7 billion in remaining capitalisation, which the ...</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-4519-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-4519-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-4519-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,44 +98,60 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-4519-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 397, Noes 116.</description>
+      <title>Written Question (Ministry of Defence): Armed Forces: Analgesics</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49691</link>
+      <guid isPermaLink="false">mpcheck-4519-wq-1968592</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what assessment his Department has made of the adequacy of analgesic options available to treat injured, hypovolaemic casualties on military operations; and what funding his Department has allocated in each of th — Official answer: The Ministry of Defence (MOD) equips soldiers and medical personnel with a range of options to deliver opioid and non-opioid pain relief, including for those who have lost significant volumes of blood (hypovolaemia.) The current primary method of deliveri...</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-4519-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 116, Noes 400.</description>
+      <title>Written Question (Ministry of Defence): Uncrewed Systems</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49683</link>
+      <guid isPermaLink="false">mpcheck-4519-wq-1968584</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what steps his Department is taking to explore rates of psychological distress, particularly moral injury, amongst drone operators and interventions that can prevent the onset of chronic mental ill-health. — Official answer: The Ministry of Defence (MOD) acknowledges the unique demands on Remotely Piloted Aircraft Systems (RPAS) personnel and is committed to monitoring their wellbeing. A dedicated research programme, including a review of international evidence and UK personn...</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-4519-vote-2517</guid>
+      <title>Written Question (Ministry of Defence): Armed Forces: Burns</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49717</link>
+      <guid isPermaLink="false">mpcheck-4519-wq-1968506</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, with reference to the Defence Medical Research Strategy 2026-31, what steps his Department is taking to develop improvements in acute burns management and evidenced-based treatment strategies for austere environm — Official answer: The Ministry of Defence (MOD) has introduced new clinical guidelines for treating burns, drawing on the latest available clinical evidence. Wherever the Armed Forces deploy, they provide care ranging from basic first aid and treatment of minor burns to th...</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Defence): China: Weapons</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49275</link>
+      <guid isPermaLink="false">mpcheck-4519-wq-1968171</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 250, Noes 84.</description>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what assessment his Department has made of the potential implications for its policies of China&apos;s recent weapon test in space. — Official answer: The Ministry of Defence, does not comment on specific foreign capabilities, intelligence assessments, or potential operational responses, but takes threats in space seriously and continuously reviews emerging risks. Capabilities that could disrupt, degrad...</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-4519-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Russia: Tankers</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48990</link>
-      <guid isPermaLink="false">mpcheck-4519-wq-1967353</guid>
+      <title>Written Question (Ministry of Defence): Security Action for Europe</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48903</link>
+      <guid isPermaLink="false">mpcheck-4519-wq-1967447</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, how many vessels identified as part of Russia&apos;s shadow fleet of tankers have been tracked transiting the English Channel in each month since July 2026. — Official answer: The Royal Navy with the Joint Maritime Security Centre keeps maritime activity in UK waters under constant review. Any enforcement action is considered on a case‑by‑case basis, in accordance with international law and domestic legislation. We will not pro...</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what assessment his Department has made of the potential impact of the 35% limit on components originating outside participating states under the EU&apos;s Security Action for Europe instrument on UK defence supply ch — Official answer: UK negotiations with the EU on a bilateral agreement to facilitate UK participation in the EU’s Security Action for Europe (SAFE) instrument concluded last year. The UK entered negotiations in good faith, recognising our mutual strategic interest and comm...</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Defence): Security Action for Europe</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48900</link>
+      <guid isPermaLink="false">mpcheck-4519-wq-1967444</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what estimate his Department has made of the financial cost to the UK defence industry of being limited to third-country participation in SAFE. — Official answer: UK negotiations with the EU on a bilateral agreement to facilitate UK participation in the EU’s Security Action for Europe (SAFE) instrument concluded last year. The UK entered negotiations in good faith, recognising our mutual strategic interest and comm...</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Defence): Veterans: Radiation Exposure</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48942</link>
+      <guid isPermaLink="false">mpcheck-4519-wq-1967386</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, how many (a) civil servants and (b) service personnel in his Department are employed wholly or partly on work involving medical records relating to nuclear test veterans, expressed as full-time equivalents. — Official answer: It is not possible to fully capture the number, expressed as full-time equivalents, of all service personnel and civil servants employed wholly or partly on work involving medical records relating to nuclear test veterans, as searches are reliant on job t...</description>
     </item>
     <item>
       <title>Written Question (Ministry of Defence): Navy: Training</title>
@@ -90,84 +162,12 @@
       <description>To Ministry of Defence: To ask the Secretary of State for Defence, what the total number of Fleet Operational Standards and Training personnel available for conducting sea training was in (a) 2022, (b) 2023, (c) 2024, (d) 2025 and (e) 2026 to date. — Official answer: Fleet Operational Standards and Training deliver high quality at sea training for all Royal Navy and Royal Fleet Auxiliary Ships and Submarines as well as over 25 of our allies. They ensure crews are fully prepared for all aspects of naval operations arou...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Laser: Weapons</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/49104</link>
-      <guid isPermaLink="false">mpcheck-4519-wq-1967212</guid>
+      <title>Written Question (Ministry of Defence): Defence: Space Technology</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/49186</link>
+      <guid isPermaLink="false">mpcheck-4519-wq-1967130</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, pursuant to the Answer of 2 November 2026 to Question UIN 38696 on Weapons: Procurement, whether it remains the policy of his Department to deliver a Radio Frequency Directed Energy Weapon into service. — Official answer: Project EALING was a capability demonstrator designed to support user experimentation with Radio Frequency Directed Energy Weapon (RFDEW) technology in the British Army and to inform the development of future Directed Energy Weapon (DEW) capabilities.Sinc...</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-4519-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-4519-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 60, Noes 373.</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Lasers: Weapons</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48645</link>
-      <guid isPermaLink="false">mpcheck-4519-wq-1966460</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, with reference to the Ministry of Defence press release entitled ‘Major £5 billion technology investment accelerates UK defence innovation in a European first’, published on 2 June 2025, whether the funding for D — Official answer: Project EALING was a capability demonstrator designed to support user experimentation with Radio Frequency Directed Energy Weapon (RFDEW) technology in the British Army and to inform the development of future Directed Energy Weapon (DEW) capabilities. Sin...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Lasers: Weapons</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48644</link>
-      <guid isPermaLink="false">mpcheck-4519-wq-1966459</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what steps he is taking to deliver a radio frequency directed energy weapon into service for the Armed Forces. — Official answer: Project EALING was a capability demonstrator designed to support user experimentation with Radio Frequency Directed Energy Weapon (RFDEW) technology in the British Army and to inform the development of future Directed Energy Weapon (DEW) capabilities. Sin...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Lasers: Weapons</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48643</link>
-      <guid isPermaLink="false">mpcheck-4519-wq-1966458</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, with reference to the Ministry of Defence press release entitled Major £5 billion technology investment accelerates UK defence innovation in a European first, published on 2 June 2025, how much his Department pla — Official answer: The Government remains committed to advancing Directed Energy Weapon (DEW) capabilities, which is why it has announced £490 million of investment in DEW between financial years 2026-27 and 2029-30. The Defence Investment Plan has allocated at least £20 bi...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Lasers: Weapons</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48628</link>
-      <guid isPermaLink="false">mpcheck-4519-wq-1966443</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, how many Royal Navy warships his Department plans to fit with the DragonFire laser in (a) 2027, (b) 2028, (c) 2029 and (d) 2030. — Official answer: I refer the hon. Member to the answer given on 20 July 2026 to Question 17420.https://questions-statements.parliament.uk/written-questions/detail/2026-07-09/17420</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Armed Forces: Parachuting</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48700</link>
-      <guid isPermaLink="false">mpcheck-4519-wq-1966415</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, whether any Basic Parachute Courses have been cancelled since 1 January 2026. — Official answer: There have been no cancellations of the Basic Parachute course since 1 January 2026.</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Defence: Finance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44824</link>
-      <guid isPermaLink="false">mpcheck-4519-wq-1961897</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, with reference to his oral evidence to the Defence Committee on 13 October 2026, whether his Department has made an assessment of the potential operational impact of failing to meet the Department’s assumption of — Official answer: At the Spending Review next year, the Government will set out the details of how we will meet our NATO commitment of spending 3.5% of GDP on defence by 2035, with a target date of 2030 for 3%. The Department’s plans remain deliverable within the funding e...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Defence: Finance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44823</link>
-      <guid isPermaLink="false">mpcheck-4519-wq-1961896</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, with reference to his oral evidence to the Defence Committee on 13 October 2026, what assumptions the Ministry of Defence has made about what defence spending will be in future years beyond the 2.68% by 2030 outl — Official answer: At the Spending Review next year, the Government will set out the details of how we will meet our NATO commitment of spending 3.5% of GDP on defence by 2035, with a target date of 2030 for 3%. The Department’s plans remain deliverable within the funding e...</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, how many exchanges on space security have taken place between the UK and the EU since 19 May 2025 under paragraph 28 of the UK-EU Security and Defence Partnership. — Official answer: Europe faces the most dangerous security environment since the Cold War. The EU has an important role in supporting NATO, which remains the cornerstone of European security. We agreed a new Security and Defence Partnership (SDP) with the EU at the first U...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — James Cartlidge</title>

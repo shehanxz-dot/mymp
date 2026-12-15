@@ -2,7 +2,7 @@
   "project_name": "MP Spending in Context",
   "brand_slug": "MPCheckUK",
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-08T10:20:24.279707+00:00",
+  "generated_at": "2026-12-15T14:34:33.695155+00:00",
   "licences": {
     "parliament": {
       "name": "Open Parliament Licence v3.0",
@@ -20,7 +20,7 @@
       "attribution": "Contains OS data and ONS postcode directory data."
     }
   },
-  "featured_officeholders_policy": "Front-page featured cards include all registered political party leaders currently sitting in the House of Commons and are never selected based on spending figures. All figures are retrieved dynamically by official Parliament Member ID from the same dataset applied to every MP.",
+  "featured_officeholders_policy": "Front-page Quick Access cards feature the Prime Minister, Leader of the Opposition, and sitting House of Commons leaders of national political parties active across Great Britain. All featured profiles are matched strictly by official Parliament Member ID and are never selected based on spending figures.",
   "featured_officeholders": [
     {
       "member_id": 1427,
@@ -76,6 +76,7 @@
       "members_api_search": "https://members-api.parliament.uk/api/Members/Search",
       "members_api_base": "https://members-api.parliament.uk/api/Members",
       "constituency_geometry": "https://members-api.parliament.uk/api/Location/Constituency/{constituency_id}/Geometry",
+      "constituency_context_csv": "https://pages.mysociety.org/2025-constituencies/data/parliament_con_2025/latest/parl_constituencies_2025.csv",
       "interests_api": "https://interests-api.parliament.uk/api/v1/Interests",
       "commons_votes_api": "https://commonsvotes-api.parliament.uk/data/divisions.json/search",
       "commons_division_detail": "https://commonsvotes-api.parliament.uk/data/division/{division_id}.json",
@@ -373,7 +374,7 @@
       "Railways Bill"
     ],
     "featured_officeholders": {
-      "selection_policy": "Front-page featured cards include all registered political party leaders currently sitting in the House of Commons and are never selected based on spending figures. All figures are retrieved dynamically by official Parliament Member ID from the same dataset applied to every MP.",
+      "selection_policy": "Front-page Quick Access cards feature the Prime Minister, Leader of the Opposition, and sitting House of Commons leaders of national political parties active across Great Britain. All featured profiles are matched strictly by official Parliament Member ID and are never selected based on spending figures.",
       "members": [
         {
           "member_id": 1427,
@@ -528,13 +529,13 @@
     },
     "by_party": {
       "Labour": {
-        "peer_count": 361,
+        "peer_count": 362,
         "min_gbp": 0.0,
-        "q25_gbp": 41230.63,
-        "median_gbp": 60154.88,
-        "q75_gbp": 70053.24,
-        "iqr_gbp": 28822.61,
-        "p90_gbp": 79715.64,
+        "q25_gbp": 41654.07,
+        "median_gbp": 60062.25,
+        "q75_gbp": 70051.3,
+        "iqr_gbp": 28397.23,
+        "p90_gbp": 79671.4,
         "max_gbp": 120031.57
       },
       "Conservative": {
@@ -570,10 +571,10 @@
       "Independent": {
         "peer_count": 12,
         "min_gbp": 11142.81,
-        "q25_gbp": 58979.28,
+        "q25_gbp": 55576.77,
         "median_gbp": 65365.25,
         "q75_gbp": 67862.49,
-        "iqr_gbp": 8883.21,
+        "iqr_gbp": 12285.72,
         "p90_gbp": 82385.21,
         "max_gbp": 87121.3
       },
@@ -648,14 +649,14 @@
         "max_gbp": 69152.41
       },
       "Your Party": {
-        "peer_count": 2,
+        "peer_count": 1,
         "min_gbp": 13765.73,
-        "q25_gbp": 21508.16,
-        "median_gbp": 29250.58,
-        "q75_gbp": 36993.01,
-        "iqr_gbp": 15484.85,
-        "p90_gbp": 41638.47,
-        "max_gbp": 44735.44
+        "q25_gbp": 13765.73,
+        "median_gbp": 13765.73,
+        "q75_gbp": 13765.73,
+        "iqr_gbp": 0.0,
+        "p90_gbp": 13765.73,
+        "max_gbp": 13765.73
       },
       "Traditional Unionist Voice": {
         "peer_count": 1,
@@ -893,8 +894,9 @@
   "standards_commissioner_source": {
     "source_name": "Parliamentary Commissioner for Standards",
     "source_url": "https://www.parliament.uk/mps-lords-and-offices/standards-and-financial-interests/parliamentary-commissioner-for-standards/complaints-and-investigations/",
-    "accessible": true,
-    "note": "Official findings page accessible."
+    "accessible": false,
+    "http_status": 403,
+    "note": "www.parliament.uk returned HTTP 403 (no machine-readable public Standards JSON API); official 'rectified' / 'rectifiedDetails' records from interests-api.parliament.uk are included."
   },
   "snapshot_manifest": null
 }

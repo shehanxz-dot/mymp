@@ -6,9 +6,65 @@
     <atom:link href="https://mpcheck.uk/mp/4032/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Stuart Andrew (Conservative, Daventry): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-4032-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-4032-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-4032-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Visas: Australia</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51428</link>
+      <guid isPermaLink="false">mpcheck-4032-wq-1970043</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, pursuant to the Answer of 9 December 2026 to Question 49843 on Working Holidays: Australia, on what date she most recently requested that her Australian counterpart end the slower processing of Workin — Official answer: Home Office officials are continuing to engage with Australian Government counterparts to discuss how our bilateral youth mobility arrangement is operating and the future of that arrangement, particularly in the context of the ambitions of the Australian ...</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-4032-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-4032-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-4032-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,132 +98,76 @@
       <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-4032-vote-2519</guid>
+      <title>Written Question (Ministry of Justice): Ministry of Justice: Buildings</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50186</link>
+      <guid isPermaLink="false">mpcheck-4032-wq-1968801</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 397, Noes 116.</description>
+      <category>Written Questions</category>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, whether his Department has considered waiving water charges accrued by residents of the Onley Park estate during the period in which billing arrangements have remained unresolved. — Official answer: The programme of works was not provided in November as originally planned as the costs provided by the Ministry of Justice framework contractor engaged were not considered value for money. We are now pursuing alternative options to deliver the project thr...</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-4032-vote-2518</guid>
+      <title>Written Question (Ministry of Justice): Ministry of Justice: Buildings</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50185</link>
+      <guid isPermaLink="false">mpcheck-4032-wq-1968800</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-4032-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-4032-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-4032-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-4032-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 60, Noes 373.</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Working Holidays: Australia</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47736</link>
-      <guid isPermaLink="false">mpcheck-4032-wq-1966202</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, pursuant to the Answer of 27 November 2026 to Question 46111 on Working Holidays: Australia, whether she has sought assurances from the Australian Government that outstanding Working Holiday Maker vis — Official answer: We recognise that uncertainty around visa processing can have significant consequences for individuals making decisions regarding employment, travel, accommodation, study and personal relationships. However, we must also recognise that Australian migratio...</description>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, which organisation is responsible for monitoring the quality of drinking water supplied through Ministry of Justice-owned infrastructure to residential properties on the Onley Park estate; and when that water was — Official answer: The programme of works was not provided in November as originally planned as the costs provided by the Ministry of Justice framework contractor engaged were not considered value for money. We are now pursuing alternative options to deliver the project thr...</description>
     </item>
     <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Australia: Visas</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47735</link>
-      <guid isPermaLink="false">mpcheck-4032-wq-1966201</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Justice): Ministry of Justice: Buildings</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50184</link>
+      <guid isPermaLink="false">mpcheck-4032-wq-1968799</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, pursuant to the Answer of 27 November 2026 to Question 46108 on Australia: Visas, how many British nationals have sought consular assistance in Australia since 1 July 2026 as — Official answer: I refer the Hon. Member to the answers given to Questions 46107 and 46108 on 27 November 2026. The UK Government remains engaged on this issue. The Home Office is leading the Government&apos;s work on the operation of Working Holiday Maker visas, and is workin...</description>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, when his Department intends to provide residents with an emergency contact number for reporting failures of Ministry of Justice-owned water infrastructure outside normal working hours in the context of the water — Official answer: The programme of works was not provided in November as originally planned as the costs provided by the Ministry of Justice framework contractor engaged were not considered value for money. We are now pursuing alternative options to deliver the project thr...</description>
     </item>
     <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Australia: Visas</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47734</link>
-      <guid isPermaLink="false">mpcheck-4032-wq-1966200</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Justice): Ministry of Justice: Buildings</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50183</link>
+      <guid isPermaLink="false">mpcheck-4032-wq-1968798</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, pursuant to the Answer of 27 November 2026 to Question 46108 on Australia: Visas, whether his Department has made representations to the Australian Government on granting int — Official answer: I refer the Hon. Member to the answers given to Questions 46107 and 46108 on 27 November 2026. The UK Government remains engaged on this issue. The Home Office is leading the Government&apos;s work on the operation of Working Holiday Maker visas, and is workin...</description>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, what the anticipated (a) commencement and (b) completion dates are for the replacement of the water main serving the Onley Park estate. — Official answer: The programme of works was not provided in November as originally planned as the costs provided by the Ministry of Justice framework contractor engaged were not considered value for money. We are now pursuing alternative options to deliver the project thr...</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Working Holidays: Australia</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47733</link>
-      <guid isPermaLink="false">mpcheck-4032-wq-1965661</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Justice): Ministry of Justice: Buildings</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50182</link>
+      <guid isPermaLink="false">mpcheck-4032-wq-1968797</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, pursuant to the Answer of 27 November 2026 to Question 46111 on Working Holidays: Australia, whether she has requested that the Australian Government end the slower processing of Working Holiday Maker — Official answer: We recognise that uncertainty around visa processing can have significant consequences for individuals making decisions regarding employment, travel, accommodation, study and personal relationships. However, we must also recognise that Australian migratio...</description>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, pursuant to the oral Answer of 15 September 2026 to Question 901361 on Onley Park Estate: Water Main, for what reason the projected programme of works was not provided in November 2026; and when he expects that p — Official answer: The programme of works was not provided in November as originally planned as the costs provided by the Ministry of Justice framework contractor engaged were not considered value for money. We are now pursuing alternative options to deliver the project thr...</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Working Holidays: Australia</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47732</link>
-      <guid isPermaLink="false">mpcheck-4032-wq-1965660</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department of Health and Social Care): Epilepsy: Health Services</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49850</link>
+      <guid isPermaLink="false">mpcheck-4032-wq-1968439</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, pursuant to the Answer of 27 November 2026 to Question 46111 on Working Holidays: Australia, on what dates she has held discussions with her Australian counterpart on delays in the processing of Worki — Official answer: We recognise that uncertainty around visa processing can have significant consequences for individuals making decisions regarding employment, travel, accommodation, study and personal relationships. However, we must also recognise that Australian migratio...</description>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment she has made of the potential impact of precision medicine on clinical outcomes for children with severe and treatment-resistant epilepsy. — Official answer: The National Institute for Health and Care Research (NIHR) is funded by the Department to fund and support health and care research in England. Its awards website provides a searchable public record of all NIHR-supported research awards, including informa...</description>
     </item>
     <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Visas: Australia</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/46109</link>
-      <guid isPermaLink="false">mpcheck-4032-wq-1963578</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department of Health and Social Care): Epilepsy: Health Services</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49848</link>
+      <guid isPermaLink="false">mpcheck-4032-wq-1968437</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment his Department has made of the potential impact of the time taken for the processing of Working Holiday visa applications from British nationals on the commitments — Official answer: The Government is closely monitoring the impact of Australia&apos;s current Working Holiday visa processing times on British nationals. The Department is working closely with the Home Office, who are engaging the Australian Department of Home Affairs.</description>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps her Department is taking to support research into personalised treatments for epilepsy. — Official answer: The National Institute for Health and Care Research (NIHR) is funded by the Department to fund and support health and care research in England. Its awards website provides a searchable public record of all NIHR-supported research awards, including informa...</description>
     </item>
     <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Australia: Visas</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/46108</link>
-      <guid isPermaLink="false">mpcheck-4032-wq-1963577</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Home Office): Visas: Australia</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49844</link>
+      <guid isPermaLink="false">mpcheck-4032-wq-1968433</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what steps his Department is taking to support British nationals in Australia awaiting decisions on Working Holiday visa applications and without permission to work. — Official answer: We are working closely with the Australian government regarding the operation of the working holiday maker visa, including application processing times and any future reforms that may affect British citizens. We recognise that uncertainty around visa proc...</description>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, pursuant to the Answer of 3 December 2026 to Question 47732 on Working Holidays: Australia, what nationality-specific processing time data her Department holds for the expected average processing time — Official answer: We must recognise that Australian migration policy is a matter for the Australian government.The Department of Home Affairs has advised us that the current average processing time for Australia Working Holiday Maker visa applications is expected to be aro...</description>
     </item>
     <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Australia: Visas</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/46107</link>
-      <guid isPermaLink="false">mpcheck-4032-wq-1963576</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Home Office): Visas: Australia</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49843</link>
+      <guid isPermaLink="false">mpcheck-4032-wq-1968432</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what representations his Department has made to the Australian Government on reducing the time taken to process outstanding Working Holiday visa applications from British nat — Official answer: We are working closely with the Australian government regarding the operation of the working holiday maker visa, including application processing times and any future reforms that may affect British citizens. We recognise that uncertainty around visa proc...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Work and Pensions): Pensioners: Christmas Bonus</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45505</link>
-      <guid isPermaLink="false">mpcheck-4032-wq-1963133</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what estimate his Department has made of the real-terms value of the £10 Christmas Bonus since its introduction in 1972; and whether he plans to review the level of that payment. — Official answer: The £10 Christmas Bonus was introduced in 1972 and has not been uprated or increased on a yearly basis like some benefits. Using the Consumer Price Index (CPI) inflation to express this value in current prices, £10 in 1972 is estimated to be approximately...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Work and Pensions): State Retirement Pensions: Age Addition</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45503</link>
-      <guid isPermaLink="false">mpcheck-4032-wq-1963131</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what estimate his Department has made of the (a) real-terms value of the 25p weekly Age Addition to the State Pension since its introduction in 1971 and (b) annual cost of restoring that payment to its — Official answer: The 25p weekly Age Addition was introduced in 1971. Using the Consumer Price index (CPI) inflation to express this value in current prices, 25p in 1971 is estimated to be approximately £3.31 per week in October 2026 prices. The annual cost of restoring th...</description>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, whether the UK Government has agreed to the continuation of slower processing of Working Holiday Maker visa applications from British nationals for the duration of its negotiations with the Australian — Official answer: We must recognise that Australian migration policy is a matter for the Australian government.The Department of Home Affairs has advised us that the current average processing time for Australia Working Holiday Maker visa applications is expected to be aro...</description>
     </item>
     <item>
       <title>Register of Interests (Visits outside the UK) — Stuart Andrew</title>

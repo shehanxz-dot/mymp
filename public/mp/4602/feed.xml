@@ -6,9 +6,89 @@
     <atom:link href="https://mpcheck.uk/mp/4602/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Wera Hobhouse (Liberal Democrat, Bath): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-4602-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-4602-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-4602-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Justice): Voyeurism</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51379</link>
+      <guid isPermaLink="false">mpcheck-4602-wq-1970089</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, what assessment his Department has made of the potential merits of criminalising single incidents of targeted non-consensual recording of non-intimate images of individuals in public, where such conduct causes ha — Official answer: The Government understands concerns about non-consensual and covert filming in public. It is important to balance people’s legitimate use of recording technology in public spaces with the need to protect individuals from harm. Those who take or record ima...</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-4602-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-4602-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-4602-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Education): Special Educational Needs: Bath</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50987</link>
+      <guid isPermaLink="false">mpcheck-4602-wq-1969665</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, what assessment her Department has made of the adequacy of the delivery timeline for proposed Green Ways Academy, Bath, including (a) when construction works are due to begin following the recent demolition of — Official answer: The department’s Green Ways Academy project team has commenced the required feasibility activities and are actively engaged with the trust to accurately refine the requirements for Green Ways Academy on the former Culverhay School site in Bath.Technical s...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Education): Special Educational Needs: Bath</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50975</link>
+      <guid isPermaLink="false">mpcheck-4602-wq-1969653</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, what assessment her Department has made of the (a) site size (b) and (c) future expansion needs required for Green Ways Academy at the former Culverhay School site in Bath. — Official answer: The department’s Green Ways Academy project team has commenced the required feasibility activities and are actively engaged with the trust to accurately refine the requirements for Green Ways Academy on the former Culverhay School site in Bath.Technical s...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Online Safety Act 2023</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/51010</link>
+      <guid isPermaLink="false">mpcheck-4602-wq-1969592</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment her Department has made of the capability of Ofcom to enforce the Online Safety Act 2023. — Official answer: Ofcom has the government’s backing to use the full range of its powers to enforce the Online Safety Act.We welcome Sir Ian Cheshire’s review setting out how Ofcom will strengthen their approach to enforcement.We expect Ofcom to be proactive and front-foot...</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,132 +122,52 @@
       <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-4602-vote-2519</guid>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Glass: Packaging</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50445</link>
+      <guid isPermaLink="false">mpcheck-4602-wq-1969098</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 397, Noes 116.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-4602-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Digital, Culture, Media and Sport): Online Safety Act 2023</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49447</link>
-      <guid isPermaLink="false">mpcheck-4602-wq-1967946</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what steps her department is taking to ensure that Ofcom responds to all breaches of the Online Safety Act 2023 in a timely manner, with specific regard to potential breaches by online p — Official answer: Platforms must take responsibility for tackling illegal content. We expect Ofcom to hold them to account when they fail to do so.It cannot investigate every report, but repeated failures to act on reports can indicate that a platform&apos;s systems are not wor...</description>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what engagement her Department has had with small and medium-sized drinks producers and wholesale distributors on the potential impact of Extended Producer Responsibility reforms for g — Official answer: Defra has discussed glass packaging and supply chains with brewing and pub sector representatives, including the British Beer and Pub Association. Alongside this, we are developing a cross-sector solution that will consider all routes to market, including...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Hospitality Industry: Supply Chains</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50444</link>
+      <guid isPermaLink="false">mpcheck-4602-wq-1969097</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of the potential impact of the direct-supply exemption on the competitiveness of wholesalers and the viability of supply chains serving small an — Official answer: We are currently undertaking research which is assessing this issue. Defra has discussed glass packaging and supply chains with brewing and pub sector representatives, including the British Beer and Pub Association. We will consider wholesale supply as we...</description>
     </item>
     <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Deposit Return Schemes</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49528</link>
-      <guid isPermaLink="false">mpcheck-4602-wq-1967827</guid>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49524</link>
+      <guid isPermaLink="false">mpcheck-4602-wq-1967923</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether the Department will require the Deposit Management Organisation to publish how it sets the price of recovered material and how much is taken up by producers in each period. — Official answer: The operation of producer buy-back arrangements, including the calculation of producers’ shares, treatment of material not purchased by producers, and the determination of market value, will be set out by the Deposit Management Organisation. The Departmen...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Packaging: Recycling</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49527</link>
-      <guid isPermaLink="false">mpcheck-4602-wq-1967826</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what steps the Department is taking to ensure smaller drinks producers can buy back their share of recovered material on the same terms as larger producers. — Official answer: The operation of producer buy-back arrangements, including the calculation of producers’ shares, treatment of material not purchased by producers, and the determination of market value, will be set out by the Deposit Management Organisation. The Departmen...</description>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what comparative assessment her Department has made of the potential impact of recycling in the UK and overseas PET plastics collected through the Deposit Return Scheme on levels of UK — Official answer: The Department has not made a comparative assessment of the carbon emissions impact of recycling DRS-collected PET in the UK versus overseas. The wider environmental impacts of the Deposit Return Scheme, including carbon benefits from increased recycling,...</description>
     </item>
     <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Deposit Return Schemes</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49526</link>
-      <guid isPermaLink="false">mpcheck-4602-wq-1967825</guid>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49523</link>
+      <guid isPermaLink="false">mpcheck-4602-wq-1967922</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what guidance the Department has given to the Deposit Management Organisation on how drinks producers&apos; right to buy back recovered material under regulation 68 of the Deposit Scheme fo — Official answer: The operation of producer buy-back arrangements, including the calculation of producers’ shares, treatment of material not purchased by producers, and the determination of market value, will be set out by the Deposit Management Organisation. The Departmen...</description>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether her Department will require material collected through the Deposit Return Scheme to be offered to UK food-grade recyclers before it can be exported. — Official answer: The Deposit Return Scheme aims to achieve a 90% collection rate by year 3, providing a reliable supply of high-quality PET for recycling. It is expected to support investment in domestic recycling infrastructure, with producers able to purchase a proporti...</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-4602-vote-2517</guid>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Deposit Return Schemes</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49522</link>
+      <guid isPermaLink="false">mpcheck-4602-wq-1967921</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 250, Noes 84.</description>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what estimate her Department has made of how much PET plastic collected through the Deposit Return Scheme will be exported for recycling after the scheme starts on 1 October 2027. — Official answer: The Deposit Return Scheme aims to achieve a 90% collection rate by year 3, providing a reliable supply of high-quality PET for recycling. It is expected to support investment in domestic recycling infrastructure, with producers able to purchase a proporti...</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-4602-vote-2516</guid>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Deposit Return Schemes</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49521</link>
+      <guid isPermaLink="false">mpcheck-4602-wq-1967920</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-4602-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-4602-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 60, Noes 373.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Special Educational Needs: Bath</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47987</link>
-      <guid isPermaLink="false">mpcheck-4602-wq-1965970</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, if her Department will take steps to expedite the proposed 120-place Special Educational Needs and Disabilities provision at the former Culverhay School site in Bath. — Official answer: Delivery of a 120 place special educational needs and disabilities provision is underway at the former Culverhay School site in Bath. The new facility will be called Green Ways Academy. The department’s project team has commenced feasibility work in conju...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Health Visitors</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/46335</link>
-      <guid isPermaLink="false">mpcheck-4602-wq-1963404</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment her Department has made of the role of health visiting services in engaging with and supporting families who do not access family hubs. — Official answer: Further to the answer provided on 14 September in response to Question 27697, we agree with the Hon Member on upholding the importance of health visiting services as part of the overall network of support for families. Details of funding for these service...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Housing: Flood Control and Sewers</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45819</link>
-      <guid isPermaLink="false">mpcheck-4602-wq-1962761</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what steps her Department is taking to (a) ensure that new and existing developments are resilient to flooding this winter, (b) secure the effective use of sustainable drainage s — Official answer: I refer the hon. Member to policies F1-F9 and C1-C3 of the new National Planning Policy Framework published on 17 August 2026. It is for property owners to consider whether existing developments should incorporate additional property flood resilience meas...</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Culture: Urban Areas</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41710</link>
-      <guid isPermaLink="false">mpcheck-4602-wq-1958128</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, what assessment his Department has made of the potential merits of targeted fiscal interventions to support arts and cultural organisations driving local high street regeneration. — Official answer: The government recognises the impact arts and culture can have in driving high street regeneration. HM Treasury keeps the tax system under review and considers the case for targeted fiscal interventions in the context of the wider public finances. While H...</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Culture: Urban Areas</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41708</link>
-      <guid isPermaLink="false">mpcheck-4602-wq-1958122</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, what estimate his Department has made of the economic contribution of arts and culture organisations to high street regeneration. — Official answer: The government recognises the impact arts and culture can have in driving high street regeneration. HM Treasury keeps the tax system under review and considers the case for targeted fiscal interventions in the context of the wider public finances. While H...</description>
-    </item>
-    <item>
-      <title>Written Question (Cabinet Office): Culture: Infrastructure</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41706</link>
-      <guid isPermaLink="false">mpcheck-4602-wq-1958117</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, what discussions she has had with the Secretary of State for Culture, Media and Sport on embedding cultural infrastructure into the Prime Minister’s 10-year plan. — Official answer: The government has committed to publish a plan for Britain over the next 10 years, setting a new direction for the country that is rooted in the idea of control and grounded in putting power back in the hands of people and places. Further detail of the pl...</description>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what estimate her Department has made of (a) the tonnage of PET drinks bottles that will be collected each year through the Deposit Return Scheme and (b) the UK&apos;s capacity to recycle t — Official answer: The Deposit Return Scheme aims to achieve a 90% collection rate by year 3, providing a reliable supply of high-quality PET for recycling. It is expected to support investment in domestic recycling infrastructure, with producers able to purchase a proporti...</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Wera Hobhouse</title>

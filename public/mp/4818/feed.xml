@@ -6,9 +6,57 @@
     <atom:link href="https://mpcheck.uk/mp/4818/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Saqib Bhatti (Conservative, Meriden and Solihull East): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-4818-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-4818-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-4818-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-4818-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-4818-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-4818-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,132 +90,84 @@
       <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-4818-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 397, Noes 116.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-4818-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Special Educational Needs: Staff</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49535</link>
-      <guid isPermaLink="false">mpcheck-4818-wq-1967834</guid>
+      <title>Written Question (Department for Education): Special Educational Needs: Hearing Impairment</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49622</link>
+      <guid isPermaLink="false">mpcheck-4818-wq-1967821</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what estimate has she made of the proportion of time that SENCos spend on administration. — Official answer: We recognise the challenges that the special educational needs coordinator (SENCO) role currently involves, including excessive bureaucracy and administrative burdens, with fewer than 40% of SENCOs considering the role to be manageable for one person.As s...</description>
+      <description>To Department for Education: To ask the Secretary of State for Education, whether she plans to use the term &apos;hearing impaired&apos; in her SEND Code of Practice. — Official answer: The department will update the special educational needs and disabilities (SEND) Code of Practice to ensure it reflects the changes we are proposing across the SEND system. We will work with stakeholders to ensure that the language and terminology we use ...</description>
     </item>
     <item>
-      <title>Written Question (Department for Education): Special Educational Needs: Reform</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49534</link>
-      <guid isPermaLink="false">mpcheck-4818-wq-1967833</guid>
+      <title>Written Question (Department for Education): Sign Language: GCSE</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49618</link>
+      <guid isPermaLink="false">mpcheck-4818-wq-1967817</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, whether she has made an assessment of SENCo capacity to deliver her SEND reforms. — Official answer: We recognise the challenges that the special educational needs coordinator (SENCO) role currently involves, including excessive bureaucracy and administrative burdens, with fewer than 40% of SENCOs considering the role to be manageable for one person.As s...</description>
+      <description>To Department for Education: To ask the Secretary of State for Education, what estimate she has made of when the first pupils will begin studying their GCSE in British Sign Language. — Official answer: The government remains committed to introducing a GCSE in British Sign Language. Following publication of the final subject content and Ofqual&apos;s qualification rules, it is for awarding organisations to decide whether to develop qualification specification...</description>
     </item>
     <item>
-      <title>Written Question (Department for Education): Special Educational Needs: Finance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49533</link>
-      <guid isPermaLink="false">mpcheck-4818-wq-1967832</guid>
+      <title>Written Question (Department for Education): Sign Language: Curriculum</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49615</link>
+      <guid isPermaLink="false">mpcheck-4818-wq-1967814</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, whether section 42(2) of the Children and Families Act will to apply to local authorities participating in the upfront SEND funding test and learn exercise. — Official answer: The department published its response to the consultation on upfront special educational needs and disabilities (SEND) funding for mainstream schools on 19 November 2026. This is available at: https://www.gov.uk/government/consultations/upfront-funding-fo...</description>
+      <description>To Department for Education: To ask the Secretary of State for Education, what assessment she has made of the potential merits of including British Sign Language in the Key Stage 2 languages requirement in the revised National Curriculum. — Official answer: While British Sign Language (BSL) is not currently part of the national curriculum, schools are free to teach it if they wish, and many already do to meet the needs and interests of their pupils.We have implemented the recommendations of the Curriculum an...</description>
     </item>
     <item>
-      <title>Written Question (Department for Education): Special Educational Needs: Finance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49532</link>
-      <guid isPermaLink="false">mpcheck-4818-wq-1967831</guid>
+      <title>Written Question (Department for Education): Sign Language: Education</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49612</link>
+      <guid isPermaLink="false">mpcheck-4818-wq-1967811</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, if she will publish which local authorities are part of the test and learn exercise to pilot upfront SEND funding. — Official answer: The department published its response to the consultation on upfront special educational needs and disabilities (SEND) funding for mainstream schools on 19 November 2026. This is available at: https://www.gov.uk/government/consultations/upfront-funding-fo...</description>
+      <description>To Department for Education: To ask the Secretary of State for Education, what assessment she has made of the potential impact of section 54 of the Children&apos;s Wellbeing And Schools Act 2026 on academies that teach British Sign Language in place of a Key Stage 2 modern or ancient fore — Official answer: The new national curriculum seeks to enable every child to access, participate in, and succeed in learning, removing barriers and providing stretch for all, so every child can progress from early years into further study, training, employment and adult li...</description>
     </item>
     <item>
-      <title>Written Question (Department for Education): Special Educational Needs: Finance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49531</link>
-      <guid isPermaLink="false">mpcheck-4818-wq-1967830</guid>
+      <title>Written Question (Department for Education): Sign Language: Curriculum</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49610</link>
+      <guid isPermaLink="false">mpcheck-4818-wq-1967809</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what recent steps she has taken to establish the number of local authorities which have agreed to trial upfront SEND funding for mainstream schools. — Official answer: The department published its response to the consultation on upfront special educational needs and disabilities (SEND) funding for mainstream schools on 19 November 2026. This is available at: https://www.gov.uk/government/consultations/upfront-funding-fo...</description>
+      <description>To Department for Education: To ask the Secretary of State for Education, what information her Department holds on the number of primary schools teach British Sign Language as a curriculum subject. — Official answer: In England, the department supports British Sign Language (BSL) as an important part of our inclusive education strategy. While BSL is not currently part of the national curriculum, schools are free to teach it if they wish, and many already teach BSL to ...</description>
     </item>
     <item>
-      <title>Written Question (Department for Education): Special Educational Needs: Finance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49530</link>
-      <guid isPermaLink="false">mpcheck-4818-wq-1967829</guid>
+      <title>Written Question (Department for Education): Special Educational Needs: Children in Care</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49606</link>
+      <guid isPermaLink="false">mpcheck-4818-wq-1967805</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, with reference to the Answer of 3 November 2025 to Question 38673 on Special Educational Needs: Finance, when she plans to publish a response to the upfront SEND funding for mainstream schools consultation. — Official answer: The department published its response to the consultation on upfront special educational needs and disabilities (SEND) funding for mainstream schools on 19 November 2026. This is available at: https://www.gov.uk/government/consultations/upfront-funding-fo...</description>
+      <description>To Department for Education: To ask the Secretary of State for Education, what plans she has to align the proposed individual support plans with personal education plans to ensure care experienced children have a joined up approach to their holistic needs. — Official answer: The department recognises the interaction between Individual Support Plans (ISPs) and Personal Education Plans (PEPs).Where a looked-after child has special educational needs (SEN), there will inevitably be areas of interaction between the two types of pl...</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-4818-vote-2517</guid>
+      <title>Written Question (Department for Education): Special Educational Needs: Children in Care</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49605</link>
+      <guid isPermaLink="false">mpcheck-4818-wq-1967804</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 250, Noes 84.</description>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, whether proposed individual support plans will duplicate information that is already provided in personal education plans for children in care. — Official answer: The department recognises the interaction between Individual Support Plans (ISPs) and Personal Education Plans (PEPs).Where a looked-after child has special educational needs (SEN), there will inevitably be areas of interaction between the two types of pl...</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-4818-vote-2516</guid>
+      <title>Written Question (Department for Education): Schools: Equality</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49598</link>
+      <guid isPermaLink="false">mpcheck-4818-wq-1967797</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-4818-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-4818-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 60, Noes 373.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Special Educational Needs: Visual Impairment</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-11/42287</link>
-      <guid isPermaLink="false">mpcheck-4818-wq-1958808</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what steps her Department is taking to ensure sufficient and sustainable provision of (a) Qualified Teachers of Children and Young People with Vision Impairment and (b) Registered Qualified Habilitation Special — Official answer: The government is working to ensure that children and young people can access the support they need through inclusive education, joined-up services and a skilled workforce across education, health and care. This includes access to specialist support and t...</description>
+      <description>To Department for Education: To ask the Secretary of State for Education, what training she has made available to (a) school governors and (b) academy trustees on inclusion strategies. — Official answer: The department has published guidance for school and trust leaders on inclusion strategies and the use of the Inclusive Mainstream Fund (IMF), which will provide £1.6 billion over the next three years to help settings strengthen inclusion. The guidance se...</description>
     </item>
     <item>
-      <title>Written Question (Department for Education): Teachers: Pay</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-11/42228</link>
-      <guid isPermaLink="false">mpcheck-4818-wq-1958749</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Education): Schools: Equality</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49589</link>
+      <guid isPermaLink="false">mpcheck-4818-wq-1967788</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, with reference to paragraph 2.51 of the School Teachers’ Review Body&apos;s 36th report, published in July 2026, whether she has received correspondence from the School Teachers’ Review Body relating to a clear and — Official answer: We have not received any correspondence from the School Teachers’ Review Body with reference to paragraph 2.51 of the School Teachers’ Review Body’s 36th report.</description>
+      <description>To Department for Education: To ask the Secretary of State for Education, when she expects school inclusion strategies to be refined through scrutiny by governors and trustees. — Official answer: The department has published guidance for school and trust leaders on inclusion strategies and the use of the Inclusive Mainstream Fund (IMF), which will provide £1.6 billion over the next three years to help settings strengthen inclusion. The guidance se...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Carers: Mental Health</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41262</link>
-      <guid isPermaLink="false">mpcheck-4818-wq-1957644</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Education): Schools: Equality</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49584</link>
+      <guid isPermaLink="false">mpcheck-4818-wq-1967783</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment her Department has made of the potential impact of caring on mental health. — Official answer: We recognise that those with the responsibility of caring for others can face significant pressures, including on their mental health and wellbeing. We must ensure that unpaid carers receive the right support at the right time. The cross-Government Unpaid...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Schools: Young Carers</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41250</link>
-      <guid isPermaLink="false">mpcheck-4818-wq-1957632</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what consideration has her Department given to the potential merits of adding young carers to the Daily Attendance Reporting Programme. — Official answer: The department wants to ensure young carers have the best life chances by supporting them to access, participate in and thrive in education. This starts with good attendance. We recognise that poor attendance can be both a symptom and indicator of wider f...</description>
+      <description>To Department for Education: To ask the Secretary of State for Education, whether training for Ofsted inspectors on inclusion strategies will be published for school leaders to access. — Official answer: These are matters for His Majesty’s Chief Inspector, Sir Martyn Oliver. I have asked him to write to the hon. Member for Meriden and Solihull East, and a copy of his reply will be placed in the Libraries of both Houses.</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Saqib Bhatti</title>

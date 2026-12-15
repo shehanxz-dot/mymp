@@ -6,9 +6,57 @@
     <atom:link href="https://mpcheck.uk/mp/5207/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Clive Jones (Liberal Democrat, Wokingham): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5207-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5207-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5207-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5207-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5207-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5207-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,132 +90,84 @@
       <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5207-vote-2519</guid>
+      <title>Written Question (Home Office): Immigration: Investment</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50169</link>
+      <guid isPermaLink="false">mpcheck-5207-wq-1968884</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 397, Noes 116.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5207-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5207-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5207-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5207-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5207-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 60, Noes 373.</description>
-    </item>
-    <item>
-      <title>Written Question (Cabinet Office): Government Departments: Communication</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41452</link>
-      <guid isPermaLink="false">mpcheck-5207-wq-1957834</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, what measures are in place to ensure all Government communications to the public are available through multiple media channels, including non-social media channels such as national and local newspapers. — Official answer: Government Communications takes an audience-first approach to channel selection, so that campaigns use the most effective channels to reach the people they need to speak to. The government uses a diverse, multi-channel approach across offline and online m...</description>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, how many people with visas issued under the Tier 1 (Investment) route were subsequently awarded a) Indefinite Leave to Remain in the UK, and b) British Citizenship. — Official answer: Statistics on Indefinite Leave to Remain and Citizenship decisions are published by the Home Office as part of the Immigration system statistics quarterly release. The latest available publication covers the year ending September 2026.The published settle...</description>
     </item>
     <item>
-      <title>Written Question (Department for Transport): Members: Correspondence</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/33087</link>
-      <guid isPermaLink="false">mpcheck-5207-wq-1946911</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Carers: Employment</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49700</link>
+      <guid isPermaLink="false">mpcheck-5207-wq-1968601</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, when the correspondence from the Hon. Member for Wokingham sent to the Department on 12th February 2026, reference number MC-00061684, will receive a response. — Official answer: A response was sent on 26 October.</description>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what data his Department collects on the number of people who (a) leave employment and (b) reduce their working hours as a result of unpaid caring responsibilities. — Official answer: The government has committed to improved general data collection on unpaid carers. This was outlined in its cross-departmental &apos;Unpaid Carers action plan&apos;, which was published in July 2026.The ongoing review of employment rights for unpaid carers has also...</description>
     </item>
     <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Members: Correspondence</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/32252</link>
-      <guid isPermaLink="false">mpcheck-5207-wq-1946107</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Carers: Employment</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49699</link>
+      <guid isPermaLink="false">mpcheck-5207-wq-1968600</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, when the correspondence from the Hon. Member for Wokingham sent to the Department on 21st May 2026, with Member&apos;s reference number CJ11274, will receive a response. — Official answer: I apologise to the honourable member for the delay in responding. A response has now been issued to this letter.</description>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, whether his Department has set any targets for increasing the proportion of unpaid carers who are able to remain in employment. — Official answer: The government is currently reviewing employment rights for unpaid carers. We have gathered evidence through literature reviews, commissioned research, stakeholder engagement, lived experience groups and a public consultation. Officials are now considerin...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Lung Cancer: Screening</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/31856</link>
-      <guid isPermaLink="false">mpcheck-5207-wq-1945729</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Carers: Employment</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49698</link>
+      <guid isPermaLink="false">mpcheck-5207-wq-1968599</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps NHS England is taking to ensure GP practices meet the new contractual requirement to share patient data with the National Lung Cancer Screening Programme to identify the full eligible po — Official answer: Further to the answer provided on 18 November 2025 to Question 89179, I refer the Hon. Member to the Department&apos;s National Cancer Plan for England, which sets out the Government&apos;s commitment to completing the national rollout of lung cancer screening by 2...</description>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what steps his Department is taking to help reduce the number of unpaid carers who (a) leave employment and (b) reduce their working hours because they are unable to access suffici — Official answer: The government is currently reviewing employment rights for unpaid carers. We have gathered evidence through literature reviews, commissioned research, stakeholder engagement, lived experience groups and a public consultation. Officials are now considerin...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Lung Cancer: Screening</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/31855</link>
-      <guid isPermaLink="false">mpcheck-5207-wq-1945728</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Carers: Employment</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49697</link>
+      <guid isPermaLink="false">mpcheck-5207-wq-1968598</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what safeguards are being put in place to ensure that current Integrated Care Board restructuring does not undermine the performance, accountability or full roll out of the National Lung Cancer Scr — Official answer: Further to the answer provided on 18 November 2025 to Question 89179, I refer the Hon. Member to the Department&apos;s National Cancer Plan for England, which sets out the Government&apos;s commitment to completing the national rollout of lung cancer screening by 2...</description>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what steps his Department is taking to support people who are combining paid employment with unpaid caring responsibilities. — Official answer: The government is currently reviewing employment rights for unpaid carers. We have gathered evidence through literature reviews, commissioned research, stakeholder engagement, lived experience groups and a public consultation. Officials are now considerin...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Lung Cancer: Screening</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/31854</link>
-      <guid isPermaLink="false">mpcheck-5207-wq-1945727</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Carers: Working Hours</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49696</link>
+      <guid isPermaLink="false">mpcheck-5207-wq-1968597</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether the National Lung Cancer Screening Programme in England will (a) move to Section 7A funding and (b) be ring fenced beyond 2030. — Official answer: Further to the answer provided on 18 November 2025 to Question 89179, I refer the Hon. Member to the Department&apos;s National Cancer Plan for England, which sets out the Government&apos;s commitment to completing the national rollout of lung cancer screening by 2...</description>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment his Department has made of the implications for its employment policies of Carers UK’s finding that an estimated 4.1 million people have reduced their working hours — Official answer: The government is currently reviewing employment rights for unpaid carers, including the impacts of caring responsibilities on unpaid carers’ employment.Qualitative research published in June 2026 explored the experiences of unpaid carers balancing work a...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Lung Cancer: Screening</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/31050</link>
-      <guid isPermaLink="false">mpcheck-5207-wq-1944924</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Carers: Employment</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49693</link>
+      <guid isPermaLink="false">mpcheck-5207-wq-1968594</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what safeguards are in place to ensure continuity of funding, leadership, data systems and oversight for the roll out of the National Lung Cancer Screening Programme during the transition away from — Official answer: Further to the answer provided on 18 November 2025 to Question 89179, I refer the Hon. Member to the Department&apos;s National Cancer Plan for England, which sets out the Government&apos;s commitment to completing the national rollout of lung cancer screening by 2...</description>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what estimate his Department has made of the economic and productivity costs associated with employees leaving work and reducing their working hours as a result of unpaid caring re — Official answer: The government is currently reviewing employment rights for unpaid carers, including the impacts of caring responsibilities on unpaid carers’ employment.Qualitative research published in June 2026 explored the experiences of unpaid carers balancing work a...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Lung Cancer: Screening</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/31049</link>
-      <guid isPermaLink="false">mpcheck-5207-wq-1944923</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Carers: Conditions of Employment</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49706</link>
+      <guid isPermaLink="false">mpcheck-5207-wq-1968563</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what funding has been allocated to support the National Lung Cancer Screening Programme in England a) at a national level, b) by Cancer Alliance and c) by Integrated Care Board in each financial ye — Official answer: Further to the answer provided on 18 November 2025 to Question 89179, I refer the Hon. Member to the Department&apos;s National Cancer Plan for England, which sets out the Government&apos;s commitment to completing the national rollout of lung cancer screening by 2...</description>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, whether he plans to strengthen employment protections for people who experience (a) disadvantage and (b) detriment in the workplace because of unpaid caring responsibilities. — Official answer: The government is currently reviewing employment rights for unpaid carers. We have gathered evidence through literature reviews, commissioned research, stakeholder engagement, lived experience groups and a public consultation. Officials are now considerin...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Falkland Islands: Defence</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-09-04/27337</link>
-      <guid isPermaLink="false">mpcheck-5207-wq-1938339</guid>
-      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Carers: Flexible Working</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49705</link>
+      <guid isPermaLink="false">mpcheck-5207-wq-1968561</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what steps he is taking to ensure the security of the Falkland Islands. — Official answer: The UK Government is steadfast in its support for the Falkland Islanders’ right of self-determination. The Ministry of Defence is committed to maintaining a defensive military presence in the South Atlantic to ensure the protection of the Falkland Islands...</description>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what steps he is taking to ensure that unpaid carers can access flexible working arrangements that enable them to remain in employment. — Official answer: The government is currently reviewing employment rights for unpaid carers. We have gathered evidence through literature reviews, commissioned research, stakeholder engagement, lived experience groups and a public consultation. Officials are now considerin...</description>
     </item>
     <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Reservoirs: Temperature</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/24498</link>
-      <guid isPermaLink="false">mpcheck-5207-wq-1934976</guid>
-      <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Carers: Employment</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49701</link>
+      <guid isPermaLink="false">mpcheck-5207-wq-1968553</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment she has made of the potential merits of deploying shade balls in reservoirs to conserve water supplies during periods of extreme heat. — Official answer: Water companies have the statutory duty to provide a secure supply of water and set out how they plan to continue to do this through statutory Water Resources Management Plans (WRMPs). The Government understands some water companies have carried out shade...</description>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, whether his Department plans to improve the collection and publication of labour-market data relating to unpaid carers. — Official answer: The government has committed to improved general data collection on unpaid carers. This was outlined in its cross-departmental &apos;Unpaid Carers action plan&apos;, which was published in July 2026.The ongoing review of employment rights for unpaid carers has also...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Clive Jones</title>

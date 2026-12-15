@@ -6,9 +6,65 @@
     <atom:link href="https://mpcheck.uk/mp/5320/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Adrian Ramsay (Green Party, Waveney Valley): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5320-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5320-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5320-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Animal Experiments: Demonstrations</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51850</link>
+      <guid isPermaLink="false">mpcheck-5320-wq-1971153</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, what safeguards will the Government put in place to ensure that the application of Section 7 of the Public Order Act 2023 to the life sciences supply chain, including animal breeding and supply establ — Official answer: The extension of Section 7 of the Public Order Act 2023 to life sciences infrastructure does not criminalise protest in respect of such infrastructure. Section 7 addresses deliberate or reckless interference with the use or operation of key national infra...</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5320-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5320-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5320-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,52 +98,28 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5320-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 397, Noes 116.</description>
+      <title>Written Question (Cabinet Office): Data Centres: Departmental Coordination</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49760</link>
+      <guid isPermaLink="false">mpcheck-5320-wq-1968549</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, whether she has made an assessment of the potential merits of including representation from the Department for Environment, Food and Rural Affairs or Department for Energy Security and Net Zero on the Cabinet Co — Official answer: The Prime Minister&apos;s announcement on 30 November announced the creation of a new dedicated AI Cabinet Committee that he will chair. The committee, its membership and terms of reference are all now published on gov.uk. Additionally to this, relevant depart...</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5320-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 116, Noes 400.</description>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Right to Buy Scheme</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49829</link>
+      <guid isPermaLink="false">mpcheck-5320-wq-1968418</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, whether discussions have been had to consider the potential merits of allowing councils to retain 100% of Right to Buy receipts to replace sold homes on one-for-one basis. — Official answer: At Autumn Budget 2024, the government permitted councils to retain 100% of Right to Buy receipts with greater flexibility on how to spend them to accelerate delivery of new social homes.</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5320-vote-2517</guid>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Fires</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49560</link>
+      <guid isPermaLink="false">mpcheck-5320-wq-1967859</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5320-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5320-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5320-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 60, Noes 373.</description>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what consideration has been given to wildfire mitigation on arable land, in particular the introduction of firebreak margins on land adjoining residential areas. — Official answer: At the National Wildfire Summit in October, Defra announced an updated ELMs capital offer to fund the creation of fire breaks and fire ponds. We are building on this work through the development of a Wildfire Action Plan for England, which will strengthen...</description>
     </item>
     <item>
       <title>Written Question (Department of Health and Social Care): Prescriptions</title>
@@ -136,38 +168,6 @@
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, how much of the Blue Planet Fund has been spent in support of Marine Protected Areas to date, by programme and by financial year, and what additional programmes are currently in develo — Official answer: MPAs and other effective conservation measures are a key Blue Planet Fund (BPF) outcome. Since 2021 the BPF has brought over 1,900,000 hectares of coastal and ocean ecosystems under sustainable management practices. We are currently exploring new ways to ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Animal Experiments</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-13/43193</link>
-      <guid isPermaLink="false">mpcheck-5320-wq-1959928</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what steps has the department taken to encourage i) universities and ii) scientific testing laboratories, where animal testing is routinely undertaken, to design pathways to non-an — Official answer: The Government is encouraging the transition to alternative methods by delivering the Replacing Animals in Science strategy. This includes working with UKRI to strengthen scrutiny of animal use in funding decisions and encourage researchers to implement a...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Animal Experiments: Inspections</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-13/43192</link>
-      <guid isPermaLink="false">mpcheck-5320-wq-1959927</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, will the Department publish ASRU audit and inspection findings for 2025. — Official answer: The Government is committed to transparency in the regulation of animals used in science.The Animals in Science Regulation Unit (ASRU) publishes an annual report providing a public account of its work to assess and enforce compliance with the Animals (Sci...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Animal Experiments: Licensing</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-13/43191</link>
-      <guid isPermaLink="false">mpcheck-5320-wq-1959926</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what mechanisms exist to review existing licences to enforce the transition to novel alternatives to animal testing methods when available. — Official answer: Under the Animals (Scientific Procedures) Act 1986, animals may not be used where a scientifically satisfactory non-animal method or testing strategy is available. This requirement applies throughout the lifetime of a project licence and is reflected in p...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Animal Experiments: Dogs</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-13/43189</link>
-      <guid isPermaLink="false">mpcheck-5320-wq-1959924</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what progress has the department made to develop a timetable to end regulatory toxicity testing on dogs. — Official answer: The Government’s Replacing Animals in Science strategy does not include a fixed timetable to end all regulatory toxicity testing on dogs. The strategy takes a science-led approach and focuses on targeted replacement where validated alternatives are availa...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Adrian Ramsay</title>

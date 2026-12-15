@@ -6,9 +6,89 @@
     <atom:link href="https://mpcheck.uk/mp/5220/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Tristan Osborne (Labour, Chatham and Aylesford): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5220-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5220-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5220-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5220-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5220-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5220-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Bank Services: Bereavement</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50554</link>
+      <guid isPermaLink="false">mpcheck-5220-wq-1969536</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, what discussions he has had with banks, building societies and other financial institutions on ensuring that bereaved people are treated sensitively in relation to their finances, including mortgage payments; and wh — Official answer: The Government recognises the difficulties faced by mortgage borrowers experiencing financial distress. The Government works closely with the Financial Conduct Authority (FCA) to consider the regulation of the mortgage market and is regularly in contact w...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Work and Pensions): State Retirement Pensions: Bereavement</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50553</link>
+      <guid isPermaLink="false">mpcheck-5220-wq-1969535</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, whether he has made an assessment of the potential merits of allowing a bereaved person to claim a lump sum in lieu of the state pension entitlement of a deceased individual; and whether he has assessed — Official answer: The impact of changes to State Pension inheritance rules was considered as part of the wider assessment of the reforms when the new State Pension was introduced in April 2016. The new State Pension, for people reaching State Pension age on or after 6 Apri...</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): Folic Acid: Flour</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50550</link>
+      <guid isPermaLink="false">mpcheck-5220-wq-1969532</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps she is taking to ensure that unfortified flour and bread remain available to consumers with medical reasons to avoid supplemental folic acid. — Official answer: I refer the Hon. Member to the answer provided on 10 July in response to Question 15320.</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): Folic Acid: Flour</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50549</link>
+      <guid isPermaLink="false">mpcheck-5220-wq-1969531</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment she has made of the implications for her policies of the evidence on whether mandatory folic acid fortification of flour affects outcomes, including in-stent restenosis, for patient — Official answer: I refer the Hon. Member to the answer provided on 10 July in response to Question 15320.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,54 +122,6 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5220-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 397, Noes 116.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5220-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5220-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5220-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5220-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5220-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 60, Noes 373.</description>
-    </item>
-    <item>
       <title>Written Question (Treasury): Red Diesel: Excise Duties</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-02/39937</link>
       <guid isPermaLink="false">mpcheck-5220-wq-1955508</guid>
@@ -120,38 +152,6 @@
       <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps her Department is taking to reduce waiting times for women with endometriosis, adenomyosis, fibroids and other complex reproductive health conditions; and what her Department is taking t — Official answer: I refer the Hon Member to the plans set out in this area in the Renewed Women’s Health Strategy for England, published in April and available at the link below:https://www.gov.uk/government/publications/renewed-womens-health-strategy-for-england</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Energy Security and Net Zero): Hospitality Industry: Energy</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/32685</link>
-      <guid isPermaLink="false">mpcheck-5220-wq-1946559</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what assessment he has made of the potential impact of non-domestic energy costs on small hospitality businesses, including pubs and breweries. — Official answer: The Government recognises that energy costs are a significant pressure on businesses, including small hospitality businesses such as pubs and breweries. We are closely monitoring the impact of energy prices on businesses and continue to develop policies t...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Remote Working: Technology</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/32271</link>
-      <guid isPermaLink="false">mpcheck-5220-wq-1946141</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment his Department has made of the potential for remote and distributed employment models to increase access to tech and AI jobs in regions outside London and the South — Official answer: Remote working and other forms of flexible working can increase access to employment opportunities across sectors and the country. The changes we are making through the Employment Rights Act will improve access to flexible working.While the Department has...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Justice): Crown Court: Maidstone</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/31488</link>
-      <guid isPermaLink="false">mpcheck-5220-wq-1945247</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, if his department can provide an update on the timeframes for the introduction of dedicated courtrooms for rape and serious sexual offence cases for Maidstone Crown Court. — Official answer: As part of our mission to halve violence against women and girls in a decade, we recently announced a package of measures to improve victims&apos; experiences at court and reduce delays in rape and serious sexual offence cases. Backed by £23 million investment...</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Fuels: Excise Duties</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/30670</link>
-      <guid isPermaLink="false">mpcheck-5220-wq-1944504</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, whether he has made an assessment of the equitability of the tax paid on private jet flights relative to that paid by drivers on motoring fuel. — Official answer: Air Passenger Duty (APD) applies to airlines and is the principal tax on the aviation sector. It is expected to raise £5.2 billion in 2026-27 and ensures that airlines make a fair contribution to the public finances, particularly given that tickets are VA...</description>
     </item>
     <item>
       <title>Register of Interests (Miscellaneous) — Tristan Osborne</title>

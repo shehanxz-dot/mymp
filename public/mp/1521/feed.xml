@@ -6,9 +6,57 @@
     <atom:link href="https://mpcheck.uk/mp/1521/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mrs Sharon Hodgson (Labour, Washington and Gateshead South): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-1521-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-1521-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-1521-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-1521-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-1521-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-1521-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,20 +90,44 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-1521-vote-2519</guid>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Electricians and Plumbing: Training</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50125</link>
+      <guid isPermaLink="false">mpcheck-1521-wq-1968940</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 397, Noes 116.</description>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment his Department has made of the adequacy of employment law in governing the use of deferred remuneration and training cost recovery clauses by employers in the plumb — Official answer: The use of deferred remuneration arrangements and training cost recovery clauses is governed by the common law restraint of trade doctrine. Under that doctrine, restrictions on workers must be no wider than reasonably necessary to protect a legitimate bus...</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-1521-vote-2518</guid>
+      <title>Register of Interests (Miscellaneous) — Mrs Sharon Hodgson</title>
+      <link>https://members.parliament.uk/member/1521/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-1521-interest-17760</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 116, Noes 400.</description>
+      <category>Declared Interests</category>
+      <description>Full Member of the UK Delegation to the Parliamentary Assembly of the Council of Europe (PACE). This is an unpaid role.</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Defence): Reserve Forces</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49991</link>
+      <guid isPermaLink="false">mpcheck-1521-wq-1968280</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, whether former Armed Forces personnel discharged on physical or mental health grounds can be compulsorily recalled for permanent service under (a) the current Strategic Reserve arrangements and (b) the arrangemen — Official answer: Under current arrangements, former Armed Forces personnel discharged on physical or mental health grounds may be exempt from compulsory recall, depending on the circumstances of their discharge and the applicable Single Service regulations. Section 73 of ...</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Defence): Veterans: Disability Aids</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49984</link>
+      <guid isPermaLink="false">mpcheck-1521-wq-1968273</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, when his Department plans to complete its evaluation of the Veterans’ Mobility Fund, and when it plans to make a decision on funding beyond the current grant period. — Official answer: I refer the hon. Member to the answer I gave on 25 November 2026 to Question 44213 to the hon. Member for Melksham and Devizes.https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44213</description>
+    </item>
+    <item>
+      <title>Register of Interests (Miscellaneous) — Mrs Sharon Hodgson</title>
+      <link>https://members.parliament.uk/member/1521/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-1521-interest-17749</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Director and Trustee of the British Group Inter-Parliamentary Union. This is an unpaid role.</description>
     </item>
     <item>
       <title>Written Question (Department of Health and Social Care): Epilepsy: Death</title>
@@ -82,92 +154,36 @@
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps her Department is taking to monitor and enforce NHS trust compliance with epilepsy and SUDEP safety guidelines and staff training. — Official answer: I thank the Hon Member for Washington and Gateshead South and the Hon Member for Bolton West for the identical set of questions submitted on 3 December related to the treatment of epilepsy and the prevention of Sudden Unexpected Death in Epilepsy (SUDEP)T...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Epilepsy: Health Education</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49352</link>
-      <guid isPermaLink="false">mpcheck-1521-wq-1968052</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, if she will introduce a mandatory electronic discharge prompt and NHS App checklist so patients discharged following a seizure receive standardised risk and nocturnal safety advice. — Official answer: I thank the Hon Member for Washington and Gateshead South and the Hon Member for Bolton West for the identical set of questions submitted on 3 December related to the treatment of epilepsy and the prevention of Sudden Unexpected Death in Epilepsy (SUDEP)T...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Epilepsy: Health Education</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49351</link>
-      <guid isPermaLink="false">mpcheck-1521-wq-1968051</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps her Department is taking to require NHS trusts to provide mandatory written and digital SUDEP and seizure safety-netting information at first seizure presentation in A&amp;E and acute wards — Official answer: I thank the Hon Member for Washington and Gateshead South and the Hon Member for Bolton West for the identical set of questions submitted on 3 December related to the treatment of epilepsy and the prevention of Sudden Unexpected Death in Epilepsy (SUDEP)T...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Epilepsy: Health Education</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49350</link>
-      <guid isPermaLink="false">mpcheck-1521-wq-1968050</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment her Department has made of levels of consistency across NHS trusts in following existing NICE Guideline NG217 recommendations on Sudden Unexpected Death in Epilepsy risk communicati — Official answer: I thank the Hon Member for Washington and Gateshead South and the Hon Member for Bolton West for the identical set of questions submitted on 3 December related to the treatment of epilepsy and the prevention of Sudden Unexpected Death in Epilepsy (SUDEP)T...</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-1521-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-1521-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-1521-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-1521-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 60, Noes 373.</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Police: Pay</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48598</link>
-      <guid isPermaLink="false">mpcheck-1521-wq-1966490</guid>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Breast Cancer: Research</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48540</link>
+      <guid isPermaLink="false">mpcheck-1521-wq-1966557</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, whether she has considered introducing a programme of police officer pay increases. — Official answer: The independent Police Remuneration Review Body (PRRB) and Senior Salaries Review Body (SSRB) make recommendations to the Government on the appropriate level of pay and allowances for police officers. The PRRB and SSRB gather and invite parties to submit ...</description>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, whether his Department has made an assessment of the potential merits of establishing a dedicated £20 million, five-year discovery science research funding programme into invasive — Official answer: This Department funds medical research through UK Research and Innovation (UKRI) including the Medical Research Council (MRC) alongside the Department of Health and Social Care’s (DHSC) National Institute for Health and Care Research (NIHR). No assessment...</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Police: Pay</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48597</link>
-      <guid isPermaLink="false">mpcheck-1521-wq-1966489</guid>
+      <title>Written Question (Department of Health and Social Care): Breast Cancer: Research</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48539</link>
+      <guid isPermaLink="false">mpcheck-1521-wq-1966556</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what steps her Department is taking to address concerns over police officer pay, morale and retention raised in the Police Federation of England and Wales’ latest Pay and Morale Survey. — Official answer: The independent Police Remuneration Review Body (PRRB) and Senior Salaries Review Body (SSRB) make recommendations to the Government on the appropriate level of pay and allowances for police officers. The PRRB and SSRB gather and invite parties to submit ...</description>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps her Department&apos;s Chief Scientific Adviser has taken to support her Department&apos;s work relating to the Lobular Moon Shot Project since July 2025. — Official answer: The Government is committed to the role of research to drive a stronger collective understanding of lobular breast cancer and to improve outcomes for women. Responsibility for delivering cancer research is shared between the Department for Business, Innov...</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Police: Finance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48596</link>
-      <guid isPermaLink="false">mpcheck-1521-wq-1966488</guid>
+      <title>Written Question (Ministry of Justice): Offenders: Rehabilitation</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48582</link>
+      <guid isPermaLink="false">mpcheck-1521-wq-1966474</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what plans her Department has to reform the police funding formula. — Official answer: The Government has committed to a review of the police funding formula to ensure force funding is fair and keeps the public safe. A new approach to allocating funding will be brought in as part of the Government’s reforms to police structures.</description>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, what assessment she has made of the effectiveness of combined Mental Health Treatment Requirements, Drug Rehabilitation Requirements and Alcohol Treatment Requirements as part of community orders and suspended se — Official answer: Community Sentence Treatment Requirements (CSTRs) comprise Alcohol Treatment requirements (ATRs), Drug Rehabilitation Requirements (DRRs), and Mental Health Treatment Requirements (MHTRs).Combined or dual orders can be made by a court where the individual...</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Prostitution: Internet</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43563</link>
-      <guid isPermaLink="false">mpcheck-1521-wq-1960433</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Justice): Offenders: Rehabilitation</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48581</link>
+      <guid isPermaLink="false">mpcheck-1521-wq-1966473</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what steps she has taken to increase protections for women subjected to violence and coercion by e-pimpers. — Official answer: The Government is committed to halving Violence Against Women and Girls (VAWG) within a decade, including tackling the exploitation and abuse associated with prostitution.Through our cross-government VAWG Strategy published in December 2025, we have commi...</description>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, how many people subject to a (a) community order and (b) suspended sentence order received (i) a Mental Health Treatment Requirement and a Drug Rehabilitation Requirement, (ii) a Mental Health Treatment Requireme — Official answer: Community Sentence Treatment Requirements (CSTRs) comprise Alcohol Treatment requirements (ATRs), Drug Rehabilitation Requirements (DRRs), and Mental Health Treatment Requirements (MHTRs).Combined or dual orders can be made by a court where the individual...</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Mrs Sharon Hodgson</title>

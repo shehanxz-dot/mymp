@@ -6,9 +6,89 @@
     <atom:link href="https://mpcheck.uk/mp/5347/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for David Reed (Conservative, Exmouth and Exeter East): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5347-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5347-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5347-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Pets: Imports</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51348</link>
+      <guid isPermaLink="false">mpcheck-5347-wq-1970058</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment she has made of the potential impact of exemptions relating to pet importation under the UK-EU SPS Agreement on the effectiveness of protections against the importation — Official answer: Defra remains committed to implementing measures to end puppy smuggling. Alignment with EU rules means that we will tighten our pet travel rules and close loopholes that can be exploited by unscrupulous traders similar to the measures planned under the Ac...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Pets: Imports</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51347</link>
+      <guid isPermaLink="false">mpcheck-5347-wq-1970057</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether her Department intends to maintain existing safeguards relating to age, and pregnancy regarding dogs, cats and ferrets entering Great Britain following implementation of the UK — Official answer: Defra remains committed to implementing measures to end puppy smuggling. Alignment with EU rules means that we will tighten our pet travel rules and close loopholes that can be exploited by unscrupulous traders similar to the measures planned under the Ac...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Animal Welfare (Import of Dogs, Cats and Ferrets) Act 2025</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51346</link>
+      <guid isPermaLink="false">mpcheck-5347-wq-1970056</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment she has made of the potential impact of the UK-EU SPS Agreement on the Animal Welfare (Import of Dogs, Cats and Ferrets) Act 2025. — Official answer: Defra remains committed to implementing measures to end puppy smuggling. Alignment with EU rules means that we will tighten our pet travel rules and close loopholes that can be exploited by unscrupulous traders similar to the measures planned under the Ac...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Pets: Import Controls</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51345</link>
+      <guid isPermaLink="false">mpcheck-5347-wq-1970055</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment she has made of the potential impact of pet movement exemptions agreed under the UK-EU SPS Agreement on the UK&apos;s ability to prevent the illegal importation of puppies a — Official answer: Defra remains committed to implementing measures to end puppy smuggling. Alignment with EU rules means that we will tighten our pet travel rules and close loopholes that can be exploited by unscrupulous traders similar to the measures planned under the Ac...</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5347-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5347-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5347-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,132 +122,60 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5347-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 397, Noes 116.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5347-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Defence: Cybersecurity</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49439</link>
-      <guid isPermaLink="false">mpcheck-5347-wq-1967938</guid>
+      <title>Written Question (Treasury): HM Revenue and Customs: Cryptography</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49457</link>
+      <guid isPermaLink="false">mpcheck-5347-wq-1967956</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, whether their Department has agreed post-quantum cryptography transition milestones with NATO allies for systems that must remain interoperable, and how transition readiness is assessed for defence suppliers. — Official answer: The Ministry of Defence tracks risks to the security of its information at the most senior levels and works closely with the National Cyber Security Centre to ensure the security and resilience of its cryptographic capabilities. Whilst it is standard Defe...</description>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, whether HM Revenue and Customs has approved a post-quantum cryptography migration plan covering its externally managed services and long-lived taxpayer records; and when it expects its highest-priority migration wor — Official answer: HM Revenue and Customs (HMRC) has established a strategy and an approved roadmap to prepare for the transition to post-quantum cryptography, aligned with guidance from the National Cyber Security Centre (NCSC).</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Defence: Cybersecurity</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49438</link>
-      <guid isPermaLink="false">mpcheck-5347-wq-1967937</guid>
+      <title>Written Question (Treasury): Government Departments: Cryptography</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49450</link>
+      <guid isPermaLink="false">mpcheck-5347-wq-1967949</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, whether the Ministry of Defence has reassessed the timing of its priority migration to post-quantum cryptography, in the context of the US National Security Agency’s announcement of 2 December 2026 and the Nation — Official answer: The Ministry of Defence tracks risks to the security of its information at the most senior levels and works closely with the National Cyber Security Centre to ensure the security and resilience of its cryptographic capabilities. Whilst it is standard Defe...</description>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, what contingency arrangements are in place for departments to seek additional funding in the event that the National Cyber Security Centre advises that priority migration to post-quantum cryptography should be accel — Official answer: NCSC guidance remains unchanged. Organisations should continue preparing to migrate to post-quantum cryptography in line with recommended timelines, including a focus on 2031 for migrating high-priority systems and services. Departments are responsible fo...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Defence: Cybersecurity</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49437</link>
-      <guid isPermaLink="false">mpcheck-5347-wq-1967936</guid>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Government Departments: Cryptography</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49446</link>
+      <guid isPermaLink="false">mpcheck-5347-wq-1967945</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, with reference to the answer to the hon. Member for Exmouth and Exeter East during Defence questions on 30 November 2026, whether the Ministry of Defence has a contingency plan to maintain critical functions if a — Official answer: The Ministry of Defence tracks risks to the security of its information at the most senior levels and works closely with the National Cyber Security Centre to ensure the security and resilience of its cryptographic capabilities. Whilst it is standard Defe...</description>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, whether the Government Cyber Unit has agreed with departments a cross-government process for coordinating an accelerated transition if advised by the National Cyber Security Centre, incl — Official answer: The Government Cyber Unit (GCU) is working closely with the National Cyber Security Centre (NCSC) and government departments to support a coordinated transition to post-quantum cryptography, including consideration of shared services and cross-government ...</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5347-vote-2517</guid>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Government Departments: Cryptography</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49445</link>
+      <guid isPermaLink="false">mpcheck-5347-wq-1967944</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 250, Noes 84.</description>
+      <category>Written Questions</category>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, pursuant to the answer of 19 October 2026 to Question 32096, whether the Government Cyber Unit’s performance framework will require independently verified evidence of departmental progre — Official answer: The Government Cyber Action Plan Performance Framework will draw on independently verified evidence, including from GovAssure, alongside other cross-government evidence such as the Government Cyber Workforce Commission. The Government Cyber Unit (GCU) wil...</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5347-vote-2516</guid>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Government Departments: Cryptography</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49443</link>
+      <guid isPermaLink="false">mpcheck-5347-wq-1967942</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 81, Noes 256.</description>
+      <category>Written Questions</category>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, how many ministerial departments and non-ministerial departments respectively have reported to the Government Cyber Unit that they have (a) an approved migration plan, (b) an estimated w — Official answer: The Government Cyber Unit in DCMS is working with departments on this matter and will shortly be publishing guidance recommending departments produce a post quantum cryptography (PQC) migration action plan by April 2027, and complete discovery of cryptogr...</description>
     </item>
     <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5347-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Government Departments: Cryptography</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49440</link>
+      <guid isPermaLink="false">mpcheck-5347-wq-1967939</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, whether the Department has made an assessment in consultation with the National Cyber Security Centre of whether the developments referred to in the US National Security Agency&apos;s announc — Official answer: The Government is not currently planning to bring forward the 2031 deadline for migrating highest-priority systems to post-quantum cryptography (PQC). The National Cyber Security Centre (NCSC) has reaffirmed its recommended timelines, with highest-priorit...</description>
     </item>
     <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5347-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 60, Noes 373.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Minerals</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48492</link>
-      <guid isPermaLink="false">mpcheck-5347-wq-1966607</guid>
+      <title>Register of Interests (Visits outside the UK) — David Reed</title>
+      <link>https://members.parliament.uk/member/5347/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5347-interest-17695</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, with reference to the oral evidence given by the Minister for Industry to the Business and Trade Committee on 20 May 2026, if his Department will publish its plans for securing sup — Official answer: The Government’s Critical Minerals (CM) Strategy sets out a comprehensive framework to strengthen supply chain resilience across critical and growth minerals, through domestic production and international collaboration. Alongside this common framework, we...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Minerals: Trade Agreements</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48491</link>
-      <guid isPermaLink="false">mpcheck-5347-wq-1966606</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, how many critical minerals growth partnerships have been signed since the publication of Vision 2035: Critical Minerals Strategy. — Official answer: The UK&apos;s Critical Minerals Strategy was published in November last year. Since then, we have negotiated new or updated agreements, statements of intent, or roadmaps with six countries (Germany, Kazakhstan, Kyrgyzstan, Tajikistan, the United States and Uzb...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Minerals: Trade Agreements</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48489</link>
-      <guid isPermaLink="false">mpcheck-5347-wq-1966604</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, how many of the UK&apos;s critical minerals agreements with resource-producing states have resulted in a UK public investment in a named mining or processing project and a signed offtak — Official answer: Several bilateral agreements have supported investments in UK critical mineral projects. Recent examples since the publication of the UK Critical Minerals Strategy include:US – UK collaboration on Tungsten West, including a £71m investment by the National...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Overseas Trade: National Security</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48508</link>
-      <guid isPermaLink="false">mpcheck-5347-wq-1966525</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, when his department plans to publish the Government&apos;s response to the call for input on potential powers to protect the UK from adverse economic pressure, which closed on 18 June 2 — Official answer: The call for input sought views from stakeholders on whether the UK needs potential new powers to respond to adverse economic pressure. We are working across government to ensure that the government’s response to the call for input carefully considers the...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Work and Pensions): Department for Work and Pensions: Civil Servants</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-27/47455</link>
-      <guid isPermaLink="false">mpcheck-5347-wq-1965393</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, how many civil servants employed by the Department for Work and Pensions were subject to investigations that (a) found to have held another full-time paid post at the same time as their civil service em — Official answer: The information requested is not collated centrally and could only be provided at disproportionate cost. The Department’s Standards of Behaviour include the following: Employees up to and including Grade 6 are required to make declarations of outside inte...</description>
-    </item>
-    <item>
-      <title>Written Question (Scotland Office): Scotland Office: Civil Servants</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-27/47464</link>
-      <guid isPermaLink="false">mpcheck-5347-wq-1965302</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Scotland Office: To ask the Secretary of State for Scotland, how many civil servants employed by his Department were (a) found, following investigation, to have held another full-time paid post at the same time as their civil service employment, (b) assessed as not meetin — Official answer: In each financial year from 2021–22 to 2025–26, no civil servant in the Scotland Office was found, following investigation, to have held another full-time paid post alongside their civil service employment. In the same period, no civil servant was assesse...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Justice): Ministry of Justice: Civil Servants</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-27/47462</link>
-      <guid isPermaLink="false">mpcheck-5347-wq-1965300</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, how many civil servants employed by his Department and its executive agencies were (a) found, following investigation, to have held another full-time paid post at the same time as their civil service employment, — Official answer: The information requested could only be obtained at disproportionate cost.</description>
+      <category>Declared Interests</category>
+      <description>International visit to Germany between 04 November 2026 and 06 November 2026 (To participate in the German Federal Government’s guest programme on hybrid threats, examining Germany’s approach to countering hybrid threats and strengthening national resilience, and exchanging perspectives on shared security challenges)</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — David Reed</title>
@@ -240,22 +248,6 @@
       <pubDate>Tue, 02 Dec 2025 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>International visit to Taiwan between 03 November 2025 and 08 November 2025 (Visit organised by RUSI in partnership with the Taiwanese Representative Office in London, giving participants a detailed introduction to Taiwan’s political and security landscape. It included high-level meetings with key ministries and agencies, especially relating to defence and security.)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — David Reed</title>
-      <link>https://members.parliament.uk/member/5347/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5347-interest-13961</guid>
-      <pubDate>Tue, 25 Nov 2025 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £60.00 — Armed Forces APPG - £60.00 (Briefing dinner with the Assistant Chief of the Air Staff)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — David Reed</title>
-      <link>https://members.parliament.uk/member/5347/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5347-interest-13960</guid>
-      <pubDate>Tue, 25 Nov 2025 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £60.00 — Armed Forces APPG - £60.00 (Briefing dinner with Director Strategy Cyber and Specialist Operations Command)</description>
     </item>
   </channel>
 </rss>

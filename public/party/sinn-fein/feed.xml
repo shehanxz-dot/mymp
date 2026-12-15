@@ -6,128 +6,136 @@
     <atom:link href="https://mpcheck.uk/party/sinn-fein/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK Parliament &amp; IPSA transparency updates for sitting Sinn Féin MPs (7 members).</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
-      <title>Sinn Féin MPs — Dataset Sync (2026-12-08, IPSA 2023–27)</title>
+      <title>Sinn Féin MPs — Dataset Sync (2026-12-15, IPSA 2023–27)</title>
       <link>https://mpcheck.uk/?party=Sinn Féin</link>
-      <guid isPermaLink="false">mpcheck-party-sinn-fein-sync-2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 10:20:24 +0000</pubDate>
+      <guid isPermaLink="false">mpcheck-party-sinn-fein-sync-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 14:34:33 +0000</pubDate>
       <category>Dataset Sync</category>
       <description>Covers 7 sitting Sinn Féin MPs for IPSA period 2023–27.</description>
     </item>
     <item>
-      <title>Dáire Hughes voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-sinn-fein-vote-5292-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Dáire Hughes voted No Vote Recorded: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-sinn-fein-vote-5292-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Dáire Hughes (Newry and Armagh) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Dáire Hughes voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-sinn-fein-vote-5292-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Dáire Hughes voted No Vote Recorded: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-sinn-fein-vote-5292-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Dáire Hughes (Newry and Armagh) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Pat Cullen voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-sinn-fein-vote-5261-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Pat Cullen voted No Vote Recorded: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-sinn-fein-vote-5261-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Pat Cullen (Fermanagh and South Tyrone) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Pat Cullen voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-sinn-fein-vote-5261-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Pat Cullen voted No Vote Recorded: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-sinn-fein-vote-5261-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Pat Cullen (Fermanagh and South Tyrone) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Mr Cathal Mallaghan voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-sinn-fein-vote-5153-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Mr Cathal Mallaghan voted No Vote Recorded: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-sinn-fein-vote-5153-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Mr Cathal Mallaghan (Mid Ulster) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Mr Cathal Mallaghan voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-sinn-fein-vote-5153-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Mr Cathal Mallaghan voted No Vote Recorded: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-sinn-fein-vote-5153-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Mr Cathal Mallaghan (Mid Ulster) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>John Finucane voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-sinn-fein-vote-4823-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>John Finucane voted No Vote Recorded: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-sinn-fein-vote-4823-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>John Finucane (Belfast North) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>John Finucane voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-sinn-fein-vote-4823-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>John Finucane voted No Vote Recorded: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-sinn-fein-vote-4823-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>John Finucane (Belfast North) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Órfhlaith Begley voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-sinn-fein-vote-4697-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Órfhlaith Begley voted No Vote Recorded: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-sinn-fein-vote-4697-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Órfhlaith Begley (West Tyrone) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Órfhlaith Begley voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-sinn-fein-vote-4697-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Órfhlaith Begley voted No Vote Recorded: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-sinn-fein-vote-4697-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Órfhlaith Begley (West Tyrone) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Chris Hazzard voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-sinn-fein-vote-4636-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Chris Hazzard voted No Vote Recorded: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-sinn-fein-vote-4636-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Chris Hazzard (South Down) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Chris Hazzard voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-sinn-fein-vote-4636-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Chris Hazzard voted No Vote Recorded: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-sinn-fein-vote-4636-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Chris Hazzard (South Down) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Paul Maskey voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-sinn-fein-vote-4245-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Paul Maskey voted No Vote Recorded: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-sinn-fein-vote-4245-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Paul Maskey (Belfast West) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Paul Maskey voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-sinn-fein-vote-4245-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Paul Maskey voted No Vote Recorded: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-sinn-fein-vote-4245-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Paul Maskey (Belfast West) — Recorded position: No Vote Recorded.</description>
+    </item>
+    <item>
+      <title>Paul Maskey (Belfast West): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/4245#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-sinn-fein-interest-4245-17691</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to United States between 16 November 2026 and 21 November 2026 (The visit to engage with tourism partners, trade unions, cultural organisations, diaspora networks and key stakeholders, highlighting the unique experiences, rich history and authentic stories that West Belfast has to offer. Engagement also included promoting the work and significance of the James Connolly Visitor Centre.)</description>
     </item>
     <item>
       <title>Dáire Hughes (Newry and Armagh): Visits outside the UK</title>

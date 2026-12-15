@@ -6,9 +6,73 @@
     <atom:link href="https://mpcheck.uk/mp/5194/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Steve Yemm (Labour, Mansfield): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5194-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5194-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5194-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5194-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5194-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5194-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): Metabolic Dysfunction-associated Steatohepatitis</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50968</link>
+      <guid isPermaLink="false">mpcheck-5194-wq-1969646</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, pursuant to the Answer of 18 September 2026 to Question 27776 on Liver Diseases, whether the targeted set of priorities for the Liver Disease Programme currently includes a specific priority on met — Official answer: I refer the Hon. Member to the answers provided on 18 November in response to Question 41232 and on 15 July in response to Question 15626.</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): Tobacco: Retail Trade</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/51029</link>
+      <guid isPermaLink="false">mpcheck-5194-wq-1969611</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps her Department plans to take to ensure that the licensing regime for the retail sale of tobacco and nicotine products prevents a person whose licence has been suspended or revoked from c — Official answer: We will consult on our proposals for the retail licensing scheme in 2027, including steps to prevent retailers from circumventing licensing sanctions.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,52 +106,12 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5194-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 397, Noes 116.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5194-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5194-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5194-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5194-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5194-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 60, Noes 373.</description>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Steve Yemm</title>
+      <link>https://members.parliament.uk/member/5194/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5194-interest-17664</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £4,864.16 — NAPIT Services Limited - £4,864.16 (Hosting the Electrical Safety Roundtable&apos;s Above and Beyond Awards in Parliament for NAPIT, who are based in my constituency, to celebrate the people who go beyond the minimum requirements and are championing safety, supporting apprentices and raising standards across the industry)</description>
     </item>
     <item>
       <title>Written Question (Department of Health and Social Care): Cancer: Children and Young People</title>
@@ -162,28 +186,12 @@
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps he is taking to increase the detection and diagnosis of cancer in children and young people. — Official answer: Children and young people with cancer face unique challenges. Our National Cancer Plan is the first to contain a specific section on children and young people. Its 17 actions include better access to diagnostic services, and evidence-based support tools f...</description>
     </item>
     <item>
-      <title>Written Question (Department for Culture, Media and Sport): Theatre</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-07-02/15584</link>
-      <guid isPermaLink="false">mpcheck-5194-wq-1923718</guid>
-      <pubDate>Thu, 02 Jul 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Culture, Media and Sport: To ask the Secretary of State for Culture, Media and Sport, (a) what support her Department is providing for grassroots theatre and community production groups; and (b) what assessment she has made of the potential impact of participation in grassroots th — Official answer: The Government recognises the vital role that the performing arts, including grassroots and community theatre, play in the lives of people and communities across the country, which the government supports primarily through funding via Arts Council England...</description>
-    </item>
-    <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Steve Yemm</title>
       <link>https://members.parliament.uk/member/5194/registeredinterests</link>
       <guid isPermaLink="false">mpcheck-5194-interest-15515</guid>
       <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £4,442.48 — BioIndustry Association (BIA) - £4,442.48 (Hosting the BioIndustry Association Parliament Day Lunch on the Parliamentary Estate)</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Holocaust: Primary Education</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-06-16/900540</link>
-      <guid isPermaLink="false">mpcheck-5194-wq-1918333</guid>
-      <pubDate>Tue, 16 Jun 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what steps her Department is taking to ensure that primary school children are educated about the Holocaust. — Official answer: The Government is deeply committed to ensuring pupils receive Holocaust education. It is the only compulsory topic in Key Stage 3 History. Primary schools learn about the Holocaust in events such as Holocaust Memorial Day.Alongside this, the Government is...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Steve Yemm</title>

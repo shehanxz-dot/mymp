@@ -6,9 +6,57 @@
     <atom:link href="https://mpcheck.uk/mp/185/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Jeremy Corbyn (Your Party, Islington North): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-185-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-185-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-185-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-185-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-185-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-185-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,52 +90,28 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-185-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 397, Noes 116.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-185-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-185-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-185-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-185-vote-2515</guid>
+      <title>Written Question (Department for Education): Goldsmiths&apos; College: Arts and Humanities</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48945</link>
+      <guid isPermaLink="false">mpcheck-185-wq-1967389</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, if she will meet with the vice-chancellor of Goldsmiths, University of London to discuss the future of arts, humanities and social science education and whether there are alternatives to the College’s proposals — Official answer: The government has provided £1.25 billion in programme funding to providers through the Strategic Priorities Grant in the 2026/27 academic year. The department has maintained £57.1 million of funding allocated to the 20 small and specialist providers that...</description>
     </item>
     <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-185-vote-2514</guid>
+      <title>Register of Interests (Visits outside the UK) — Jeremy Corbyn</title>
+      <link>https://members.parliament.uk/member/185/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-185-interest-17720</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 60, Noes 373.</description>
+      <category>Declared Interests</category>
+      <description>International visit to Mexico between 16 November 2026 and 20 November 2026 (To speak at the UNAM Colloquium)</description>
+    </item>
+    <item>
+      <title>Written Question (Foreign, Commonwealth and Development Office): Chagossians: Finance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/47028</link>
+      <guid isPermaLink="false">mpcheck-185-wq-1964778</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether the £40 million support package for Chagossians announced on 18 November 2016 has been fully spent; and how it has helped the Chagossian community. — Official answer: When this Government took office, around £1.3 million of the approximately £40 million announced by the previous Government in 2016 had been spent. Since then, we have significantly increased the pace of delivery, spending over £1.9 million on projects su...</description>
     </item>
     <item>
       <title>Register of Interests (Visits outside the UK) — Jeremy Corbyn</title>
@@ -178,14 +202,6 @@
       <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, to list the countries to which his Department has facilitated visits by the independent reviewer of terrorism legislation since 2019. — Official answer: The Independent Reviewer of Terrorism Legislation is a statutory role established under the Terrorism Act 2006 and is an independent public appointee. In fulfilling his statutory duties, he regularly engages with other countries but does so independently ...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Israel: Military Alliances</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-09-07/27391</link>
-      <guid isPermaLink="false">mpcheck-185-wq-1938655</guid>
-      <pubDate>Mon, 07 Sep 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, whether he plans to review the UK-Israel military cooperation agreement, signed in December 2020. — Official answer: The UK-Israel military cooperation agreement, which was signed in December 2020, remains extant. The UK MOD regularly reviews co-operation with Israel.</description>
-    </item>
-    <item>
       <title>Written Question (Ministry of Defence): Israel: Military Aid</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-09-07/27390</link>
       <guid isPermaLink="false">mpcheck-185-wq-1938654</guid>
@@ -200,14 +216,6 @@
       <pubDate>Thu, 20 Aug 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £1,199.32 — Peace and Justice Project - £1,199.32 (Train to Glasgow (£210.28), hotel in Glasgow (£220.18), hotel in Edinburgh (£622.96) and train Edinburgh to London (£145.90) for me and a staff member)</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Healthtech Advisory Board: Public Appointments</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-06-23/12042</link>
-      <guid isPermaLink="false">mpcheck-185-wq-1919120</guid>
-      <pubDate>Tue, 23 Jun 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether any member of the Healthtech Advisory Board declared interests in (a) companies and (b) funds active in (i) NHS data, (ii) artificial intelligence, (iii) algorithm verification, (iv) procur — Official answer: The Health Tech Advisory Board was established to provide advice and challenge on health technology and innovation. The board held its first meeting on 19 November 2018, met a total of four times, and had ceased meeting by November 2019. The Department do...</description>
     </item>
     <item>
       <title>Register of Interests (Visits outside the UK) — Jeremy Corbyn</title>
@@ -240,14 +248,6 @@
       <pubDate>Mon, 27 Apr 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>International visit to Belgium on 22 April 2026 (Guest speaker at the Global Sumud Parliamentary Congress)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Visits outside the UK) — Jeremy Corbyn</title>
-      <link>https://members.parliament.uk/member/185/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-185-interest-15113</guid>
-      <pubDate>Mon, 27 Apr 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>International visit to Belgium on 18 April 2026 (Guest speaker at the Party of the European Left Congress)</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Jeremy Corbyn</title>

@@ -6,144 +6,160 @@
     <atom:link href="https://mpcheck.uk/party/reform-uk/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK Parliament &amp; IPSA transparency updates for sitting Reform UK MPs (8 members).</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
-      <title>Reform UK MPs — Dataset Sync (2026-12-08, IPSA 2023–27)</title>
+      <title>Reform UK MPs — Dataset Sync (2026-12-15, IPSA 2023–27)</title>
       <link>https://mpcheck.uk/?party=Reform UK</link>
-      <guid isPermaLink="false">mpcheck-party-reform-uk-sync-2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 10:20:24 +0000</pubDate>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-sync-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 14:34:33 +0000</pubDate>
       <category>Dataset Sync</category>
       <description>Covers 8 sitting Reform UK MPs for IPSA period 2023–27.</description>
     </item>
     <item>
-      <title>Sarah Pochin voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-5403-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Sarah Pochin voted Aye: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-5403-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Sarah Pochin (Runcorn and Helsby) — Recorded position: Aye.</description>
+    </item>
+    <item>
+      <title>Sarah Pochin voted No Vote Recorded: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-5403-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Sarah Pochin (Runcorn and Helsby) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Sarah Pochin voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-5403-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Richard Tice voted No Vote Recorded: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-5161-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Sarah Pochin (Runcorn and Helsby) — Recorded position: No Vote Recorded.</description>
+      <description>Richard Tice (Boston and Skegness) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Richard Tice voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-5161-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Richard Tice voted No Vote Recorded: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-5161-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Richard Tice (Boston and Skegness) — Recorded position: No.</description>
+      <description>Richard Tice (Boston and Skegness) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Richard Tice voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-5161-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Richard Tice (Boston and Skegness) — Recorded position: No.</description>
-    </item>
-    <item>
-      <title>Nigel Farage voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-5091-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Nigel Farage voted No Vote Recorded: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-5091-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Nigel Farage (Clacton) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Nigel Farage voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-5091-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Nigel Farage voted No Vote Recorded: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-5091-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Nigel Farage (Clacton) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Danny Kruger voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-4858-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Danny Kruger voted Aye: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-4858-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Danny Kruger (East Wiltshire) — Recorded position: No Vote Recorded.</description>
+      <description>Danny Kruger (East Wiltshire) — Recorded position: Aye.</description>
     </item>
     <item>
-      <title>Danny Kruger voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-4858-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Danny Kruger voted Aye: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-4858-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Danny Kruger (East Wiltshire) — Recorded position: No Vote Recorded.</description>
+      <description>Danny Kruger (East Wiltshire) — Recorded position: Aye.</description>
     </item>
     <item>
-      <title>Lee Anderson voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-4743-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Lee Anderson voted Aye: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-4743-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Lee Anderson (Ashfield) — Recorded position: No Vote Recorded.</description>
+      <description>Lee Anderson (Ashfield) — Recorded position: Aye.</description>
     </item>
     <item>
-      <title>Lee Anderson voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-4743-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Lee Anderson voted Aye: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-4743-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Lee Anderson (Ashfield) — Recorded position: No Vote Recorded.</description>
+      <description>Lee Anderson (Ashfield) — Recorded position: Aye.</description>
     </item>
     <item>
-      <title>Suella Braverman voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-4475-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Suella Braverman (Fareham and Waterlooville) — Recorded position: No Vote Recorded.</description>
-    </item>
-    <item>
-      <title>Suella Braverman voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-4475-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Suella Braverman voted No Vote Recorded: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-4475-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Suella Braverman (Fareham and Waterlooville) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Robert Jenrick voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-4320-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Suella Braverman voted No Vote Recorded: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-4475-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Robert Jenrick (Newark) — Recorded position: No.</description>
+      <description>Suella Braverman (Fareham and Waterlooville) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Robert Jenrick voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-4320-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Robert Jenrick voted No Vote Recorded: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-4320-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Robert Jenrick (Newark) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Andrew Rosindell voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-1447-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Robert Jenrick voted No Vote Recorded: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-4320-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Andrew Rosindell (Romford) — Recorded position: No.</description>
+      <description>Robert Jenrick (Newark) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Andrew Rosindell voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-1447-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Andrew Rosindell voted No Vote Recorded: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-1447-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Andrew Rosindell (Romford) — Recorded position: No.</description>
+      <description>Andrew Rosindell (Romford) — Recorded position: No Vote Recorded.</description>
+    </item>
+    <item>
+      <title>Andrew Rosindell voted No Vote Recorded: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-1447-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Andrew Rosindell (Romford) — Recorded position: No Vote Recorded.</description>
+    </item>
+    <item>
+      <title>Richard Tice (Boston and Skegness): Employment and earnings - Ad hoc payments</title>
+      <link>https://mpcheck.uk/mp/5161#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-interest-5161-17766</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £2,000.00 — Payment received on 03 December 2026 - £2,000.00</description>
+    </item>
+    <item>
+      <title>Richard Tice (Boston and Skegness): Employment and earnings - Ad hoc payments</title>
+      <link>https://mpcheck.uk/mp/5161#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-interest-5161-17697</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £3,000.00 — Payment received on 19 November 2026 - £3,000.00</description>
     </item>
     <item>
       <title>Sarah Pochin (Runcorn and Helsby): Donations and other support (including loans) for activities as an MP</title>
@@ -312,22 +328,6 @@
       <pubDate>Tue, 21 Jul 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>International visit to Isle of Man between 03 July 2026 and 07 July 2026 (Visit to the Isle of Man to meet dignitaries and officials for Tynwald Day 2026.)</description>
-    </item>
-    <item>
-      <title>Danny Kruger (East Wiltshire): Visits outside the UK</title>
-      <link>https://mpcheck.uk/mp/4858#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-party-reform-uk-interest-4858-16677</guid>
-      <pubDate>Fri, 03 Jul 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>International visit to Italy between 08 July 2026 and 09 July 2026 (The purpose of my visit was to attend a day-long discussion of global affairs.)</description>
-    </item>
-    <item>
-      <title>Robert Jenrick (Newark): Donations and other support (including loans) for activities as an MP</title>
-      <link>https://mpcheck.uk/mp/4320#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-party-reform-uk-interest-4320-16077</guid>
-      <pubDate>Thu, 02 Jul 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £30,000.00 — Vikram Kumar - £30,000.00 (To support my activities as an MP)</description>
     </item>
   </channel>
 </rss>

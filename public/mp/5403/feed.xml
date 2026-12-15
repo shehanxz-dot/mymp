@@ -6,9 +6,65 @@
     <atom:link href="https://mpcheck.uk/mp/5403/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Sarah Pochin (Reform UK, Runcorn and Helsby): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5403-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5403-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5403-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5403-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5403-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5403-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Housing: Planning Permission</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/902574</link>
+      <guid isPermaLink="false">mpcheck-5403-wq-1971580</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what steps her Department is taking to help ensure that the potential impact of new housing on existing communities is taken into account in planning decisions. — Official answer: It is for local planning authorities themselves to prepare local plans to shape how places grow and develop. Halton Borough Council has begun the preparation of a local plan under the new plan-making system which is designed to ensure that local plans are...</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,132 +98,76 @@
       <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5403-vote-2519</guid>
+      <title>Written Question (Department for Energy Security and Net Zero): Natural Gas: Imports</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50425</link>
+      <guid isPermaLink="false">mpcheck-5403-wq-1969158</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 397, Noes 116.</description>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what estimate her Department has made of the proportion of UK gas demand that would be met by imports (a) under the licensing policy set out in the Energy Independence Bill and (b) if licensi — Official answer: The Energy Independence Bill (EIB) Impact Assessment found that further licences would not meaningfully increase UK production or change the UK’s status as a net importer. In 2035, gas production under the EIB measure is only around 2% lower (c. 1mmboe) t...</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5403-vote-2518</guid>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Viridor: Runcorn</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50414</link>
+      <guid isPermaLink="false">mpcheck-5403-wq-1969147</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5403-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5403-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5403-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5403-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 60, Noes 373.</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Asylum: Offenders</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44203</link>
-      <guid isPermaLink="false">mpcheck-5403-wq-1961144</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, whether any foreign nationals with a conviction for rape are currently being provided with accommodation under section 4(2) of the Immigration and Asylum Act 1999. — Official answer: Offence data relating to foreign national offenders (FNOs) referred for deportation consideration is not available from published statistics. FNOs who commit these harrowing crimes should be in no doubt of our determination to deliver justice for victims ...</description>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, how many reports of (a) noise and (b) odour relating to the Runcorn Energy from Waste Facility the Environment Agency received in the 12 months to 30 November 2026, and how many site i — Official answer: Between 30 November 2025 and 30 November 2026, the Environment Agency (EA) received 1 noise complaint and 21 odour/smoke complaints relating to the Runcorn Energy from Waste Facility. From 30 November 2025 to 8 November 2026 the (EA) conducted five on-sit...</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Asylum: Offenders</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44202</link>
-      <guid isPermaLink="false">mpcheck-5403-wq-1961143</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Energy Security and Net Zero): Solar Power: Farms</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50411</link>
+      <guid isPermaLink="false">mpcheck-5403-wq-1969144</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, whether any foreign nationals with a conviction for murder is currently being provided with accommodation under section 4(2) of the Immigration and Asylum Act 1999. — Official answer: Offence data relating to foreign national offenders (FNOs) referred for deportation consideration is not available from published statistics. FNOs who commit these harrowing crimes should be in no doubt of our determination to deliver justice for victims ...</description>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, whether the mandatory community benefit arrangements proposed in the Energy Independence Bill will apply to solar farms that have already received development consent, including Frodsham Sola — Official answer: The community benefits requirements will not apply to projects that have already received development consent, including Frodsham Solar Farm which received consent on 27 October 2026. This approach recognises that existing projects made investment and fin...</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Asylum: Offenders</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44201</link>
-      <guid isPermaLink="false">mpcheck-5403-wq-1961142</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Local Government Finance: Halton</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50410</link>
+      <guid isPermaLink="false">mpcheck-5403-wq-1969143</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, pursuant to the Answer of 19 October 2026 to Question 35047, whether the risk management process referred to requires a record of the offences of which the foreign national offender has been convicted — Official answer: Offence data relating to foreign national offenders (FNOs) referred for deportation consideration is not available from published statistics. FNOs who commit these harrowing crimes should be in no doubt of our determination to deliver justice for victims ...</description>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, with reference to the financial recovery plan published by Halton Borough Council on 1 December 2026, what criteria her Department will use to assess any request from the Council — Official answer: As set out in the Local Government Finance Policy Statement 2027 to 2028, we will continue to have the Exceptional Financial Support framework in place to support those authorities in the most difficult positions and for any authority requesting support, ...</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Asylum: Offenders</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44200</link>
-      <guid isPermaLink="false">mpcheck-5403-wq-1961141</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): UK Research and Innovation: Labour Turnover</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50409</link>
+      <guid isPermaLink="false">mpcheck-5403-wq-1969142</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, whether her Department records the offences of which a foreign national offender has been convicted when allocating accommodation under section 95 of the Immigration and Asylum Act 1999. — Official answer: Offence data relating to foreign national offenders (FNOs) referred for deportation consideration is not available from published statistics. FNOs who commit these harrowing crimes should be in no doubt of our determination to deliver justice for victims ...</description>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment his Department has made of the potential impact of restructuring at UK Research and Innovation on the retention of specialist staff needed to open the National Cryo — Official answer: The National Cryogenics Facility is an important investment in the UK&apos;s research infrastructure, supported by £51.2 million through UK Research and Innovation (UKRI). It will provide specialist capabilities for research and development in areas including ...</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Asylum: Offenders</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44197</link>
-      <guid isPermaLink="false">mpcheck-5403-wq-1961138</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Salt: Finance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50407</link>
+      <guid isPermaLink="false">mpcheck-5403-wq-1969140</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, which categories of criminal offence are recorded in the case records of foreign national offenders currently provided with accommodation under section 95 of the Immigration and Asylum Act 1999. — Official answer: Offence data relating to foreign national offenders (FNOs) referred for deportation consideration is not available from published statistics. FNOs who commit these harrowing crimes should be in no doubt of our determination to deliver justice for victims ...</description>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, with reference to the Written Statement of 7 December 2026, HCWS540, whether evaporated salt of the type produced at Weston Point in Runcorn was included on the shortlist of priori — Official answer: The Government recognises the strategic importance of the Runcorn chemicals cluster and the critical chemicals it produces. As confirmed in the Written Ministerial Statement of 7 December, the £350 million Critical Chemicals Resilience Fund is now open to...</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Asylum: Offenders</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44195</link>
-      <guid isPermaLink="false">mpcheck-5403-wq-1961136</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department of Health and Social Care): General Practitioners: Cheshire</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50405</link>
+      <guid isPermaLink="false">mpcheck-5403-wq-1969138</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, whether, since 1 January 2026, her Department has provided accommodation under section 95 of the Immigration and Asylum Act 1999 to foreign nationals who had been convicted of rape before that accommo — Official answer: Offence data relating to foreign national offenders (FNOs) referred for deportation consideration is not available from published statistics. FNOs who commit these harrowing crimes should be in no doubt of our determination to deliver justice for victims ...</description>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what guidance her Department has issued to NHS Cheshire and Merseyside Integrated Care Board on calculating the additional GP staffing needed to serve proposed housing developments in villages such — Official answer: We recognise the challenges that significant housing and population growth can place on health infrastructure. The National Health Service has a statutory duty to ensure that there are sufficient medical services, including general practitioners, in each ...</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Asylum: Offenders</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44192</link>
-      <guid isPermaLink="false">mpcheck-5403-wq-1961133</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Transport): Bus Services: Access</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50403</link>
+      <guid isPermaLink="false">mpcheck-5403-wq-1969136</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, whether, since 1 January 2026, her Department has provided accommodation under section 95 of the Immigration and Asylum Act 1999 to any foreign national who had been convicted of rape before that acco — Official answer: Offence data relating to foreign national offenders (FNOs) referred for deportation consideration is not available from published statistics. FNOs who commit these harrowing crimes should be in no doubt of our determination to deliver justice for victims ...</description>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what guidance her Department gives local transport authorities on securing step-free access throughout bus operating hours where passengers reach a bus stop through a privately owned building, as at Shopping Ci — Official answer: The Government is committed to improving the accessibility of the transport network for disabled people and removing barriers to travel. Step-free access plays an important role in helping passengers travel safely and independently, including for disabled...</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Asylum: Offenders</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44191</link>
-      <guid isPermaLink="false">mpcheck-5403-wq-1961132</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Streaming: Television Licences</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50442</link>
+      <guid isPermaLink="false">mpcheck-5403-wq-1969095</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, whether, since 1 January 2026, her Department has provided accommodation under section 95 of the Immigration and Asylum Act 1999 to any foreign national who had been convicted of murder before that ac — Official answer: Offence data relating to foreign national offenders (FNOs) referred for deportation consideration is not available from published statistics. FNOs who commit these harrowing crimes should be in no doubt of our determination to deliver justice for victims ...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Asylum: Offenders</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44189</link>
-      <guid isPermaLink="false">mpcheck-5403-wq-1961130</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, whether any foreign national with a conviction for rape is being provided with accommodation under section 95 of the Immigration and Asylum Act 1999. — Official answer: Offence data relating to foreign national offenders (FNOs) referred for deportation consideration is not available from published statistics. FNOs who commit these harrowing crimes should be in no doubt of our determination to deliver justice for victims ...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Asylum: Offenders</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44187</link>
-      <guid isPermaLink="false">mpcheck-5403-wq-1961128</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, whether any foreign national with a conviction for murder is being provided with accommodation under section 95 of the Immigration and Asylum Act 1999. — Official answer: Offence data relating to foreign national offenders (FNOs) referred for deportation consideration is not available from published statistics. FNOs who commit these harrowing crimes should be in no doubt of our determination to deliver justice for victims ...</description>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, if she will publish alongside the BBC Charter Review White Paper an estimate, by household income decile, of how many households would become liable for the television licence fee if it — Official answer: No decision has been made on the future funding of the BBC. As the Prime Minister has said, we need a funding model that is fair to everybody and protects the BBC. The Government’s decision will be set out in an upcoming White Paper.</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Sarah Pochin</title>

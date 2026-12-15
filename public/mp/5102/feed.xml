@@ -6,9 +6,73 @@
     <atom:link href="https://mpcheck.uk/mp/5102/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Carla Denyer (Green Party, Bristol Central): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5102-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5102-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5102-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5102-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5102-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5102-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Asylum: Artificial Intelligence</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50945</link>
+      <guid isPermaLink="false">mpcheck-5102-wq-1969623</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, which large language models, including their versions, have been used by (a) the Asylum Case Summarisation tool and (b) the Asylum Policy Search tool since the start of each tool&apos;s pilot; and on what — Official answer: A) Asylum Case Summarisation (ACS) toolThe ACS pilot began in May 2024 using GPT-4o. The tool went live in April 2026 still using GPT-4o (version 2024-11-20). The tool subsequently moved to GPT-5.4 (version 2026-03-05) in December 2026. B) Asylum Policy S...</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Asylum: Artificial Intelligence</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50944</link>
+      <guid isPermaLink="false">mpcheck-5102-wq-1969622</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, with reference to the letter from the Minister of State of 7 August 2026 (MPAM/1539410/26) clarifying that quality assurance will be carried out by Subject Matter Experts before any future iteration o — Official answer: Yes, a change to the underlying model of either the Asylum Case Summarisation (ACS) tool or the Asylum Policy Search (APS) tool is treated as a new iteration for quality assurance purposes. Subject matter experts assess outputs from the new model before t...</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,52 +106,20 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5102-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 397, Noes 116.</description>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Sleeping Rough: Gender</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49851</link>
+      <guid isPermaLink="false">mpcheck-5102-wq-1968440</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, with reference to the National Plan for Ending Homelessness, what plans she has to encourage local authorities to adopt a gender informed approach to assessing the number of peop — Official answer: The Government recognises that experiences of rough sleeping can differ according to gender. Women experiencing rough sleeping can face particular challenges, including violence and abuse, and may be less visible to traditional approaches to identifying p...</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5102-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5102-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5102-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5102-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5102-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 60, Noes 373.</description>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Sleeping Rough: Gender</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49846</link>
+      <guid isPermaLink="false">mpcheck-5102-wq-1968435</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what data she holds on the gender of the recipients of offers made under the Rough Sleeping Programme. — Official answer: The Department does not hold information on the gender of the recipients of offers made under the Rough Sleeping Programme.Our Rough Sleeping Data Framework Management Information reports on the gender of people sleeping rough, with the most recent data b...</description>
     </item>
     <item>
       <title>Written Question (Department of Health and Social Care): Naloxone</title>
@@ -120,38 +152,6 @@
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment she has made of the potential effects on marine ecosystems of (a) naturally occurring radioactive material, (b) hydrocarbons, (c) i) mercury and ii) other heavy metals — Official answer: The potential effects of radionuclides, hydrocarbons, mercury and other heavy metals on marine ecosystems are assessed through the UK Marine Strategy and the UK’s obligations under the OSPAR Convention. The Department for Energy Security and Net Zero does...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Marine Environment: Offshore Industry</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43615</link>
-      <guid isPermaLink="false">mpcheck-5102-wq-1960485</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what discussions she has had with the Secretary of State for Energy Security and Net Zero on her Department&apos;s assessment of the impact of decommissioning programmes for offshore oil an — Official answer: Decommissioning is undertaken in accordance with UK and international obligations, in a safe and cost-effective manner while minimising risk to the surrounding environment. Decommissioning proposals are considered on a case-by-case basis and only approved...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Energy Security and Net Zero): Offshore Industry: Metals and Radioactive Materials</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43577</link>
-      <guid isPermaLink="false">mpcheck-5102-wq-1960447</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what estimate she has made of quantities of (a) naturally occurring radioactive material, (b) mercury and (c) other heavy metals remaining in offshore oil and gas infrastructure on the UK Con — Official answer: The Department does not estimate the quantity of naturally occurring radioactive material, mercury and other heavy metals remaining in offshore oil and gas installations. However, industry reports annually on the discharge to sea of naturally occurring ra...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Justice): Young Offenders: Literacy</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41778</link>
-      <guid isPermaLink="false">mpcheck-5102-wq-1958216</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, whether he has made an assessment of the potential implications for his policies of the National Literacy Trust&apos;s Youth Custody Lit Fest, delivered across Young Offender Institutions in September 2026. — Official answer: We recognise the important role that literacy and reading can play in improving educational outcomes and supporting the rehabilitation of children in custody. Improving education is a key part of our wider programme of reform to ensure that time spent in ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Parents: Prisoners</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-02/39949</link>
-      <guid isPermaLink="false">mpcheck-5102-wq-1955520</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, pursuant to the Answer of 27 October 2026 to Question 36042 on Parents: prisoners, in which areas the pilot is taking place and in which of these there are relevant local authority support services available; a — Official answer: The department is currently holding initial meetings with the selected pilot local authority areas, following an expression of interest process. We have ensured a good geographical spread across England and will confirm the participating local authorities...</description>
     </item>
     <item>
       <title>Written Question (Cabinet Office): Food Poverty</title>

@@ -6,9 +6,57 @@
     <atom:link href="https://mpcheck.uk/mp/5265/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for James MacCleary (Liberal Democrat, Lewes): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5265-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5265-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5265-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5265-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5265-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5265-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,132 +90,84 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5265-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 397, Noes 116.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5265-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5265-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5265-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5265-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5265-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 60, Noes 373.</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Haemophilia: Drugs</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47821</link>
-      <guid isPermaLink="false">mpcheck-5265-wq-1966181</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Defence): National Armaments Director Group: Staff</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48344</link>
+      <guid isPermaLink="false">mpcheck-5265-wq-1966756</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether her department has made a recent assessment of approving emicizumab for patients with acquired haemophilia. — Official answer: Emicizumab under the brand name Hemlibra is a prescription medicine used to prevent or reduce the frequency of bleeding episodes for people with hemophilia A. Emicizumab does not have a licenced indication for acquired haemophilia.It is for the Market Aut...</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, with reference to National Audit Office report ‘Affordability of the Defence Investment Plan’ dated 25 November 2026, paragraph 3.14, what assessment he has made of the adequacy of the NADG’s workforce capacity. — Official answer: The Department recognises the workforce capacity pressures identified by the National Audit Office and the risks these present to delivery of the Defence Investment Plan (DIP). Under Defence Reform, National Armaments (NA) is required to reduce its Civil ...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Pain: Medical Treatments</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47936</link>
-      <guid isPermaLink="false">mpcheck-5265-wq-1965997</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Defence): Armed Forces: Pay</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48343</link>
+      <guid isPermaLink="false">mpcheck-5265-wq-1966755</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps she is taking to ensure pain management services remain accessible to people in Lewes constituency. — Official answer: I refer the Hon Member to the answer provided on 16 March in response to Question 116070.</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, with reference to National Audit Office report ‘Affordability of the Defence Investment Plan’ dated 25 November 2026, paragraph 3.8, what impact does he anticipate on personnel recruitment and retention from his — Official answer: Armed Forces Recruitment and Retention is a primary focus and priority for the MOD. We are taking a number of steps to address intake and outflow, and since 1 October 2025 Armed Forces intake was greater than outflow, the first time in four years, and thi...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Care Workers: Foreign Nationals</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46582</link>
-      <guid isPermaLink="false">mpcheck-5265-wq-1964309</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Defence): Armed Forces</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48342</link>
+      <guid isPermaLink="false">mpcheck-5265-wq-1966754</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what support will be available after 2026/27 for international care workers in England who have been displaced following the revocation of a sponsor’s licence. — Official answer: I refer the Hon. Member to the answer of 6 November in response to Question 38888.</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, with reference to National Audit Office report ‘Affordability of the Defence Investment Plan’ dated 25 November 2026, whether he has carried out a risk assessment on the potential impact to UK Armed Forces availa — Official answer: The Defence Secretary has been clear that the culture of overspending in Defence must end as we prepare for warfighting readiness. We are taking steps to deliver on this commitment. The Ministry of Defence routinely assesses the impact of programme delive...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Care Workers: Pay</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46581</link>
-      <guid isPermaLink="false">mpcheck-5265-wq-1964308</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Defence): Defence: Finance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48341</link>
+      <guid isPermaLink="false">mpcheck-5265-wq-1966753</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, how the £500 million committed for the first adult social care Fair Pay Agreement in 2028/29 will support recruitment and retention across the sector. — Official answer: Social care workers are a skilled group of professionals who will be the backbone of our National Care Service. We are developing a new social care workforce action plan, to be published later this year, to support and value the adult social care workforc...</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, with reference to National Audit Office report ‘Affordability of the Defence Investment Plan’ dated 25 November 2026, on what basis was the assumption calculated in Figure 6 that 20% of project costs will not be — Official answer: The 20% assessment reflects the realism adjustment applied within the Defence Investment Plan to account for the inherent uncertainty and risks associated with cost and schedule assumptions when mobilising new investments. The Department uses realism adju...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Care Workers: Recruitment</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46580</link>
-      <guid isPermaLink="false">mpcheck-5265-wq-1964307</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Defence): Ajax Vehicles: Procurement</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48337</link>
+      <guid isPermaLink="false">mpcheck-5265-wq-1966749</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment the Department has made of the potential contribution that increased adult social care workforce capacity could make to reducing delayed discharges from hospital. — Official answer: Social care workers are a skilled group of professionals who will be the backbone of our National Care Service. We are developing a new social care workforce action plan, to be published later this year, to support and value the adult social care workforc...</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, with reference to his statement to the House regarding the Armoured Cavalry Programme dated 30th November, whether any of the referenced capability enhancements are being carried out to ensure vehicles comply wit — Official answer: The referenced capability enhancements are not being carried out to ensure the vehicles comply with UK legislative requirements. All Ajax platforms are legislatively compliant for their intended use.</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Social Services: Reorganisation</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46579</link>
-      <guid isPermaLink="false">mpcheck-5265-wq-1964306</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Defence): Ajax Vehicles: Procurement</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48336</link>
+      <guid isPermaLink="false">mpcheck-5265-wq-1966748</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what workforce implementation plan will accompany the phased introduction of the National Care Service. — Official answer: Social care workers are a skilled group of professionals who will be the backbone of our National Care Service. We are developing a new social care workforce action plan, to be published later this year, to support and value the adult social care workforc...</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, with reference to his statement to the House regarding the Armoured Cavalry Programme dated 30th November, whether any of the referenced capability enhancements are necessary for the vehicles to comply with contr — Official answer: The referenced capability enhancements are not necessary for the vehicles to comply with contracted user requirements. General Dynamics are still responsible for complying with all contracted user requirements within the existing fixed price contract.</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Armed Forces: Housing</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-02/40043</link>
-      <guid isPermaLink="false">mpcheck-5265-wq-1955614</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Defence): Ajax Vehicles: Procurement</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48335</link>
+      <guid isPermaLink="false">mpcheck-5265-wq-1966747</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, pursuant to answer of 30 October 2026 to Question 37336, in which constituencies, and in what quantity, are located the SLA units which were deemed to have fallen below the Defence Minimum Standard at the latest — Official answer: The table below shows the number of Single Living Accommodation (SLA) rooms which were identified to have fallen below the Defence Minimum Standard (DMS) at the latest 2023 assessment, broken down by parliamentary constituency. Not all the SLA rooms below...</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, with reference to his statement to the House regarding the Armoured Cavalry Programme dated 30th November, whether the £2.2bn of additional expenditure is inclusive of the £833m for Ajax In-Service Support publis — Official answer: No. The UK5 - Transparency Notice (2025/S 000-073890), published on 14 November 2025, described a proposed stand-alone contract which has not been taken forward. The Ajax support package announced in the Written Ministerial Statement was contracted throug...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Armed Forces: Housing</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-22/37335</link>
-      <guid isPermaLink="false">mpcheck-5265-wq-1952199</guid>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Defence): Ajax Vehicles: Procurement</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48334</link>
+      <guid isPermaLink="false">mpcheck-5265-wq-1966746</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, how many Single Living Accommodation units there are in each constituency. — Official answer: The table below shows the number of Single Living Accommodation bedspaces broken down by Parliamentary Constituency as of 26 October 2026. It is worth noting that due to the operational requirements of Defence Single Living Accommodation, these figures do...</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what is the scope and duration of the £833m Ajax In-Service Support contract published in November 2025. — Official answer: The proposed £833 million (Ex VAT) Ajax in-service support contract published in November 2025 was not placed with industry. The proposed scope and duration was detailed in the transparency notice UK5 - Transparency Notice (2025/S 000-073890)</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Armed Forces: Housing</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-22/37334</link>
-      <guid isPermaLink="false">mpcheck-5265-wq-1952198</guid>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Defence): Ajax Vehicles: Procurement</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48332</link>
+      <guid isPermaLink="false">mpcheck-5265-wq-1966744</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, how many Single Living Accommodation units there are at each Defence site in the United Kingdom. — Official answer: The table below shows the number of Single Living Accommodation bedspaces broken down by Defence site as of 26 October 2026. It is worth noting that due to the operational requirements of Defence Single Living Accommodation, these figures do not represent...</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, with reference to his statement to the House regarding the Armoured Cavalry Programme dated 30th November, how much of the additional £2.2bn expenditure is forecast to be incurred in each year from FY26/27 to FY2 — Official answer: The majority of the £2.2 billion is linked to a nine-year support package which provides an output-based availability service, incentivising General Dynamics Land Systems UK to have platforms available for use. The remaining element funds enhancements and...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Armed Forces: Housing</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-22/37333</link>
-      <guid isPermaLink="false">mpcheck-5265-wq-1952197</guid>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Defence): Ajax Vehicles: Procurement</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48330</link>
+      <guid isPermaLink="false">mpcheck-5265-wq-1966742</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, whether any planned Single Living Accommodation improvement projects have been (a) paused and (b) cancelled since the 2025 Spending Review. — Official answer: The Spending Review recognised good-quality accommodation as fundamental to the Service offer. While the Defence Investment Plan rephases some investment to balance affordability and wider Defence priorities, £1.4 billion remains committed to SLA over the...</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, with reference to his statement to the House regarding the Armoured Cavalry Programme dated 30th November, how much of the additional £2.2bn in programme costs is allocated to support, and how much to capability — Official answer: The majority of the £2.2 billion is linked to a nine-year support package which provides an output-based availability service, incentivising General Dynamics Land Systems UK to have platforms available for use. The remaining element funds enhancements and...</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — James MacCleary</title>

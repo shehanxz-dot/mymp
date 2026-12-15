@@ -6,9 +6,89 @@
     <atom:link href="https://mpcheck.uk/mp/1409/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mr Gregory Campbell (Democratic Unionist Party, East Londonderry): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-1409-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-1409-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-1409-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Pride in Place Programme: Northern Ireland</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51223</link>
+      <guid isPermaLink="false">mpcheck-1409-wq-1970235</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, whether the Communities Delivery Unit has identified any further opportunities for additional funding to assist in the roll out of the (a) Londonderry and (b) Coleraine Future To — Official answer: The UK Government has committed up to £20 million each over ten years to Londonderry and Coleraine through Phase 1 of the Pride in Place Programme, supporting their Future Towns plans. Separately, £129 million will be provided to Northern Ireland through ...</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-1409-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-1409-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-1409-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Work and Pensions): Unemployment: Young People</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50954</link>
+      <guid isPermaLink="false">mpcheck-1409-wq-1969632</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what information and lessons he learned from his visit to the Netherlands in summer 2026 on how to reduce the numbers of young people not in education, employment or training in the UK. — Official answer: The Secretary of State visited the Netherlands in June 2026 to learn more about approaches to reducing the number of young people who are not in education, employment or training (NEET). During the visit, he met young people in Rotterdam and visited Dutch...</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Childcare: Taxation</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/51018</link>
+      <guid isPermaLink="false">mpcheck-1409-wq-1969600</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, how many childminders with qualifying income over £50,000 were mandated into Making Tax Digital for Income tax from April 2026. — Official answer: We do not have data on the number of childminders in Making Tax Digital for Income Tax.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Motor Insurance: Costs</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50641</link>
+      <guid isPermaLink="false">mpcheck-1409-wq-1969523</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what progress the cross-government taskforce on motor insurance has made on reducing the annual cost to UK motorists. — Official answer: The Department for Transport has indicated that it will not be possible to answer this question within the usual time period. An answer is being prepared and will be provided as soon as it is available.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,20 +122,28 @@
       <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-1409-vote-2519</guid>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Semiconductor Advisory Panel: Northern Ireland</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50533</link>
+      <guid isPermaLink="false">mpcheck-1409-wq-1968998</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 397, Noes 116.</description>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, how many times has the Semiconductor Advisory Panel held discussions with businesses in the sector in Northern Ireland since 1 January 2026. — Official answer: The UK Semiconductor Advisory Panel provides a formal conduit for industry, academia and government to work closely together to deliver on the government’s strategic aims for the Semiconductor Sector.The Panel meets quarterly, primarily in London, and its...</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-1409-vote-2518</guid>
+      <title>Written Question (Ministry of Defence): Russia: Shipping</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50529</link>
+      <guid isPermaLink="false">mpcheck-1409-wq-1968994</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 116, Noes 400.</description>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, how many Russian Shadow Fleet vessels have been detained in the past six months. — Official answer: The UK interdicted the sanctioned oil tanker, MV SMYRTOS in June. The UK has also supported four interdictions of sanctioned vessels by France in 2026.It remains a government priority to put pressure on the Russian shadow fleet. This includes sanctions, c...</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Defence): Members: Correspondence</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49847</link>
+      <guid isPermaLink="false">mpcheck-1409-wq-1968436</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, when the Department plans to respond to correspondence from the Member for East Londonderry dated 19th October 2026 regarding an AFPS Former Spouse Pension. — Official answer: The Ministry of Defence have no record of receiving the Member for East Londonderry’s correspondence dated 19 October 2026 regarding an AFPS Former Spouse Pension through the usual email or postal channels. My officials have contacted the hon. Member’s co...</description>
     </item>
     <item>
       <title>Written Question (Ministry of Justice): Prisoners&apos; Release</title>
@@ -74,100 +162,12 @@
       <description>To Home Office: To ask the Secretary of State for the Home Department, with reference to Wiltshire Police&apos;s initial decision to make public money available as a Pride Partner for an LGBT event in 2025, whether advice has been provided for other Police Forces faced with s — Official answer: The Government expects police officers to act impartially at all times. Police forces must treat all the communities they serve fairly and equally.The Home Secretary has commissioned the College of Policing to develop an Impartiality Standard for policing...</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-1409-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-1409-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Investment Zones: Northern Ireland</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48762</link>
-      <guid isPermaLink="false">mpcheck-1409-wq-1967555</guid>
+      <title>Written Question (Ministry of Justice): Prisons: Research</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48876</link>
+      <guid isPermaLink="false">mpcheck-1409-wq-1967420</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, if she will take steps with the Northern Ireland Executive to ensure that the Enhanced Investment Zone offers assistance in developing sectoral strengths and growth opportunities — Official answer: The UK Government continues to support the Northern Ireland Executive to deliver the £150 million Enhanced Investment Zone. The programme is now in delivery and has been developed to support regional balance across Northern Ireland.Delivery is being led b...</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-1409-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-1409-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 60, Noes 373.</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Members: Correspondence</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48140</link>
-      <guid isPermaLink="false">mpcheck-1409-wq-1966921</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, when he plans to respond to the letter of 2 November 2026 from the hon. Member for East Londonderry on VAT distinction regarding Orthodontic treatment. — Official answer: HM Treasury has no record of having received the correspondence from the hon. Member for East Londonderry. We have contacted the hon. Member to obtain a copy of the letter.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Erasmus+ Programme</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48467</link>
-      <guid isPermaLink="false">mpcheck-1409-wq-1966582</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what estimate her Department has made of the annual cost to the public purse of rejoining the Erasmus scheme in its first two years. — Official answer: The UK will join Erasmus+ on 1 January 2027, the final year of the current multiannual financial framework (MFF). A 30% discount on the contribution has been negotiated under the default arrangements, bringing the cost of participation in 2027 to approxim...</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Public Sector: Taxation</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48553</link>
-      <guid isPermaLink="false">mpcheck-1409-wq-1966495</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, pursuant to WPQ 46535, whether he has made an estimate of the net impact of salary sacrifice car leasing by public sector employees on Income Tax and National Insurance receipts. — Official answer: HMRC does not hold this information.</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Immigration Controls: Republic of Ireland</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-27/47299</link>
-      <guid isPermaLink="false">mpcheck-1409-wq-1965538</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, pursuant to the Answer of 23 November 2026 to Question 44496 on Immigration Controls: Republic of Ireland, how many people who required to hold a valid electronic travel authorisation were found not t — Official answer: The Home Office does not hold this information in a readily accessible format.The Electronic Travel Authorisation (ETA) scheme is a permission-to-travel requirement and does not alter the UK&apos;s longstanding approach to the Common Travel Area.Operation Gull...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Timber: Manufacturing Industries</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/46896</link>
-      <guid isPermaLink="false">mpcheck-1409-wq-1964946</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, if he will take steps to incorporate wood processing as strategic manufacturing within the Modern Industrial Strategy. — Official answer: The Government reviewed sectors across the economy to identify the Industrial Strategy growth-driving sectors, and their underlying frontier industries. Sectors were assessed on growth, and their contribution to strategic objectives of regional inequality...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Digital, Culture, Media and Sport): Windsor Park Stadium: Finance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/46895</link>
-      <guid isPermaLink="false">mpcheck-1409-wq-1964945</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what funding will be made available to increase the capacity of Windsor Park, Belfast by an additional five thousand seats in the context of the staging of the 2035 Women&apos;s World Cup. — Official answer: The Government is delighted that our bid to host the FIFA Women’s World Cup 2035 has been successful, and we are committed to the tournament being hosted in England, Scotland, Wales and Northern Ireland. Any decisions on potential UK Government funding co...</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): NHS: Taxation</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46532</link>
-      <guid isPermaLink="false">mpcheck-1409-wq-1964359</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, what estimate he has made of the net impact of salary sacrifice car leases provided through NHS Fleet Solutions on (a) Income Tax, (b) employee National Insurance contributions and (c) employer National Insurance co — Official answer: HMRC does not hold this information.</description>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, when he expects to have the academic Peer Review process for the Ipsos Mori Retribution survey to be completed. — Official answer: The academic Peer Review process is already underway. Once reports have been finalised in the new year following peer review, publication will commence.</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Mr Gregory Campbell</title>

@@ -6,9 +6,57 @@
     <atom:link href="https://mpcheck.uk/mp/4573/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Dr Rosena Allin-Khan (Labour, Tooting): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-4573-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-4573-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-4573-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-4573-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-4573-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-4573-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,52 +90,20 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-4573-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 397, Noes 116.</description>
+      <title>Written Question (Department of Health and Social Care): Resident Doctors: Employment</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49803</link>
+      <guid isPermaLink="false">mpcheck-4573-wq-1968492</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what proportion of resident doctors in training in England are employed under a Lead Employer arrangement and whether NHS England remains on track to extend that model to resident doctors in traini — Official answer: 34% of resident doctors in training in England are under a Lead Employer arrangement, with differences in the types of trainees and the nature of the Lead Employer arrangements. The remaining 66% of resident doctors in training are employed directly by ho...</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-4573-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-4573-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-4573-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-4573-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-4573-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 60, Noes 373.</description>
+      <title>Written Question (Department of Health and Social Care): Resident Doctors: Training</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49816</link>
+      <guid isPermaLink="false">mpcheck-4573-wq-1968405</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what discussions she has had with ministerial colleagues on the tax treatment of temporary accommodation costs reimbursed to resident doctors undertaking training placements away from their permane — Official answer: Ministers regularly engage with colleagues from across the Government on a range of issues.The tax treatment of expenses reimbursed to resident doctors is determined in accordance with the relevant tax legislation and guidance issued by HM Revenue and Cus...</description>
     </item>
     <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): HM Land Registry: Standards</title>
@@ -138,28 +154,12 @@
       <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what specific steps her Department is taking to help reduce homelessness among (a) LGBT+ people, (b) women, (c) black and other ethnic minority communities and (d) young people. — Official answer: On his first day in office, the Prime Minister launched an urgent national drive to end rough sleeping. We have announced £442 million new funding to support this ambition, taking the total investment in homelessness and rough sleeping services over the n...</description>
     </item>
     <item>
-      <title>Written Question (Department for Work and Pensions): Local Housing Allowance and Universal Credit: Homelessness</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-20/36537</link>
-      <guid isPermaLink="false">mpcheck-4573-wq-1951140</guid>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, whether he has made a recent assessment of the adequacy of Local Housing Allowance in preventing homelessness among Universal Credit claimants in London. — Official answer: The Local Housing Allowance (LHA) determines the maximum financial support available for renters claiming either Universal Credit or Housing Benefit in the private rented sector and the level of LHA is based on the number of bedrooms a household needs and...</description>
-    </item>
-    <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Supported Housing (Regulatory Oversight) Act 2023</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-20/36533</link>
       <guid isPermaLink="false">mpcheck-4573-wq-1951136</guid>
       <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, if she can provide an update on the timetable for implementation of the Supported Housing Regulatory Oversight Act (2023). — Official answer: We are implementing the measures in the Supported Housing (Regulatory Oversight) Act to raise standards and drive out the minority of poor providers taking advantage of the Housing Benefit system whilst providing little or no support to residents. On 15 O...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Housing First</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-20/36530</link>
-      <guid isPermaLink="false">mpcheck-4573-wq-1951133</guid>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what assessment she has made of the efficacy of Housing First programmes piloted in England and whether she will support their national roll out. — Official answer: The Housing First Pilots evaluation found that a year after entering Housing First, the majority of clients were living in long-term largely social rented accommodation. 84% were living in long-term accommodation at the point of the six-month interview an...</description>
     </item>
     <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Leasehold: Service Charges</title>

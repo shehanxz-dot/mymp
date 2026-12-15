@@ -6,9 +6,57 @@
     <atom:link href="https://mpcheck.uk/mp/5216/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Caroline Voaden (Liberal Democrat, South Devon): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5216-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5216-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5216-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5216-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5216-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5216-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,36 +90,20 @@
       <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5216-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 397, Noes 116.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5216-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5216-vote-2517</guid>
+      <title>Written Question (Department for Energy Security and Net Zero): Wind Power: Finance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49483</link>
+      <guid isPermaLink="false">mpcheck-5216-wq-1967882</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 250, Noes 84.</description>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, whether she plans to introduce dedicated funding streams to take small onshore wind projects through planning and into construction. — Official answer: The Government recognises the important role small-scale onshore wind can play in achieving our clean energy ambitions. The Local Power Plan, backed by up to £1 billion from Great British Energy, will support community and locally owned renewable energy p...</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5216-vote-2516</guid>
+      <title>Written Question (Department for Energy Security and Net Zero): Wind Power: Finance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49481</link>
+      <guid isPermaLink="false">mpcheck-5216-wq-1967880</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 81, Noes 256.</description>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, whether he has considered introducing (i) a guaranteed floor price or (ii) a simplified Contract for Difference for onshore wind projects below 10MW. — Official answer: Onshore wind projects above 5MW are eligible to compete for CfD contracts through competitive auctions, helping to deliver value for money for consumers. The Government keeps this, along with all matters related to the CfD scheme, under review to ensure i...</description>
     </item>
     <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Sustainable Farming Incentive</title>
@@ -80,22 +112,6 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, as of 2nd December 2026, (i) how many farmers requested to continue with their application to SFI26 under the technical issues exception group, and (ii) how many of these applications — Official answer: As of 2 December 2026, around 2,000 farm businesses had contacted the Rural Payments Agency (RPA) for permission to progress, amend or start an application under the technical issue exception for Window 2 of the Sustainable Farming Incentive 2026 (SFI26)....</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5216-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5216-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 60, Noes 373.</description>
     </item>
     <item>
       <title>Written Question (Department for Transport): Structures Fund</title>
@@ -130,14 +146,6 @@
       <description>To Department for Education: To ask the Secretary of State for Education, what assessment she has made of the number of Teachers’ Pension Scheme members who have experienced (a) login failures and (b) missing or inaccurate personal, employment, P60, or beneficiary records following t — Official answer: Responsibility for administering the Teachers’ Pension Scheme transferred from Capita Business Services Ltd to Tata Consultancy Services (TCS) on 1 November 2026.The department is aware that some members are experiencing difficulties accessing the new mem...</description>
     </item>
     <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Agriculture: Disease Control</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/46205</link>
-      <guid isPermaLink="false">mpcheck-5216-wq-1963474</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether any consideration has been given to developing a long-term national strategy focused on the risks of animal diseases on the farming industry. — Official answer: The Department is developing a long-term strategy to strengthen animal disease control and resilience to endemic and exotic diseases. It will set out actions to strengthen prevention, preparedness, response and recovery to animal disease threats. Publicat...</description>
-    </item>
-    <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Bluetongue Disease: Devon</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/46204</link>
       <guid isPermaLink="false">mpcheck-5216-wq-1963473</guid>
@@ -152,14 +160,6 @@
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what consideration has been given to establishing a dedicated fund for farm businesses impacted by the Bluetongue virus. — Official answer: I refer the hon. Member to the response provided on 14 October 2026 to PQ UIN 30707.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Great Western Main Line: WiFi</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44415</link>
-      <guid isPermaLink="false">mpcheck-5216-wq-1961488</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, whether the satellite connective technology that is set to be installed on Great Western Railways is the Formula-1 derived hybrid Wi-Fi system that was recently trialled in partnership with Peninsula Transport. — Official answer: The planned rollout will build on the successful GWR trial supported by Peninsula Transport. The trial involved technology from Motion Applied, a company that originated from the McLaren Formula 1 team, combining 4G, 5G and Low Earth Orbit satellite conne...</description>
     </item>
     <item>
       <title>Written Question (Department for Transport): Great Western Railway: Satellites</title>

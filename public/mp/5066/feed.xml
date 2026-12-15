@@ -6,9 +6,73 @@
     <atom:link href="https://mpcheck.uk/mp/5066/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Steve Darling (Liberal Democrat, Torbay): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5066-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5066-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5066-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Work and Pensions): Members: Correspondence</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51255</link>
+      <guid isPermaLink="false">mpcheck-5066-wq-1970167</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, when his department will respond to the hon. Member for Torbay&apos;s correspondence from the 2nd November, with reference SD21679. — Official answer: The Child Maintenance Service is continuing to investigate the concerns raised in this case, including reviewing outstanding maintenance arrears and potential enforcement action.We issued an interim response on 10/12/26 to the hon. Member and the customer...</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5066-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5066-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5066-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
+    <item>
+      <title>Written Question (Foreign, Commonwealth and Development Office): Human Rights: Older People</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50773</link>
+      <guid isPermaLink="false">mpcheck-5066-wq-1969851</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what steps the Government is taking to agree a lead Department for the negotiations of a legally binding instrument on the human rights of older persons currently taking plac — Official answer: I refer the Honourable Member to Question 35500 answered on 20 October 2026.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,52 +106,28 @@
       <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5066-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 397, Noes 116.</description>
+      <title>Written Question (Department for Work and Pensions): Access to Work Programme: Staff</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49927</link>
+      <guid isPermaLink="false">mpcheck-5066-wq-1968316</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what estimate he has made of (a) the number of support workers on the Access to Work system who are currently unable to access their payments and (b) the amount of money outstanding. — Official answer: The Access to Work systems affected by the recent disruption are now back in service. The Department has made no estimate of either (a) the number of support workers currently unable to access payments or (b) the amount of money outstanding. Access to Wor...</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5066-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5066-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5066-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5066-vote-2515</guid>
+      <title>Written Question (Treasury): Defibrillators: VAT</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/49078</link>
+      <guid isPermaLink="false">mpcheck-5066-wq-1967236</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 62, Noes 285.</description>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, pursuant to the Answer of 26 February 2026 to Question 112719 on Defibrillators: VAT, what the evidential basis is for his Department&apos;s assessment that businesses only partially pass on savings from lower VAT rates; — Official answer: The Chancellor makes decisions on tax policy at fiscal events, and does not routinely comment on proposals.</description>
     </item>
     <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5066-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 60, Noes 373.</description>
+      <title>Written Question (Department for Work and Pensions): Access to Work Programme</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48356</link>
+      <guid isPermaLink="false">mpcheck-5066-wq-1966671</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what assessment he has made of the level of paper-based Access to Work claims since his Department&apos;s systems went offline on 26th November; and what resources he has made available to address this level — Official answer: Access to Work applications are made via the Digital online application service or by via the AtW telephony service. As part of the precautionary measures taken following the suspected cyber incident affecting DWP systems, our online application channels ...</description>
     </item>
     <item>
       <title>Written Question (Department for Work and Pensions): Access to Work Programme: Staff</title>
@@ -128,46 +168,6 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Education: To ask the Secretary of State for Education, when the Minister for School Standards plans to respond to the correspondence from the hon. Member for Torbay of 24 June, 5 October and 13 November 2026 on meeting with the APPG for Defibrillators. — Official answer: I would welcome the opportunity to meet the APPG on Defibrillators. My private office will be in touch with Steve Darling MP to arrange a meeting.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Lumo: Torbay</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46529</link>
-      <guid isPermaLink="false">mpcheck-5066-wq-1964356</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, whether Lumo’s application for Paignton–London services aligns with her Department’s objectives for attracting private investment into the railway and supporting regional economic growth. — Official answer: The Government recognises that Open Access can support economic growth and greater connectivity and bring private investment into the railway, and is supportive of Open Access where the benefits outweigh costs to taxpayers and impacts to the efficient ope...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): NHS: Digital Technology</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46494</link>
-      <guid isPermaLink="false">mpcheck-5066-wq-1964321</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether she will require every NHS organisation to name a senior responsible owner for digital accessibility. — Official answer: Under the Public Sector Bodies (Websites and Mobile Applications) (No. 2) Accessibility Regulations 2018 in the United Kingdom, NHS organisations are required to publish an accessibility statement for their websites and mobile apps, and these should be re...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): NHS: Digital Technology</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46493</link>
-      <guid isPermaLink="false">mpcheck-5066-wq-1964320</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether she will require NHS organisations to publish the findings of independent accessibility audits of their digital services. — Official answer: Under the Public Sector Bodies (Websites and Mobile Applications) (No. 2) Accessibility Regulations 2018 in the United Kingdom, NHS organisations are required to publish an accessibility statement for their websites and mobile apps, and these should be re...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Private Rented Housing: Access</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46807</link>
-      <guid isPermaLink="false">mpcheck-5066-wq-1964051</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what support is available to people living in private rented accommodation that is unsuitable for their access requirements. — Official answer: Government recognises how important home adaptations are in enabling disabled people to live as independently as possible, in a safe and suitable environment. The Disabled Facilities Grant is a capital grant administered by local authorities in England th...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Great Western Main Line: WiFi</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44619</link>
-      <guid isPermaLink="false">mpcheck-5066-wq-1961692</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, if her Department will publish a timeline for the rollout of improved Wifi on GWR trains. — Official answer: The Government has confirmed funding to roll out low earth orbit satellite connectivity on Great Western Railway services, improving on-train Wi-Fi for passengers. Detailed plans for implementation, including the timetable for rollout, will be announced s...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Steve Darling</title>

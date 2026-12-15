@@ -6,9 +6,57 @@
     <atom:link href="https://mpcheck.uk/mp/5314/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Siân Berry (Green Party, Brighton Pavilion): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5314-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5314-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5314-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5314-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5314-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5314-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,132 +90,84 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5314-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 397, Noes 116.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5314-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5314-vote-2517</guid>
+      <title>Written Question (Department for Transport): Railway Stations: Access</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/902524</link>
+      <guid isPermaLink="false">mpcheck-5314-wq-1970654</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 250, Noes 84.</description>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what steps is she taking to improve the accessibility of railway stations. — Official answer: For too many disabled people the railway remains a system of barriers rather than connections.To improve disability access at stations, we continue to deliver step free access through the Access for All programme. Since July 2024, we have completed improv...</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5314-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5314-vote-2515</guid>
+      <title>Written Question (Department for Education): Overseas Students: Fees and Charges</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48926</link>
+      <guid isPermaLink="false">mpcheck-5314-wq-1967370</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, whether her Department will publish its estimates of the International Student Levy payable by each higher education provider in England. — Official answer: The government published updated impact analysis for the International Student Levy alongside the Budget, accounting for updated international student forecasts and new independent research on student price sensitivities.The policy and operational design ...</description>
     </item>
     <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5314-vote-2514</guid>
+      <title>Written Question (Department for Education): Overseas Students: Fees and Charges</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48924</link>
+      <guid isPermaLink="false">mpcheck-5314-wq-1967368</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 60, Noes 373.</description>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, what estimate she has made of the change in international enrolments at higher education providers in the South East in 2028/29 as a result of the International Student Levy. — Official answer: The government published updated impact analysis for the International Student Levy alongside the Budget, accounting for updated international student forecasts and new independent research on student price sensitivities.The policy and operational design ...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Naloxone</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48445</link>
-      <guid isPermaLink="false">mpcheck-5314-wq-1966660</guid>
+      <title>Written Question (Department for Education): Overseas Students: Fees and Charges</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48922</link>
+      <guid isPermaLink="false">mpcheck-5314-wq-1967366</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, whether her Department has made an assessment of the potential impact of the International Student Levy on the financial sustainability of individual higher education providers, including those currently in def — Official answer: The government published updated impact analysis for the International Student Levy alongside the Budget, accounting for updated international student forecasts and new independent research on student price sensitivities.The policy and operational design ...</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Police: Biometrics</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48447</link>
+      <guid isPermaLink="false">mpcheck-5314-wq-1966662</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps her Department is taking to help ensure naloxone provision is accessible to (a) people not engaged with drug services, (b) people who are sleeping rough and (c) other marginalised groups — Official answer: I refer the Hon. Member to the answer provided on 26 November in response to Question 44878.</description>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, under what legal basis powers for Immigration Enforcement to use Live Facial Recognition surveillance will be used at public places and events; where her Department plans to use those powers; and wher — Official answer: Immigration Enforcement has used Live Facial Recognition (LFR) for defined law enforcement purposes in support of Immigration Enforcement&apos;s existing statutory functions and powers, including to assist in locating and identifying individuals who are suspec...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Naloxone</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48444</link>
-      <guid isPermaLink="false">mpcheck-5314-wq-1966659</guid>
+      <title>Written Question (Ministry of Justice): Family Courts: Risk Assessment</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48443</link>
+      <guid isPermaLink="false">mpcheck-5314-wq-1966658</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment he has made of the potential impact of raising awareness of naloxone on (a) trends in the level of use of naloxone and (b) preventing opioid-related deaths. — Official answer: I refer the Hon. Member to the answer provided on 26 November in response to Question 44878.</description>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, whether the Department plans to bring forward legislation requiring every risk assessment in a section 7 welfare report to be made in writing and to use a structured, quantified method. — Official answer: Section 7 of the Children Act 1989 enables the court to request reports on matters relating to a child’s welfare. The procedure to be followed in such proceedings is governed by Family Procedure Rules and Practice Directions, including Practice Direction1...</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Police: Complaints</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48455</link>
-      <guid isPermaLink="false">mpcheck-5314-wq-1966570</guid>
+      <title>Written Question (Ministry of Justice): Family Courts: Risk Assessment</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48441</link>
+      <guid isPermaLink="false">mpcheck-5314-wq-1966656</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what estimate she has made of the proportion of complaints about police conduct that are investigated by police forces rather than the IOPC; and whether she plans to review the IOPC’s remit to increas — Official answer: The police complaints system provides for the Independent Office for Police Conduct (IOPC) to investigate independently the most serious and sensitive matters. Most complaints are dealt with locally by police forces at first, with rights for dissatisfied ...</description>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, what information his Department holds on whether risk assessments were carried out in the family court cases examined in the Women’s Aid reports Nineteen Child Homicides (2016) and Nineteen More Child Homicides ( — Official answer: The Department may hold information on risk assessments in the particular cases; however, the information requested can only be obtained at disproportionate cost.</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Police: Racial Discrimination</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48453</link>
-      <guid isPermaLink="false">mpcheck-5314-wq-1966568</guid>
+      <title>Written Question (Treasury): Cycle to Work Scheme: Eligibility</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48438</link>
+      <guid isPermaLink="false">mpcheck-5314-wq-1966653</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, if she will take steps to ensure the Independent Office for Police Conduct publishes data on the outcomes of allegations of racial discrimination against police officers, by police force and type of o — Official answer: Race discrimination is a key focus of the Independent Office for Police Conduct (IOPC), and, as set out on its website, it undertakes range of activities outside of the annual police complaints statistics on this issue, including publishing guidelines for...</description>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, whether HM Revenue and Customs has made an estimate of the number of employees unable to participate in the Cycle to Work Scheme through salary sacrifice because of National Minimum Wage requirements. — Official answer: HMRC does not hold this information.</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Police: Racial Discrimination</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48683</link>
-      <guid isPermaLink="false">mpcheck-5314-wq-1966398</guid>
+      <title>Written Question (Treasury): Cycle to Work Scheme</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48437</link>
+      <guid isPermaLink="false">mpcheck-5314-wq-1966652</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, with regard to policing, what assessment she has made of a) the proportion of allegations of racial discrimination resulting in misconduct proceedings in the police force and b) the adequacy of polici — Official answer: Race discrimination is a key focus of the Independent Office for Police Conduct (IOPC), and, as set out on its website, it undertakes range of activities outside of the annual police complaints statistics on this issue, including publishing guidelines for...</description>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, whether HM Revenue and Customs holds unpublished estimates of the value of Income Tax and National Insurance contributions relief provided through the Cycle to Work Scheme by income tax band. — Official answer: HMRC does not hold this information.</description>
     </item>
     <item>
-      <title>Written Question (Department for Work and Pensions): Local Housing Allowance: Young People</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/47151</link>
-      <guid isPermaLink="false">mpcheck-5314-wq-1964700</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Work and Pensions): Glyphosate: Regulation</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48457</link>
+      <guid isPermaLink="false">mpcheck-5314-wq-1966572</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, with reference to WPQ 45103 answered on 25 November 2026, what number of under 35s in receipt of Universal Credit are exempt from the Shared Accommodation Rate. — Official answer: The information requested is not readily available. The Department does collect information on households on Universal Credit in receipt of Local Housing Allowance (LHA), but to assess the completeness of recording and quality assure the figures to answer...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Furniture: Fire Prevention</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45042</link>
-      <guid isPermaLink="false">mpcheck-5314-wq-1962249</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what his planned timetable is for publishing the response to the consultation on furniture fire safety. — Official answer: The Government is currently reviewing consultation responses to inform the next steps in policy development. Officials are also undertaking further engagement with stakeholders to ensure that all views and evidence submitted are fully considered. The Gove...</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Revenue and Customs: Fujitsu</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45037</link>
-      <guid isPermaLink="false">mpcheck-5314-wq-1962244</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, what assessment HM Revenue and Customs has made of the risk of technical, commercial and operational dependency on Fujitsu in relation to services supporting legacy and data systems; and what exit planning and asses — Official answer: HM Revenue and Customs (HMRC) actively manages the technical, commercial and operational risks associated with its strategic technology suppliers.These risks are managed through HMRC’s contract, supplier and technology governance, operational resilience a...</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Revenue and Customs: CGI UK</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45036</link>
-      <guid isPermaLink="false">mpcheck-5314-wq-1962243</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, what assessment HM Revenue and Customs has made of the risk of technical, commercial and operational dependency on CGI in relation to current and planned digital and IT services; and what exit planning and assessmen — Official answer: HM Revenue and Customs (HMRC) actively manages the technical, commercial and operational risks associated with its strategic technology suppliers.These risks are managed through HMRC’s contract, supplier and technology governance, operational resilience a...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Digital, Culture, Media and Sport): Government: Amazon Web Services and Microsoft</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45029</link>
-      <guid isPermaLink="false">mpcheck-5314-wq-1962236</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment she has made of the risk of technical, commercial and operational dependency on Amazon Web Services and Microsoft Cloud for central-government cloud services; and what ex — Official answer: The State of Digital Government Review identified risks from the concentration of government cloud services among the two leading providers, including the potential for outages to have widespread impacts. The Competition and Markets Authority’s cloud serv...</description>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, with reference to the Answer of 6 February 2026 to Question 106813 on Glyphosate Regulation, on what date he plans to launch a public consultation for the potential renewal of the approval of glyphosate — Official answer: On 3 December 2026, the Health and Safety Executive (HSE) launched a 60-day public consultation on its draft renewal assessment report on glyphosate, as part of the renewal assessment of glyphosate in Great Britain (GB). The consultation closing date is 1...</description>
     </item>
     <item>
       <title>Register of Interests (Miscellaneous) — Siân Berry</title>

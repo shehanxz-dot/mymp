@@ -6,9 +6,57 @@
     <atom:link href="https://mpcheck.uk/mp/4407/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Nigel Huddleston (Conservative, Droitwich and Evesham): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-4407-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-4407-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-4407-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-4407-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-4407-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-4407-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,22 +90,6 @@
       <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-4407-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 397, Noes 116.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-4407-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
       <title>Written Question (Department of Health and Social Care): ADHD: Worcestershire</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49313</link>
       <guid isPermaLink="false">mpcheck-4407-wq-1968113</guid>
@@ -66,36 +98,20 @@
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps her Department is taking to improve waiting times for children’s ADHD assessments in Worcestershire. — Official answer: The independent review into the prevalence and support for mental health conditions, attention deficit hyperactivity disorder (ADHD), and autism, led by Professor Peter Fonagy, was published on 9 October, providing analysis and recommendations across a wi...</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-4407-vote-2517</guid>
+      <title>Written Question (Department for Transport): Cross Country Trains: Standards</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49312</link>
+      <guid isPermaLink="false">mpcheck-4407-wq-1968112</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 250, Noes 84.</description>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what steps her Department is taking to improve the performance of Cross Country train services between Worcestershire Parkway and Birmingham New Street. — Official answer: CrossCountry&apos;s recent performance has clearly not been good enough. CrossCountry are working with the Department for Transport Operator (DFTO) on a series of initiatives aimed at improving its delivery for passengers, including those using Worcestershire ...</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-4407-vote-2516</guid>
+      <title>Written Question (Department for Work and Pensions): Child Maintenance Service</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49311</link>
+      <guid isPermaLink="false">mpcheck-4407-wq-1968111</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-4407-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-4407-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 60, Noes 373.</description>
+      <category>Written Questions</category>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what steps his Department is taking to improve Child Maintenance Service response times. — Official answer: The Child Maintenance Service (CMS) is taking a range of steps to improve response times and the overall customer experience through service modernisation, digital innovation, improved telephony services and workforce planning.CMS is expanding digital sel...</description>
     </item>
     <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Multiple Occupation: Permitted Development Rights</title>
@@ -152,22 +168,6 @@
       <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment he has made of the proportion of those affected by the withdrawal of the Agriculture and Horticulture Development Board horticulture levy who will receive support throu — Official answer: Following the horticulture sector’s vote to end the statutory levy, AHDB has confirmed that 1,260 levy payers paid levy in the final 2021/22 levy year. AHDB then needed to use the residual levy funds for the benefit of the horticulture sector. Following e...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Horticulture: Taxation</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-26/37933</link>
-      <guid isPermaLink="false">mpcheck-4407-wq-1953145</guid>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, how many individuals, businesses and levy payers are affected by the withdrawal of the Agriculture and Horticulture Development Board horticulture levy and what support will be availab — Official answer: Following the horticulture sector’s vote to end the statutory levy, AHDB has confirmed that 1,260 levy payers paid levy in the final 2021/22 levy year. AHDB then needed to use the residual levy funds for the benefit of the horticulture sector. Following e...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Cancer: Diagnosis</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-20/36616</link>
-      <guid isPermaLink="false">mpcheck-4407-wq-1951219</guid>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what mechanisms are in place to identify and reassess patients previously considered ineligible for hereditary cancer genetic testing when clinical guidance, family history or genetic knowledge cha — Official answer: NHS England is responsible for commissioning the NHS Genomic Medicine Service (GMS) in England. The NHS GMS delivers genomic testing for over 7,000 rare diseases and 200 cancers. Genomic testing for a range of inherited cancers is available on the Nationa...</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Nigel Huddleston</title>

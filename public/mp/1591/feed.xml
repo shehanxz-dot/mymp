@@ -6,9 +6,73 @@
     <atom:link href="https://mpcheck.uk/mp/1591/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Tim Farron (Liberal Democrat, Westmorland and Lonsdale): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-1591-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-1591-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-1591-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-1591-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-1591-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-1591-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): GP Practice Lists: North West</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50969</link>
+      <guid isPermaLink="false">mpcheck-1591-wq-1969647</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, how many patients resident in (a) LA2, (b) LA5, (c) LA6, (d) LA7, (e) LA8, (f) LA9, (g) LA10, (h) LA11, (i) LA12, (j) LA13, (k) LA14, (l) LA15, (m) LA16, (n) LA17, (o) LA18, (p) LA19, (q) LA20, (r) — Official answer: The information in question is not centrally held by the Department in the form requested.</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): GP Practice Lists</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50966</link>
+      <guid isPermaLink="false">mpcheck-1591-wq-1969644</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what criteria her Department uses to decide where to reinvest funding released from the current patient list validation programme. — Official answer: Most recently, the funding from the patient list validation programme has been reinvested in general practice via the Government’s proactive winter care programme, the qualifying criteria for which are set out in the answer of 2 December to Question 47484...</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,132 +106,68 @@
       <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-1591-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 397, Noes 116.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-1591-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Natural England: Staff</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49649</link>
-      <guid isPermaLink="false">mpcheck-1591-wq-1967761</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what proportion of Natural England&apos;s staff are employed in frontline delivery roles. — Official answer: Within Natural England approximately 83% of staff are deployed in frontline delivery roles via its service-based approach. The remaining 17% of staff provide critical support to the services, e.g. legal advice, health and safety, and maintain the running ...</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-1591-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-1591-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Water Companies: Regulation</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/49159</link>
-      <guid isPermaLink="false">mpcheck-1591-wq-1967203</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what her timeline is to create a new single regulator for the water sector. — Official answer: We intend for the new regulator to be established as soon as possible following Royal Assent of the Water Bill. Meanwhile, the regulators have launched a joint-working programme to increase coordination, for example, publishing the Water Industry Performa...</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-1591-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-1591-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 60, Noes 373.</description>
-    </item>
-    <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Air Pollution</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48141</link>
-      <guid isPermaLink="false">mpcheck-1591-wq-1966922</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50269</link>
+      <guid isPermaLink="false">mpcheck-1591-wq-1969302</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, with reference to the Answer of 31 January 2017 to Question HL4796 on Air pollution and the Answer of 13 March 2017 to Question 66924 on Air pollution: respiratory diseases, whether sh — Official answer: Records for this topic during the period are not held.</description>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, with reference to paragraph 41(c) of the Government’s response to the coroner following Ella Roberta Adoo Kissi Debrah’s inquest, what findings were recorded from the testing with weat — Official answer: The Government’s response to the coroner set out plans to work with broadcasters to communicate air pollution information more widely. Defra subsequently provided training to television broadcasters on incorporating air pollution information into weather ...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Air Pollution: Health Hazards</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48692</link>
-      <guid isPermaLink="false">mpcheck-1591-wq-1966407</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Air Pollution: Warnings</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50268</link>
+      <guid isPermaLink="false">mpcheck-1591-wq-1969301</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, pursuant to the Answer of 24 November 2026 to UIN 43486, what evidence informed the decision not to commission the requested assessment; and whether her Department plans to establish a standing ass — Official answer: While no specific assessment has been made in relation to this episode, the Department of Health and Social Care, including UK Health Security Agency, continues to work to build the evidence of the health and mortality impacts of air pollution and high ai...</description>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department made of the potential merits of issuing an advance public warning beyond subscriber alerts for the ozone and/or particle episode on 13-14 August 2026. — Official answer: We work closely with the Met Office, UKHSA and the other stakeholders during pollution episodes, and are exploring greater engagement with the media and broadcast meteorologists to incorporate air quality information into weather reporting.</description>
     </item>
     <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): North Korea: Religious Freedom</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47776</link>
-      <guid isPermaLink="false">mpcheck-1591-wq-1966242</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Air Pollution: Warnings</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50267</link>
+      <guid isPermaLink="false">mpcheck-1591-wq-1969300</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what recent representations he has made to the DPRK on the detention and torture of people for Christian belief, practice or association. — Official answer: The UK remains deeply concerned about the Democratic People&apos;s Republic of Korea&apos;s (DPRK) human rights situation. Human rights abuses remain widespread and systematic in their use against North Koreans. We regularly raise the lack of Freedom of Religion an...</description>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, when approving the opt-in service announced on 27 August 2026, what information did Ministers have on (a) how much advance warning it would give and (b) what proportion of the people o — Official answer: The UK Government issues a range of alerts and warnings, some of which are automatic and some that users opt-in to. Automatic alerts can be issued if there is a danger to life. Opt-in alerts allow users to prepare for adverse conditions, which is most app...</description>
     </item>
     <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): North Korea: Refugees</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47783</link>
-      <guid isPermaLink="false">mpcheck-1591-wq-1966199</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Air Pollution: Warnings</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50265</link>
+      <guid isPermaLink="false">mpcheck-1591-wq-1969298</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what discussions he has had with the Chinese Government on ending the forced return of North Koreans. — Official answer: The UK continues to repeatedly urge all Member States, including China, to uphold their responsibilities to promote and protect human rights, including on the principle of non-refoulment. We do this bilaterally and multilaterally, including at the UN Huma...</description>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, which parts of recommendation 10 of the 2025 Air Quality Information System Review on passing alerts to health services, councils, care settings and schools had Ministers (a) approved, — Official answer: The launch of the Check Air Quality alerts service brings together previously separate systems for communicating high air pollution levels, allowing anyone to sign-up to receive alerts. Future expansion of the alert service is kept under review as we look...</description>
     </item>
     <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): North Korea: Religious Freedom</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47782</link>
-      <guid isPermaLink="false">mpcheck-1591-wq-1966198</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department of Health and Social Care): Air Pollution: Warnings</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50263</link>
+      <guid isPermaLink="false">mpcheck-1591-wq-1969296</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether he will consider designating DPRK officials under the Global Human Rights Sanctions Regulations 2020 for the torture of detainees questioned about their religion. — Official answer: We will continue to work closely with our partners to hold the Democratic People&apos;s Republic of Korea to account for its human rights&apos; violations, including calling for unhindered access and engagement with UN human rights mechanisms. We keep designations ...</description>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, pursuant to the Answer of 3 December 2026 to Question 47289, which body was responsible for ensuring that directors of public health in affected councils received advance pollution warnings without — Official answer: The Government&apos;s air pollution alert service operates on an opt-in basis and does not automatically send alerts to predefined groups.</description>
     </item>
     <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): North Korea: Human Rights</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47790</link>
-      <guid isPermaLink="false">mpcheck-1591-wq-1966150</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Countryside and Nature Conservation</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50256</link>
+      <guid isPermaLink="false">mpcheck-1591-wq-1969289</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what support his Department provides to North Korean survivors in the UK who wish to give evidence to investigators or pursue accountability. — Official answer: The UK supports efforts to document and investigate human rights violations in the Democratic People&apos;s Republic of Korea (DPRK). We engage regularly with international partners and UN mechanisms working to improve accountability for DPRK human rights abus...</description>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, when she plans to introduce legislation to ensure the statutory duties of National Parks and National Landscapes include nature recovery. — Official answer: We are working to develop a package of measures that aim to help Protected Landscapes achieve their potential as set out in the Environmental Improvement Plan. We are exploring legislative and non-legislative measures to strengthen Protected Landscapes’ g...</description>
     </item>
     <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): North Korea: Human Rights</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47787</link>
-      <guid isPermaLink="false">mpcheck-1591-wq-1966147</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Rights of Way: Registration</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50241</link>
+      <guid isPermaLink="false">mpcheck-1591-wq-1969274</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether he will fund linkage investigations connecting documented DPRK abuses to the officials responsible, to support future prosecutions under universal jurisdiction. — Official answer: Through bilateral and multilateral channels, the UK regularly calls on the Democratic People&apos;s Republic of Korea to address its human rights record, acknowledge the many reports of serious and wide-ranging human rights violations in the country and uphold...</description>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, with reference to the press release entitled Government steps in to save historic rights of way from being lost to the nation, 26 December 2024, when she plans to introduce primary leg — Official answer: The Government remains committed to repealing the 2031 cut-off date for recording historic public rights of way. Repeal will require primary legislation, and we are considering the most appropriate legislative vehicle. Legislation will be brought forward ...</description>
     </item>
     <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): North Korea: Refugees</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47785</link>
-      <guid isPermaLink="false">mpcheck-1591-wq-1966145</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Natural England</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49654</link>
+      <guid isPermaLink="false">mpcheck-1591-wq-1967766</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether he will hold discussions with international partners on establishing a confidential channel for North Koreans to leave China safely for a willing third country. — Official answer: The UK continues to urge all UN Member States to respect the principle of non-refoulement and to not forcibly return those who have escaped the Democratic People&apos;s Republic of Korea, where they face severe threats to their safety and human rights. The UK ...</description>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether she has made an assessment of the potential merits of re-establishing regional teams within Natural England to increase frontline support for farmers and land managers. — Official answer: Natural England already has regionally based advice provision, with three Regional Directors providing leadership across 12 Area Teams covering the whole of England. These teams are able to tailor their advice provision based upon the types of farm busine...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Tim Farron</title>

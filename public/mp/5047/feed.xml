@@ -6,9 +6,57 @@
     <atom:link href="https://mpcheck.uk/mp/5047/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for James Naish (Labour, Rushcliffe): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5047-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5047-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5047-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5047-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5047-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5047-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,132 +90,84 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5047-vote-2519</guid>
+      <title>Written Question (Department of Health and Social Care): Care Homes: Temperature</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50181</link>
+      <guid isPermaLink="false">mpcheck-5047-wq-1968796</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 397, Noes 116.</description>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether the Government plans to assess the effectiveness of existing heatwave guidance and the practical support available to care homes, particularly those which do not have permanent cooling faci — Official answer: The UK Health Security Agency reviews heatwave guidance on a regular basis to ensure it remains effective. This includes through sector-specific feedback and work with external academic partners.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5047-vote-2518</guid>
+      <title>Written Question (Department of Health and Social Care): Care Homes: Temperature</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50180</link>
+      <guid isPermaLink="false">mpcheck-5047-wq-1968795</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5047-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5047-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Imports: Russia</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/49067</link>
-      <guid isPermaLink="false">mpcheck-5047-wq-1967225</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what guidance his Department issues on which Russian-origin food products, including Makfa pasta, are permitted to be imported and sold in the UK. — Official answer: The Government issues guidance on goods that are subject to UK sanctions, the list of goods that are subject to sanctions are set out in the Russia Regulations (2019).Guidance and information on UK Russian import sanctions can be found here:Statutory Guid...</description>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, in what way her department is ensuring that residential care providers have adequate heatwave contingency plans, staffing arrangements and facilities to protect vulnerable residents. — Official answer: I refer the Hon. Member to the answer provided on 4 November in response to Question 37825.</description>
     </item>
     <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5047-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5047-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 60, Noes 373.</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Cancer: Blood Tests</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46480</link>
-      <guid isPermaLink="false">mpcheck-5047-wq-1964387</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Education): Schools: Temperature</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50179</link>
+      <guid isPermaLink="false">mpcheck-5047-wq-1968794</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment she has made of the potential impact of variations in the availability of community-based blood testing for patients receiving cancer treatment on (a) health inequalities, (b) trans — Official answer: Each integrated care board (ICB) is responsible for determining how their funding allocations are best used to meet the needs of their local populations. ICB allocations and the methodology used to determine them are published by NHS England.Under section...</description>
+      <description>To Department for Education: To ask the Secretary of State for Education, whether any additional practical or financial support will be made available to help schools in older buildings improve ventilation, shading and cooling ahead of the summer examination period. — Official answer: The department is taking action through the Education Estates Strategy to improve the condition of school and college buildings and their resilience to climate change, backed by investment in education capital of £38 billion for 2025/26 to 2029/30.We prov...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Cancer: Health Services</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46479</link>
-      <guid isPermaLink="false">mpcheck-5047-wq-1964386</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Education): Schools: Temperature</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50178</link>
+      <guid isPermaLink="false">mpcheck-5047-wq-1968793</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps she is taking to improve transparency and accountability in the allocation of funding by Integrated Care Boards for community-based services supporting cancer patients; and what requirem — Official answer: Each integrated care board (ICB) is responsible for determining how their funding allocations are best used to meet the needs of their local populations. ICB allocations and the methodology used to determine them are published by NHS England.Under section...</description>
+      <description>To Department for Education: To ask the Secretary of State for Education, how her Department plans to monitor the implementation of its November 2026 guidance, particularly the requirement for schools to incorporate heat risks into examination contingency planning. — Official answer: The department published its updated guidance, ’Keeping children and staff safe in hot weather’, to support education settings to plan ahead, manage the risks associated with high temperatures and take appropriate action to protect children, young people ...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Cancer: Blood Tests</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46478</link>
-      <guid isPermaLink="false">mpcheck-5047-wq-1964385</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department of Health and Social Care): Antibiotics: Safety</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49841</link>
+      <guid isPermaLink="false">mpcheck-5047-wq-1968430</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment her Department has made of the adequacy of funding for community-based blood testing services for patients undergoing cancer treatment; and whether she will take steps to ensure tha — Official answer: Each integrated care board (ICB) is responsible for determining how their funding allocations are best used to meet the needs of their local populations. ICB allocations and the methodology used to determine them are published by NHS England.Under section...</description>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether her Department or the MHRA has held discussions with relevant stakeholders on the formal recognition of Fluoroquinolone-Associated Disability (FQAD) in the United Kingdom. — Official answer: Further to the answer provided on 19 October in response to Question HL3915, the Medicines and Healthcare products Regulatory Agency (MHRA) uses the Medical Dictionary for Regulatory Activities (MedDRA) to code suspected adverse reactions to drugs (ARDs) ...</description>
     </item>
     <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Small Businesses: Accountancy</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45787</link>
-      <guid isPermaLink="false">mpcheck-5047-wq-1962815</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department of Health and Social Care): Antibiotics: Side Effects</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49837</link>
+      <guid isPermaLink="false">mpcheck-5047-wq-1968426</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, whether he has considered the merits of delaying the mandatory implementation of the revised FRS 102 accounting standard for small and medium-sized enterprises until the outcome of — Official answer: Financial Reporting Standards, including FRS 102, are independently set by the Financial Reporting Council.The Government’s Modernising Corporate Reporting review is currently considering the possible creation of a specific standard for small and medium-s...</description>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, how many specialised multi-disciplinary clinics or diagnostic pathways currently exist within the NHS to treat patients experiencing multi-system, long-lasting disabling adverse reactions to fluoro — Official answer: Further to the answer provided on 19 October in response to Question HL3915, the Medicines and Healthcare products Regulatory Agency (MHRA) uses the Medical Dictionary for Regulatory Activities (MedDRA) to code suspected adverse reactions to drugs (ARDs) ...</description>
     </item>
     <item>
-      <title>Written Question (Department for Work and Pensions): Support for Mortgage Interest: Disability</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/44869</link>
-      <guid isPermaLink="false">mpcheck-5047-wq-1962076</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department of Health and Social Care): Antibiotics: Side Effects</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49836</link>
+      <guid isPermaLink="false">mpcheck-5047-wq-1968425</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what assessment his department has made of the adequacy of support available to disabled owner-occupiers through Support for Mortgage Interest; and whether he plans to review the provision of SMI as a r — Official answer: The help homeowners, with or without disabilities, can receive towards their mortgage payments is designed to provide a level of support that protects them from the threat of repossession. We have broad agreement with the lending industry that the support...</description>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what the MHRA’s estimated statistical rate of underreporting is via the Yellow Card Scheme for delayed-onset, multi-system adverse reactions to fluoroquinolone antibiotics. — Official answer: Further to the answer provided on 19 October in response to Question HL3915, the Medicines and Healthcare products Regulatory Agency (MHRA) uses the Medical Dictionary for Regulatory Activities (MedDRA) to code suspected adverse reactions to drugs (ARDs) ...</description>
     </item>
     <item>
-      <title>Written Question (Department for Digital, Culture, Media and Sport): Broadband: Lincolnshire and Nottinghamshire</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43762</link>
-      <guid isPermaLink="false">mpcheck-5047-wq-1960632</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department of Health and Social Care): Antibiotics: Side Effects</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49833</link>
+      <guid isPermaLink="false">mpcheck-5047-wq-1968422</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, when a new contractor for the Nottinghamshire and West Lincolnshire full fibre contract will be decided by BDUK. — Official answer: Following the termination of the previous Project Gigabit contract for Nottinghamshire and West Lincolnshire, Building Digital UK (BDUK) has been working to secure an alternative delivery solution for affected premises. The procurement for a new contract ...</description>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment her Department has made of the clinical efficacy of using non-specific ICD-10 diagnostic codes, such as T36.8 and Y40.8, to track the long-term healthcare outcomes and healthcare-as — Official answer: Further to the answer provided on 19 October in response to Question HL3915, the Medicines and Healthcare products Regulatory Agency (MHRA) uses the Medical Dictionary for Regulatory Activities (MedDRA) to code suspected adverse reactions to drugs (ARDs) ...</description>
     </item>
     <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Israeli Settlements: Contracts</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43396</link>
-      <guid isPermaLink="false">mpcheck-5047-wq-1960266</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Energy Security and Net Zero): Heating: Raynaud&apos;s Phenomenon</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49957</link>
+      <guid isPermaLink="false">mpcheck-5047-wq-1968346</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what assessment he has made of the potential impact of the award of 18 public contracts to companies listed in the UN Human Rights Office database of businesses involved in a — Official answer: We do not comment on individual companies. The new sanctions regime announced by the Foreign Secretary on 8 September is being designed to stop UK economic activity from supporting illegal Israeli settlements. When in force, it will include new designatio...</description>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what steps her Department is taking to develop energy policy and energy support schemes to reflect the additional heating needs of people living with Raynaud’s; and what assessment her Depart — Official answer: The Government recognises that people living with Raynaud’s and other long-term health conditions can face additional energy costs because of the need to keep warm. The Government is taking action to make energy more affordable, including through expandin...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Immigration: Hong Kong</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-12/42837</link>
-      <guid isPermaLink="false">mpcheck-5047-wq-1959517</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Work and Pensions): Bereavement Support Payment</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49956</link>
+      <guid isPermaLink="false">mpcheck-5047-wq-1968345</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether the application for or use of a UK Global Health Insurance Card by a person holding a British National (Overseas) visa with a No Recourse to Public Funds condition would be treated as a rec — Official answer: The UK Global Health Insurance Card is not a public fund for immigration purposes, and British National (Overseas) visa holders, including those with No Recourse to Public Funds, may apply for a card if they can provide evidence that they have a right to ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Health Services: Reciprocal Arrangements</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-12/42836</link>
-      <guid isPermaLink="false">mpcheck-5047-wq-1959516</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether a person living in the UK on a British National (Overseas) visa with a No Recourse to Public Funds condition is eligible to apply for a UK Global Health Insurance Card; and whether applying — Official answer: The UK Global Health Insurance Card is not a public fund for immigration purposes, and British National (Overseas) visa holders, including those with No Recourse to Public Funds, may apply for a card if they can provide evidence that they have a right to ...</description>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what assessment his Department has made of the potential impact of the freezing of rates of Bereavement Support Payment since 2017 on the effectiveness of the programme. — Official answer: The Department’s 2021 evaluation of Bereavement Support Payment found high levels of satisfaction among those surveyed who were claiming Bereavement Support Payment: 97% were satisfied with their overall experience, 96% found the application process easy ...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — James Naish</title>

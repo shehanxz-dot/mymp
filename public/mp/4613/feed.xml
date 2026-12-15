@@ -6,9 +6,57 @@
     <atom:link href="https://mpcheck.uk/mp/4613/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Alex Burghart (Conservative, Brentwood and Ongar): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-4613-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-4613-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-4613-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-4613-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-4613-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-4613-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,124 +90,84 @@
       <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-4613-vote-2519</guid>
+      <title>Written Question (Leader of the House): Cabinet Office: Written Questions</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50122</link>
+      <guid isPermaLink="false">mpcheck-4613-wq-1968937</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 397, Noes 116.</description>
+      <category>Written Questions</category>
+      <description>To Leader of the House: To ask the Leader of the House, if he will make it his policy to ask the Cabinet Office to provide relevant hyperlinks to the information on Plan for Change costs further to the answer of 17 July 2026 to Question 16499 on Cabinet Office: Public Expenditur — Official answer: I have raised this particular question with the Cabinet Office and asked that Ministers write to the Hon. Member on this matter at the earliest opportunity.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-4613-vote-2518</guid>
+      <title>Written Question (Department for Energy Security and Net Zero): Electricity: UK Trade with EU</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50113</link>
+      <guid isPermaLink="false">mpcheck-4613-wq-1968928</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Meat: Ritual Slaughter</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49572</link>
-      <guid isPermaLink="false">mpcheck-4613-wq-1967871</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether the Sanitary and Phytosanitary (SPS) arrangement with the European Union will require changes to practices on the (a) labelling of halal meet or (b) halal practices in relation — Official answer: The UK-EU Sanitary and Phytosanitary Agreement will not require changes to either the labelling of halal meat or halal practices in relation to animal slaughter.</description>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, pursuant to the answer of 2 December 2026, to Question 46087, on Electricity: UK Trade with EU, whether the provision time-based household tariffs will be a legal requirement under the EU Int — Official answer: The details of any UK-EU agreement to participate in the Internal Electricity Market remain subject to ongoing negotiations.Under Article 11 of Directive (EU) 2019/944, Member States must ensure that customers with smart meters can request dynamic electri...</description>
     </item>
     <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Food: Flavourings</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49569</link>
-      <guid isPermaLink="false">mpcheck-4613-wq-1967868</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Defence): Ukraine: Military Aid</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50112</link>
+      <guid isPermaLink="false">mpcheck-4613-wq-1968927</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether the planned transposition of EU Regulation 2026/1739 under EU alignment will prohibit the (i) sale and (ii) marketing of (a) meat-flavoured savoury snacks, sauces and seasoning — Official answer: EU Regulation 2026/1739 introduces restrictions on the use of certain meat-related terms, including &apos;chicken&apos;, &apos;beef&apos; and &apos;bacon&apos;, which are expected to apply in the UK from August 2029. The Regulation does not prohibit the sale of these categories of pro...</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, Pursuant to the answer of 24 November 2026, to Question 44995, on Defence: Expenditure, for what reason is (a) UK support to Ukraine counted towards NATO defence spending targets and (b) UK contributions to EU-ba — Official answer: The UK routinely includes spend relating to operations as NATO defence qualifying spend, which includes direct support to Ukraine.The EU-backed loan scheme does not currently qualify as NATO defence spending as it is a loan and therefore the spend ultimat...</description>
     </item>
     <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Genetically Modified Organisms: UK Trade with EU</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49568</link>
-      <guid isPermaLink="false">mpcheck-4613-wq-1967867</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Treasury): EU Emissions Trading Scheme and UK Emissions Trading Scheme</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50111</link>
+      <guid isPermaLink="false">mpcheck-4613-wq-1968926</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the answer of 1 December 2026 to Question 46943 on Genetically Modified Organisms: UK Trade with EU, whether the decision not to proceed with those regulations is due to th — Official answer: The EU&apos;s NGT regulatory framework applies only to plants. Defra recognises the potential benefits in promoting disease resistance and improving welfare in animals. Defra continues to promote these benefits, working closely with likeminded partners to supp...</description>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, with reference to the Methodology note: assessing the preliminary economic impacts of linking the UK-EU Emission Trading Schemes, May 2025, what the estimated change is in GDP (a) to three decimal places and (b) in — Official answer: Government modelling suggests linking the UK and EU Emissions Trading Schemes (ETS) will provide a +0.1% GDP gain, relative to the baseline of unlinked ETS schemes. We do not judge that three decimal places is an appropriate level of precision, given the ...</description>
     </item>
     <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Food: Overseas Trade</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49565</link>
-      <guid isPermaLink="false">mpcheck-4613-wq-1967864</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Treasury): Electricity: VAT</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50107</link>
+      <guid isPermaLink="false">mpcheck-4613-wq-1968922</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, further to the Methodology Note: Assessing the long-run growth impact of a UK-EU Sanitary and Phytosanitary Measures Agreement, May 2025, what is the estimated effect on (a) the cost o — Official answer: The published Government analysis applies SPS-related trade cost reductions to UK-EU agri-food trade. Non-EU trade adjusts in the model indirectly, in response to changes in the relative costs of trade. Any direct increase in the cost of trading with non-...</description>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, pursuant to the answer of 27 November 2026 to Question 46063 on Electricity: VAT, whether the Government has made a formal request to the EU on reducing VAT on household bills in Northern Ireland; and what the timet — Official answer: The government expects that this VAT relief will apply in Northern Ireland from 1 April 2027. The Windsor Framework provides the relevant legal basis and mechanism for changes to VAT on goods in Northern Ireland, and we are actively progressing this with ...</description>
     </item>
     <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Forests: Northern Ireland</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49564</link>
-      <guid isPermaLink="false">mpcheck-4613-wq-1967863</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Jam: Labelling</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50106</link>
+      <guid isPermaLink="false">mpcheck-4613-wq-1968921</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the answer of 2 December 2026, to Question 46238, on Forests: Northern Ireland, whether there has been an assessment of the Regulatory Costs of alignment with the EU Defore — Official answer: Defra recognises that the EUDR represents a significant change for many businesses. The department is working closely with DAERA to support business preparedness and to ensure Northern Ireland operators have access to clear, consistent information and gui...</description>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the answer of 1 December 2026 to Question 45567 on Jam: Labelling, whether manufacturers in Great Britain who make marmalade for domestic sale and consumption will be requi — Official answer: Manufacturers in Great Britain who make marmalade for domestic sale and consumption are already required to indicate details of the fruit(s) used on the label. The only exception is if they are using terms such as ‘mixed fruit’ or the ‘number of fruits’. ...</description>
     </item>
     <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Packaging: Recycling</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49576</link>
-      <guid isPermaLink="false">mpcheck-4613-wq-1967775</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Agriculture: UK Trade with EU</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50104</link>
+      <guid isPermaLink="false">mpcheck-4613-wq-1968919</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the answer of 1 December 2026, to Question 46237, and of 2 December 2026, to Question 46085, on Food: Packaging, whether her Department&apos;s proposed consultation will (a) exp — Official answer: The Government proposes to consult on potential alignment with Regulation (EU) 2025/40 on packaging and packaging waste in Great Britain. The scope and detail of the consultation, including the approach to alignment, will be set out in due course. Any dec...</description>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether any new criminal offences that will be necessary as a consequence of the EU SPS arrangement. — Official answer: The UK-EU Sanitary and Phytosanitary (SPS) Agreement will require updates to domestic enforcement arrangements, including offences and penalties As set out in the European Partnership Bill&apos;s Delegated Powers Memorandum it is necessary for Regulations made...</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-4613-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-4613-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-4613-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-4613-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 60, Noes 373.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Erasmus+ Programme</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46430</link>
-      <guid isPermaLink="false">mpcheck-4613-wq-1964431</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Education): Youth Mobility Scheme</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45557</link>
+      <guid isPermaLink="false">mpcheck-4613-wq-1963085</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, Pursuant to the answer of 18 November 2026, to Question 41616, on Erasmus+ Programme, what is the timetable for the future negotiations on the cost and scope of participation in the 2028-2034 Erasmus+ programme — Official answer: The future structure of the Erasmus+ programme is currently being discussed internally within the European Union, as part of the legislative process for the 2028-2034 Multiannual Financial Framework. No decisions have yet been made, including on the timet...</description>
+      <description>To Department for Education: To ask the Secretary of State for Education, with reference to the UK-EU Summit package - factsheet and mythbuster, 17 November 2026, whether the (i) Youth Experience Scheme or (ii) tuition fees agreement will require financial contributions from the UK G — Official answer: The Youth Experience Scheme is a new immigration pathway designed for young people to undertake a range of activities including travelling, working and studying abroad. It will not require any financial contributions to UK higher education institutions. Y...</description>
     </item>
     <item>
-      <title>Written Question (Department for Digital, Culture, Media and Sport): Erasmus+ Programme: Press Releases</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41619</link>
-      <guid isPermaLink="false">mpcheck-4613-wq-1958001</guid>
+      <title>Written Question (Cabinet Office): Boston Consulting Group: Contracts</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41607</link>
+      <guid isPermaLink="false">mpcheck-4613-wq-1957989</guid>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, which Minister approved the content and timing of the press release issued by her Department on 7 November entitled Culture Secretary: As we mark Remembrance Sunday, Erasmus+ will give a — Official answer: We do not comment on internal clearance processes.</description>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, if he will publish the total value of a contract with Boston Consulting Group for providing assistance on the Prime Minister&apos;s Ten Year Plan; whether they were appointed through open tendering; and how much has — Official answer: Boston Consulting Group (BCG) was awarded a zero-cost contract via direct award, in accordance with the terms of the Government Commercial Agency Management Consultancy Framework. BCG has resourced the engagement with one consultant at zero cost, and as s...</description>
     </item>
     <item>
-      <title>Written Question (Cabinet Office): Senior Civil Servants: Recruitment</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41617</link>
-      <guid isPermaLink="false">mpcheck-4613-wq-1957999</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Cabinet Office): National School of Government and Public Services: Training</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-27/38550</link>
+      <guid isPermaLink="false">mpcheck-4613-wq-1953840</guid>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, Pursuant to the answer of 19 October 2026, to Question 32022, on Civil Service recruitment, how many and what proportion of the 12,877 jobs that were not open to the public were Senior Civil Service equivalent r — Official answer: Of the 14,469 adverts published on Civil Service Jobs, between 1 January 2026 and 12 October 2026 that were not open to the public, 453 (3.13%) were Senior Civil Service (SCS) roles.The Civil Service Recruitment Framework was amended in May 2022 to ensure...</description>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, with reference to his written ministerial statement of 26 October 2026 on the National School of Government and Public Services, what estimate he has made of the annual savings from bringing civil service learni — Official answer: The creation of the National School of Government and Public Administration supports the government&apos;s wider commitment to deliver £2 billion in administrative savings across the Civil Service.We have published a theory of change for the National School an...</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Alex Burghart</title>
@@ -184,14 +192,6 @@
       <pubDate>Mon, 07 Sep 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £2,000.00 — David Robert Meller - £2,000.00</description>
-    </item>
-    <item>
-      <title>Written Question (Women and Equalities): Bank Notes: Design</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/21333</link>
-      <guid isPermaLink="false">mpcheck-4613-wq-1931781</guid>
-      <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Women and Equalities: To ask the Minister for Women and Equalities, pursuant to the answer of 22 July 2026, to Question 16971, on Bank Notes: Design, if she will place in the Library a copy of the 4 August 2025 correspondence, reference TO2025/12527, released under the Freedom — Official answer: In line with consecutive governments, it is not normal practice to place official-level letters in the Library of the House of Commons. There has been no engagement between Equalities Ministers and the Bank of England on banknote design and imagery. Offic...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Alex Burghart</title>
@@ -224,14 +224,6 @@
       <pubDate>Wed, 11 Feb 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>International visit to France between 15 January 2026 and 17 January 2026 (Attending the Franco-British Colloque 2026 at the Trianon Palace, Versailles, a private forum for facilitating closer and more effective engagement between the UK and France.)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Alex Burghart</title>
-      <link>https://members.parliament.uk/member/4613/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4613-interest-13740</guid>
-      <pubDate>Tue, 04 Nov 2025 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £2,302.00 — Cliveden Literary Festival - £2,302.00 (Two nights stay for me and my wife and two children at the Literary Festival at which I was speaking (includes dinner both nights))</description>
     </item>
     <item>
       <title>Register of Interests (Employment and earnings) — Alex Burghart</title>

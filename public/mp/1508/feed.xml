@@ -6,9 +6,113 @@
     <atom:link href="https://mpcheck.uk/mp/1508/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Sir Geoffrey Cox (Conservative, Torridge and Tavistock): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-1508-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-1508-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-1508-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Electricity Interconnectors: Xlinks Morocco-UK Power Project</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52102</link>
+      <guid isPermaLink="false">mpcheck-1508-wq-1971489</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, whether the National Energy System Operator has completed its reassessment under the connections reform process of the two interconnector connection agreements held by Xlinks 1 Ltd at Alverdi</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Data Centres: National Grid</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52101</link>
+      <guid isPermaLink="false">mpcheck-1508-wq-1971488</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, whether eligibility for strategic prioritisation of electricity transmission connections for data centres is dependent upon the proposed development being consented to under the Planning Act</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Electricity Interconnectors: Xlinks Morocco-UK Power Project</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52100</link>
+      <guid isPermaLink="false">mpcheck-1508-wq-1971487</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, whether ministers or officials in her Department have held discussions with Xlinks or the National Energy System Operator concerning the modification of the existing Morocco–UK interconnector</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Data Centres: Devon</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52099</link>
+      <guid isPermaLink="false">mpcheck-1508-wq-1971486</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, whether the proposed Devon Data Campus at Alverdiscott has been nominated for consideration for strategic prioritisation under the Connections Accelerator Service.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Electricity: National Grid</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52098</link>
+      <guid isPermaLink="false">mpcheck-1508-wq-1971485</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, when she expects to publish the identities of the first projects selected for strategic prioritisation of electricity transmission connections.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Electricity: National Grid</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52097</link>
+      <guid isPermaLink="false">mpcheck-1508-wq-1971484</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, when she intends to publish the Strategic Framework for the Connections Accelerator Service.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): AI Growth Zones: North Devon</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52096</link>
+      <guid isPermaLink="false">mpcheck-1508-wq-1971483</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, whether any further application for AI Growth Zone designation in respect of land at or near Alverdiscott, North Devon, has been received following the unsuccessful application sub</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-1508-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-1508-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-1508-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,52 +146,28 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-1508-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 397, Noes 116.</description>
+      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Sir Geoffrey Cox</title>
+      <link>https://members.parliament.uk/member/1508/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-1508-interest-17646</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £60,000.00 — Payment received on 01 November 2026 - £60,000.00</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-1508-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 116, Noes 400.</description>
+      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Sir Geoffrey Cox</title>
+      <link>https://members.parliament.uk/member/1508/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-1508-interest-17645</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £11,050.00 — Payment received on 01 November 2026 - £11,050.00</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-1508-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-1508-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-1508-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-1508-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 60, Noes 373.</description>
+      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Sir Geoffrey Cox</title>
+      <link>https://members.parliament.uk/member/1508/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-1508-interest-17644</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £17,226.72 — Payment received on 01 November 2026 - £17,226.72</description>
     </item>
     <item>
       <title>Register of Interests (Employment and earnings - Ad hoc payments) — Sir Geoffrey Cox</title>
@@ -168,30 +248,6 @@
       <pubDate>Mon, 24 Aug 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £27,500.00 — Payment received on 31 July 2026 - £27,500.00</description>
-    </item>
-    <item>
-      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Sir Geoffrey Cox</title>
-      <link>https://members.parliament.uk/member/1508/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-1508-interest-16825</guid>
-      <pubDate>Mon, 24 Aug 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £3,000.00 — Payment received on 31 July 2026 - £3,000.00</description>
-    </item>
-    <item>
-      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Sir Geoffrey Cox</title>
-      <link>https://members.parliament.uk/member/1508/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-1508-interest-16824</guid>
-      <pubDate>Mon, 24 Aug 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £11,050.00 — Payment received on 31 July 2026 - £11,050.00</description>
-    </item>
-    <item>
-      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Sir Geoffrey Cox</title>
-      <link>https://members.parliament.uk/member/1508/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-1508-interest-16725</guid>
-      <pubDate>Sun, 09 Aug 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £55,000.00 — Payment received on 15 July 2026 - £55,000.00</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Sir Geoffrey Cox</title>

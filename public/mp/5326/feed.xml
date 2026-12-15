@@ -6,9 +6,57 @@
     <atom:link href="https://mpcheck.uk/mp/5326/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Edward Morello (Liberal Democrat, West Dorset): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5326-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5326-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5326-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5326-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5326-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5326-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,132 +90,92 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5326-vote-2519</guid>
+      <title>Written Question (Ministry of Defence): Military Bases: Staff</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50325</link>
+      <guid isPermaLink="false">mpcheck-5326-wq-1969258</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 397, Noes 116.</description>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what timescales will apply to any requirement for affected Army Caretakers to vacate tied accommodation. — Official answer: The Army is consulting recognised trade unions on a proposal to replace the Army Caretaker Review’s estate-wide timetable with site-by-site decisions. If adopted, there would be no common date for ending employment or leaving Service Family Accommodation ...</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5326-vote-2518</guid>
+      <title>Written Question (Ministry of Defence): Military Bases: Staff</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50324</link>
+      <guid isPermaLink="false">mpcheck-5326-wq-1969257</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5326-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5326-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5326-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5326-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 60, Noes 373.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Fisheries: Crime</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47697</link>
-      <guid isPermaLink="false">mpcheck-5326-wq-1965675</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what research and funding her Department has undertaken into improving satellite surveillance and vessel monitoring to detect illegal fishing activity on the high seas; and what assess — Official answer: Defra does not fund or undertake research specifically aimed at improving surveillance on the high seas. Through the FCDO’s Blue Belt Programme, the Marine Management Organisation (MMO) undertakes risk-based surveillance of maritime activity in and around...</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what support he plans to provide to Army Caretakers required to leave (a) Service Family Accommodation and (b) tied accommodation. — Official answer: The Army is consulting recognised trade unions on a proposal to replace the Army Caretaker Review’s estate-wide timetable with site-by-site decisions. If adopted, there would be no common date for ending employment or leaving Service Family Accommodation ...</description>
     </item>
     <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Fisheries: Crime</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47695</link>
-      <guid isPermaLink="false">mpcheck-5326-wq-1965673</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Defence): Military Bases: Staff</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50322</link>
+      <guid isPermaLink="false">mpcheck-5326-wq-1969255</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what steps she is taking to support new technology to stop illegal fishing. — Official answer: Defra supports both new and established monitoring technologies, alongside other control and enforcement measures, as part of our wider approach to delivering sustainable fisheries. MMO monitors all fishing vessels over 12m operating in UK waters through ...</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what redeployment opportunities will be available to employees affected by the Army Caretaker Review. — Official answer: The Army is consulting recognised trade unions on a proposal to replace the Army Caretaker Review’s estate-wide timetable with site-by-site decisions. If adopted, there would be no common date for ending employment or leaving Service Family Accommodation ...</description>
     </item>
     <item>
-      <title>Written Question (Department for Energy Security and Net Zero): Carbon Capture and Storage: Government Assistance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47693</link>
-      <guid isPermaLink="false">mpcheck-5326-wq-1965671</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Work and Pensions): AEA Group: Workplace Pensions</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50342</link>
+      <guid isPermaLink="false">mpcheck-5326-wq-1969175</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, with reference to her Department’s response to the consultation on Voluntary carbon and nature markets: raising integrity, published on 12 November 2026, what assessment she has made of the p — Official answer: The Greenhouse Gas Removals (GGR) Business Model is a central pillar of our strategy to kickstart the engineered GGRs industry in the UK, providing revenue support to stimulate investment while helping to build a sustainable, market-led sector. The UK gov...</description>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what recent assessment his Department has made of the AEA Technology pension scheme and the adequacy of support available to its members. — Official answer: In reference to the adequacy of support available to AEA Technology (AEAT) members, I refer the hon. Member to the answer I gave on 17 March 2026 to Question 119130 Written questions and answers - Written questions, answers and statements - UK Parliament....</description>
     </item>
     <item>
-      <title>Written Question (Cabinet Office): Department for Environment, Food and Rural Affairs: Public Control Taskforce</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47692</link>
-      <guid isPermaLink="false">mpcheck-5326-wq-1965670</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Work and Pensions): AEA Group: Workplace Pensions</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50341</link>
+      <guid isPermaLink="false">mpcheck-5326-wq-1969174</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, who sits on the public control taskforce; and how often it meets. — Official answer: The Taskforce is being driven forward by the First Secretary of State, Louise Haigh and is made up of expert civil servants from across government. The Taskforce is committed to hearing from diverse perspectives and is drawing on wider expertise across ce...</description>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what recent discussions his Department has had with the trustees of the AEA Technology pension scheme on support for its members. — Official answer: In reference to the adequacy of support available to AEA Technology (AEAT) members, I refer the hon. Member to the answer I gave on 17 March 2026 to Question 119130 Written questions and answers - Written questions, answers and statements - UK Parliament....</description>
     </item>
     <item>
-      <title>Written Question (Cabinet Office): Water Companies</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47691</link>
-      <guid isPermaLink="false">mpcheck-5326-wq-1965669</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Education): Students: Transport</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50336</link>
+      <guid isPermaLink="false">mpcheck-5326-wq-1969169</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, whether the public control taskforce is engaging with external stakeholders to inform its decision making process. — Official answer: The Government is clear that consumers and businesses have a right to expect our essential services to be affordable and accountable. The Public Control Taskforce is exploring how greater public control can ensure our essential services - housing, water, ...</description>
+      <description>To Department for Education: To ask the Secretary of State for Education, what steps she is taking to improve post-16 transport provision in West Dorset. — Official answer: The department recognises that travel costs can be greater for students in some rural areas. This is one of the reasons for the 16 to 19 Bursary Fund, to help meet individual transport costs: https://www.gov.uk/1619-bursary-fund.Local authorities are not ...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Water: Standards</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47687</link>
-      <guid isPermaLink="false">mpcheck-5326-wq-1965665</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Education): Students: Transport</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50335</link>
+      <guid isPermaLink="false">mpcheck-5326-wq-1969168</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether the Bathing Water Designation Regulations, including proposed Wider Reforms are being considered as part of the Public Health Taskforce. — Official answer: I refer the Hon. Member to the answer provided on provided on 19 November in response to Question HL5321.</description>
+      <description>To Department for Education: To ask the Secretary of State for Education, what financial support her Department provides to post-16 students in West Dorset who face high transport costs. — Official answer: The department recognises that travel costs can be greater for students in some rural areas. This is one of the reasons for the 16 to 19 Bursary Fund, to help meet individual transport costs: https://www.gov.uk/1619-bursary-fund.Local authorities are not ...</description>
     </item>
     <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Blue Belt Programme: Finance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47709</link>
-      <guid isPermaLink="false">mpcheck-5326-wq-1965637</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Defence): Military Bases: Staff</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50327</link>
+      <guid isPermaLink="false">mpcheck-5326-wq-1969161</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, how much funding has been allocated to the Blue Belt Programme in each of the last five financial years. — Official answer: Allocations to the Blue Belt Programme comprised £8 million per annum in each of 2022/23, 2023/24 and 2024/25 and £8.5 million per annum in each of 2025/26 and 2026/27.</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, how will (a) length of service, (b) skills and (c) experience be considered as part of the redeployment process for affected Army Caretakers. — Official answer: The Army is consulting recognised trade unions on a proposal to replace the Army Caretaker Review’s estate-wide timetable with site-by-site decisions. If adopted, there would be no common date for ending employment or leaving Service Family Accommodation ...</description>
     </item>
     <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Darwin Plus: Finance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47708</link>
-      <guid isPermaLink="false">mpcheck-5326-wq-1965636</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Defence): Military Bases: Staff</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50328</link>
+      <guid isPermaLink="false">mpcheck-5326-wq-1969160</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, how many projects have received funding through Darwin Plus in each of the last five financial years. — Official answer: Annual reviews of Darwin Plus have been undertaken since 2022, with the programme consistently receiving ratings of A to A+, reflecting strong delivery against its biodiversity objectives. An independent evaluation is underway and expected to conclude in ...</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what financial support, redundancy terms or compensation arrangements will be available to Army Caretakers impacted by the proposed changes. — Official answer: The Army is consulting recognised trade unions on a proposal to replace the Army Caretaker Review’s estate-wide timetable with site-by-site decisions. If adopted, there would be no common date for ending employment or leaving Service Family Accommodation ...</description>
     </item>
     <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): British Overseas Territories: Darwin Plus</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47706</link>
-      <guid isPermaLink="false">mpcheck-5326-wq-1965634</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Defence): Military Bases: Staff</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50326</link>
+      <guid isPermaLink="false">mpcheck-5326-wq-1969159</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of the effectiveness of Darwin Plus projects in protecting biodiversity in the UK Overseas Territories. — Official answer: Annual reviews of Darwin Plus have been undertaken since 2022, with the programme consistently receiving ratings of A to A+, reflecting strong delivery against its biodiversity objectives. An independent evaluation is underway and expected to conclude in ...</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, whether relocation assistance will be available to Army Caretakers offered alternative employment at a different location. — Official answer: The Army is consulting recognised trade unions on a proposal to replace the Army Caretaker Review’s estate-wide timetable with site-by-site decisions. If adopted, there would be no common date for ending employment or leaving Service Family Accommodation ...</description>
     </item>
     <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Fisheries: Crime</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47698</link>
-      <guid isPermaLink="false">mpcheck-5326-wq-1965626</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what her Department&apos;s latest estimate is of Illegal, Unmonitored and Unregulated Fishing in UK waters; and what methodology is used to obtain that data. — Official answer: The term Illegal, Unreported and Unregulated Fishing encompasses a wide variety of activities and, by its nature, the level of occurrence is difficult to assess. Fishing enforcement is a devolved matter but, in English waters, the Marine Management Organi...</description>
+      <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Edward Morello</title>
+      <link>https://members.parliament.uk/member/5326/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5326-interest-17648</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £352.00 — Rugby Football Union (RFU) - £352.00 (Tickets to England vs New Zealand at Twickenham Stadium on for myself and my son.)</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Edward Morello</title>

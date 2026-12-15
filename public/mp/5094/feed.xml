@@ -6,9 +6,57 @@
     <atom:link href="https://mpcheck.uk/mp/5094/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Ms Julie Minns (Labour, Carlisle): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5094-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5094-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5094-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5094-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5094-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5094-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,132 +90,84 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5094-vote-2519</guid>
+      <title>Written Question (Department for Energy Security and Net Zero): Energy Performance Certificates: Private Rented Housing</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50272</link>
+      <guid isPermaLink="false">mpcheck-5094-wq-1969305</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 397, Noes 116.</description>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what guidance her Department has provided to landlords of older or hard-to-treat privately rented properties who are unable to achieve EPC C by 2030 within the £10,000 cost cap; and what step — Official answer: Government remains committed to working with stakeholders including landlords, enforcement authorities, tenants, and others with an interest in the domestic private rented sector to develop guidance and support compliance. We expect to start publishing gu...</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5094-vote-2518</guid>
+      <title>Written Question (Department for Energy Security and Net Zero): Energy Performance Certificates: Private Rented Housing</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50271</link>
+      <guid isPermaLink="false">mpcheck-5094-wq-1969304</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 116, Noes 400.</description>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what estimate her Department has made of the number of tenants who may be required to leave their homes as a consequence of landlords selling properties that cannot achieve EPC C by 2030 with — Official answer: The government response was accompanied by the Department’s impact assessment which is available at: www.gov.uk/government/consultations/improving-the-energy-performance-of-privately-rented-homes-2025-update/outcome/improving-the-energy-performance-of-pri...</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5094-vote-2517</guid>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Game: Birds</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50101</link>
+      <guid isPermaLink="false">mpcheck-5094-wq-1968916</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what timetable her Department has set for the independent (a) external review of evidence on gamebird release and shooting and (b) assessment of the economic value of the gamebird sect — Official answer: The evidence received during the Call for Evidence, which closed on 1 November, will be reviewed by independent experts appointed by Professor Anjali Goswami, Defra’s Chief Scientific Advisor. The economic assessment will be carried out by Frontier Econom...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Game: Birds</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50100</link>
+      <guid isPermaLink="false">mpcheck-5094-wq-1968915</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what steps she plans to take following the Call for Evidence on gamebird rearing, release and shooting. — Official answer: The evidence submitted to the Call for Evidence will be carefully reviewed, including by an independent external panel.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Post Offices</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49801</link>
+      <guid isPermaLink="false">mpcheck-5094-wq-1968490</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what the number of Post Office branches was on (a) 1 January 2026 and (b) the most recent date for which figures are available. — Official answer: The Government is committed to maintaining a nationwide Post Office network of at least 11,500 branches.Change in a network of this size is inevitable, with branches closing and new ones opening. The Government expects Post Office to adapt to changes in t...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Post Offices: Closures</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49800</link>
+      <guid isPermaLink="false">mpcheck-5094-wq-1968489</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what estimate he has made of the number of Post Office branches that would need to close before the Post Office network no longer met the minimum requirement of 11,500 branches. — Official answer: The Government is committed to maintaining a nationwide Post Office network of at least 11,500 branches.Change in a network of this size is inevitable, with branches closing and new ones opening. The Government expects Post Office to adapt to changes in t...</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Visitor Levy: Charities</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49330</link>
+      <guid isPermaLink="false">mpcheck-5094-wq-1968029</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 250, Noes 84.</description>
+      <category>Written Questions</category>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what assessment has been made of the potential effect of the Visitor Levy (England) Bill on the affordability of Scout camps, Guide camps, school residential visits, and outdoor — Official answer: The impacts of a visitor levy will depend on choices made by local leaders, which is why strategic authorities will need to consider the impacts before introducing a levy as part of the local consultation. Strategic authorities will also have the option t...</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5094-vote-2516</guid>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Visitor Levy: Charities</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49329</link>
+      <guid isPermaLink="false">mpcheck-5094-wq-1968028</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5094-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5094-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 60, Noes 373.</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Dental Services: Contracts</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46536</link>
-      <guid isPermaLink="false">mpcheck-5094-wq-1964363</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what plans the Department has to launch the formal consultation on NHS dental contract reform. — Official answer: Any plans for future departmental publications and consultations will be set out to Parliament in the usual way in due course.</description>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, whether she has assessed the potential impact of the application of visitor levies to charitable youth residential activities on levels of tax on organisations delivering public — Official answer: The impacts of the visitor levy will be determined by local decisions. Strategic authorities will be required to undertake a local impact assessment before introducing a levy and will have the option to exempt certain types of accommodation in their areas...</description>
     </item>
     <item>
-      <title>Written Question (Department for Education): Care Leavers and Children in Care</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-12/42797</link>
-      <guid isPermaLink="false">mpcheck-5094-wq-1959477</guid>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Visitor Levy: Charities</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49327</link>
+      <guid isPermaLink="false">mpcheck-5094-wq-1968026</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, whether the Government has undertaken an impact assessment of the potential effect of the Visitor Levy (England) Bill on the charitable sector. — Official answer: The Government has considered a range of evidence on the potential effects of the visitor levy, but the real-world impacts will be determined by local decisions. Strategic authorities will be required to undertake a local impact assessment reflecting the ...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Motorcycles: Registration</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-12/42687</link>
+      <guid isPermaLink="false">mpcheck-5094-wq-1959367</guid>
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, whether her Department collects information on instances where looked after children or care leavers have been unable to access local authority services because their responsible local authority is located else — Official answer: The department does not collect data on instances where looked after children or care leavers have been unable to access local authority services because their responsible authority is located elsewhere.Under the Children Act 1989, the responsible authori...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Care Leavers and Children in Care</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-12/42796</link>
-      <guid isPermaLink="false">mpcheck-5094-wq-1959476</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what guidance her Department provides to local authorities on access to local authority services for looked after children and care leavers residing in their area whose responsible local authority is elsewhere. — Official answer: Under the Children Act 1989, the responsible authority retains its statutory duties regardless of where the child or young person lives. Host authorities may also have duties, depending on individual circumstances, such as specific safeguarding requiremen...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Electric Bicycles: Registration</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-12/42688</link>
-      <guid isPermaLink="false">mpcheck-5094-wq-1959368</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, what assessment she has made of the potential merits of bringing electrically assisted pedal cycles that do not comply with the Electrically Assisted Pedal Cycles Regulations within the vehicle registration req — Official answer: My Department does not consider such an assessment to be necessary. This is because e-bikes that do not comply with the Electrically Assisted Pedal Cycle Regulations are motor vehicles and must therefore have a registered keeper (as well as being taxed an...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Care Leavers and Children in Care</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-12/42686</link>
-      <guid isPermaLink="false">mpcheck-5094-wq-1959366</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, whether a local authority or service provider may refuse support to a looked after child or care leaver solely on the basis that their responsible local authority is located elsewhere. — Official answer: Under the Children Act 1989, the responsible authority retains its statutory duties regardless of where the child or young person lives. Host authorities may also have duties, depending on individual circumstances, such as specific safeguarding requiremen...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Children in Care: Mental Health Services</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-12/42684</link>
-      <guid isPermaLink="false">mpcheck-5094-wq-1959364</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what assessment she has made of whether looked after children and care leavers who are living outside the area of their responsible local authority face barriers in accessing mental health services in the area — Official answer: The department recognises that children in care and care leavers can face barriers to accessing timely mental health support, and that out-of-area placements can create additional challenges, including disruption to healthcare and established support netw...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Electric Bicycles and Electric Scooters: Sales</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-11/42356</link>
-      <guid isPermaLink="false">mpcheck-5094-wq-1958878</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, whether the cross-Government ministerial group on e-bikes and e-scooters will consider restrictions on the sale of e-bikes that fall outside the class prescribed under the Electrically Assisted Pedal Cycles Reg — Official answer: The Government is considering a range of issues relating to e-bikes that do not comply with the Electrically Assisted Pedal Cycles Regulations. Any specific actions agreed by the cross-Government ministerial group on e-bikes will be shared in due course. ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Electric Bicycles and Electric Scooters: Safety</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-11/42355</link>
-      <guid isPermaLink="false">mpcheck-5094-wq-1958877</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, when his Department plans to publish its response to the consultation on the UK’s new product safety framework, which closed on 23 June 2026; and whether that response will include — Official answer: The Government&apos;s consultation on the product safety framework set out proposals for reform, including strengthened responsibilities for online marketplaces. It also sought views on the need for further action in relation to lithium-ion batteries and their...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Property Management Companies: Audit</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-11/42207</link>
-      <guid isPermaLink="false">mpcheck-5094-wq-1958728</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment the Government has made of the financial impact on leaseholders and residents in small non-profit management companies when a shareholder exercises the right under — Official answer: The Government is not aware of significant issues with the operation of section 476 for resident-managed or right-to-manage companies. So, no assessments have been undertaken of the type described. The Government&apos;s consultation on Modernising Corporate Re...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Companies: Audit</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-11/42206</link>
-      <guid isPermaLink="false">mpcheck-5094-wq-1958727</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, whether his Department has considered introducing an alternative to a full statutory audit for companies that qualify for audit exemption when a request is made under section 476 o — Official answer: The Government is not aware of significant issues with the operation of section 476 for resident-managed or right-to-manage companies. So, no assessments have been undertaken of the type described. The Government&apos;s consultation on Modernising Corporate Re...</description>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what assessment she has made of the potential merits of amending the Vehicle Excise and Registration Act 1994 to require off-road motorcycles to be registered with the DVLA and have a registered keeper recorded — Official answer: Off-road motorcycles in this context would be, for example, scrambler or motorcross bikes. If used off-road, the Driver and Vehicle Licensing Agency (DLVA) operate a voluntary registration scheme for such vehicles and details are stored in the DVLA databa...</description>
     </item>
     <item>
       <title>Register of Interests (Gifts and benefits from sources outside the UK) — Ms Julie Minns</title>

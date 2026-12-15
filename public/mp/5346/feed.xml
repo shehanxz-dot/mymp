@@ -6,9 +6,105 @@
     <atom:link href="https://mpcheck.uk/mp/5346/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Calum Miller (Liberal Democrat, Bicester and Woodstock): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5346-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5346-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5346-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Asylum: MOD Bicester</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51661</link>
+      <guid isPermaLink="false">mpcheck-5346-wq-1970911</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, whether Oxfordshire Fire and Rescue Service has been consulted the detailed Fire Safety and Emergency Access Strategy for MOD Bicester Site A. — Official answer: Oxfordshire Fire and Rescue Service is not a statutory consultee under the Town and Country Planning (Crown Development) (Urgent Applications) (Procedure) (England) Order 2025. As such, consultation was not required under that Order. However, the Service ...</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Asylum: MOD Bicester</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51658</link>
+      <guid isPermaLink="false">mpcheck-5346-wq-1970908</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, whether NISTA has been consulted regarding the proposal by the Home Office for an asylum centre at MOD Bicester. — Official answer: The site is subject to review by NISTA as part of its wider scrutiny of the Asylum Accommodation Programme (AAP), through its governance of the Government Major Projects Portfolio (GMPP); and therefore benefits from independent oversight. HM Treasury and ...</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): Health Services: MOD Bicester</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51098</link>
+      <guid isPermaLink="false">mpcheck-5346-wq-1970310</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what estimate NHS Thames Valley Integrated Care Board has made of the additional demand on local (a) GP services, (b) urgent and emergency care and (c) mental health services not met by on-site car — Official answer: The information in question is not held by the Department. Integrated care boards have delegated responsibility for planning and commissioning healthcare services.I refer the Hon Member to the answers provided on 18 November to Question 43249 and on 25 No...</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Asylum: MOD Bicester</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51097</link>
+      <guid isPermaLink="false">mpcheck-5346-wq-1970309</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, with reference to the Answer of 18 November 2026 to Question 43250 and the oral answer of 7 December 2026 on asylum hotels, which funding mechanism her Department will use to pay for the additional ne — Official answer: No additional policing funding has yet been agreed specifically for MOD Bicester Site A.The Home Office has an established police grant funding process through which Police and Crime Commissioners may apply for financial support towards additional operati...</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Asylum: MOD Bicester</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51096</link>
+      <guid isPermaLink="false">mpcheck-5346-wq-1970308</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, which alternative accommodation models and sites were used as comparators in the value for money assessment of the proposal to use MOD Bicester Site A for asylum accommodation. — Official answer: No final decision has been made on whether to use MOD Bicester Site A for asylum accommodation.Value for money is being assessed through the Department&apos;s business case and assurance processes. This includes consideration of alternative accommodation optio...</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Asylum: MOD Bicester</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51095</link>
+      <guid isPermaLink="false">mpcheck-5346-wq-1970307</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, whether the full business case for asylum accommodation at MOD Bicester Site A has been submitted for approval. — Official answer: The business case for MOD Bicester Site A has been submitted and is progressing through the Department&apos;s governance and approval processes.Further detailed design work, cost assurance and the necessary approvals are required before any final decision is t...</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5346-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5346-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5346-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,60 +138,20 @@
       <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5346-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 397, Noes 116.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5346-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5346-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5346-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5346-vote-2515</guid>
+      <title>Register of Interests (Visits outside the UK) — Calum Miller</title>
+      <link>https://members.parliament.uk/member/5346/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5346-interest-17722</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 62, Noes 285.</description>
+      <category>Declared Interests</category>
+      <description>International visit to Germany between 04 November 2026 and 06 November 2026 (Guest Programme of the Federal Republic of Germany on “Hybrid Threats&quot;)</description>
     </item>
     <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5346-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 60, Noes 373.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Artificial Intelligence: China</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46778</link>
-      <guid isPermaLink="false">mpcheck-5346-wq-1964104</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Foreign, Commonwealth and Development Office): USA: Nvidia</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48421</link>
+      <guid isPermaLink="false">mpcheck-5346-wq-1966636</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment he has made of the potential risk of advanced AI chips being diverted to China through third countries in breach of UK export controls; and what assessment he has m — Official answer: The Government recognises the diversion risks around semiconductors and other advanced technology. The UK maintains robust export controls, including end-use controls, and considers the risk of diversion in export licence decisions. China is subject to th...</description>
+      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether (a) he, (b) the Prime Minister, (c) the Ambassador to the United States of America, (d) Ministers and (e) officials had discussions with their American counterparts o — Official answer: Ministers and officials regularly engage their United States counterparts on a wide range of issues relating to our bilateral relationship, including technology, artificial intelligence, economic security and the semiconductor sector.The United States is ...</description>
     </item>
     <item>
       <title>Written Question (Department for Business, Innovation, Science and Trade): NVIDIA</title>
@@ -120,54 +176,6 @@
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, whether his Department were informed of concerns held by other governments on the relationship between Jensen Huang and Megaspeed International prior to 29 October 2026. — Official answer: The Government does not comment on confidential communications with international partners. The Government keeps national security implications under review and will take action where necessary to protect UK interests.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Jensen Huang</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46832</link>
-      <guid isPermaLink="false">mpcheck-5346-wq-1964021</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, whether he has made an assessment of the potential impact of Jensen Huang&apos;s reinstatement on national security. — Official answer: The government does not comment on the actions of a private company board. The government keeps national security implications under review and will take action where necessary to protect UK interests.</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Asylum: MOD Bicester</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45092</link>
-      <guid isPermaLink="false">mpcheck-5346-wq-1962299</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, pursuant to the Answer of 18 November 2026 to Question 43253, what provisional cost estimates and contingency allowances are currently being used in the business case for (a) contaminated land remedia — Official answer: No final decision has been made on whether to use MoD Bicester for asylum accommodation.Further investigation, design and assurance work remains ongoing to determine the detailed remediation and mitigation requirements.While provisional assumptions are be...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Asylum: MOD Bicester</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45091</link>
-      <guid isPermaLink="false">mpcheck-5346-wq-1962298</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, pursuant to the Answer of 18 November 2026 to Question 43249, whether she plans to require an agreement with NHS Thames Valley Integrated Care Board covering additional healthcare capacity and funding — Official answer: No final decision has been made on whether to use MoD Bicester for asylum accommodation.The Home Office continues to work with the NHS and local partners to develop the healthcare model for the proposed site. Before any phase is occupied, appropriate heal...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Asylum: MOD Bicester</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45090</link>
-      <guid isPermaLink="false">mpcheck-5346-wq-1962297</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, with reference to the Answer of 18 November 2026 to Question 42425, what alternative arrangements are planned to provide (a) water and (b) electricity to the proposed asylum accommodation at Site A; a — Official answer: No final decision has been made on whether to use MoD Bicester for asylum accommodation.Options for providing the necessary water and electricity infrastructure have been identified through the site assessment and planning processes and are being develope...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Asylum: MOD Bicester</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45089</link>
-      <guid isPermaLink="false">mpcheck-5346-wq-1962296</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, which procurement routes have been used to commission work for the proposed asylum accommodation at Site A of MOD Bicester; and what independent cost assessment or benchmarking has been undertaken to — Official answer: No final decision has been made on whether to use MoD Bicester for asylum accommodation.The Stage 1 design contract at MoD Bicester was awarded following a competitive tender process under the Government Commercial Agency Offsite Construction Solutions (R...</description>
-    </item>
-    <item>
-      <title>Written Question (Cabinet Office): Cabinet Office: Written Questions</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-11/42399</link>
-      <guid isPermaLink="false">mpcheck-5346-wq-1958921</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, when she plans to answer Question 26825 tabled by the hon. Member for Bicester and Woodstock on 2 September 2026. — Official answer: The response to Question 26825 was answered on 11 November 2026.</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Calum Miller</title>
@@ -248,14 +256,6 @@
       <pubDate>Thu, 19 Feb 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £5,000.00 — Jonathan Conibear - £5,000.00 (Donation to cover the cost of the MP Annual Report)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Calum Miller</title>
-      <link>https://members.parliament.uk/member/5346/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5346-interest-14338</guid>
-      <pubDate>Thu, 15 Jan 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Ambassador for a local charity in my constituency, Alexandra House of Joy. This is an unpaid role.</description>
     </item>
   </channel>
 </rss>

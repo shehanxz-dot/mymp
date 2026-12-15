@@ -6,9 +6,89 @@
     <atom:link href="https://mpcheck.uk/mp/4510/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Helen Hayes (Labour, Dulwich and West Norwood): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-4510-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-4510-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-4510-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-4510-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-4510-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-4510-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Motor Vehicles: Exhaust Emissions</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50731</link>
+      <guid isPermaLink="false">mpcheck-4510-wq-1969412</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what discussions she has had with the Secretary of State for Environment, Food and Rural Affairs on the potential impact of changes to the zero emission vehicle mandate on Government air quality targets. — Official answer: The transition to zero emission vehicles (ZEV) will deliver significant environmental benefits across the UK, including reduced air and noise pollution. We are considering the evidence received through our consultation on the ZEV mandate review and contin...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Motor Vehicles: Exhaust Emissions</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50730</link>
+      <guid isPermaLink="false">mpcheck-4510-wq-1969411</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what assessment she has made of the potential impact of changes to the zero emission vehicle mandate on roadside air pollution in urban areas, including near schools. — Official answer: The transition to zero emission vehicles (ZEV) will deliver significant environmental benefits across the UK, including reduced air and noise pollution. We are considering the evidence received through our consultation on the ZEV mandate review and contin...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Motor Vehicles: Exhaust Emissions</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50728</link>
+      <guid isPermaLink="false">mpcheck-4510-wq-1969409</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what discussions she has had with the Secretary of State for Health and Social Care on the potential impact of changes to the zero emission vehicle mandate on public health, including hospital admissions and li — Official answer: The transition to zero emission vehicles (ZEV) will deliver significant environmental benefits across the UK, including reduced air and noise pollution. We are considering the evidence received through our consultation on the ZEV mandate review and contin...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Motor Vehicles: Exhaust Emissions</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50727</link>
+      <guid isPermaLink="false">mpcheck-4510-wq-1969408</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what assessment she has made of the potential impact of each option in the review of the zero emission vehicle mandate on air quality; and if she will publish any such assessment alongside the Government&apos;s resp — Official answer: The transition to zero emission vehicles (ZEV) will deliver significant environmental benefits across the UK, including reduced air and noise pollution. We are considering the evidence received through our consultation on the ZEV mandate review and contin...</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,52 +122,12 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-4510-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 397, Noes 116.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-4510-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-4510-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-4510-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-4510-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-4510-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 60, Noes 373.</description>
+      <title>Written Question (Foreign, Commonwealth and Development Office): Gaza: Humanitarian Aid</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48143</link>
+      <guid isPermaLink="false">mpcheck-4510-wq-1966924</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, with reference to the joint statement on Gaza of 15 November by the Foreign Ministers of Australia, Canada, Italy and the UK, what steps his Department is taking to help ensu — Official answer: The UK continues to press the Government of Israel to ease excessive restrictions and allow immediate, rapid and unimpeded humanitarian access to Gaza. We reject any action that restricts humanitarian space and limits access to experienced organisations w...</description>
     </item>
     <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Homelessness: Pets</title>
@@ -130,60 +170,12 @@
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what plans she has to insource more NHS services. — Official answer: The Government’s insourcing strategy was published on 17 June, and is available at the following link:https://www.gov.uk/government/publications/ppn-024-the-public-interest-test-and-insourcing-strategyThis Procurement Policy Note (PPN) applies only to cen...</description>
     </item>
     <item>
-      <title>Written Question (Department for Work and Pensions): Paternity Leave and Parental Pay</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46747</link>
-      <guid isPermaLink="false">mpcheck-4510-wq-1964073</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, when the Parental Leave and Pay Review will conclude. — Official answer: The Review will conclude in early 2027 with a set of findings in which the Government will outline next steps for taking any potential reforms forward.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Teachers: Performance Appraisal</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/46362</link>
-      <guid isPermaLink="false">mpcheck-4510-wq-1963339</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, pursuant to the Answer of 2 June 2026 to Question 3783, whether her Department plans to collect and publish anonymised national data on the use and outcomes of teacher support plans, including subsequent resign — Official answer: The department has no plans to collect and publish anonymised national data on the use and outcomes of teacher support plans, including subsequent resignations and settlement agreements, broken down by age, sex, disability, pay range and working pattern.P...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Cancer: Children and Young People</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41427</link>
-      <guid isPermaLink="false">mpcheck-4510-wq-1957809</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, with reference to action 9 of the children and young people&apos;s chapter of the National Cancer Plan, what progress her Department has made in establishing national collaborative research priorities f — Official answer: The Department worked closely with the Children and Young People (CYP) Cancer Taskforce, to develop ambitious commitments on CYP cancer in the National Cancer Plan. The taskforce brought together experts across a range of fields to identify ways to improv...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Cancer: Children and Young People</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41426</link>
-      <guid isPermaLink="false">mpcheck-4510-wq-1957808</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, in relation to action 12 of the children and young people&apos;s chapter of the National Cancer Plan, what progress her Department has made on developing a comprehensive evidence base of long-term outco — Official answer: The Department worked closely with the Children and Young People (CYP) Cancer Taskforce, to develop ambitious commitments on CYP cancer in the National Cancer Plan. The taskforce brought together experts across a range of fields to identify ways to improv...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Cancer: Children and Young People</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41425</link>
-      <guid isPermaLink="false">mpcheck-4510-wq-1957807</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, with reference to action 12 of the children and young people&apos;s chapter of the National Cancer Plan, what progress her Department has made on exploring publishing data on diagnostic interval; what d — Official answer: The Department worked closely with the Children and Young People (CYP) Cancer Taskforce, to develop ambitious commitments on CYP cancer in the National Cancer Plan. The taskforce brought together experts across a range of fields to identify ways to improv...</description>
-    </item>
-    <item>
       <title>IPSA Business Costs Summary (2025-26) — Helen Hayes</title>
       <link>https://mpcheck.uk/mp/4510#sec-expenses</link>
       <guid isPermaLink="false">mpcheck-4510-ipsa-2025-26</guid>
       <pubDate>Tue, 31 Mar 2026 00:00:00 +0000</pubDate>
       <category>IPSA Expenses</category>
       <description>IPSA 2025-26 release for Helen Hayes (Dulwich and West Norwood): Discretionary office, accommodation &amp; travel: £30,000.81 (Within interquartile range (London peer group)); Separated staffing payroll: £284,618.69; Demand-led costs: £0.00 (63 published claim lines).</description>
-    </item>
-    <item>
-      <title>Register of Interests (Visits outside the UK) — Helen Hayes</title>
-      <link>https://members.parliament.uk/member/4510/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4510-interest-13965</guid>
-      <pubDate>Tue, 25 Nov 2025 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>International visit to Switzerland between 05 November 2025 and 07 November 2025 (MP delegation visit with focus on Switzerland’s rail/transport network and Vocational and Professional Education and Training (VPET) system.)</description>
     </item>
     <item>
       <title>Register of Interests (Miscellaneous) — Helen Hayes</title>

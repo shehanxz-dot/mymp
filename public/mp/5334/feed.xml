@@ -6,9 +6,57 @@
     <atom:link href="https://mpcheck.uk/mp/5334/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Dr Allison Gardner (Labour, Stoke-on-Trent South): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5334-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5334-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5334-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5334-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5334-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5334-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,52 +90,28 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5334-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 397, Noes 116.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5334-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5334-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5334-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5334-vote-2515</guid>
+      <title>Written Question (Department of Health and Social Care): Epilepsy: Health Education</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48892</link>
+      <guid isPermaLink="false">mpcheck-5334-wq-1967436</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, if she will work with NHS England, local authorities and epilepsy organisations to improve epilepsy awareness and access to appropriate care in communities, especially those experiencing the greate — Official answer: The Government is committed to improving epilepsy care, reducing health inequalities, and ensuring that people with epilepsy receive appropriate information and support.NHS England works with healthcare professionals and specialist organisations to improv...</description>
     </item>
     <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5334-vote-2514</guid>
+      <title>Written Question (Department of Health and Social Care): Epilepsy: Health Services</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48891</link>
+      <guid isPermaLink="false">mpcheck-5334-wq-1967435</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 60, Noes 373.</description>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, if she will commit to developing and publishing a National Epilepsy Framework and Action Plan by working in partnership with people living with epilepsy, medical professionals and specialist organi — Official answer: The Government is committed to improving epilepsy care, reducing health inequalities, and ensuring that people with epilepsy receive appropriate information and support.NHS England works with healthcare professionals and specialist organisations to improv...</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): Epilepsy: Health Education</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48890</link>
+      <guid isPermaLink="false">mpcheck-5334-wq-1967434</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps she is taking to ensure that discussions about SUDEP are mandatory, documented and routinely revisited during epilepsy reviews. — Official answer: The Government is committed to improving epilepsy care, reducing health inequalities, and ensuring that people with epilepsy receive appropriate information and support.NHS England works with healthcare professionals and specialist organisations to improv...</description>
     </item>
     <item>
       <title>Written Question (Department of Health and Social Care): Health Services: Women</title>
@@ -138,36 +162,12 @@
       <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what assessment he has made of the effectiveness and accessibility of Access to Work support. — Official answer: Access to Work is a government scheme which provides grant funding to disabled people, as well as those with a health condition enabling them to start and stay in work. The Department is making improvements to the Access to Work scheme and to manage these...</description>
     </item>
     <item>
-      <title>Written Question (Department for Work and Pensions): Employment: Disability</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/31131</link>
-      <guid isPermaLink="false">mpcheck-5334-wq-1944984</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, how he plans to improve coordination between employers and disabled people. — Official answer: We know that good work is good for health and wellbeing, so we want everyone to get work and get on in work, whoever they are and wherever they live. Disabled people and people with health conditions are a diverse group so access to the right work and hea...</description>
-    </item>
-    <item>
       <title>Written Question (Department for Business, Innovation, Science and Trade): Artificial Intelligence: Departmental Coordination</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-09-10/29025</link>
       <guid isPermaLink="false">mpcheck-5334-wq-1940441</guid>
       <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment he has made of the effectiveness of cross-government coordination on Artificial Intelligence assurance and governance. — Official answer: AI governance and assurance are central to the Government’s AI agenda, providing the principles and standards needed to ensure that AI development and deployment is safe and responsible, as well as the mechanisms for how this can be realised in practice.T...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Artificial Intelligence: Public Sector</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-09-10/29022</link>
-      <guid isPermaLink="false">mpcheck-5334-wq-1940438</guid>
-      <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what steps his Department is taking to ensure that Artificial Intelligence applications used across the public sector are subject to ongoing assurance, auditing and governance. — Official answer: The government is committed to ensuring the ethical, safe and responsible adoption of AI to improve public service outcomes and boost public sector productivity. Seizing this opportunity requires strengthening public trust.That is why we are implementing ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Beef and Poultry: Brazil</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-09-08/28247</link>
-      <guid isPermaLink="false">mpcheck-5334-wq-1939432</guid>
-      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what plans her Department has to restrict the importation of Brazilian beef and chicken. — Official answer: Defra is working as quickly as possible to assess Brazilian production systems to ensure that beef and chicken from animals treated with certain antimicrobial products are not exported to Great Britain and is keeping trade restrictions under review. The a...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Dr Allison Gardner</title>

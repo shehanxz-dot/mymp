@@ -6,9 +6,97 @@
     <atom:link href="https://mpcheck.uk/mp/5277/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Graham Leadbitter (Scottish National Party, Moray West, Nairn and Strathspey): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5277-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5277-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5277-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Iron and Steel: Import Duties</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51582</link>
+      <guid isPermaLink="false">mpcheck-5277-wq-1970480</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, with reference to the Government’s steel trade import measure from 1 July 2026, what support is available for domestic businesses who import steel and materials such as hydraulic c — Official answer: The Steel Trade Measure applies to steel product categories that can be made in the UK. There are a limited number of cases where a broad steel category covers specific grades and sizes within the steel products that cannot be made domestically and where ...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Iron and Steel: Import Duties</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51580</link>
+      <guid isPermaLink="false">mpcheck-5277-wq-1970478</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, with reference to the Government’s steel trade import measure from 1 July 2026, what assessment he has made of the potential impact of the import measure on domestic businesses. — Official answer: We engaged extensively with UK industry in designing the measure, including through a Call for Evidence in 2025 and ongoing stakeholder engagement. We also published two Explanatory Memoranda to the legislation that implemented the measure, setting out th...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Great British Energy: Standards</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51424</link>
+      <guid isPermaLink="false">mpcheck-5277-wq-1970039</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what assessment she has made of GB Energy’s performance to date. — Official answer: The Government recognises Great British Energy&apos;s (GBE) progress in accelerating clean energy investment, supporting British jobs and communities. Since its creation in July 2024, GBE is leading investments in solar, wind, supply chains and community energ...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Energy: Scotland</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51423</link>
+      <guid isPermaLink="false">mpcheck-5277-wq-1970038</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, whether GB Energy has reduced annual household energy bills in Scotland to date. — Official answer: Tackling affordability is the Government&apos;s number one priority. We are providing immediate support through the £100 Household Energy Payment in England, with the Scottish Government receiving corresponding funding to determine its own support arrangements...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Energy: Scotland</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51422</link>
+      <guid isPermaLink="false">mpcheck-5277-wq-1970037</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what estimate she has made of the reduction in annual household energy bills in Scotland by the end of this Parliament due to GB Energy. — Official answer: Great British Energy (GBE) is a key part of the Government&apos;s mission to deliver clean power by 2030, helping to protect billpayers from volatile international fossil fuel markets and bring down energy bills for good. By investing in and developing clean e...</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5277-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5277-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5277-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,28 +130,12 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5277-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 397, Noes 116.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5277-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
       <title>Written Question (Scotland Office): Sovereignty: Scotland</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49333</link>
       <guid isPermaLink="false">mpcheck-5277-wq-1968033</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Scotland Office: To ask the Secretary of State for Scotland, pursuant to the Answer of 1 December 2026 to Question 47148, what the Government&apos;s policy is on future referendums on constitutional issues. — Official answer: The Scotland Office has indicated that it will not be possible to answer this question within the usual time period. An answer is being prepared and will be provided as soon as it is available.</description>
+      <description>To Scotland Office: To ask the Secretary of State for Scotland, pursuant to the Answer of 1 December 2026 to Question 47148, what the Government&apos;s policy is on future referendums on constitutional issues. — Official answer: The Prime Minister has been clear that the manifesto on which Labour secured its parliamentary majority was unambiguous, and we do not support independence or another referendum on Scotland leaving the UK.</description>
     </item>
     <item>
       <title>Written Question (Scotland Office): Sovereignty: Scotland</title>
@@ -71,7 +143,7 @@
       <guid isPermaLink="false">mpcheck-5277-wq-1968031</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Scotland Office: To ask the Secretary of State for Scotland, pursuant to the Answer of 1 December 2026 to Question 47148, what assessment he has made of the potential implications for his policies on a 2nd Scottish Independence Referendum of Believe in Scotland’s poll, da — Official answer: The Scotland Office has indicated that it will not be possible to answer this question within the usual time period. An answer is being prepared and will be provided as soon as it is available.</description>
+      <description>To Scotland Office: To ask the Secretary of State for Scotland, pursuant to the Answer of 1 December 2026 to Question 47148, what assessment he has made of the potential implications for his policies on a 2nd Scottish Independence Referendum of Believe in Scotland’s poll, da — Official answer: Our focus is on delivering for people across Scotland and on making devolution work effectively. We have been clear that another referendum on Scotland leaving the UK would be a distraction to our vital work of growing the economy and helping families wit...</description>
     </item>
     <item>
       <title>Written Question (Scotland Office): Sovereignty: Scotland</title>
@@ -79,95 +151,23 @@
       <guid isPermaLink="false">mpcheck-5277-wq-1968030</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Scotland Office: To ask the Secretary of State for Scotland, pursuant to the Answer of 1 December 2026 to Question 47148, whether Government policy on Scottish independence takes into account public opinion in Scotland. — Official answer: The Scotland Office has indicated that it will not be possible to answer this question within the usual time period. An answer is being prepared and will be provided as soon as it is available.</description>
+      <description>To Scotland Office: To ask the Secretary of State for Scotland, pursuant to the Answer of 1 December 2026 to Question 47148, whether Government policy on Scottish independence takes into account public opinion in Scotland. — Official answer: The Prime Minister has been clear that, unlike in 2014, where a consensus did exist across both the Scottish Parliament and the UK Parliament, across all political parties and across civic society, there is now no consensus on a further referendum on Scot...</description>
     </item>
     <item>
-      <title>Written Question (Department for Transport): Driving Tests: Moray West, Nairn and Strathspey</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49550</link>
-      <guid isPermaLink="false">mpcheck-5277-wq-1967849</guid>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Animals: UK Trade with EU</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49609</link>
+      <guid isPermaLink="false">mpcheck-5277-wq-1967808</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, what progress her Department has made on reducing driving test wait times for test centres in Moray West, Nairn and Strathspey constituency; and how these wait times compare to the national average for which th — Official answer: The Driver and Vehicle Standards Agency (DVSA) continues to take action to reduce driving test waiting times across Great Britain, including Scotland, through examiner recruitment, overtime and measures to improve access to test appointments. DVSA publish...</description>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment has been made of how the European Partnership Bill and associated SPS agreement may affect the passage of zoo and aquarium animals. — Official answer: The UK-EU Sanitary and Phytosanitary (SPS) Agreement will establish a common SPS area, making it easier and cheaper to move live animals, including zoo and aquarium species, between Great Britain and the EU. The Agreement will simplify veterinary certific...</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5277-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5277-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Energy Security and Net Zero): Fuel Oil: Price Caps</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/49178</link>
-      <guid isPermaLink="false">mpcheck-5277-wq-1967122</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Treasury): National Wealth Fund: Wind Power</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/44915</link>
+      <guid isPermaLink="false">mpcheck-5277-wq-1962122</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what assessment she has made of the potential merits of a price cap on heating oil for Scottish households who rely on heating oil. — Official answer: This Government recognises the difficulties faced by consumers who use heating oil and is determined to address their concerns. On 13 October, the Government published its formal response to the Competition and Markets Authority (CMA) heating oil report, ...</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5277-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5277-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 60, Noes 373.</description>
-    </item>
-    <item>
-      <title>Written Question (Scotland Office): Sovereignty: Scotland</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/47148</link>
-      <guid isPermaLink="false">mpcheck-5277-wq-1964697</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Scotland Office: To ask the Secretary of State for Scotland, whether he plans to introduce legislation to confirm the conditions that would lead to a 2nd Scottish Independence Referendum. — Official answer: No. This Government was elected on a clear manifesto commitment not to support independence or another referendum on this, and the Government’s position remains unchanged. A referendum on Scotland leaving the UK would only serve as a distraction to the vi...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Veterans: Loneliness</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46844</link>
-      <guid isPermaLink="false">mpcheck-5277-wq-1964000</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what steps the Government is taking to help tackle loneliness and social isolation among veterans, including during winter months. — Official answer: The UK Government, and our nation as a whole, hold the professionalism, courage, and contribution made by all those who serve, and have served, in the Armed Forces in very high regard. The government is fully committed to renewing the nation’s contract wi...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Armed Forces: Mental Illness</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46843</link>
-      <guid isPermaLink="false">mpcheck-5277-wq-1963999</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what support is provided to the families and carers of Service personnel experiencing mental ill health during the medical discharge process. — Official answer: Armed Forces families, as well as service leavers and veterans themselves, can access specialist support for mental health issues through Op COURAGE. The service helps families recognise and access treatment for mental health problems, as well support the...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Armed Forces: Mental Health Services</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46841</link>
-      <guid isPermaLink="false">mpcheck-5277-wq-1963997</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what steps his Department is taking to ensure that personnel receiving mental-health treatment at the point of discharge receive a supported handover into NHS care. — Official answer: Personnel who are medically discharged from the Armed Forces for mental health reasons or are under the care of a Defence Community Mental Health (DCMH) at point of discharge, are offered an assessment by a Defence Mental Health Social Worker (MHSW) to as...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Veterans: Health Services</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46840</link>
-      <guid isPermaLink="false">mpcheck-5277-wq-1963996</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what proportion of Service personnel medically discharged with an identified mental-health need had a confirmed referral to an appropriate NHS or specialist veterans&apos; service before leaving the Armed Forces in ea — Official answer: Personnel who are medically discharged from the Armed Forces for mental health reasons or are under the care of a Defence Community Mental Health (DCMH) at point of discharge, are offered an assessment by a Defence Mental Health Social Worker (MHSW) to as...</description>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, how much has been committed to investment in offshore wind renewables in Scotland by the National Wealth Fund in total to date, following the decision by the National Wealth Fund to commit £1bn in offshore wind off — Official answer: HMT has not received correspondence on this topic. HMT regularly engages with the National Wealth Fund (NWF) on its strategic direction and performance, including maintaining awareness of key investments. However, the NWF is operationally independent in r...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Graham Leadbitter</title>
@@ -176,22 +176,6 @@
       <pubDate>Tue, 31 Mar 2026 00:00:00 +0000</pubDate>
       <category>IPSA Expenses</category>
       <description>IPSA 2025-26 release for Graham Leadbitter (Moray West, Nairn and Strathspey): Discretionary office, accommodation &amp; travel: £79,666.82 (Within interquartile range (250+ Miles peer group)); Separated staffing payroll: £274,230.74; Demand-led costs: £2,899.70 (108 published claim lines).</description>
-    </item>
-    <item>
-      <title>Register of Interests (Visits outside the UK) — Graham Leadbitter</title>
-      <link>https://members.parliament.uk/member/5277/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5277-interest-13887</guid>
-      <pubDate>Sun, 16 Nov 2025 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>International visit to Switzerland between 05 November 2025 and 08 November 2025 (Cross Party MP delegation visit with focus on Switzerland’s rail and transport network and Vocational and Professional Education and Training (VPET) system.)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Visits outside the UK) — Graham Leadbitter</title>
-      <link>https://members.parliament.uk/member/5277/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5277-interest-13721</guid>
-      <pubDate>Sat, 01 Nov 2025 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>International visit to Denmark between 23 October 2025 and 24 October 2025 (APPG visit to high-level meetings and site visits in Copenhagen cross-channel cooperation for decarbonising heat and energy.)</description>
     </item>
   </channel>
 </rss>

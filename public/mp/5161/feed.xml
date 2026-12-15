@@ -6,9 +6,65 @@
     <atom:link href="https://mpcheck.uk/mp/5161/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Richard Tice (Reform UK, Boston and Skegness): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5161-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5161-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5161-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5161-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5161-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5161-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Internal Drainage Boards: Finance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50870</link>
+      <guid isPermaLink="false">mpcheck-5161-wq-1969748</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what assessment she has made of the potential implications for her policies of increases in Internal Drainage Board special levy costs borne by local authorities since 2022-23; a — Official answer: The government acknowledges the crucial role that Internal Drainage Boards (IDBs) play in managing water levels and flood risk. Defra and MHCLG jointly commissioned a research project on IDBs Funding and Costs, which was recently completed. The research w...</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,52 +98,20 @@
       <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5161-vote-2519</guid>
+      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Richard Tice</title>
+      <link>https://members.parliament.uk/member/5161/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5161-interest-17766</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 397, Noes 116.</description>
+      <category>Declared Interests</category>
+      <description>Declared value £2,000.00 — Payment received on 03 December 2026 - £2,000.00</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5161-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5161-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5161-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5161-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5161-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 60, Noes 373.</description>
+      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Richard Tice</title>
+      <link>https://members.parliament.uk/member/5161/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5161-interest-17697</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £3,000.00 — Payment received on 19 November 2026 - £3,000.00</description>
     </item>
     <item>
       <title>Written Question (Department for Digital, Culture, Media and Sport): Broadband: Rural Areas</title>
@@ -152,14 +176,6 @@
       <pubDate>Tue, 30 Jun 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment he has made of the adequacy of NHS capacity to deliver timely breast cancer treatment for patients diagnosed through the NHS Breast Screening Programme; and whether any assessment h — Official answer: The latest available data, May 2026, showed 78.1% of suspected breast cancer referrals which were identified through the national screening programme in England were diagnosed within 28 days. The National Cancer Plan sets a clear ambition to meet all canc...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Work and Pensions): Large Goods Vehicle Drivers: Death</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-06-23/12431</link>
-      <guid isPermaLink="false">mpcheck-5161-wq-1919285</guid>
-      <pubDate>Tue, 23 Jun 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what information the Health and Safety Executive holds on the number of HGV and LGV drivers found deceased in their vehicles whilst undertaking statutory rest periods in each of the last five years; and — Official answer: Only deaths arising out of or in connection with work activities are RIDDOR reportable. Therefore, Incidents where HGV or LGV drivers are found deceased in their vehicles due to natural causes, or where no work-related causative factor is identified, are ...</description>
     </item>
     <item>
       <title>Written Question (Department for Transport): Ferries</title>
@@ -240,22 +256,6 @@
       <pubDate>Sat, 03 Aug 2024 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Unpaid Director of Galecroft Solutions Ltd.</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Richard Tice</title>
-      <link>https://members.parliament.uk/member/5161/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5161-interest-9805</guid>
-      <pubDate>Sat, 03 Aug 2024 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Unpaid Director of Quidnet (GHB) Investments Ltd.</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Richard Tice</title>
-      <link>https://members.parliament.uk/member/5161/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5161-interest-9804</guid>
-      <pubDate>Sat, 03 Aug 2024 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Unpaid Director of Belgravia House RTM Company Ltd and related company Belgravia House Headlease Company Ltd.</description>
     </item>
   </channel>
 </rss>

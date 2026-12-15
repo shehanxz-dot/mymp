@@ -6,9 +6,57 @@
     <atom:link href="https://mpcheck.uk/mp/5101/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Sir Ashley Fox (Conservative, Bridgwater): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5101-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5101-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5101-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5101-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5101-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5101-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,52 +90,20 @@
       <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5101-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 397, Noes 116.</description>
+      <title>Written Question (Department for Transport): Renewable Transport Fuel Obligation</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48610</link>
+      <guid isPermaLink="false">mpcheck-5101-wq-1966425</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what estimate her Department has made of the annual administrative and compliance costs incurred by obligated suppliers under (a) the Renewable Transport Fuel Obligation and (b) the Sustainable Aviation Fuel Ma — Official answer: Administrative costs are a small part of the overall costs of the Renewable Transport Fuel Obligation (RTFO) and Sustainable Aviation Fuel Mandate (SAF) Mandate. Future expected compliance costs (including fuel costs) are published in the SAF Mandate cos...</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5101-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5101-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5101-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5101-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5101-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 60, Noes 373.</description>
+      <title>Written Question (Department for Transport): Department for Transport: Consultants</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48609</link>
+      <guid isPermaLink="false">mpcheck-5101-wq-1966424</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, how much of her Department&apos;s forecast Resource DEL expenditure on consultancy and professional services in each financial year from 2027-28 to 2030-31 relates to the delivery of statutory obligations. — Official answer: Budgets for consultancy and professional services, including those related to statutory obligations, are set and scrutinised through annualised business planning processes.</description>
     </item>
     <item>
       <title>Written Question (Department for Transport): Renewable Transport Fuel Obligation</title>
@@ -130,14 +146,6 @@
       <description>To Department for Education: To ask the Secretary of State for Education, which published document sets out the definition of ‘core MIS’ that suppliers will be required to provide under the proposed MIS procurement framework; and whether that definition specifies the features and fun — Official answer: The department is undertaking a formal procurement process in compliance with the Procurement Act 2023. The final specification will be released in early 2027 when the invitation to tender is issued to suppliers.</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Alcoholic Drinks: Labelling</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-12/42720</link>
-      <guid isPermaLink="false">mpcheck-5101-wq-1959400</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, pursuant to the Answer of 2 November 2026 to Question 38138 on Alcoholic Drinks: Labelling, what assessment her Department has made of the potential impact of mandatory alcohol labelling requiremen — Official answer: As I stated in my response to the Hon. Member of 11 November in response to Question 40852, details of all future departmental publications, including the content of those publications, will be set out in the normal way in due course.</description>
-    </item>
-    <item>
       <title>Written Question (Department for Education): Schools: ICT</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-11/42339</link>
       <guid isPermaLink="false">mpcheck-5101-wq-1958860</guid>
@@ -170,14 +178,6 @@
       <description>Declared value £20,000.00 — Edward Strachen - £20,000.00 (Donation to Somerset Conservatives for the purpose of supporting the Somerset Conservatives Local Election Campaign 2027.)</description>
     </item>
     <item>
-      <title>Written Question (Department for Transport): Railways: Standards</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-02/40124</link>
-      <guid isPermaLink="false">mpcheck-5101-wq-1955695</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, how many scheduled station stops were omitted to recover delays by each publicly owned train operating company in (a) 2024, (b) 2025 and (c) 2026 to date. — Official answer: The Department does not hold the data at the required level of detail.</description>
-    </item>
-    <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Sir Ashley Fox</title>
       <link>https://members.parliament.uk/member/5101/registeredinterests</link>
       <guid isPermaLink="false">mpcheck-5101-interest-16793</guid>
@@ -200,14 +200,6 @@
       <pubDate>Tue, 31 Mar 2026 00:00:00 +0000</pubDate>
       <category>IPSA Expenses</category>
       <description>IPSA 2025-26 release for Sir Ashley Fox (Bridgwater): Discretionary office, accommodation &amp; travel: £53,431.05 (Below interquartile range (100–250 Miles peer group)); Separated staffing payroll: £228,524.17; Demand-led costs: £918.09 (115 published claim lines).</description>
-    </item>
-    <item>
-      <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Sir Ashley Fox</title>
-      <link>https://members.parliament.uk/member/5101/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5101-interest-13989</guid>
-      <pubDate>Thu, 27 Nov 2025 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £430.00 — Agratas Limited - £430.00 (Ticket to the SMMT annual dinner at the Grosvenor House Hotel, London, as a guest of Agratas)</description>
     </item>
     <item>
       <title>Register of Interests (Shareholdings) — Sir Ashley Fox</title>

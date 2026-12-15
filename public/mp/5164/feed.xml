@@ -6,9 +6,57 @@
     <atom:link href="https://mpcheck.uk/mp/5164/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Steff Aquarone (Liberal Democrat, North Norfolk): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5164-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5164-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5164-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5164-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5164-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5164-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,52 +90,36 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5164-vote-2519</guid>
+      <title>Written Question (Cabinet Office): Civil Servants: Workplace Pensions</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50318</link>
+      <guid isPermaLink="false">mpcheck-5164-wq-1969251</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 397, Noes 116.</description>
+      <category>Written Questions</category>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, To ask the Minister for the Cabinet Office, how many outstanding Civil Service Pension Scheme survivor pension claims have been awaiting payment for (a) more than one month, (b) more than three months, (c) more — Official answer: The specific statistical breakdown requested is not readily available, as following the independent Remedial Adviser&apos;s review, reporting was reset on 5 October 2026 to capture a whole-system view across Workstream 1 (Complex), Workstream 2 (Core Business ...</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5164-vote-2518</guid>
+      <title>Written Question (Cabinet Office): Civil Servants: Workplace Pensions</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50520</link>
+      <guid isPermaLink="false">mpcheck-5164-wq-1969043</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 116, Noes 400.</description>
+      <category>Written Questions</category>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, whether the temporary arrangements for automatic interest payments on delayed Civil Service Pension Scheme retirement benefits apply on the same terms to delayed survivor pension payments; and whether the Govern — Official answer: Temporary arrangements are being put in place to pay automatic interest on both delayed retirement benefits and delayed death benefits processed from 1 December 2025, payable at the Bank of England base rate plus 1%, though different time thresholds apply...</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5164-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 250, Noes 84.</description>
+      <title>Written Question (Treasury): Bank Services: Protection</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50127</link>
+      <guid isPermaLink="false">mpcheck-5164-wq-1968842</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, what assessment his Department has made of the adequacy of consumer protections for purchases made through open banking payment services, and whether he plans to require businesses and payment providers to make cons — Official answer: The Government is committed to ensuring consumers can make payments safely and with confidence. While protections can differ between payment methods, Open Banking payments are subject to existing regulatory protections, including safeguards against unauth...</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5164-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5164-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5164-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 60, Noes 373.</description>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Steff Aquarone</title>
+      <link>https://members.parliament.uk/member/5164/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5164-interest-17772</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £999.98 — Michael Tandy - £999.98</description>
     </item>
     <item>
       <title>Written Question (Department for Education): Schools: Finance</title>
@@ -138,36 +170,12 @@
       <description>To Department for Transport: To ask the Secretary of State for Transport, whether she has made an assessment of the potential merits of amending the Blue Badge eligibility criteria to recognise the need for additional space to safely enter and exit a vehicle for people with Parkinson — Official answer: The Department for Transport has indicated that it will not be possible to answer this question within the usual time period. An answer is being prepared and will be provided as soon as it is available.</description>
     </item>
     <item>
-      <title>Written Question (Department for Education): Schools: Finance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/46381</link>
-      <guid isPermaLink="false">mpcheck-5164-wq-1963358</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what was the total number of schools within MSOAs which qualified for falling rolls funding in each of the last three academic years. — Official answer: The total number of schools within Middle layer Super Output Areas (MSOAs) which qualified for falling rolls funding in the last three academic years are as follows:In the 2026/27 academic year there were 44,756 schools in MSOAs that were eligible for pri...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Local Government: Reorganisation</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44817</link>
-      <guid isPermaLink="false">mpcheck-5164-wq-1961890</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, whether her Department has issued guidance to other Government departments on aligning the implementation of new statutory duties with Local Government Reorganisation timetables. — Official answer: The Government has published an explanatory note, which can be found here, for all councils undergoing reorganisation to ensure decisions regarding ongoing service delivery and the medium term financial strategy of existing councils do not compromise the ...</description>
-    </item>
-    <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Steff Aquarone</title>
       <link>https://members.parliament.uk/member/5164/registeredinterests</link>
       <guid isPermaLink="false">mpcheck-5164-interest-17458</guid>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £2,000.00 — Ashraf Nehru - £2,000.00</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Schools: Closures</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-29/39499</link>
-      <guid isPermaLink="false">mpcheck-5164-wq-1954981</guid>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, how many schools did her Department approve the closure or amalgamation of within MSOAs which qualified for falling rolls funding in each of the last three academic years. — Official answer: School funding, including falling rolls allocations, are calculated on a financial year basis.In the 2026/27 financial year, there were 95 schools approved for amalgamation and 132 schools approved for closure in middle layer super output areas (MSOAs) th...</description>
     </item>
     <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Fires</title>
@@ -248,14 +256,6 @@
       <pubDate>Sat, 20 Sep 2025 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Econsultancy Limited is a client of Mango Online Learning and Development Solutions Ltd., in which I am a shareholder and director.</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Steff Aquarone</title>
-      <link>https://members.parliament.uk/member/5164/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5164-interest-13089</guid>
-      <pubDate>Sat, 20 Sep 2025 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Centaur Media PLC was a client of Mango Online Learning Development Solutions Limited of which I am a shareholder. Any payments will be drawn down as dividends.</description>
     </item>
   </channel>
 </rss>

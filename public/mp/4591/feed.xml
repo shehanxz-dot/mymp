@@ -6,9 +6,89 @@
     <atom:link href="https://mpcheck.uk/mp/4591/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Sarah Olney (Liberal Democrat, Richmond Park): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-4591-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-4591-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-4591-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-4591-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-4591-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-4591-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Investment</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50779</link>
+      <guid isPermaLink="false">mpcheck-4591-wq-1969857</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, what steps he is taking to improve public confidence in investing and to encourage greater retail participation in UK capital markets. — Official answer: The Government wants to see more people investing and benefitting from the strength of our world-leading capital markets. That is why the Chancellor included building a retail investment culture as a key pillar in the Financial Services Growth and Competi...</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Investment</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50778</link>
+      <guid isPermaLink="false">mpcheck-4591-wq-1969856</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, what steps he is taking to improve public understanding that pension saving is a form of investing. — Official answer: The Government wants to see more people investing and benefitting from the strength of our world-leading capital markets. That is why the Chancellor included building a retail investment culture as a key pillar in the Financial Services Growth and Competi...</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Investment</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50776</link>
+      <guid isPermaLink="false">mpcheck-4591-wq-1969854</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, what steps he is taking to improve public awareness that people can start investing with small amounts of money. — Official answer: The Government wants to see more people investing and benefitting from the strength of our world-leading capital markets. That is why the Chancellor included building a retail investment culture as a key pillar in the Financial Services Growth and Competi...</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Financial Services: Artificial Intelligence</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50774</link>
+      <guid isPermaLink="false">mpcheck-4591-wq-1969852</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, what assessment he has made of the adequacy of consumer protections where financial guidance is provided by general-purpose AI tools outside the regulatory perimeter. — Official answer: The Government recognises the growing influence of artificial intelligence (AI)-generated information on consumer financial decisions and is committed to supporting the safe and responsible adoption of AI in financial services, while ensuring appropriate ...</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -40,54 +120,6 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-4591-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 397, Noes 116.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-4591-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-4591-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-4591-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-4591-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-4591-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 60, Noes 373.</description>
     </item>
     <item>
       <title>Written Question (Department for Transport): Heathrow Airport: Construction</title>
@@ -136,38 +168,6 @@
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Treasury: To ask the Chancellor of the Exchequer, with reference to the report titled ‘From a Welfare State to a Working State’, published on 17 November 2026, whether he plans to implement the report’s recommendation to lower employer National Insurance costs for — Official answer: The Government welcomes the independent Milburn Review and is carefully considering its recommendations.The Chancellor makes decisions on tax policy at fiscal events.</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Capital Gains Tax: Tax Allowances</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43471</link>
-      <guid isPermaLink="false">mpcheck-4591-wq-1960341</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, what estimate he has made of the number of individuals who would qualify for Founders’ Relief if the high growth and research and development tests were removed. — Official answer: The conditions for CGT Founders’ Relief are intended to target founders of high-growth, innovative companies.At Budget 2026, the Government published a technical consultation on the details of the proposed conditions, including the growth and innovation t...</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Capital Gains Tax: Tax Allowances</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43469</link>
-      <guid isPermaLink="false">mpcheck-4591-wq-1960339</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, what criteria were used to determine the qualifying conditions for Founders’ Relief. — Official answer: The conditions for CGT Founders’ Relief are intended to target founders of high-growth, innovative companies.At Budget 2026, the Government published a technical consultation on the details of the proposed conditions, including the growth and innovation t...</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Seed Enterprise Investment Scheme</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43468</link>
-      <guid isPermaLink="false">mpcheck-4591-wq-1960338</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, how many companies raised the maximum permitted amount under the Seed Enterprise Investment Scheme in each of the last three tax years. — Official answer: The number of companies raising the maximum permitted amount through the Seed Enterprise Investment Scheme between 2022-23 to 2024-25 is presented in the summary table below. 2022-232023-242024-2516540100 In the 2022-23 tax year, the maximum permitted fun...</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Seed Enterprise Investment Scheme</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43467</link>
-      <guid isPermaLink="false">mpcheck-4591-wq-1960337</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, what assessment he has made of the effect of inflation since April 2023 on the real value of the Seed Enterprise Investment Scheme investment limits. — Official answer: The Government’s current assessment is that the Seed Enterprise Investment Scheme (SEIS) investment limits remain appropriate for supporting early-stage companies to access the investment they need to start and grow.To support growing businesses in access...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Sarah Olney</title>

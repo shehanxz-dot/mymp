@@ -6,9 +6,89 @@
     <atom:link href="https://mpcheck.uk/mp/4776/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Munira Wilson (Liberal Democrat, Twickenham): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-4776-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-4776-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-4776-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): Heart Diseases: Young People</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51195</link>
+      <guid isPermaLink="false">mpcheck-4776-wq-1970207</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps she is taking to improve prevention and treatment for Young Sudden Cardiac Death. — Official answer: I refer the Hon. Member to the answer given on 1 July in response to Question 8316.</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): Heart Diseases: Young People</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51192</link>
+      <guid isPermaLink="false">mpcheck-4776-wq-1970204</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment she has made of the potential merits of a National Strategy for the Prevention of Young Sudden Cardiac Death. — Official answer: I refer the Hon. Member to the answer given on 1 July in response to Question 8316.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-4776-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-4776-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-4776-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Justice): Sexual Offences: Victim Support Schemes</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50874</link>
+      <guid isPermaLink="false">mpcheck-4776-wq-1969752</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, what steps the Department is taking, with the Department of Health and Social Care, to ensure that each area in England identifies (a) which body leads on commissioning community-based specialist sexual violence — Official answer: Sexual violence support organisations usually secure funding to provide support services to victims from a range of sources. These may include centrally commissioned government funds and those commissioned by local bodies.The Duty to Collaborate, introduc...</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Justice): Independent Sexual Violence Advisers: Finance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50873</link>
+      <guid isPermaLink="false">mpcheck-4776-wq-1969751</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, (a) whether the Department will increase funding for Independent Sexual Violence Adviser services; and (b) what steps the Department is taking with the Home Office to protect funding and ensure continuity of serv — Official answer: This Government has committed over £550 million for victim and witness support services over this Spending Review period to March 2029 – the biggest investment in victim support services to date. The Ministry of Justice provides annual grant funding to th...</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,132 +122,52 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-4776-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 397, Noes 116.</description>
+      <title>Written Question (Department for Transport): Lakeside Energy from Waste</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49358</link>
+      <guid isPermaLink="false">mpcheck-4776-wq-1968058</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what discussions she has had with Heathrow Airport Ltd regarding the relocation of Lakeside Energy from Waste as a result of Heathrow expansion. — Official answer: The draft Heathrow Expansion National Policy Statement states that any promoter should make reasonable endeavours to secure provision of alternative waste treatment capacity broadly equivalent to that which is currently provided by the Lakeside Energy fr...</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-4776-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 116, Noes 400.</description>
+      <title>Written Question (Department for Transport): Lakeside Energy from Waste</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49357</link>
+      <guid isPermaLink="false">mpcheck-4776-wq-1968057</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, if she will make an estimate of the cost of relocating the Lakeside Energy from Waste Facility in Colnbrook as a result of Heathrow expansion. — Official answer: The Government recognises the role of the Lakeside Energy from Waste plant in local waste management plans.The draft Heathrow Expansion National Policy Statement states that any promoter should make reasonable endeavours to secure provision of alternative...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Work and Pensions): Pension Credit: Maternity Benefits</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49346</link>
+      <guid isPermaLink="false">mpcheck-4776-wq-1968046</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, how many people on Pension Credit claim the Sure Start Maternity Grant. — Official answer: Due to the ongoing response to the cyber incident, the data system on which this data is stored is currently unavailable. We ask that hon. Members are patient while systems are restored. Historical data on the number pensioners who receive Sure Start Mate...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Education): Children: Protection</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49632</link>
+      <guid isPermaLink="false">mpcheck-4776-wq-1967744</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, following the introduction of the statutory Information Sharing Duty, what mechanism ensures that where agencies hold information indicating that an adult may present a wider risk of violence or harm to a child — Official answer: Information indicating that an adult may pose a wider risk of violence or other harm to a child is covered by the information sharing duty. The duty requires agencies to share information where they consider sharing may help another relevant organisation ...</description>
     </item>
     <item>
       <title>Written Question (Department for Digital, Culture, Media and Sport): Swimming Pools: Finance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49268</link>
-      <guid isPermaLink="false">mpcheck-4776-wq-1968164</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48364</link>
+      <guid isPermaLink="false">mpcheck-4776-wq-1966679</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, whether community-run lidos will be eligible for funding from the new fund for lidos. — Official answer: As I outlined in the answer given to Questions UIN 48362 - 48364, the Secretary of State recently announced that we will be launching a public leisure and lidos funding programme to help improve swimming facilities in England. Further details on the fundi...</description>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, whether independent lidos will be eligible for funding from the new fund for lidos. — Official answer: The government recognises the importance of ensuring public access to swimming facilities, including lidos, which are great spaces for people of all ages to stay fit and healthy, and play an important role within communities.That is why the Secretary of S...</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-4776-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-4776-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-4776-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-4776-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 60, Noes 373.</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): CJD: Research</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47569</link>
-      <guid isPermaLink="false">mpcheck-4776-wq-1965811</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Swimming Pools: Finance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48363</link>
+      <guid isPermaLink="false">mpcheck-4776-wq-1966678</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, how much funding her Department and its predecessors have provided for CJD and prion disease research and surveillance since 2002. — Official answer: The data in question is not readily available in the form requested, but for variant Creutzfeldt-Jacob Disease alone, the Department has provided over £43 million of funding since 2002 for research through the National Institute for Health and Care Resear...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): CJD: Research</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47568</link>
-      <guid isPermaLink="false">mpcheck-4776-wq-1965810</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment he has made of the potential impact of the closure of the National Prion Unit at UCL or related MRC Unit’s on British public health. — Official answer: The Medical Research Council (MRC) has changed how it funds long-term investments, moving from Units to Centres of Research Excellence (CoRE), and continues to support high-quality medical research, including on prion diseases.UCL will need to consider th...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Justice): Young Offenders: Police Cautions</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47567</link>
-      <guid isPermaLink="false">mpcheck-4776-wq-1965809</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, what assessment he has made of the potential impact of a youth caution on a young person&apos;s employment prospects. — Official answer: Out of court resolutions available for childhood offending include Youth Cautions and Youth Conditional Cautions. Requirements by employers or sectors for individuals to disclose a criminal record can create barriers to education, employment and other opp...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Schools Consent Project</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/47204</link>
-      <guid isPermaLink="false">mpcheck-4776-wq-1964625</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what steps she has taken to inform secondary schools about the Schools Consent Project. — Official answer: All secondary schools are required to teach pupils about the concepts of, and laws relating to sexual consent, sexual exploitation, abuse, grooming, coercion, harassment, and domestic abuse. This requirement is set out in the revised statutory relationshi...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Energy Security and Net Zero): Climate Change Convention</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44046</link>
-      <guid isPermaLink="false">mpcheck-4776-wq-1960987</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, which Government Ministers have represented the UK at COP, and how long each of them have attended. — Official answer: Six Government Ministers represented the UK Government at COP staying an expected total of 17 days, noting that COP finishes on Friday 20th November: Prime Minister, The Rt Hon Andy Burnham MP;Foreign Secretary, The Rt Hon Edward Miliband MP;Secretary of ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Aviation</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44045</link>
-      <guid isPermaLink="false">mpcheck-4776-wq-1960986</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, what assessment she has made of the potential merits of introducing a national aviation strategy. — Official answer: As I stated at the Transport Select Committee’s scrutiny of the draft Heathrow Expansion National Policy Statement on 21 October, if there is demand from the sector for a national aviation strategy the Government will consider it further.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Heathrow Airport: Construction</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/43973</link>
-      <guid isPermaLink="false">mpcheck-4776-wq-1960914</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, whether she has responded to the Climate Change Committee regarding its &apos;Advice to the UK Government on proposed Heathrow expansion. — Official answer: The Government is considering the Climate Change Committee’s advice alongside the responses received to the public consultation on the draft Heathrow Expansion National Policy Statement and will set out next steps in due course.</description>
-    </item>
-    <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Israeli Settlements: Sanctions</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43529</link>
-      <guid isPermaLink="false">mpcheck-4776-wq-1960399</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what assessment he has made of the implications for his policies on sanctions relating to illegal settlements of (a) the Home Office&apos;s contract with Airwave and (b) other con — Official answer: We do not comment on individual companies. The new sanctions regime announced by the Foreign Secretary on 8 September is being designed to stop UK economic activity from supporting illegal Israeli settlements. When in force, it will include new designatio...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Migrants: Deportation</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41658</link>
-      <guid isPermaLink="false">mpcheck-4776-wq-1958040</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, how many immigrants were deported from Harmondsworth Immigration Removal Centre and the Colnbrook Immigration Removal Centre in each of the last 5 years. — Official answer: The Home Office publishes quarterly statistics on immigration detention and returns. The latest release is available at Immigration system statistics, year ending June 2026. Published statistics do not provide a breakdown of deportations from the individu...</description>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what the criteria will be for the new fund for lidos. — Official answer: The government recognises the importance of ensuring public access to swimming facilities, including lidos, which are great spaces for people of all ages to stay fit and healthy, and play an important role within communities.That is why the Secretary of S...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Munira Wilson</title>

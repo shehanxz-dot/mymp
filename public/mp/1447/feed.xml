@@ -6,9 +6,73 @@
     <atom:link href="https://mpcheck.uk/mp/1447/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Andrew Rosindell (Reform UK, Romford): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-1447-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-1447-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-1447-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-1447-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-1447-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-1447-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Animal Experiments: Dogs</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50963</link>
+      <guid isPermaLink="false">mpcheck-1447-wq-1969641</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, if the Government will publish evidence demonstrating in what way the adoption of validated non-animal methods has reduced the number of dogs used in experiments. — Official answer: The Government is committed to reducing the use of dogs in scientific research through the Replacing Animals in Science Strategy, published in November 2025. The strategy includes targeted commitments to reduce the use of dogs in dedicated pharmacokinetic...</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Animal Experiments: Dogs</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50962</link>
+      <guid isPermaLink="false">mpcheck-1447-wq-1969640</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, if she will report the numbers of dogs bred, supplied and used in scientific procedures,. — Official answer: Under the Animals (Scientific Procedures) Act 1986, licensed establishments are required to maintain records of the source, use and final disposal of protected animals bred, kept or used at the establishment. These records must be made available to Home O...</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -40,54 +104,6 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-1447-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 397, Noes 116.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-1447-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-1447-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-1447-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-1447-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-1447-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 60, Noes 373.</description>
     </item>
     <item>
       <title>Written Question (Leader of the House): EU Law</title>
@@ -122,36 +138,12 @@
       <description>To Leader of the House: To ask the Leader of the House, whether he has made an assessment of the adequacy of existing parliamentary scrutiny arrangements. — Official answer: It is a matter for Parliament as to how it scrutinises the work of government.There are many avenues available to Members to scrutinise the Government, including Written Parliamentary Questions, correspondence, questions or debates in the House of Commons...</description>
     </item>
     <item>
-      <title>Written Question (Department for Work and Pensions): Child Maintenance Service: Death</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46604</link>
-      <guid isPermaLink="false">mpcheck-1447-wq-1964230</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, if his Department will establish an independent external review mechanism to make an assessment of the potential impact of disputed historical arrears enforcement in Child Maintenance Service cases on p — Official answer: The Department recognises that some parents may face very difficult personal circumstances during separation. It recognises the importance of handling these situations sensitively, particularly where there are mental health concerns or other risk factors....</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Work and Pensions): Child Maintenance Service: Death</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46600</link>
-      <guid isPermaLink="false">mpcheck-1447-wq-1964226</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, whether his Department plans to publish an anonymised list of cases where paying parents died with open Child Maintenance Service cases between 2016 and 2023, broken down by independent registrar-genera — Official answer: The Department recognises that some parents may face very difficult personal circumstances during separation. It recognises the importance of handling these situations sensitively, particularly where there are mental health concerns or other risk factors....</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Work and Pensions): Child Maintenance Service: Death</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46599</link>
-      <guid isPermaLink="false">mpcheck-1447-wq-1964225</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what steps his Department is taking, in addition to Internal Process Reviews, to identify cause of death when paying parents die with open Child Maintenance Service cases. — Official answer: The Department recognises that some parents may face very difficult personal circumstances during separation. It recognises the importance of handling these situations sensitively, particularly where there are mental health concerns or other risk factors....</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Public Expenditure: Havering</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/46332</link>
-      <guid isPermaLink="false">mpcheck-1447-wq-1963401</guid>
+      <title>Written Question (Department for Transport): Elizabeth Line: Business Rates</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/46331</link>
+      <guid isPermaLink="false">mpcheck-1447-wq-1963400</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, what estimate he has made of identifiable public spending per head in the London Borough of Havering compared with the averages for London and the East of England. — Official answer: Identifiable public expenditure per head at the local authority level of dissemination is not held by HM Treasury, therefore figures are unavailable for the London Borough of Havering.</description>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, how much the Crossrail Business Rate Supplement raised in each year since 2010; and when it is expected to end. — Official answer: The Crossrail Business Rate Supplement is a matter for the Mayor of London and the Greater London Authority (GLA) and it is for them to say how much has been raised. It is collected by the 32 London boroughs and the City of London Corporation on behalf of...</description>
     </item>
     <item>
       <title>Written Question (Department for Digital, Culture, Media and Sport): England: Anniversaries</title>
@@ -168,6 +160,14 @@
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, which Minister has lead responsibility for co-ordinating Government activity relating to the 1,100th anniversary of the unification of England on 12 July 2027. — Official answer: DCMS is delighted to work with colleagues to ensure fitting commemorations, led by myself.</description>
+    </item>
+    <item>
+      <title>Written Question (Church Commissioners): Churches: Fires</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-27/38373</link>
+      <guid isPermaLink="false">mpcheck-1447-wq-1953663</guid>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Church Commissioners: To ask the hon. Member for Battersea, representing the Church Commissioners, what support is available for church buildings which have suffered severe fire damage. — Official answer: When churches suffer serious fire damage parishioners often show remarkable resilience and commitment to rebuilding, ensuring that buildings can continue to serve their communities for generations to comeSupport is available through the local diocese and ...</description>
     </item>
     <item>
       <title>Register of Interests (Visits outside the UK) — Andrew Rosindell</title>
@@ -250,12 +250,12 @@
       <description>Declared value £3,000.00 — Ebury Court Residential Care - £3,000.00 (Sponsorship of annual Christmas dinner)</description>
     </item>
     <item>
-      <title>Register of Interests (Visits outside the UK) — Andrew Rosindell</title>
+      <title>Register of Interests (Miscellaneous) — Andrew Rosindell</title>
       <link>https://members.parliament.uk/member/1447/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-1447-interest-13914</guid>
-      <pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">mpcheck-1447-interest-13672</guid>
+      <pubDate>Wed, 29 Oct 2025 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
-      <description>International visit to Switzerland between 06 November 2025 and 08 November 2025 (MP delegation visit with focus on Switzerland’s rail and transport network and Vocational and Professional Education and Training (VPET) system.)</description>
+      <description>Chair and Director of Westminster Africa Business Association Ltd. This is a membership organisation which seeks to connect Africa with Westminster by promoting good politics and increasing trade. This is an unpaid role.</description>
     </item>
   </channel>
 </rss>

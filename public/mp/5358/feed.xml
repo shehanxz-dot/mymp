@@ -6,9 +6,57 @@
     <atom:link href="https://mpcheck.uk/mp/5358/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for John Cooper (Conservative, Dumfries and Galloway): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5358-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5358-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5358-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (Aye (Teller))</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5358-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye (Teller). House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (Aye (Teller))</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5358-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye (Teller). House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5358-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,52 +90,12 @@
       <description>Recorded position: No (Teller). House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No (Teller))</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5358-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No (Teller). House of Commons division result: Ayes 397, Noes 116.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (Aye (Teller))</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5358-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye (Teller). House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5358-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5358-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5358-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5358-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 60, Noes 373.</description>
+      <title>Written Question (Scotland Office): Price Caps: Scotland</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48369</link>
+      <guid isPermaLink="false">mpcheck-5358-wq-1966684</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Scotland Office: To ask the Secretary of State for Scotland, what discussions his Department has had with the Scottish Government on its proposed introduction of legal price caps on essential food items on the UK&apos;s Internal Market. — Official answer: None. It is for the Scottish Government to design their policy and ensure that any legislation is within the legislative competence of the Scottish Parliament.</description>
     </item>
     <item>
       <title>Written Question (Department for Business, Innovation, Science and Trade): Food: Price Caps</title>
@@ -96,6 +104,14 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment his Department has made of the potential impact of the Scottish Government&apos;s proposed introduction of legal price caps on essential food items on the UK&apos;s Internal — Official answer: We have not made an assessment of the impact that the Scottish Government’s proposed policy for food price caps on essential items would have on the UK internal market. This is because, as the Scottish Government themselves recognise, any interaction with...</description>
+    </item>
+    <item>
+      <title>Written Question (Scotland Office): Price Caps: Scotland</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48367</link>
+      <guid isPermaLink="false">mpcheck-5358-wq-1966682</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Scotland Office: To ask the Secretary of State for Scotland, what assessment his Department has made of the potential impact of the Scottish Government&apos;s proposed introduction of legal price caps on essential food items on the UK&apos;s Internal Market. — Official answer: It is for the Scottish Government to design its policies and effectively implement them. The UK Internal Market Act does not block the Scottish Government from introducing legislation and, as the Scottish Government themselves recognise, any interaction w...</description>
     </item>
     <item>
       <title>Written Question (Scotland Office): Economic Growth: Dumfries and Galloway</title>
@@ -112,14 +128,6 @@
       <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £7,000.00 — Scottish Unionist Association Trust - £7,000.00 (Donation to help with a survey project)</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Justice): HM Courts and Tribunals Service: Salford</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/32756</link>
-      <guid isPermaLink="false">mpcheck-5358-wq-1946760</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, pursuant to the Answers of 13 July 2026 to Question 18049 on Government Departments: Greater Manchester, and 14 July 2026 to Question 14979 on Ministry of Housing, Communities and Local Government: Darlington,wha — Official answer: The information requested is not held by Metro Building Salford, M5 3EY.</description>
     </item>
     <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Regulator of Social Housing: Greater Manchester</title>
@@ -160,14 +168,6 @@
       <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Women and Equalities: To ask the Minister for Women and Equalities, what the average percentage attendance rate was of assigned EHRC staff at Arndale House, Manchester in the most recent working week for which figures are available as a percentage of assigned staff attending t — Official answer: The Equality and Human Rights Commission (EHRC) is independent of the government. Decisions regarding operational matters are for the EHRC. This question has been passed to the EHRC who will be providing a written response to John Cooper MP directly.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Natural England: Greater Manchester</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/31556</link>
-      <guid isPermaLink="false">mpcheck-5358-wq-1945428</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what the average percentage attendance rate was of assigned Natural England staff at Arndale House Manchester in the most recent working week for which figures are available, as a perc — Official answer: The week commencing 28 Sept 2026, a total of 76 Natural England staff attended Manchester Arndale House office, equating to a daily average of 15.2 people. 144 Natural England staff have Manchester as their base office, equating to a daily attendance rate...</description>
     </item>
     <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Housing Ombudsman Service: Greater Manchester</title>

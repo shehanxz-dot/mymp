@@ -6,9 +6,89 @@
     <atom:link href="https://mpcheck.uk/mp/5108/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Dr Sam Rushworth (Labour, Bishop Auckland): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5108-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5108-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5108-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Organised Crime: Social Media</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51164</link>
+      <guid isPermaLink="false">mpcheck-5108-wq-1970276</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, what estimate she has made of the proportion of County Lines crimes linked to social media platforms such as Telegram and Snapchat. — Official answer: County Lines are the most violent and exploitative model of drug supply and a harmful form of child criminal exploitation. We know that criminal networks use social media to advertise drugs, recruit young people into county lines activity and glamourise c...</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Drugs: Organised Crime</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51158</link>
+      <guid isPermaLink="false">mpcheck-5108-wq-1970270</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, what assessment she has made of the potential impact of the ban on social media for under-16s on issues relating to County Lines and its advertisement through social media platforms. — Official answer: County Lines are the most violent and exploitative model of drug supply and a harmful form of child criminal exploitation. We know that criminal networks use social media to advertise drugs, recruit young people into county lines activity and glamourise c...</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Anti-social Behaviour: Rural Areas</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51154</link>
+      <guid isPermaLink="false">mpcheck-5108-wq-1970266</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, what steps she is taking to tackle anti-social behaviour in remote, rural towns. — Official answer: We recognise the particular challenges faced by rural communities and the importance of locally tailored responses.Every police force now has a dedicated anti-social behaviour lead officer and publishes an anti-social behaviour action plan setting out how...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Work and Pensions): Employment: North East</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51150</link>
+      <guid isPermaLink="false">mpcheck-5108-wq-1970262</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what assessment he has made of the potential impact of Organised Crime Groups creating cannabis farms in abandoned buildings on rates of employment in the North East. — Official answer: The Department for Work &amp; Pensions has made no assessment of the potential impact on rates of employment in the North East of Organised Crime Groups creating cannabis farms in abandoned buildings.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5108-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5108-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5108-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -40,54 +120,6 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 38, Noes 162.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5108-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 397, Noes 116.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5108-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5108-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5108-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5108-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5108-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 60, Noes 373.</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Dr Sam Rushworth</title>
@@ -138,14 +170,6 @@
       <description>To Home Office: To ask the Secretary of State for the Home Department, what assessment her Department has made of trends in the level of the use of off-road bikes in criminal activity in rural areas; and what steps she is taking to support police forces in tackling unlaw — Official answer: The Home Office does not hold data on the level of use of off-road bikes used in criminal activity in rural areas. However, we recognise the impact that unlawful and anti-social use of off-road bikes can have on communities.The police have a range of powe...</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Motorcycles: Crime</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/33434</link>
-      <guid isPermaLink="false">mpcheck-5108-wq-1947389</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what assessment her Department has made of trends in organised crime groups affecting rural communities since the introduction of the Equipment Theft (Prevention) Act of 2023; and what steps she is ta — Official answer: Rural crime can have a devastating impact on communities and the agricultural sector, particularly when machinery and equipment are stolen.We are improving the safety of rural communities with tougher measures to clamp down on organised rural crime, equip...</description>
-    </item>
-    <item>
       <title>Written Question (Home Office): Fuels: Theft</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/31814</link>
       <guid isPermaLink="false">mpcheck-5108-wq-1945789</guid>
@@ -154,36 +178,12 @@
       <description>To Home Office: To ask the Secretary of State for the Home Department, what assessment her Department has made of trends in the level of fuel theft affecting rural and agricultural communities; and what steps she is taking to help reduce such theft. — Official answer: Fuel theft undermines businesses and their workers. Those who dishonestly make off without paying can face prosecution, with the offence of making off without payment carrying a maximum sentence of two years’ imprisonment on conviction on indictment. Poli...</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Agricultural Machinery: Theft</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/31005</link>
-      <guid isPermaLink="false">mpcheck-5108-wq-1944988</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what assessment her Department has made of the impact of the implementation of the Equipment Theft (Prevention) Act 2003 on levels of theft of agricultural equipment. — Official answer: Rural crime can have a devastating impact on communities and the agricultural sector, particularly when machinery and equipment are stolen.We are improving the safety of rural communities with tougher measures to clamp down on organised rural crime, equip...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Farms: Fly-tipping</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/30606</link>
-      <guid isPermaLink="false">mpcheck-5108-wq-1944586</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what support is available to farmers and other agricultural landowners for the clearance of waste deposited illegally on their land by organised crime groups. — Official answer: Available support includes advice and good practice provided through the National Fly-tipping Prevention Group, EA awareness raising activities, insurance products that can cover clearance costs. We encourage councils to investigate fly-tipping and prosec...</description>
-    </item>
-    <item>
       <title>Written Question (Home Office): Police: Biometrics</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/30605</link>
       <guid isPermaLink="false">mpcheck-5108-wq-1944418</guid>
       <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Home Office: To ask the Secretary of State for the Home Department, when her Department will publish its response to the consultation on a new legal framework for law enforcement use of biometrics and facial recognition technologies, and what assessment she has made o — Official answer: The Police Reform Bill will introduce a new framework to underpin law enforcement use of biometric and overt surveillance systems. The framework will ensure policing can innovate in a repeatable and consistent manner, supporting adoption of emerging biome...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Countryside Stewardship Scheme</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-05-18/2367</link>
-      <guid isPermaLink="false">mpcheck-5108-wq-1906913</guid>
-      <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether everyone with a legacy Countryside Stewardship Higher Tier agreement that expired on 30 December 2025 secured a new Countryside Stewardship Higher Tier agreement. — Official answer: The new Countryside Stewardship Higher Tier (CSHT) service opened for applications in September 2025 for groups who had been invited to apply. This included farmers land managers with existing Higher Tier agreements due to expire in December 2025. Not all...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Dr Sam Rushworth</title>

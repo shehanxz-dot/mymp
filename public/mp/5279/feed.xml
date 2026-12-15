@@ -6,9 +6,65 @@
     <atom:link href="https://mpcheck.uk/mp/5279/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Jayne Kirkham (Labour (Co-op), Truro and Falmouth): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5279-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5279-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5279-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5279-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5279-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5279-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Defence): Veterans: Mental Health Services</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50661</link>
+      <guid isPermaLink="false">mpcheck-5279-wq-1969432</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what steps he is taking to improve coordination between his Department, the NHS, the Office for Veterans’ Affairs and the voluntary sector in supporting veterans with complex mental-health needs. — Official answer: In addition to accessing general NHS mental health services, veterans can access bespoke mental health support via Op COURAGE, NHS England&apos;s integrated health and wellbeing service for veterans. Scotland, Wales and Northern Ireland also have their own spe...</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,52 +98,28 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5279-vote-2519</guid>
+      <title>Written Question (Department of Health and Social Care): Blood Cancer: Diagnosis</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50499</link>
+      <guid isPermaLink="false">mpcheck-5279-wq-1969022</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 397, Noes 116.</description>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps the Department is taking to support GPs in identifying and referring patients with potential blood cancers early, particularly where symptoms are non-specific. — Official answer: I refer the Hon. Member to the answer given on 21 September in response to Question 27283.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5279-vote-2518</guid>
+      <title>Written Question (Department for Transport): Roads: Accidents</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50190</link>
+      <guid isPermaLink="false">mpcheck-5279-wq-1968805</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 116, Noes 400.</description>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what assessment she has made of the potential impact of restricting the number of passengers newly-qualified and young drivers can transport on the consequences of road traffic collisions. — Official answer: As part of the Road Safety Strategy, we considered a number of measures addressing younger and newly qualified drivers. Whilst we are not considering further restrictions on newly qualified drivers, such as carrying passengers, we subsequently consulted o...</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5279-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5279-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5279-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5279-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 60, Noes 373.</description>
+      <title>Written Question (Department of Health and Social Care): Chronic Obstructive Pulmonary Disease: Health Services</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50189</link>
+      <guid isPermaLink="false">mpcheck-5279-wq-1968804</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment she has made of the potential merits of establishing a dedicated treatment pathway for patients identified as having signs of chronic obstructive pulmonary disease through the NHS L — Official answer: Further to the answers provided on 22 July in response to Question HL2132 and on 20 July in response to Question 18823, the UK National Screening Committee has decided not to recommend screening for chronic obstructive pulmonary disease at this time, for ...</description>
     </item>
     <item>
       <title>Written Question (Home Office): Vetting: Standards</title>
@@ -123,14 +155,6 @@
     </item>
     <item>
       <title>Written Question (Department for Energy Security and Net Zero): Warm Homes Plan</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47816</link>
-      <guid isPermaLink="false">mpcheck-5279-wq-1966176</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, whether the department will publish how subsidised lending is split between lenders&apos; own installers and independent installers. — Official answer: The Department will monitor lender behaviour, consumer outcomes and installation data as part of the Warm Homes Loan Scheme. Decisions on the publication and breakdown of scheme data, including information on installer routes, will be considered as monito...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Energy Security and Net Zero): Warm Homes Plan</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47814</link>
       <guid isPermaLink="false">mpcheck-5279-wq-1966174</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
@@ -144,30 +168,6 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment she has made of the potential impact of the current financial thresholds for care on (a) patients, (b) nursing homes and (c) district nursing services. — Official answer: The Government recognises the significant financial pressures that the cost of care can place on individuals and their families. Baroness Casey’s Independent Commission into Adult Social Care will continue its work to develop recommendations for how we de...</description>
-    </item>
-    <item>
-      <title>Written Question (Cabinet Office): Civil Society: Contracts and Finance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/46099</link>
-      <guid isPermaLink="false">mpcheck-5279-wq-1963568</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, what estimate she has made of the total value of government (a) grants and (b) contracts awarded to Voluntary, Community and Social Enterprise organisations in (i) Cornwall, (ii) the South West and (iii) England — Official answer: For procurements; under the Procurement Act 2023 transparency requirements mean procurement data is published and accessible via the ‘Find a Tender Service’, the Cabinet Office does not hold this information centrally, as individual government departments...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Digital, Culture, Media and Sport): Charitable Donations: Cornwall</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/46098</link>
-      <guid isPermaLink="false">mpcheck-5279-wq-1963567</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what steps she is taking to support place-based giving in Cornwall. — Official answer: Officials met with Global Cornish and Cornwall Council in October 2026 to discuss Our place to give, DCMS’ plan for growing place-based philanthropy. We agreed to keep them informed on the plan’s implementation, including our work to establish a Community...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): First Time Buyers: Government Assistance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/31097</link>
-      <guid isPermaLink="false">mpcheck-5279-wq-1944987</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, whether she has considered extending eligibility for Government-backed first-time buyer support schemes to include self-build mortgages for first-time self-builders; and what ass — Official answer: The government recognises the important role that self and custom build housing can play in increasing consumer choice, diversifying the housing market, and boosting overall supply and home ownership. As part of ongoing work to ensure Your First Home is o...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Jayne Kirkham</title>

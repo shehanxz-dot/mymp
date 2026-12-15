@@ -6,9 +6,57 @@
     <atom:link href="https://mpcheck.uk/mp/4857/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Carla Lockhart (Independent, Upper Bann): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-4857-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-4857-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-4857-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-4857-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-4857-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-4857-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,116 +90,60 @@
       <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-4857-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 397, Noes 116.</description>
+      <title>Written Question (Department for Energy Security and Net Zero): EU Emissions Trading Scheme and UK Emissions Trading Scheme</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48230</link>
+      <guid isPermaLink="false">mpcheck-4857-wq-1966845</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what estimate her department has made of the potential cost for (a) businesses (b) households and (c) public sector bodies arising from the linking of the UK Emission Trading Scheme with the — Official answer: Linking will provide UK businesses with access to a larger, more liquid carbon market, providing a route to cheaper decarbonisation. Linking will also protect British businesses from new border taxes on around £6.5bn of exports, cut red tape and give indu...</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-4857-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-4857-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-4857-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-4857-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-4857-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 60, Noes 373.</description>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Housing</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48228</link>
+      <guid isPermaLink="false">mpcheck-4857-wq-1966843</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, which regions of the United Kingdom she has assessed as being greatest in need of further housing provision. — Official answer: Housing is a devolved matter in Northern Ireland, Scotland, and Wales. In England, local housing need is determined using the standard method as set out in the National Planning Policy Framework and housing and economic needs assessment Planning Practice ...</description>
     </item>
     <item>
       <title>Written Question (Northern Ireland Office): Parades Commission</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-27/47267</link>
-      <guid isPermaLink="false">mpcheck-4857-wq-1965506</guid>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-27/47272</link>
+      <guid isPermaLink="false">mpcheck-4857-wq-1965511</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Northern Ireland Office: To ask the Secretary of State for Northern Ireland, with reference to his written statement of 2 September 2026 (HCWS306), whether the final report of the independent judge-led review of the Parades Commission was submitted within two months of the review — Official answer: Following the Written Ministerial Statement of 2 September 2026, Mr Justice O&apos;Hara was appointed to lead an independent review into the governance, decision-making procedures, stakeholder engagement, and mediation efforts of the Parades Commission for Nor...</description>
+      <description>To Northern Ireland Office: To ask the Secretary of State for Northern Ireland, with reference to his written statement of 2 September 2026 (HCWS306), whether he will publish the implementation progress report by the end of 2026 and set out which recommendations he accepts, who will — Official answer: The Secretary of State commissioned the independent review led by Mr Justice O&apos;Hara on 24 September 2026 to conduct a comprehensive audit of the Parades Commission for Northern Ireland&apos;s governance, decision-making procedures, stakeholder engagement, and ...</description>
     </item>
     <item>
-      <title>Written Question (Northern Ireland Office): Parades Commission</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-27/47266</link>
-      <guid isPermaLink="false">mpcheck-4857-wq-1965505</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Northern Ireland Office: To ask the Secretary of State for Northern Ireland, whether he will lay the final report of the independent judge-led review of the Parades Commission before the House of Commons and make an oral statement on its findings on the day of publication. — Official answer: The Secretary of State commissioned the independent review, led by Mr Justice O&apos;Hara, on 24 September 2026 to conduct a comprehensive audit of the Parades Commission for Northern Ireland&apos;s governance, decision-making procedures, stakeholder engagement, an...</description>
-    </item>
-    <item>
-      <title>Written Question (Northern Ireland Office): Parades Commission</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-27/47265</link>
-      <guid isPermaLink="false">mpcheck-4857-wq-1965504</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Northern Ireland Office: To ask the Secretary of State for Northern Ireland, on what date he intends to publish the final report of the independent judge-led review of the Parades Commission; and whether he will publish it before the House rises for the Christmas recess. — Official answer: I can confirm that the Secretary of State intends to publish the final report of Mr Justice O&apos;Hara&apos;s independent review of the Parades Commission for Northern Ireland before the House rises for the Christmas recess. On the day of publication, the report w...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Chinook Helicopters: Accidents</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/46905</link>
-      <guid isPermaLink="false">mpcheck-4857-wq-1964955</guid>
+      <title>Written Question (Cabinet Office): Veterans: Radiation Exposure</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/46902</link>
+      <guid isPermaLink="false">mpcheck-4857-wq-1964952</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, if he will commission an independent review of his Department’s records relating to the crash of RAF Chinook ZD576 that are closed until 2094, with a view to releasing those records (a) in full and (b) with redac — Official answer: No. The decision to close records is made following a detailed sensitivity review by Ministry of Defence officials in accordance with the Public Records Act 1958 prior to transfer to The National Archives (TNA). Whilst the Department is committed to trans...</description>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, if her Department will work with the Northern Ireland Office and veterans’ organisations in Northern Ireland to make veterans and bereaved families aware of how to contact the Independent Panel on nuclear weapon — Official answer: The terms of reference for the Independent Panel on Nuclear Test Veterans will be shaped by those directly affected - the veterans and their families - regardless of where they are.The Chair of the Panel, Bishop James Jones, will listen and engage with ve...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Chinook Helicopters: Accidents</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/46904</link>
-      <guid isPermaLink="false">mpcheck-4857-wq-1964954</guid>
+      <title>Written Question (Cabinet Office): Veterans: Radiation Exposure</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/46901</link>
+      <guid isPermaLink="false">mpcheck-4857-wq-1964951</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, if he will commission a judge-led public inquiry into the crash of RAF Chinook ZD576 on 2 June 1994. — Official answer: It would be inappropriate to comment on matters that are subject to ongoing legal proceedings.</description>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, what discussions her Department has had with the Chair of the Independent Panel on nuclear weapons testing on providing opportunities for veterans and their families to give evidence in person in Northern Irelan — Official answer: The terms of reference for the Independent Panel on Nuclear Test Veterans will be shaped by those directly affected - the veterans and their families - regardless of where they are.The Chair of the Panel, Bishop James Jones, will listen and engage with ve...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Chinook Helicopters: Accidents</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/46903</link>
-      <guid isPermaLink="false">mpcheck-4857-wq-1964953</guid>
+      <title>Written Question (Cabinet Office): Veterans: Radiation Exposure</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/46900</link>
+      <guid isPermaLink="false">mpcheck-4857-wq-1964950</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, pursuant to the Answer of 26 October 2026 to Question 36320, whether his Department has provided its responses to the 20 questions raised by the Chinook Justice Campaign. — Official answer: We are finalising our response to the 20 questions raised by the Chinook Justice Campaign.</description>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, what steps she is taking to ensure that nuclear test veterans from Northern Ireland and their families, including the families of deceased veterans, are consulted before the terms of reference of the Independent — Official answer: The terms of reference for the Independent Panel on Nuclear Test Veterans will be shaped by those directly affected - the veterans and their families - regardless of where they are.The Chair of the Panel, Bishop James Jones, will listen and engage with ve...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Metachromatic Leukodystrophy: Screening</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/46910</link>
-      <guid isPermaLink="false">mpcheck-4857-wq-1964860</guid>
+      <title>Written Question (Cabinet Office): Veterans: Radiation Exposure</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/46898</link>
+      <guid isPermaLink="false">mpcheck-4857-wq-1964948</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what gaps in the evidence the UK National Screening Committee considers must be addressed before it can recommend routine newborn screening for metachromatic leukodystrophy; and if she will ask tha — Official answer: Further to the answer provided on 29 April in response to Question 124565, the UK National Screening Committee (UK NSC) will be assessing evidence both from the ongoing pilot studies and from the recently implemented Norwegian screening programme. We will...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Metachromatic Leukodystrophy: Screening</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/46909</link>
-      <guid isPermaLink="false">mpcheck-4857-wq-1964859</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, if she will seek agreement with the Department of Health in Northern Ireland to include newborns in Northern Ireland from the outset of any evaluation of heel-prick screening for metachromatic leuk — Official answer: Further to the answer provided on 29 April in response to Question 124565, the UK National Screening Committee (UK NSC) will be assessing evidence both from the ongoing pilot studies and from the recently implemented Norwegian screening programme. We will...</description>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, what steps her Department is taking to help nuclear test veterans in Northern Ireland and the next of kin of deceased veterans obtain relevant service, medical and radiation monitoring records, and what support — Official answer: The terms of reference for the Independent Panel on Nuclear Test Veterans will be shaped by those directly affected - the veterans and their families - regardless of where they are.The Chair of the Panel, Bishop James Jones, will listen and engage with ve...</description>
     </item>
     <item>
       <title>Written Question (Cabinet Office): Chinook Helicopters: Accidents</title>
@@ -162,12 +154,20 @@
       <description>To Cabinet Office: To ask the Minister for the Cabinet Office, what arrangements she has made to enable bereaved families in Northern Ireland to participate in the Prime Minister’s meeting on the crash of RAF Chinook ZD576; and whether those families will receive a written — Official answer: I refer the Hon. Member to the answer given by the Prime Minister on 25 November 2026 in his statement on Nuclear Test Veterans, Official Report Column 358. The Prime Minister will meet the affected families and keep them updated as appropriate.</description>
     </item>
     <item>
-      <title>Written Question (Northern Ireland Office): Chinook Helicopters: Accidents</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/46906</link>
-      <guid isPermaLink="false">mpcheck-4857-wq-1964856</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Defence: Northern Ireland</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/45903</link>
+      <guid isPermaLink="false">mpcheck-4857-wq-1963806</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Northern Ireland Office: To ask the Secretary of State for Northern Ireland, what searches his Department has undertaken for records relating to the departure of RAF Chinook ZD576 from RAF Aldergrove on 2 June 1994 and the subsequent crash; and if he will publish the findings of — Official answer: In response to this question, a search of the Northern Ireland Office’s Electronic Documents Records Management system was conducted using terms ‘Mull of Kintyre’ and ‘Chinook’ separately. The search produced seven paper files with the search terms in the...</description>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment she has made of Northern Ireland’s strategic defensive value within the United Kingdom, with reference to the transatlantic fibre optic cables that run through Coleraine. — Official answer: The cable system that has a branch landing in Coleraine is one of eleven trans-Atlantic telecoms cable systems connected directly to the UK. The UK relies on such cable systems to meet its data needs, and our dependence on them continues to increase. Grow...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Brass Bands and Unionism: Northern Ireland</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/45919</link>
+      <guid isPermaLink="false">mpcheck-4857-wq-1963772</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, whether she has had discussions with UK Government-sponsored museums on working with heritage organisations in Northern Ireland to reflect the history of unionism and the marching band t — Official answer: DCMS-sponsored museums operate at arm&apos;s length from Government and take decisions on curatorial matters independently. The Secretary of State has not held any discussions with DCMS-sponsored museums on this matter.</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Carla Lockhart</title>

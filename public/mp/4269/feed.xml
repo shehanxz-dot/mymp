@@ -6,9 +6,65 @@
     <atom:link href="https://mpcheck.uk/mp/4269/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Andy McDonald (Labour, Middlesbrough and Thornaby East): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-4269-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-4269-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-4269-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-4269-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-4269-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-4269-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Chemicals: Manufacturing Industries</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50939</link>
+      <guid isPermaLink="false">mpcheck-4269-wq-1969717</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what steps he is taking to ensure that the Critical Chemicals Resilience Fund supports the retention and expansion of chemicals manufacturing capacity on Teesside. — Official answer: The Government recognises the strategic importance of Teesside&apos;s chemicals manufacturing cluster and the skilled jobs it supports. As confirmed in the Written Ministerial Statement of 7 December, the £350 million Critical Chemicals Resilience Fund is now ...</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,132 +98,76 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-4269-vote-2519</guid>
+      <title>Written Question (Home Office): Police: Workplace Pensions</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50099</link>
+      <guid isPermaLink="false">mpcheck-4269-wq-1968914</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 397, Noes 116.</description>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, what guidance her Department has issued to police pension scheme managers on implementing the measures announced in the Written Ministerial Statement of 26 March 2026, HCWS1475. — Official answer: As set out in my Written Ministerial Statement of 26 March 2026, the government is committed to addressing the position of members who opted out of the police pension scheme because of the discrimination identified through the McCloud Remedy and cannot re...</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-4269-vote-2518</guid>
+      <title>Written Question (Home Office): Police: Workplace Pensions</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50098</link>
+      <guid isPermaLink="false">mpcheck-4269-wq-1968913</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 116, Noes 400.</description>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, when she plans to lay the statutory instrument referred to in the Written Ministerial Statement of 26 March 2026, HCWS1475, on Police Pension Scheme: Opt-out Contingent Decisions. — Official answer: As set out in my Written Ministerial Statement of 26 March 2026, the government is committed to addressing the position of members who opted out of the police pension scheme because of the discrimination identified through the McCloud Remedy and cannot re...</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-4269-vote-2517</guid>
+      <title>Written Question (Department for Transport): Network Rail: Contracts</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49471</link>
+      <guid isPermaLink="false">mpcheck-4269-wq-1967970</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 250, Noes 84.</description>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, with reference to the Competition and Markets Authority&apos;s Civil Engineering Market Study final report, published on 21 May 2026, what assessment she has made of the value for money of Network Rail&apos;s use of cont — Official answer: The Civil Engineering Market Study looks at the civil engineering market for public road and rail infrastructure. Its recommendations take a whole-system view in support of reaching whole-system benefits; and do not make conclusions specifically directed ...</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-4269-vote-2516</guid>
+      <title>Written Question (Department for Transport): Network Rail: Contracts</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49477</link>
+      <guid isPermaLink="false">mpcheck-4269-wq-1967876</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-4269-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-4269-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 60, Noes 373.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Work and Pensions): Department for Work and Pensions: Contracts</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-12/43043</link>
-      <guid isPermaLink="false">mpcheck-4269-wq-1959723</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what criteria their Department uses to determine whether a contractor has experienced a critical performance failure in the delivery of services under its contracts. — Official answer: The Department assesses contractor performance against clear contractual requirements tailored to the nature, complexity and risks of each contract. Contracts cover a diverse range of goods and services and, as part of the procurement and contract managem...</description>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what discussions she has had with Network Rail on the development of an insourcing strategy following the publication of the Cabinet Office&apos;s Procurement Policy Note 024: The Public Interest Test and Insourcing — Official answer: DfT officials are working with Network Rail to consider how its organisational insourcing activity can inform and contribute to the development of a DfT Group Insourcing Strategy.</description>
     </item>
     <item>
-      <title>Written Question (Department for Work and Pensions): Department for Work and Pensions: Capita</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-12/43042</link>
-      <guid isPermaLink="false">mpcheck-4269-wq-1959722</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Treasury): Revenue and Customs: Managed Service Companies</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49621</link>
+      <guid isPermaLink="false">mpcheck-4269-wq-1967820</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what contingency arrangements their Department has in place in the event of a critical performance failure by Capita plc in the delivery of services under its contracts with the Department. — Official answer: The Department maintains contingency arrangements to manage critical supplier performance failures and support continuity of service delivery. These include contractual performance management and remedial measures, business continuity planning and, where ...</description>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, what steps HMRC is taking to ensure that the arrangements for (a) monitoring access to taxpayers&apos; personal data, (b) preventing and detecting information misuse and (c) preventing and detecting fraud by Managed Serv — Official answer: Protecting customer information remains a priority. MSP advisers use HMRC laptops, complete the same mandatory security training as HMRC staff and undergo Baseline Personnel Security Standard and standard Disclosure and Barring Service checks. They are al...</description>
     </item>
     <item>
-      <title>Written Question (Department for Work and Pensions): Department for Work and Pensions: Capita</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-12/43040</link>
-      <guid isPermaLink="false">mpcheck-4269-wq-1959720</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Treasury): Revenue and Customs: Managed Service Companies</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49620</link>
+      <guid isPermaLink="false">mpcheck-4269-wq-1967819</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what the total contracted value is of all current contracts between their Department and Capita plc. — Official answer: Links to the published award notices for these contracts are provided below. https://www.contractsfinder.service.gov.uk/Notice/803dffa5-fd46-4361-ac8e-e558504437d2https://www.find-tender.service.gov.uk/Notice/036009-2026https://www.contractsfinder.service...</description>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, what assessment he has made of the potential impact on security of taxpayers&apos; personal data of the use of Managed Service Providers to deliver HMRC customer services. — Official answer: Protecting customer information remains a priority. MSP advisers use HMRC laptops, complete the same mandatory security training as HMRC staff and undergo Baseline Personnel Security Standard and standard Disclosure and Barring Service checks. They are al...</description>
     </item>
     <item>
-      <title>Written Question (Department for Work and Pensions): Department for Work and Pensions: Capita</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-12/43039</link>
-      <guid isPermaLink="false">mpcheck-4269-wq-1959719</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Treasury): Revenue and Customs: Managed Service Companies</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49617</link>
+      <guid isPermaLink="false">mpcheck-4269-wq-1967816</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, how many contracts their Department currently holds with Capita plc for the provision of services to the Department. — Official answer: Links to the published award notices for these contracts are provided below.https://www.contractsfinder.service.gov.uk/Notice/803dffa5-fd46-4361-ac8e-e558504437d2https://www.find-tender.service.gov.uk/Notice/036009-2026https://www.contractsfinder.service....</description>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, what assessment he has made of the potential merits of delivering HMRC customer service functions currently undertaken by Managed Service Providers through directly employed staff. — Official answer: HMRC has the capability to deliver these telephony services in-house, which it currently does. MSPs complement HMRC’s permanent workforce. They handle routine enquiries, allowing HMRC colleagues to focus on more complex work requiring specialist expertise...</description>
     </item>
     <item>
-      <title>Written Question (Treasury): Cost of Living: Middlesbrough and Thornaby East</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-28/901865</link>
-      <guid isPermaLink="false">mpcheck-4269-wq-1955822</guid>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Energy Security and Net Zero): Energy: Prices</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49636</link>
+      <guid isPermaLink="false">mpcheck-4269-wq-1967748</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, what steps he has taken to support people with the cost of living in Middlesbrough and Thornaby East constituency. — Official answer: Supporting households amidst global economy challenges that have driven up bills is central to this Government’s economic strategyIn last week’s Budget, the Chancellor took further steps by extending the VAT cut on domestic electricity bill and the freeze...</description>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, whether there are plans to provide further direct financial support to households with the cost of energy bills this winter, in addition to the £100 Household Energy Payment. — Official answer: The £100 Household Energy Payment is one way in which the Government is providing support to households this Winter. This form of immediate support will reach almost 90% of the lowest-income households and those who spend more on their energy. Other suppo...</description>
     </item>
     <item>
-      <title>Written Question (Department for Education): Department for Education: Artificial Intelligence</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-07-13/18014</link>
-      <guid isPermaLink="false">mpcheck-4269-wq-1927089</guid>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Energy Security and Net Zero): Energy: Prices</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49635</link>
+      <guid isPermaLink="false">mpcheck-4269-wq-1967747</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, whether the Department maintains a public register or internal inventory of automated decision-making systems; and whether it plans to publish such information. — Official answer: The department does not use automated decision-making systems to make, or support the making of, decisions relating to staff, citizens or recruitment where outcomes are determined without meaningful human involvement. Similarly, the department does not us...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Department for Education: Data Protection</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-07-13/18013</link>
-      <guid isPermaLink="false">mpcheck-4269-wq-1927088</guid>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, how her Department ensures compliance with data protection requirements relating to the processing of special category data, including data relating to health or protected characteristics. — Official answer: The department ensures compliance with data protection requirements relating to the processing of special category personal data, including data concerning health and protected characteristics, in accordance with the UK General Data Protection Regulation ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Department for Education: Artificial Intelligence</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-07-13/18012</link>
-      <guid isPermaLink="false">mpcheck-4269-wq-1927087</guid>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what steps has her Department taken to assess and mitigate risks of bias or discrimination arising from the use of automated decision-making systems. — Official answer: The department does not use automated decision-making systems to make, or support the making of, decisions relating to staff, citizens or recruitment where outcomes are determined without meaningful human involvement. Similarly, the department does not us...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Department for Education: Artificial Intelligence</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-07-13/18011</link>
-      <guid isPermaLink="false">mpcheck-4269-wq-1927086</guid>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what recent discussions she has had with trade union representatives on the introduction or use of automated decision-making systems affecting staff. — Official answer: The department does not use automated decision-making systems to make, or support the making of, decisions relating to staff, citizens or recruitment where outcomes are determined without meaningful human involvement. Similarly, the department does not us...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Department for Education: Artificial Intelligence</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-07-13/18010</link>
-      <guid isPermaLink="false">mpcheck-4269-wq-1927085</guid>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, to what extent are automated decision-making systems used in relation to civil service employment, including recruitment, performance management, discipline, or allocation of work. — Official answer: The department does not use automated decision-making systems to make, or support the making of, decisions relating to staff, citizens or recruitment where outcomes are determined without meaningful human involvement. Similarly, the department does not us...</description>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what assessment her Department has made of the potential implications for its policies of estimates by the End Fuel Poverty Coalition that household energy bills could be up to £500 higher in — Official answer: The Government recognises the cost-of-living pressures facing households. Estimates of future energy bills are subject to considerable uncertainty, particularly due to fluctuations in wholesale energy prices driven by international markets. I have met wit...</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Andy McDonald</title>

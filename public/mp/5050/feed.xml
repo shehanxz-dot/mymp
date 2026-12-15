@@ -6,9 +6,57 @@
     <atom:link href="https://mpcheck.uk/mp/5050/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Lewis Cocking (Conservative, Broxbourne): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5050-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5050-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5050-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5050-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5050-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5050-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,52 +90,20 @@
       <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5050-vote-2519</guid>
+      <title>Written Question (Ministry of Defence): Army Reserve: Training</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50402</link>
+      <guid isPermaLink="false">mpcheck-5050-wq-1969135</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 397, Noes 116.</description>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, whether he has made an assessment of the potential impact of limiting Reserve Service Days by army reserve units on a) the operational effectiveness of and b) troop retention within the army reserve. — Official answer: We have.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5050-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5050-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5050-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5050-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5050-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 60, Noes 373.</description>
+      <title>Written Question (Department for Energy Security and Net Zero): Solar Power: Housing</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48490</link>
+      <guid isPermaLink="false">mpcheck-5050-wq-1966605</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what assessment she has made of the potential impact of rooftop solar panels on household energy prices. — Official answer: Deploying rooftop solar remains a key priority for the Government, and for the first time, over 270,000 installations have been completed across the UK in a single year, as rooftops across the country become a growing source of clean, homegrown power. Our...</description>
     </item>
     <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Brownfield Sites</title>
@@ -114,28 +130,12 @@
       <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, pursuant to the answer of 4 November 2026, to Question 20221, on Local Government: Planning, what assessment has been made of the trends in the level of the issuing of Section 97 — Official answer: My Department has made no such specific assessment.</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Sleeping Rough: Finance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44572</link>
-      <guid isPermaLink="false">mpcheck-5050-wq-1961645</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, with reference to the No10 press release, PM confident every rough sleeper will have route off the street by Christmas as funding doubles, of 25 October 2026, in what financial y — Official answer: We expect every person sleeping rough to have been made an offer of a route off the street or wider support by Christmas. This is backed by a total of £874 million through the Rough Sleeping Programme over three years. The £432m funding announced at Budge...</description>
-    </item>
-    <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Homelessness: Foreign Nationals</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44571</link>
       <guid isPermaLink="false">mpcheck-5050-wq-1961644</guid>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, whether the (a) homelessness and (b) rough sleeping funding provided by the department may be used by local authorities to provide housing for foreign nationals. — Official answer: Statutory homelessness covers households that are homeless and owed a duty by a local authority. Foreign nationals with No Recourse to Public Funds are not eligible for homelessness assistance under Part 7 of the Housing Act 1996, but local authorities ma...</description>
-    </item>
-    <item>
-      <title>Written Question (Cabinet Office): Consumer Prices Index</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44570</link>
-      <guid isPermaLink="false">mpcheck-5050-wq-1961643</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, pursuant to the answer of 19 October 206, to Question 30405, on Inflation: Statistics, and further to the associated ONS letter of 13 October 2026, what proportion of the percentage point increase in the CPI ind — Official answer: The information requested falls under the remit of the UK Statistics Authority.A response to the Hon gentleman’s Parliamentary Question of 18th November is attached.</description>
     </item>
     <item>
       <title>Written Question (Treasury): Business Rates: Tax Allowances</title>
@@ -176,14 +176,6 @@
       <pubDate>Tue, 31 Mar 2026 00:00:00 +0000</pubDate>
       <category>IPSA Expenses</category>
       <description>IPSA 2025-26 release for Lewis Cocking (Broxbourne): Discretionary office, accommodation &amp; travel: £41,059.16 (Within interquartile range); Separated staffing payroll: £272,664.61; Demand-led costs: £0.00 (73 published claim lines).</description>
-    </item>
-    <item>
-      <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Lewis Cocking</title>
-      <link>https://members.parliament.uk/member/5050/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5050-interest-13888</guid>
-      <pubDate>Mon, 17 Nov 2025 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £101.84 — ITV Breakfast Broadcasting Ltd - £101.84 (Taxi travel provided to and from studios - to go on Good Morning Britain)</description>
     </item>
   </channel>
 </rss>

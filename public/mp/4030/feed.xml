@@ -6,9 +6,57 @@
     <atom:link href="https://mpcheck.uk/mp/4030/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Karl Turner (Labour, Kingston upon Hull East): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-4030-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-4030-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-4030-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-4030-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-4030-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-4030-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,52 +90,12 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-4030-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 397, Noes 116.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-4030-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-4030-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-4030-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-4030-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-4030-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 60, Noes 373.</description>
+      <title>Written Question (Scotland Office): Scotland Office: Procurement</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/47004</link>
+      <guid isPermaLink="false">mpcheck-4030-wq-1964854</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Scotland Office: To ask the Secretary of State for Scotland, how many companies bidding for procurement and tendering opportunities in his Department have been (a) excluded from the process and (b) requested to give an action plan due to not meeting payment performance re — Official answer: The Scotland Office does not engage in direct procurement, instead utilising the commercial contracts and frameworks of the Ministry of Justice, the Scottish Government, and the Cabinet Office. Furthermore, Procurement Policy Note 018 (PPN 018) applies to...</description>
     </item>
     <item>
       <title>Written Question (Northern Ireland Office): Northern Ireland Office: Procurement</title>
@@ -98,20 +106,20 @@
       <description>To Northern Ireland Office: To ask the Secretary of State for Northern Ireland, how many companies bidding for procurement and tendering opportunities in his Department have been (a) excluded from the process and (b) requested to give an action plan due to not meeting payment perfor — Official answer: Procurement Policy Note (PPN) 018 came into effect on 1 October 2025 and applies to relevant public contracts with an anticipated value exceeding £5 million per year (including VAT) advertised on or after that date. It was therefore not in force during th...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Ministry of Defence: Procurement</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/46999</link>
-      <guid isPermaLink="false">mpcheck-4030-wq-1964849</guid>
+      <title>Written Question (Ministry of Justice): Ministry of Justice: Procurement</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/47002</link>
+      <guid isPermaLink="false">mpcheck-4030-wq-1964852</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, how many companies bidding for procurement and tendering opportunities in his Department have been (a) excluded from the process and (b) requested to give an action plan due to not meeting payment performance req — Official answer: This information is not held in the format requested.</description>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, how many companies bidding for procurement and tendering opportunities in his Department have been (a) excluded from the process and (b) requested to give an action plan due to not meeting payment performance req — Official answer: The information requested could only be obtained at disproportionate cost.</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Department of Health and Social Care: Procurement</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/46996</link>
-      <guid isPermaLink="false">mpcheck-4030-wq-1964846</guid>
+      <title>Written Question (Home Office): Home Office: Procurement</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/46998</link>
+      <guid isPermaLink="false">mpcheck-4030-wq-1964848</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, in financial years 2023/24, 2024/25 and 2025/26, how many companies bidding for procurement and tendering opportunities in his Department have been (a) excluded from the process and (b) requested t — Official answer: The requested data is not centrally held in the form requested, and could only be collated and verified for the purpose of answering this question at disproportionate cost.</description>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, how many companies bidding for procurement and tendering opportunities in his Department have been (a) excluded from the process and (b) requested to give an action plan due to not meeting payment per — Official answer: Home Office does not hold centrally recorded information on the number of companies excluded from procurement exercises due to payment performance requirements under Procurement Policy Note 018, and information would only be available at disproportionate ...</description>
     </item>
     <item>
       <title>Written Question (Foreign, Commonwealth and Development Office): Foreign, Commonwealth and Development Office: Procurement</title>
@@ -128,14 +136,6 @@
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, how many companies bidding for procurement and tendering opportunities in his Department have been (a) excluded from the process and (b) requested to give an action plan due to not meeting payment perfo — Official answer: A) The Department does not hold centrally recorded information on the number of companies excluded from procurement exercises due to payment performance requirements under Procurement Policy Note 018. B) Procurement Policy Note 018 has been incorporated i...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Department for Transport: Procurement</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/46993</link>
-      <guid isPermaLink="false">mpcheck-4030-wq-1964843</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, how many companies bidding for procurement and tendering opportunities in his Department have been (a) excluded from the process and (b) requested to give an action plan due to not meeting payment performance r — Official answer: There have been no companies that have been excluded by the Department from the process outlined or requested to give an action plan.</description>
     </item>
     <item>
       <title>Written Question (Department for Energy Security and Net Zero): Department for Energy Security and Net Zero: Procurement</title>
@@ -162,12 +162,12 @@
       <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, how many companies bidding for procurement and tendering opportunities in his Department have been (a) excluded from the process and (b) requested to give an action plan due to not — Official answer: No companies have either been excluded or requested to give an action plan due to not meeting payment performance requirements as per Procurement Policy Note 018 in (i) 2023/24, (ii) 2024/25 and (iii) 2025/26.</description>
     </item>
     <item>
-      <title>Written Question (Wales Office): Wales Office: Procurement</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/47011</link>
-      <guid isPermaLink="false">mpcheck-4030-wq-1964761</guid>
+      <title>Written Question (Attorney General&apos;s Office): Attorney General&apos;s Office: Procurement</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/46987</link>
+      <guid isPermaLink="false">mpcheck-4030-wq-1964837</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Wales Office: To ask the Secretary of State for Wales, how many companies bidding for procurement and tendering opportunities in his Department have been (a) excluded from the process and (b) requested to give an action plan due to not meeting payment performance requi — Official answer: No suppliers have been excluded from procurement processes or requested to provide an action plan for the reasons stated during the periods specified.</description>
+      <description>To Attorney General&apos;s Office: To ask the Attorney General, how many companies bidding for procurement and tendering opportunities in his Department have been (a) excluded from the process and (b) requested to give an action plan due to not meeting payment performance requirements as p — Official answer: The Attorney General&apos;s Office have not run any procurement or tendering exercises over the specified period.</description>
     </item>
     <item>
       <title>Register of Interests (Miscellaneous) — Karl Turner</title>

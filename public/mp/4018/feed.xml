@@ -6,11 +6,59 @@
     <atom:link href="https://mpcheck.uk/mp/4018/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Helen Grant (Conservative, Maidstone and Malling): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
-      <title>Written Question (Department for Education): Department for Education</title>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-4018-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-4018-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-4018-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-4018-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-4018-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-4018-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Education): Schools: Sports</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50568</link>
       <guid isPermaLink="false">mpcheck-4018-wq-1969550</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
@@ -18,7 +66,7 @@
       <description>To Department for Education: To ask the Secretary of State for Education, what assessment she has made of the adequacy of the availability of opportunities for girls to play team sport as part of a) PE lessons and b) extra-curricular school sport.</description>
     </item>
     <item>
-      <title>Written Question (Department for Digital, Culture, Media and Sport): Department for Digital, Culture, Media and Sport</title>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Sports: Women</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50567</link>
       <guid isPermaLink="false">mpcheck-4018-wq-1969549</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
@@ -26,7 +74,7 @@
       <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what steps her Department is taking to tackle misogyny and sexism in sport.</description>
     </item>
     <item>
-      <title>Written Question (Department for Digital, Culture, Media and Sport): Department for Digital, Culture, Media and Sport</title>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Sports: Girls</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50566</link>
       <guid isPermaLink="false">mpcheck-4018-wq-1969548</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
@@ -34,7 +82,7 @@
       <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what steps her Department is taking to ensure girls have the opportunity to access both girls-only and mixed-sex sport in community and grassroots settings.</description>
     </item>
     <item>
-      <title>Written Question (Department for Digital, Culture, Media and Sport): Department for Digital, Culture, Media and Sport</title>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Sports: Girls</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50565</link>
       <guid isPermaLink="false">mpcheck-4018-wq-1969547</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
@@ -42,7 +90,7 @@
       <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what steps her Department is taking to create more opportunities for girls to play team sport.</description>
     </item>
     <item>
-      <title>Written Question (Department for Digital, Culture, Media and Sport): Department for Digital, Culture, Media and Sport</title>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Sports: Girls</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50564</link>
       <guid isPermaLink="false">mpcheck-4018-wq-1969546</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
@@ -50,23 +98,23 @@
       <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment she has made of the adequacy of the availability of opportunities for girls to play team sport.</description>
     </item>
     <item>
-      <title>Written Question (Department for Education): Department for Education</title>
+      <title>Written Question (Department for Education): Children: Internet</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50548</link>
       <guid isPermaLink="false">mpcheck-4018-wq-1969530</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what assessment she has made of the potential implications for her Department&apos;s policies of the requirement for schools to respond to issues that originate online; and whether she has plans to provide support i</description>
+      <description>To Department for Education: To ask the Secretary of State for Education, what assessment she has made of the potential implications for her Department&apos;s policies of the requirement for schools to respond to issues that originate online; and whether she has plans to provide support i — Official answer: The government recognises the challenges schools face in responding to issues that originate online, including cyberbullying, harmful content and online abuse, which can affect pupils&apos; safety, wellbeing and experiences in school. Technology plays an incre...</description>
     </item>
     <item>
-      <title>Written Question (Department for Education): Department for Education</title>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Children: Internet</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50547</link>
       <guid isPermaLink="false">mpcheck-4018-wq-1969529</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, in what way the Government plans to assess the impact of changes introduced on outcomes for children, particularly in relation to wellbeing, mental health, attendance and online safety.</description>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, in what way the Government plans to assess the impact of changes introduced on outcomes for children, particularly in relation to wellbeing, mental health, attendance and online safety.</description>
     </item>
     <item>
-      <title>Written Question (Department for Education): Department for Education</title>
+      <title>Written Question (Department for Education): Children: Internet</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50546</link>
       <guid isPermaLink="false">mpcheck-4018-wq-1969528</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
@@ -74,7 +122,7 @@
       <description>To Department for Education: To ask the Secretary of State for Education, whether she plans to provide funding for resources, programmes or infrastructure that help schools and families work together on issues relating to screen use, social media and digital wellbeing.</description>
     </item>
     <item>
-      <title>Written Question (Department for Education): Department for Education</title>
+      <title>Written Question (Department for Education): Children: Internet</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50545</link>
       <guid isPermaLink="false">mpcheck-4018-wq-1969527</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
@@ -112,54 +160,6 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-4018-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 397, Noes 116.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-4018-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-4018-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-4018-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-4018-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-4018-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 60, Noes 373.</description>
     </item>
     <item>
       <title>Written Question (Department of Health and Social Care): Midwives: Recruitment</title>

@@ -6,96 +6,120 @@
     <atom:link href="https://mpcheck.uk/party/green-party/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK Parliament &amp; IPSA transparency updates for sitting Green Party MPs (5 members).</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
-      <title>Green Party MPs — Dataset Sync (2026-12-08, IPSA 2023–27)</title>
+      <title>Green Party MPs — Dataset Sync (2026-12-15, IPSA 2023–27)</title>
       <link>https://mpcheck.uk/?party=Green Party</link>
-      <guid isPermaLink="false">mpcheck-party-green-party-sync-2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 10:20:24 +0000</pubDate>
+      <guid isPermaLink="false">mpcheck-party-green-party-sync-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 14:34:33 +0000</pubDate>
       <category>Dataset Sync</category>
       <description>Covers 5 sitting Green Party MPs for IPSA period 2023–27.</description>
     </item>
     <item>
-      <title>Hannah Spencer voted Aye: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-green-party-vote-5447-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Hannah Spencer voted Aye: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-green-party-vote-5447-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Hannah Spencer (Gorton and Denton) — Recorded position: Aye.</description>
     </item>
     <item>
-      <title>Hannah Spencer voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-green-party-vote-5447-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Hannah Spencer voted Aye: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-green-party-vote-5447-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Hannah Spencer (Gorton and Denton) — Recorded position: No Vote Recorded.</description>
+      <description>Hannah Spencer (Gorton and Denton) — Recorded position: Aye.</description>
     </item>
     <item>
-      <title>Adrian Ramsay voted Aye: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-green-party-vote-5320-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Adrian Ramsay (Waveney Valley) — Recorded position: Aye.</description>
-    </item>
-    <item>
-      <title>Adrian Ramsay voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-green-party-vote-5320-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Adrian Ramsay voted No Vote Recorded: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-green-party-vote-5320-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Adrian Ramsay (Waveney Valley) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Siân Berry voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-green-party-vote-5314-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Adrian Ramsay voted Aye: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-green-party-vote-5320-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Siân Berry (Brighton Pavilion) — Recorded position: No Vote Recorded.</description>
+      <description>Adrian Ramsay (Waveney Valley) — Recorded position: Aye.</description>
     </item>
     <item>
-      <title>Siân Berry voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-green-party-vote-5314-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Siân Berry voted Aye: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-green-party-vote-5314-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Siân Berry (Brighton Pavilion) — Recorded position: No Vote Recorded.</description>
+      <description>Siân Berry (Brighton Pavilion) — Recorded position: Aye.</description>
     </item>
     <item>
-      <title>Dr Ellie Chowns voted Aye: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-green-party-vote-5249-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Siân Berry voted Aye: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-green-party-vote-5314-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Siân Berry (Brighton Pavilion) — Recorded position: Aye.</description>
+    </item>
+    <item>
+      <title>Dr Ellie Chowns voted Aye: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-green-party-vote-5249-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Dr Ellie Chowns (North Herefordshire) — Recorded position: Aye.</description>
     </item>
     <item>
-      <title>Dr Ellie Chowns voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-green-party-vote-5249-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Dr Ellie Chowns voted Aye: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-green-party-vote-5249-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Dr Ellie Chowns (North Herefordshire) — Recorded position: No Vote Recorded.</description>
+      <description>Dr Ellie Chowns (North Herefordshire) — Recorded position: Aye.</description>
     </item>
     <item>
-      <title>Carla Denyer voted Aye: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
-      <guid isPermaLink="false">mpcheck-party-green-party-vote-5102-2523</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Carla Denyer voted Aye: Highways (Financing) Bill Report: Amendment 6</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-party-green-party-vote-5102-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Carla Denyer (Bristol Central) — Recorded position: Aye.</description>
     </item>
     <item>
-      <title>Carla Denyer voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
-      <guid isPermaLink="false">mpcheck-party-green-party-vote-5102-2522</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Carla Denyer voted Aye: Highways (Financing) Bill: Amendment 72</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-party-green-party-vote-5102-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Carla Denyer (Bristol Central) — Recorded position: No Vote Recorded.</description>
+      <description>Carla Denyer (Bristol Central) — Recorded position: Aye.</description>
+    </item>
+    <item>
+      <title>Dr Ellie Chowns (North Herefordshire): Gifts, benefits and hospitality from UK sources</title>
+      <link>https://mpcheck.uk/mp/5249#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-green-party-interest-5249-17613</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £278.00 — BBC - £278.00 (Train from London to Scunthorpe; driver from station to recording venue; food at the recording venue; driver from recording venue to Malvern Station.  All connected with an appearance on Question Time on 22 October 2026. Total estimated cost, £278)</description>
+    </item>
+    <item>
+      <title>Dr Ellie Chowns (North Herefordshire): Gifts, benefits and hospitality from UK sources</title>
+      <link>https://mpcheck.uk/mp/5249#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-green-party-interest-5249-17612</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £135.00 — BBC - £135.00 (Train from London to Grantham; food at a venue close to the recording location; driver from recording location to station; train from Grantham to Brighton. All related to participating in Any Questions on 2 October 2026. Total estimated cost, £135)</description>
+    </item>
+    <item>
+      <title>Dr Ellie Chowns (North Herefordshire): Gifts, benefits and hospitality from UK sources</title>
+      <link>https://mpcheck.uk/mp/5249#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-green-party-interest-5249-17611</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £54.00 — BBC - £54.00 (Taxi travel associated an appearance on Newsnight in London on  14 July 2026)</description>
     </item>
     <item>
       <title>Adrian Ramsay (Waveney Valley): Donations and other support (including loans) for activities as an MP</title>
@@ -304,30 +328,6 @@
       <pubDate>Fri, 02 Aug 2024 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>The Green Party is in receipt of donations to support legal costs in two legal actions in which I am named as a party. Both legal cases date back to the period when I was Co-Leader of the Green Party. The legal proceedings do not concern my personal rights or liabilities, I do not personally receive any donations and the Green Party has agreed to fully indemnify me for any charges and expenses.</description>
-    </item>
-    <item>
-      <title>Dr Ellie Chowns (North Herefordshire): Miscellaneous</title>
-      <link>https://mpcheck.uk/mp/5249#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-party-green-party-interest-5249-9269</guid>
-      <pubDate>Fri, 02 Aug 2024 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Member of the [redacted] Housing Association.</description>
-    </item>
-    <item>
-      <title>Carla Denyer (Bristol Central): Miscellaneous</title>
-      <link>https://mpcheck.uk/mp/5102#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-party-green-party-interest-5102-7824</guid>
-      <pubDate>Mon, 29 Jul 2024 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Unpaid director of Company [name redacted].</description>
-    </item>
-    <item>
-      <title>Carla Denyer (Bristol Central): Miscellaneous</title>
-      <link>https://mpcheck.uk/mp/5102#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-party-green-party-interest-5102-7792</guid>
-      <pubDate>Mon, 29 Jul 2024 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Member of ACORN Community Union.</description>
     </item>
   </channel>
 </rss>

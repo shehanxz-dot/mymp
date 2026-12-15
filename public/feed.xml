@@ -6,416 +6,417 @@
     <atom:link href="https://mpcheck.uk/feed.xml" rel="self" type="application/rss+xml" />
     <description>Global transparency feed covering monthly IPSA spending refreshes and recent Register of Members&apos; Financial Interests declarations across all 650 UK MPs.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
-      <title>MPCheckUK Monthly Dataset Sync (2026-12-08) — IPSA 2023–27</title>
+      <title>MPCheckUK Monthly Dataset Sync (2026-12-15) — IPSA 2023–27</title>
       <link>https://mpcheck.uk/</link>
-      <guid isPermaLink="false">mpcheck-global-sync-2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 10:20:24 +0000</pubDate>
+      <guid isPermaLink="false">mpcheck-global-sync-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 14:34:33 +0000</pubDate>
       <category>Dataset Sync</category>
-      <description>Official dataset refresh for all 650 sitting UK MPs covering IPSA period 2023–27, 195,306 IPSA claim rows, and 3,949 Register of Members&apos; Financial Interests entries.</description>
+      <description>Official dataset refresh for all 650 sitting UK MPs covering IPSA period 2023–27, 195,306 IPSA claim rows, and 3,857 Register of Members&apos; Financial Interests entries.</description>
     </item>
     <item>
-      <title>Leigh Ingham (Labour, Stafford): Miscellaneous</title>
-      <link>https://mpcheck.uk/mp/5290#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-5290-17635</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Margaret Mullane (Labour, Dagenham and Rainham): Donations and other support (including loans) for activities as an MP</title>
+      <link>https://mpcheck.uk/mp/5272#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-5272-17770</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
-      <description>Member of Prison Employability Board at HMP Drake Hall, Eccleshall. This is an unpaid role.</description>
+      <description>Declared value £1,520.00 — Peabody - £1,520.00 (Raffle Items for a Community Network Launch of Volunteers, 5 Gift cards (£500.00), 
+1 Hamper (£100.00), 1 Hamper (£150.00), 5x100 Amazon Vouchers (£500.00), 1 afternoon tea voucher (£140.00) and 1 Restaurant Voucher (£130.00))</description>
     </item>
     <item>
-      <title>Catherine Atkinson (Labour, Derby North): Donations and other support (including loans) for activities as an MP</title>
-      <link>https://mpcheck.uk/mp/5143#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-5143-17628</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £5,000.00 — SME4Labour Ltd - £5,000.00 (Sponsoring of a fundraising dinner. This was a joint event with neighbouring Derby South MP)</description>
-    </item>
-    <item>
-      <title>Antonia Bance (Labour, Tipton and Wednesbury): Employment and earnings - Ad hoc payments</title>
-      <link>https://mpcheck.uk/mp/5048#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-5048-17634</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £1,250.00 — Payment received on 12 November 2026 - £1,250.00 (Preparation time and speech at a conference)</description>
-    </item>
-    <item>
-      <title>Joy Morrissey (Conservative, Beaconsfield): Donations and other support (including loans) for activities as an MP</title>
-      <link>https://mpcheck.uk/mp/4759#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-4759-17624</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £5,000.00 — Catherine C Martin - £5,000.00</description>
-    </item>
-    <item>
-      <title>Joy Morrissey (Conservative, Beaconsfield): Donations and other support (including loans) for activities as an MP</title>
-      <link>https://mpcheck.uk/mp/4759#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-4759-17623</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £10,000.00 — Mr Michael Wilkinson - £10,000.00</description>
-    </item>
-    <item>
-      <title>Alan Mak (Conservative, Havant): Donations and other support (including loans) for activities as an MP</title>
-      <link>https://mpcheck.uk/mp/4484#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-4484-17632</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £5,000.00 — Thalexena Capital Ltd - £5,000.00</description>
-    </item>
-    <item>
-      <title>Tom Tugendhat (Conservative, Tonbridge): Employment and earnings - Ad hoc payments</title>
-      <link>https://mpcheck.uk/mp/4462#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-4462-17627</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £604.30 — Payment received on 12 November 2026 - £604.30</description>
-    </item>
-    <item>
-      <title>Tom Tugendhat (Conservative, Tonbridge): Employment and earnings - Ad hoc payments</title>
-      <link>https://mpcheck.uk/mp/4462#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-4462-17626</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £700.00 — Payment received on 10 November 2026 - £700.00</description>
-    </item>
-    <item>
-      <title>Tom Tugendhat (Conservative, Tonbridge): Donations and other support (including loans) for activities as an MP</title>
-      <link>https://mpcheck.uk/mp/4462#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-4462-17625</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £5,000.00 — Avre Partnership Limited - £5,000.00</description>
-    </item>
-    <item>
-      <title>Sir Oliver Dowden (Conservative, Hertsmere): Employment and earnings - Ad hoc payments</title>
-      <link>https://mpcheck.uk/mp/4441#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-4441-17622</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £8,008.33 — Payment received on 01 November 2026 - £8,008.33 (Return flights (£3685), accommodation (£1975.51), transport and hospitality (£2347.82))</description>
-    </item>
-    <item>
-      <title>Rebecca Harris (Conservative, Castle Point): Donations and other support (including loans) for activities as an MP</title>
-      <link>https://mpcheck.uk/mp/3948#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-3948-17630</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £10,000.00 — Charles Max Keymer - £10,000.00 (Constituency campaigning)</description>
-    </item>
-    <item>
-      <title>Rebecca Harris (Conservative, Castle Point): Donations and other support (including loans) for activities as an MP</title>
-      <link>https://mpcheck.uk/mp/3948#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-3948-17629</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £2,500.00 — Charles McDowell - £2,500.00 (constituency campaign)</description>
-    </item>
-    <item>
-      <title>Dr Scott Arthur (Labour, Edinburgh South West): Gifts, benefits and hospitality from UK sources</title>
-      <link>https://mpcheck.uk/mp/5212#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-5212-17619</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £350.00 — East Coast Trains Limited - £350.00 (Provision of free train travel, between Edinburgh and London on Lumo Trains, for staff and young people from the Teenage Cancer Trust supported Teenage and Young Adult Cancer Unit, at the Western General Hospital in Edinburgh)</description>
-    </item>
-    <item>
-      <title>Nick Timothy (Conservative, West Suffolk): Donations and other support (including loans) for activities as an MP</title>
-      <link>https://mpcheck.uk/mp/5062#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-5062-17621</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £6,250.00 — Andrew Law - £6,250.00 (Financial support for the provision of staff to support my role as a Shadow Secretary of State)</description>
-    </item>
-    <item>
-      <title>Nick Timothy (Conservative, West Suffolk): Donations and other support (including loans) for activities as an MP</title>
-      <link>https://mpcheck.uk/mp/5062#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-5062-17620</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £5,000.00 — Andrew Sells - £5,000.00</description>
-    </item>
-    <item>
-      <title>Mike Martin (Liberal Democrat, Tunbridge Wells): Employment and earnings - Ad hoc payments</title>
+      <title>Mike Martin (Liberal Democrat, Tunbridge Wells): Donations and other support (including loans) for activities as an MP</title>
       <link>https://mpcheck.uk/mp/5219#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-5219-17618</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">mpcheck-global-interest-5219-17769</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
-      <description>Declared value £786.64 — Payment received on 20 November 2026 - £786.64 (Royalties for books authored)</description>
+      <description>Declared value £800.00 — Dominic Mathon - £800.00</description>
     </item>
     <item>
-      <title>Baggy Shanker (Labour (Co-op), Derby South): Donations and other support (including loans) for activities as an MP</title>
-      <link>https://mpcheck.uk/mp/5176#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-5176-17617</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Steff Aquarone (Liberal Democrat, North Norfolk): Donations and other support (including loans) for activities as an MP</title>
+      <link>https://mpcheck.uk/mp/5164#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-5164-17772</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
-      <description>Declared value £5,000.00 — SME4Labour Ltd - £5,000.00 (Sponsorship for a fundraising dinner for campaign activities.  This was a joint event with neighbouring Derby North MP)</description>
+      <description>Declared value £999.98 — Michael Tandy - £999.98</description>
     </item>
     <item>
-      <title>Tony Vaughan (Labour, Folkestone and Hythe): Employment and earnings - Ad hoc payments</title>
-      <link>https://mpcheck.uk/mp/5067#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-5067-17616</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Richard Tice (Reform UK, Boston and Skegness): Employment and earnings - Ad hoc payments</title>
+      <link>https://mpcheck.uk/mp/5161#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-5161-17766</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
-      <description>Declared value £950.90 — Payment received on 10 November 2026 - £950.90 (all hours worked prior to 4th July 2024)</description>
-    </item>
-    <item>
-      <title>Tony Vaughan (Labour, Folkestone and Hythe): Employment and earnings - Ad hoc payments</title>
-      <link>https://mpcheck.uk/mp/5067#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-5067-17615</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £29,490.40 — Payment received on 03 November 2026 - £29,490.40 (all hours worked prior to 4th July 2024)</description>
-    </item>
-    <item>
-      <title>Tony Vaughan (Labour, Folkestone and Hythe): Employment and earnings - Ad hoc payments</title>
-      <link>https://mpcheck.uk/mp/5067#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-5067-17614</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £918.31 — Payment received on 28 October 2026 - £918.31 (All hours worked prior 4th July 2024)</description>
-    </item>
-    <item>
-      <title>Steve Race (Labour, Exeter): Visits outside the UK</title>
-      <link>https://mpcheck.uk/mp/5064#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-5064-17608</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>International visit to Italy between 01 November 2026 and 04 November 2026 (Cross-party visit to Italy to engage with government officials, political and civil society stakeholders on shared UK-Italy priorities around development aid, immigration, and defence, as well as Holy See priorities)</description>
-    </item>
-    <item>
-      <title>Alex Sobel (Labour (Co-op), Leeds Central and Headingley): Gifts, benefits and hospitality from UK sources</title>
-      <link>https://mpcheck.uk/mp/4658#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-4658-17609</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £900.00 — BPI - £900.00 (Two floor tickets and dinner for the Mercury Music Prize at the Utilita Arena, Newcastle)</description>
-    </item>
-    <item>
-      <title>Dr Rupa Huq (Labour, Ealing Central and Acton): Visits outside the UK</title>
-      <link>https://mpcheck.uk/mp/4511#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-4511-17610</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>International visit to Belgium between 03 November 2026 and 04 November 2026 (To participate in the EU-UK Progressive Forum)</description>
-    </item>
-    <item>
-      <title>Dame Karen Bradley (Conservative, Staffordshire Moorlands): Visits outside the UK</title>
-      <link>https://mpcheck.uk/mp/4110#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-4110-17531</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>International visit to Germany between 04 November 2026 and 06 November 2026 (Guest Programme of the Federal Republic of Germany on “Hybrid Threats&quot;)</description>
-    </item>
-    <item>
-      <title>Mr Paul Kohler (Liberal Democrat, Wimbledon): Gifts, benefits and hospitality from UK sources</title>
-      <link>https://mpcheck.uk/mp/5321#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-5321-17604</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £1,256.40 — Fulham FC - £1,256.40 (Three tickets for Carabao Cup: Fulham v Crystal Palace, including hospitality for myself and family members)</description>
-    </item>
-    <item>
-      <title>Amanda Martin (Labour, Portsmouth North): Gifts, benefits and hospitality from UK sources</title>
-      <link>https://mpcheck.uk/mp/5294#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-5294-17607</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £400.00 — Checkatrade - £400.00 (Two tickets and hospitality to attend as a Member of the judging panel and awards presenter at the Checkatrade Awards evening)</description>
-    </item>
-    <item>
-      <title>Dr Simon Opher (Labour, Stroud): Gifts, benefits and hospitality from UK sources</title>
-      <link>https://mpcheck.uk/mp/5030#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-5030-17601</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £358.80 — UK Music - £358.80 (Ticket to Artist and Manager awards including hospitality (£299+VAT))</description>
-    </item>
-    <item>
-      <title>Anneliese Dodds (Labour (Co-op), Oxford East): Visits outside the UK</title>
-      <link>https://mpcheck.uk/mp/4657#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-4657-17603</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>International visit to Iraq between 01 November 2026 and 04 November 2026 (Meetings with Iraqi government ministers, head of state, Parliamentarians and civil society leaders to discuss UK-Iraq political, trade and defence cooperation. Engagement with business leaders and cultural institutions.)</description>
-    </item>
-    <item>
-      <title>Dame Chi Onwurah (Labour, Newcastle upon Tyne Central and West): Visits outside the UK</title>
-      <link>https://mpcheck.uk/mp/4124#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-4124-17602</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>International visit to Italy between 28 October 2026 and 31 October 2026 (To speak at Festival della Diplomazia)</description>
-    </item>
-    <item>
-      <title>Graham Stuart (Conservative, Beverley and Holderness): Visits outside the UK</title>
-      <link>https://mpcheck.uk/mp/1482#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-1482-17592</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>International visit to Qatar between 18 October 2026 and 22 October 2026 (To attend The Global Security Forum.)</description>
-    </item>
-    <item>
-      <title>Lara Bird (Scottish National Party, Arbroath and Broughty Ferry): Visits outside the UK</title>
-      <link>https://mpcheck.uk/mp/5449#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-5449-17593</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>International visit to Jordan between 24 October 2026 and 30 October 2026 (To attend a conference with Global Justice Now and Progressive International. To visit UNWRA refugee camps in Amman.)</description>
-    </item>
-    <item>
-      <title>Fred Thomas (Labour, Plymouth Moor View): Gifts, benefits and hospitality from UK sources</title>
-      <link>https://mpcheck.uk/mp/5174#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-5174-17596</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £470.00 — SK Defence UK Ltd - £470.00 (Attendance at the annual Royal Marines Charity fundraising dinner)</description>
-    </item>
-    <item>
-      <title>Jon Pearce (Labour, High Peak): Land and property (within or outside the UK)</title>
-      <link>https://mpcheck.uk/mp/5115#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-5115-17598</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Property in High Peak (House)</description>
-    </item>
-    <item>
-      <title>Mr Andrew Snowden (Conservative, Fylde): Visits outside the UK</title>
-      <link>https://mpcheck.uk/mp/5072#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-5072-17597</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>International visit to Israel between 09 November 2026 and 13 November 2026 (Fact finding political delegation)</description>
-    </item>
-    <item>
-      <title>Clive Lewis (Labour, Norwich South): Visits outside the UK</title>
-      <link>https://mpcheck.uk/mp/4500#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-4500-17595</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>International visit to Jordan between 25 October 2026 and 01 November 2026 (Attendance at the Second Congress on the Decolonisation of Palestine)</description>
-    </item>
-    <item>
-      <title>Ms Nusrat Ghani (Conservative, Sussex Weald): Visits outside the UK</title>
-      <link>https://mpcheck.uk/mp/4460#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-4460-17584</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>International visit to Netherlands between 04 November 2026 and 06 November 2026 (To join a meeting for sanctioned MPs.)</description>
-    </item>
-    <item>
-      <title>Steve Barclay (Conservative, North East Cambridgeshire): Employment and earnings - Ad hoc payments</title>
-      <link>https://mpcheck.uk/mp/4095#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-4095-17590</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £2,000.00 — Payment received on 06 November 2026 - £2,000.00</description>
-    </item>
-    <item>
-      <title>Charlie Dewhirst (Conservative, Bridlington and The Wolds): Gifts, benefits and hospitality from UK sources</title>
-      <link>https://mpcheck.uk/mp/5169#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-5169-17582</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £3,722.00 — Warter Priory Estate - £3,722.00 (Game shooting)</description>
-    </item>
-    <item>
-      <title>Tom Gordon (Liberal Democrat, Harrogate and Knaresborough): Donations and other support (including loans) for activities as an MP</title>
-      <link>https://mpcheck.uk/mp/5032#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-5032-17581</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £2,000.00 — Howard Marshall - £2,000.00</description>
+      <description>Declared value £2,000.00 — Payment received on 03 December 2026 - £2,000.00</description>
     </item>
     <item>
       <title>Helen Whately (Conservative, Faversham and Mid Kent): Donations and other support (including loans) for activities as an MP</title>
       <link>https://mpcheck.uk/mp/4527#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-4527-17588</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">mpcheck-global-interest-4527-17761</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
-      <description>Declared value £50,000.00 — Thurleigh Investments Limited - £50,000.00 (Financial support towards the cost of salary for a member of staff to assist my work as a Shadow Secretary of State.)</description>
+      <description>Declared value £10,000.00 — Ben Johnson - £10,000.00 (Financial support towards the cost of a member of staff to assist my work as a Shadow Secretary of State.)</description>
+    </item>
+    <item>
+      <title>Kate Osamor (Labour (Co-op), Edmonton and Winchmore Hill): Miscellaneous</title>
+      <link>https://mpcheck.uk/mp/4515#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-4515-17733</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Executive Member of the British Group of the Inter-parliamentary union. This is an unpaid role.</description>
+    </item>
+    <item>
+      <title>Carolyn Harris (Labour, Neath and Swansea East): Employment and earnings - Ad hoc payments</title>
+      <link>https://mpcheck.uk/mp/4480#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-4480-17763</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £270.00 — Payment received on 04 December 2026 - £270.00</description>
+    </item>
+    <item>
+      <title>Paul Maskey (Sinn Féin, Belfast West): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/4245#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-4245-17691</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to United States between 16 November 2026 and 21 November 2026 (The visit to engage with tourism partners, trade unions, cultural organisations, diaspora networks and key stakeholders, highlighting the unique experiences, rich history and authentic stories that West Belfast has to offer. Engagement also included promoting the work and significance of the James Connolly Visitor Centre.)</description>
+    </item>
+    <item>
+      <title>Mark Garnier (Conservative, Wyre Forest): Employment and earnings</title>
+      <link>https://mpcheck.uk/mp/4074#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-4074-17759</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Non executive director - Global Physical Commodities</description>
+    </item>
+    <item>
+      <title>Sir Mel Stride (Conservative, Central Devon): Gifts, benefits and hospitality from UK sources</title>
+      <link>https://mpcheck.uk/mp/3935#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-3935-17762</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £900.00 — Prosperity Institute - £900.00 (Two tickets including hospitality for myself and Lady Stride, to attend the Royal Hospital Chelsea)</description>
+    </item>
+    <item>
+      <title>Mrs Sharon Hodgson (Labour, Washington and Gateshead South): Miscellaneous</title>
+      <link>https://mpcheck.uk/mp/1521#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-1521-17760</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Full Member of the UK Delegation to the Parliamentary Assembly of the Council of Europe (PACE). This is an unpaid role.</description>
+    </item>
+    <item>
+      <title>Kirsteen Sullivan (Labour (Co-op), Bathgate and Linlithgow): Gifts, benefits and hospitality from UK sources</title>
+      <link>https://mpcheck.uk/mp/5179#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-5179-17756</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £122.00 — British Standards Institution - £122.00 (Attended dinner for the BSI&apos;s Parliamentary Champions in the Palace of Westminster (value has been estimated))</description>
+    </item>
+    <item>
+      <title>Kirsteen Sullivan (Labour (Co-op), Bathgate and Linlithgow): Gifts, benefits and hospitality from UK sources</title>
+      <link>https://mpcheck.uk/mp/5179#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-5179-17752</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £300.00 — British Standards Institution - £300.00 (Attended the BSI&apos;s 125th Anniversary dinner in London (value has been estimated))</description>
+    </item>
+    <item>
+      <title>Pam Cox (Labour, Colchester): Miscellaneous</title>
+      <link>https://mpcheck.uk/mp/5042#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-5042-17744</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Significant formal unpaid role as a member of the Executive Committee of the British Group of the Inter-Parliamentary Union. This is an unpaid role.</description>
+    </item>
+    <item>
+      <title>Matt Vickers (Conservative, Stockton West): Employment and earnings - Ad hoc payments</title>
+      <link>https://mpcheck.uk/mp/4844#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-4844-17748</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £540.00 — Payment received on 03 December 2026 - £540.00 (Fee for appearing on Jeremy Vine Show on Channel 5)</description>
+    </item>
+    <item>
+      <title>Mr Gagan Mohindra (Conservative, South West Hertfordshire): Miscellaneous</title>
+      <link>https://mpcheck.uk/mp/4804#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-4804-17758</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Member of the Executive Committee of the British Group of the Inter-Parliamentary Union (BGIPU). This is an unpaid role.</description>
+    </item>
+    <item>
+      <title>Emma Hardy (Labour, Kingston upon Hull West and Haltemprice): Miscellaneous</title>
+      <link>https://mpcheck.uk/mp/4645#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-4645-17757</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Member of the Boulevard and St Andrews Pride in Place Board. This is an unpaid role.</description>
+    </item>
+    <item>
+      <title>Bambos Charalambous (Labour, Southgate and Wood Green): Gifts, benefits and hospitality from UK sources</title>
+      <link>https://mpcheck.uk/mp/4610#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-4610-17745</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £200.10 — English National Opera - £200.10 (Two tickets for &apos;Iphigenie en Tauride&apos; opera at the Coliseum)</description>
+    </item>
+    <item>
+      <title>Kevin Hollinrake (Conservative, Thirsk and Malton): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/4474#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-4474-17742</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Israel between 09 November 2026 and 13 November 2026 (Fact finding political delegation)</description>
+    </item>
+    <item>
+      <title>Mr David Lammy (Labour, Tottenham): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/206#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-206-17653</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Poland between 20 November 2026 and 22 November 2026 (Speaking at the Trilateral Commission in Warsaw)</description>
+    </item>
+    <item>
+      <title>Ed Davey (Liberal Democrat, Kingston and Surbiton): Donations and other support (including loans) for activities as an MP</title>
+      <link>https://mpcheck.uk/mp/188#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-188-17755</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £2,500.00 — Onecross Partners Ltd - £2,500.00</description>
+    </item>
+    <item>
+      <title>Ed Davey (Liberal Democrat, Kingston and Surbiton): Donations and other support (including loans) for activities as an MP</title>
+      <link>https://mpcheck.uk/mp/188#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-188-17751</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £8,000.00 — James Moore - £8,000.00</description>
+    </item>
+    <item>
+      <title>Mrs Sharon Hodgson (Labour, Washington and Gateshead South): Miscellaneous</title>
+      <link>https://mpcheck.uk/mp/1521#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-1521-17749</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Director and Trustee of the British Group Inter-Parliamentary Union. This is an unpaid role.</description>
+    </item>
+    <item>
+      <title>Kerry McCarthy (Labour, Bristol East): Miscellaneous</title>
+      <link>https://mpcheck.uk/mp/1491#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-1491-17747</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Director and Interim Chair of Labour Climate and Environment Forum (LCEF). This is an unpaid role.</description>
+    </item>
+    <item>
+      <title>Tim Roca (Labour, Macclesfield): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/5287#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-5287-17738</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Netherlands between 04 November 2026 and 06 November 2026 (IPAC Conference, where global lawmakers meet to address challenges posed by China, promoting democratic values, human rights, and a rules-based order.)</description>
+    </item>
+    <item>
+      <title>Dr Zubir Ahmed (Labour, Glasgow South West): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/5213#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-5213-17737</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Jordan between 05 November 2026 and 10 November 2026 (To visit military, private and public hospitals in Amman serving injured and unwell children from Gaza. To better understand on behalf of my constituents, the challenges in treating Gazan children.  And to foster better collaboration between the UK and Jordan so there can be more timely access to aid and expertise to Gaza.)</description>
+    </item>
+    <item>
+      <title>Dr Zubir Ahmed (Labour, Glasgow South West): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/5213#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-5213-17736</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Iraq between 02 November 2026 and 04 November 2026 (Meetings with Iraqi government ministers, head of state parliamentarians and civil society leaders to discuss UK-Iraq political, trade and defence cooperation. There was also engagement with business leaders and cultural institutions.)</description>
+    </item>
+    <item>
+      <title>Martin Wrigley (Liberal Democrat, Newton Abbot): Miscellaneous</title>
+      <link>https://mpcheck.uk/mp/5111#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-5111-17735</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>I have a shareholding in a Community Interest Company that owns a pub in my constituency that is below the threshold for registration under Category 7.</description>
+    </item>
+    <item>
+      <title>David Burton-Sampson (Labour, Southend West and Leigh): Gifts, benefits and hospitality from UK sources</title>
+      <link>https://mpcheck.uk/mp/5106#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-5106-17731</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £498.00 — UK Finance - £498.00 (Invitation to the UK Finance Annual Dinner 2026)</description>
+    </item>
+    <item>
+      <title>Ms Abena Oppong-Asare (Labour, Erith and Thamesmead): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/4820#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-4820-17730</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Ghana between 18 November 2026 and 23 November 2026 (Attended the Powered by Africa Delegation. The programme provided an opportunity to learn how African countries are developing innovative approaches to infrastructure and urban development, and responding to climate and environmental challenges. The visit also informed engagement with diaspora communities in Erith and Thamesmead.)</description>
+    </item>
+    <item>
+      <title>Daisy Cooper (Liberal Democrat, St Albans): Miscellaneous</title>
+      <link>https://mpcheck.uk/mp/4769#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-4769-17734</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Patron of Proud St Albans, which promotes equality, inclusion and community cohesion, and works to make St Albans a welcoming and prejudice-free place for all residents.</description>
     </item>
     <item>
       <title>Alan Mak (Conservative, Havant): Donations and other support (including loans) for activities as an MP</title>
       <link>https://mpcheck.uk/mp/4484#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-4484-17587</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £2,500.00 — Clerewell Ltd - £2,500.00</description>
-    </item>
-    <item>
-      <title>Alan Mak (Conservative, Havant): Donations and other support (including loans) for activities as an MP</title>
-      <link>https://mpcheck.uk/mp/4484#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-4484-17586</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">mpcheck-global-interest-4484-17732</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £5,000.00 — Thalexena Capital Ltd - £5,000.00</description>
     </item>
     <item>
-      <title>Alan Mak (Conservative, Havant): Donations and other support (including loans) for activities as an MP</title>
-      <link>https://mpcheck.uk/mp/4484#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-4484-17585</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Tom Tugendhat (Conservative, Tonbridge): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/4462#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-4462-17740</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
-      <description>Declared value £1,000.00 — Thalexena Capital Ltd - £1,000.00</description>
-    </item>
-    <item>
-      <title>Victoria Atkins (Conservative, Louth and Horncastle): Donations and other support (including loans) for activities as an MP</title>
-      <link>https://mpcheck.uk/mp/4399#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-4399-17338</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £3,000.00 — Martyn Rees - £3,000.00</description>
-    </item>
-    <item>
-      <title>Sarah Pochin (Reform UK, Runcorn and Helsby): Donations and other support (including loans) for activities as an MP</title>
-      <link>https://mpcheck.uk/mp/5403#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-5403-17567</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £15,000.00 — David McNaughtan - £15,000.00 (To support the Parliamentary Office of Sarah Pochin MP)</description>
-    </item>
-    <item>
-      <title>Andrew Griffith (Conservative, Arundel and South Downs): Donations and other support (including loans) for activities as an MP</title>
-      <link>https://mpcheck.uk/mp/4874#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-4874-17560</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £24,999.00 — Andrew Dawber - £24,999.00</description>
-    </item>
-    <item>
-      <title>Gareth Davies (Conservative, Grantham and Bourne): Donations and other support (including loans) for activities as an MP</title>
-      <link>https://mpcheck.uk/mp/4850#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-4850-17572</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £2,500.00 — Springfield Park Properties Ltd - £2,500.00</description>
-    </item>
-    <item>
-      <title>Gareth Davies (Conservative, Grantham and Bourne): Donations and other support (including loans) for activities as an MP</title>
-      <link>https://mpcheck.uk/mp/4850#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-4850-17571</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £2,500.00 — Hindmarch Properties Ltd - £2,500.00</description>
-    </item>
-    <item>
-      <title>Gareth Davies (Conservative, Grantham and Bourne): Donations and other support (including loans) for activities as an MP</title>
-      <link>https://mpcheck.uk/mp/4850#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-4850-17570</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £2,500.00 — Grantham Investments Ltd - £2,500.00</description>
+      <description>International visit to Austria on 05 November 2026 (Speaking at the Global Peter Drucker Forum)</description>
     </item>
     <item>
       <title>Rachel Reeves (Labour, Leeds West and Pudsey): Employment and earnings - Ad hoc payments</title>
       <link>https://mpcheck.uk/mp/4031#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-global-interest-4031-17545</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">mpcheck-global-interest-4031-17727</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
-      <description>Declared value £14,400.00 — Payment received on 21 October 2026 - £14,400.00</description>
+      <description>Declared value £40,000.00 — Payment received on 18 November 2026 - £40,000.00 (Payment for two speaking engagements)</description>
+    </item>
+    <item>
+      <title>Rachel Reeves (Labour, Leeds West and Pudsey): Employment and earnings - Ad hoc payments</title>
+      <link>https://mpcheck.uk/mp/4031#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-4031-17726</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £136.20 — Payment received on 17 November 2026 - £136.20 (Travel expenses for a speaking engagement)</description>
+    </item>
+    <item>
+      <title>Rachel Reeves (Labour, Leeds West and Pudsey): Employment and earnings - Ad hoc payments</title>
+      <link>https://mpcheck.uk/mp/4031#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-4031-17725</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £153.28 — Payment received on 09 November 2026 - £153.28 (Travel expenses for a speaking engagement)</description>
+    </item>
+    <item>
+      <title>Sir Jeremy Wright (Conservative, Kenilworth and Southam): Employment and earnings - Ad hoc payments</title>
+      <link>https://mpcheck.uk/mp/1560#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-1560-17729</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £600.00 — Payment received on 24 November 2026 - £600.00 (Two articles written)</description>
+    </item>
+    <item>
+      <title>Calum Miller (Liberal Democrat, Bicester and Woodstock): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/5346#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-5346-17722</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Germany between 04 November 2026 and 06 November 2026 (Guest Programme of the Federal Republic of Germany on “Hybrid Threats&quot;)</description>
+    </item>
+    <item>
+      <title>Freddie van Mierlo (Liberal Democrat, Henley and Thame): Donations and other support (including loans) for activities as an MP</title>
+      <link>https://mpcheck.uk/mp/5296#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-5296-17712</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £4,000.00 — Benjamin Higgins - £4,000.00</description>
+    </item>
+    <item>
+      <title>Freddie van Mierlo (Liberal Democrat, Henley and Thame): Donations and other support (including loans) for activities as an MP</title>
+      <link>https://mpcheck.uk/mp/5296#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-5296-17711</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £2,500.00 — Anthony Robertson - £2,500.00</description>
+    </item>
+    <item>
+      <title>Mike Martin (Liberal Democrat, Tunbridge Wells): Donations and other support (including loans) for activities as an MP</title>
+      <link>https://mpcheck.uk/mp/5219#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-5219-17724</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £3,500.00 — Otium Services and Facilities Limited - £3,500.00</description>
+    </item>
+    <item>
+      <title>Mike Martin (Liberal Democrat, Tunbridge Wells): Donations and other support (including loans) for activities as an MP</title>
+      <link>https://mpcheck.uk/mp/5219#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-5219-17723</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £1,500.00 — Otium Services and Facilities Limited - £1,500.00</description>
+    </item>
+    <item>
+      <title>Shaun Davies (Labour, Telford): Gifts, benefits and hospitality from UK sources</title>
+      <link>https://mpcheck.uk/mp/5041#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-5041-17717</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £400.00 — Telford Horsehay Steam Trust Company Limited - £400.00 (Four tickets to Telford Steam Railway&apos;s Polar Express train ride for MP and family members)</description>
+    </item>
+    <item>
+      <title>Gareth Davies (Conservative, Grantham and Bourne): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/4850#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-4850-17715</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to United States between 06 October 2026 and 08 October 2026 (To speak at an investment conference)</description>
+    </item>
+    <item>
+      <title>Jeremy Corbyn (Your Party, Islington North): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/185#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-185-17720</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Mexico between 16 November 2026 and 20 November 2026 (To speak at the UNAM Colloquium)</description>
+    </item>
+    <item>
+      <title>Barry Gardiner (Labour, Brent West): Employment and earnings - Ad hoc payments</title>
+      <link>https://mpcheck.uk/mp/146#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-146-17719</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £1,000.00 — Payment received on 24 November 2026 - £1,000.00</description>
+    </item>
+    <item>
+      <title>Barry Gardiner (Labour, Brent West): Employment and earnings - Ad hoc payments</title>
+      <link>https://mpcheck.uk/mp/146#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-146-17718</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £650.00 — Payment received on 17 November 2026 - £650.00</description>
+    </item>
+    <item>
+      <title>Richard Tice (Reform UK, Boston and Skegness): Employment and earnings - Ad hoc payments</title>
+      <link>https://mpcheck.uk/mp/5161#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-5161-17697</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £3,000.00 — Payment received on 19 November 2026 - £3,000.00</description>
+    </item>
+    <item>
+      <title>Jess Phillips (Labour, Birmingham Yardley): Employment and earnings - Ad hoc payments</title>
+      <link>https://mpcheck.uk/mp/4370#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-4370-17705</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £1,640.00 — Payment received on 20 November 2026 - £1,640.00</description>
+    </item>
+    <item>
+      <title>Esther McVey (Conservative, Tatton): Employment and earnings - Ad hoc payments</title>
+      <link>https://mpcheck.uk/mp/4084#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-global-interest-4084-17707</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £2,166.66 — Payment received on 01 December 2026 - £2,166.66 (for four full page columns in the Daily Express and four weekly podcasts.)</description>
     </item>
   </channel>
 </rss>

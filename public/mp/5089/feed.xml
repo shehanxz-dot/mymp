@@ -6,9 +6,81 @@
     <atom:link href="https://mpcheck.uk/mp/5089/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Ben Obese-Jecty (Conservative, Huntingdon): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5089-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5089-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5089-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Border Force: Patrol Craft</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51670</link>
+      <guid isPermaLink="false">mpcheck-5089-wq-1970920</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, with reference to the Independent report: An inspection of General Maritime (October 2024 – February 2025), from the Independent Chief Inspector of Borders and Immigration, published on 23 October 202 — Official answer: The scope of the Independent Chief Inspector of Borders and Immigration report did not include the Maritime Capabilities Replacement Programme and the mentioned delivery date, of 2029 at the earliest, solely provided indicative context at the time of writ...</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Defence): F-35 Aircraft</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51668</link>
+      <guid isPermaLink="false">mpcheck-5089-wq-1970918</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, how many F-35B aircraft from the UK Lightning II fleet are still at Technology Refresh 1 standard. — Official answer: The UK F-35B Lightning fleet currently comprises a mix of aircraft at Technology Refresh 2 and 3 standards, with none remaining at Technology Refresh 1 standard.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5089-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5089-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5089-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Department for Environment, Food and Rural Affairs: Assets</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50623</link>
+      <guid isPermaLink="false">mpcheck-5089-wq-1969505</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, if she will publish a full list of the assets below recommended condition in the Eastern region, including the estimated cost of (a) replacing and (b) repairing each one. — Official answer: The condition of the assets is dynamic and constantly changing across the 6003 assets in East Anglia. The Environment Agency continually inspects its infrastructure and undertakes repairments and refurbishments. The assets recorded as below required condi...</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,132 +114,60 @@
       <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5089-vote-2519</guid>
+      <title>Written Question (Ministry of Defence): Global Combat Air Programme: Helmets</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50343</link>
+      <guid isPermaLink="false">mpcheck-5089-wq-1969176</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 397, Noes 116.</description>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, which company is working on the development of augmented and virtual reality helmet displays for the Global Combat Air Programme. — Official answer: Due to commercial sensitivities, I am unable to provide that information.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5089-vote-2518</guid>
+      <title>Written Question (Ministry of Defence): Unmanned Air Systems: Procurement</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50483</link>
+      <guid isPermaLink="false">mpcheck-5089-wq-1969056</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Guided Weapons: Procurement</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49319</link>
-      <guid isPermaLink="false">mpcheck-5089-wq-1968119</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, pursuant to the answer of 20 April 2026, to question 125446 on Guided Weapons: Procurement, what recent progress has he made in developing a hypersonic test vehicle. — Official answer: I refer the hon. Member to the answers I gave on 20 April 2026 to Questions 125446 and 125418. As set out in those responses, under the current Strategic Outline Case approval, the present phase of work is expected to report in early 2027 and will inform ...</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, pursuant to the answer of 7 December 2026, to question 47301 on Unmanned Air Systems, for what reason the re-baselining of milestones for the Protector Programme has been delayed until 2027. — Official answer: The timing of the Protector Programme&apos;s re-baselining reflects the need to align revised delivery milestones with the Department&apos;s wider financial planning and investment approvals processes. This will enable the Department to consider the programme&apos;s fut...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Tomahawk Missiles: Procurement</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49513</link>
-      <guid isPermaLink="false">mpcheck-5089-wq-1967912</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Defence): Ukraine: Navy</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50517</link>
+      <guid isPermaLink="false">mpcheck-5089-wq-1969040</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what progress he has made on upgrading the Royal Navy’s Tomahawk Land Attack Missiles to the Block V standard. — Official answer: The Royal Navy’s programme to upgrade Tomahawk Land Attack Missiles to the Block V standard is underway and making good progress. The Department is working closely with the US Government and its supplier Raytheon to support the ongoing delivery schedule.</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, pursuant to the answer of 7 December 2026, to question 46267 on Ukraine: Navy, which company has been awarded the contract to build the two boats. — Official answer: For security reasons we will not identify the UK company producing the vessels for Ukraine&apos;s Navy.</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Defence: Seized Articles</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49491</link>
-      <guid isPermaLink="false">mpcheck-5089-wq-1967890</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Defence): Rifles: Procurement</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50501</link>
+      <guid isPermaLink="false">mpcheck-5089-wq-1969024</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, pursuant to the answer of 13 November 2026, to question 41670 on Defence: Seized Articles, under what legislation did the direct contract award take place. — Official answer: I refer the hon. Member to the answer I gave on 13 November 2026 to Question 41670.https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41670</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, whether he is considering elements of initial manufacturing offshore as part of the contract award for Project GRAYBURN. — Official answer: Project GRAYBURN remains in its Concept Phase, with procurement and manufacturing arrangements subject to ongoing assessment. The Ministry of Defence is considering a range of manufacturing options. Any decision will balance operational requirements, pace...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Armed Forces: Housing</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49484</link>
-      <guid isPermaLink="false">mpcheck-5089-wq-1967883</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Defence): Norway: Military Alliances</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50532</link>
+      <guid isPermaLink="false">mpcheck-5089-wq-1968997</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, in which constituencies, and in what quantity, are located the SFA units which are deemed to have fallen below the Defence Minimum Standard as at the most recent assessment. — Official answer: No Service Family Accommodation properties fall below the Defence Minimum Standard. The Defence Minimum Standard is used exclusively to measure the standard of Single Living Accommodation.</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, with reference to his Department&apos;s policy paper entitled Industrial and capability cooperation – annex, published on 3 December 2026, when he plans to have established the joint UK-Norway research and innovation — Official answer: The UK and Norway are committed to deepening defence research, innovation and industrial cooperation under the Lunna House Agreement, and this was reaffirmed in the Industrial and Capability Cooperation announcement, published on 3 December 2026. It refle...</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5089-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5089-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5089-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5089-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 60, Noes 373.</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): HMS Protector</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/48078</link>
-      <guid isPermaLink="false">mpcheck-5089-wq-1965939</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Education): Special Educational Needs: Bedford and Cambridgeshire</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49976</link>
+      <guid isPermaLink="false">mpcheck-5089-wq-1968265</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what provision has he made to support Antarctic Treaty inspections following the unavailability of HMS Protector. — Official answer: I refer the hon. Member to the answer I gave him to PQ 35660 on 26 October 2026.https://questions-statements.parliament.uk/written-questions/detail/2026-10-16/35660</description>
+      <description>To Department for Education: To ask the Secretary of State for Education, what percentage of EHCPs were approved within the statutory timeframe of 20 weeks, excluding exceptions, in (a) Cambridgeshire and (b) Bedford Borough in the 2025-26 financial year. — Official answer: The department publishes figures on the number of education, health and care (EHC) plans issued within the statutory timeframe of 20 weeks, excluding exemptions. The latest data for all local authorities is available in the ’Education, health and care pla...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Global Combat Air Programme</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/48093</link>
-      <guid isPermaLink="false">mpcheck-5089-wq-1965888</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Education): Special Educational Needs: Cambridgeshire</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49971</link>
+      <guid isPermaLink="false">mpcheck-5089-wq-1968260</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, pursuant to the answer of 26 November 2026, to question 45615 on Global Combat Air Programme, whether the ability to make Tempest an uncrewed platform is included within the scope of the flexibility to adapt rapi — Official answer: GCAP is being designed with the flexibility to adapt rapidly to future technological developments and evolving threats as the central node in a highly networked system of systems.</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Lasers: Weapons</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/48088</link>
-      <guid isPermaLink="false">mpcheck-5089-wq-1965883</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, how many Dragonfire systems have been ordered to date. — Official answer: The Ministry of Defence has awarded a contract valued at £316 million (excluding VAT) for the development of the DragonFire laser-directed energy weapon and procurement of two units.</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Ammunition: Manufacturing Industries</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/48087</link>
-      <guid isPermaLink="false">mpcheck-5089-wq-1965882</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, with reference to the Press release, Grants up to £45 million boost UK growth as Ministry of Defence funds national munitions production, published on 20 November 2026, what were the potential factory sites acros — Official answer: The Ministry of Defence (MOD) has identified at least 13 potential sites across Scotland, England, and Wales as possible locations for new munitions and energetics factories. Some of these sites are currently under consideration as part of the feasibility...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): HMS Protector</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-27/47305</link>
-      <guid isPermaLink="false">mpcheck-5089-wq-1965544</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, pursuant to the answer of 26 November 2026, to question 44749 on HMS Protector, what discussions he has had with the Secretary of State for Foreign, Commonwealth and Development Affairs on the options for deliver — Official answer: I refer the hon. Member to the answer I gave him to PQ 35660 on 26 October 2026.https://questions-statements.parliament.uk/written-questions/detail/2026-10-16/35660</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Warships</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-27/47489</link>
-      <guid isPermaLink="false">mpcheck-5089-wq-1965327</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, pursuant to the answer of 26 November 2026, to question 40594 on Warships, what were the 18 Royal Navy vessels the surface fleet decreased by between 2 May 1997 and 6 May 2010, broken down by name and type of ves — Official answer: I will write to the hon. Member and place a copy of my letter in the Library of the House.</description>
+      <description>To Department for Education: To ask the Secretary of State for Education, pursuant to the Answer of 3 December 2026 to Question 48091 on Special Educational Needs: Cambridgeshire, whether Cambridgeshire’s SEND Reform plan includes the removal of specialist teachers from early years p — Official answer: The government is committed to improving the special educational needs and disabilities (SEND) system so that all children and young people receive the support they need to achieve and thrive.The department’s reforms will strengthen early identification a...</description>
     </item>
     <item>
       <title>Register of Interests (Employment and earnings - Ad hoc payments) — Ben Obese-Jecty</title>

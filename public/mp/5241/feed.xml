@@ -6,9 +6,57 @@
     <atom:link href="https://mpcheck.uk/mp/5241/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Aphra Brandreth (Conservative, Chester South and Eddisbury): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-5241-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-5241-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-5241-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-5241-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-5241-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-5241-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,52 +90,28 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-5241-vote-2519</guid>
+      <title>Written Question (Foreign, Commonwealth and Development Office): Palestine: Education</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50196</link>
+      <guid isPermaLink="false">mpcheck-5241-wq-1968811</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 397, Noes 116.</description>
+      <category>Written Questions</category>
+      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, with reference to the oral contribution of Parliamentary Under-secretary at the Foreign Affairs Committee on 7 July 2026, what support she is giving to European counterparts — Official answer: We welcome the Palestinian Authority&apos;s (PA) commitment to deliver its ambitious and necessary &apos;National Program for Development and Reform&apos; in full as a matter of priority. The UK has set out to the Palestinian Foreign Minister our support for the PA&apos;s im...</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-5241-vote-2518</guid>
+      <title>Written Question (Foreign, Commonwealth and Development Office): Palestine: Social Policy</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50195</link>
+      <guid isPermaLink="false">mpcheck-5241-wq-1968810</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 116, Noes 400.</description>
+      <category>Written Questions</category>
+      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, with reference to the oral contribution of the Parliamentary Under-secretary at the Foreign Affairs Committee on 7 July 2026, which reforms to the welfare policy of the Pales — Official answer: We welcome the Palestinian Authority&apos;s (PA) commitment to deliver its ambitious and necessary &apos;National Program for Development and Reform&apos; in full as a matter of priority. The UK has set out to the Palestinian Foreign Minister our support for the PA&apos;s im...</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No (Teller))</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-5241-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No (Teller). House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (Aye (Teller))</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-5241-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye (Teller). House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-5241-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-5241-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 60, Noes 373.</description>
+      <title>Written Question (Foreign, Commonwealth and Development Office): Palestine: Development Aid</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50191</link>
+      <guid isPermaLink="false">mpcheck-5241-wq-1968806</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, with reference to the oral contribution of the Parliamentary Under-secretary at the Foreign Affairs Committee on 7 July 2026, if she will provide examples of (a) withholding — Official answer: We welcome the Palestinian Authority&apos;s (PA) commitment to deliver its ambitious and necessary &apos;National Program for Development and Reform&apos; in full as a matter of priority. The UK has set out to the Palestinian Foreign Minister our support for the PA&apos;s im...</description>
     </item>
     <item>
       <title>Written Question (Department for Education): Special Educational Needs: Reform</title>
@@ -130,14 +154,6 @@
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what the average ambulance response time was for Category 2 emergency calls in England in the latest period for which data is available; and what steps her Department is taking to reduce ambulance — Official answer: Average Category 2 ambulance response times are published monthly and can be found at the link below, but these do not include an assessment of the impact of performance on patient outcomes given the number of other variable factors at work:https://www.en...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Ambulance Services: Standards</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44005</link>
-      <guid isPermaLink="false">mpcheck-5241-wq-1960946</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment her Department has made of the potential impact of ambulance response delays on patient outcomes for Category 2 emergencies, including heart attacks and strokes; and what additional — Official answer: Average Category 2 ambulance response times are published monthly and can be found at the link below, but these do not include an assessment of the impact of performance on patient outcomes given the number of other variable factors at work:https://www.en...</description>
-    </item>
-    <item>
       <title>Written Question (Department for Energy Security and Net Zero): Private Rented Housing: Energy Performance Certificates</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44004</link>
       <guid isPermaLink="false">mpcheck-5241-wq-1960945</guid>
@@ -152,22 +168,6 @@
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what steps she is taking to help support private landlords to meet proposed minimum EPC standards; and whether her Department has assessed (a) the potential impact of meeting those standards — Official answer: The impact assessment for domestic private rented sector minimum energy efficiency standards is available on GOV.UK. The final policy includes a number of measures that help to ensure compliance costs remain reasonable for landlords, including new exempti...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Electrical Goods: Waste Disposal</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-13/43153</link>
-      <guid isPermaLink="false">mpcheck-5241-wq-1959888</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, when her department is expected to announce the methodology for the 2026 WEEE compliance fee. — Official answer: Any compliance fee methodology and compliance fee administrator approved by the Secretary of State will be announced in due course.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Refrigerators: Fly-tipping</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-13/43152</link>
-      <guid isPermaLink="false">mpcheck-5241-wq-1959887</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what discussions she has had with the Home Secretary regarding rural crime with specific reference to fridge fly tipping. — Official answer: The Secretary of State launched the cross-government Waste Crime Crackdown Group, bringing together Ministers, law enforcement, regulators and local government to tackle waste crime, including organised criminality. The Group is strengthening coordination...</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Aphra Brandreth</title>
@@ -218,22 +218,6 @@
       <description>Declared value £2,060.12 — Mr Philip Rimmer - £2,060.12</description>
     </item>
     <item>
-      <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Aphra Brandreth</title>
-      <link>https://members.parliament.uk/member/5241/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5241-interest-13854</guid>
-      <pubDate>Wed, 12 Nov 2025 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £833.33 — RTC Education Ltd - £833.33 (A ticket to the 100th Birthday Celebration Event to mark Margaret Thatcher&apos;s 100th Birthday at Guildhall, London)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Aphra Brandreth</title>
-      <link>https://members.parliament.uk/member/5241/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5241-interest-13844</guid>
-      <pubDate>Wed, 12 Nov 2025 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £80.00 — RTC Education Ltd - £80.00 (Dinner at the Carlton Club)</description>
-    </item>
-    <item>
       <title>Register of Interests (Miscellaneous) — Aphra Brandreth</title>
       <link>https://members.parliament.uk/member/5241/registeredinterests</link>
       <guid isPermaLink="false">mpcheck-5241-interest-8618</guid>
@@ -256,6 +240,22 @@
       <pubDate>Wed, 31 Jul 2024 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Shares in Saibick Investments Ltd</description>
+    </item>
+    <item>
+      <title>Register of Interests (Shareholdings) — Aphra Brandreth</title>
+      <link>https://members.parliament.uk/member/5241/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5241-interest-8591</guid>
+      <pubDate>Wed, 31 Jul 2024 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Shares in Smart Vet Ltd (Trading as Pet People)</description>
+    </item>
+    <item>
+      <title>Register of Interests (Land and property (within or outside the UK)) — Aphra Brandreth</title>
+      <link>https://members.parliament.uk/member/5241/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5241-interest-8586</guid>
+      <pubDate>Wed, 31 Jul 2024 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Property in London (Ground floor Commercial property)</description>
     </item>
   </channel>
 </rss>

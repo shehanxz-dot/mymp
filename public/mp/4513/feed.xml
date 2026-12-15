@@ -6,9 +6,73 @@
     <atom:link href="https://mpcheck.uk/mp/4513/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mims Davies (Conservative, East Grinstead and Uckfield): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-4513-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-4513-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-4513-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Written Question (Wales Office): Defence: Wales</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51570</link>
+      <guid isPermaLink="false">mpcheck-4513-wq-1970468</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Wales Office: To ask the Secretary of State for Wales, whether his department has assessed the potential impact of the Welsh Government’s Defence Ethical Investment Framework on UK defence supply chains and operational readiness. — Official answer: The Wales Office has engaged closely with the Ministry of Defence to consider the potential implications of the Welsh Government&apos;s Defence Ethical Investment Framework for the defence sector in Wales.While the UK Government recognises the need for an ethi...</description>
+    </item>
+    <item>
+      <title>Written Question (Wales Office): Defence: Wales</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51567</link>
+      <guid isPermaLink="false">mpcheck-4513-wq-1970465</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Wales Office: To ask the Secretary of State for Wales, whether his department was consulted by the Welsh Government on the development of its Defence Ethical Investment Framework. — Official answer: My officials and I hold regular discussions with the Welsh Government on a range of matters, including the defence sector in Wales. The Parliamentary Under-Secretary of State leads on defence work for the Wales Office.Whilst the Wales Office continued to ...</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-4513-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-4513-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-4513-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,52 +106,60 @@
       <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-4513-vote-2519</guid>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Waste: Crime</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50313</link>
+      <guid isPermaLink="false">mpcheck-4513-wq-1969246</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 397, Noes 116.</description>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what steps she is taking to help tackle waste crime in the East Grinstead and Uckfield Constituency. — Official answer: The Environment Agency continues to protect communities and the environment in the East Grinstead and Uckfield Constituency from the impact of serious and organised waste crime, and safeguard the legitimate waste industry, through disruption operations wo...</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-4513-vote-2518</guid>
+      <title>Written Question (Department of Health and Social Care): Surrogacy</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50356</link>
+      <guid isPermaLink="false">mpcheck-4513-wq-1969189</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 116, Noes 400.</description>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment her Department has made of the potential impact of proposed reforms to surrogacy on the UK&apos;s obligations under Article 3 of the United Nations Convention on the Rights of the Child. — Official answer: I refer the Hon. Member to the answer provided on 13 October in response to Question 29395.</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-4513-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 250, Noes 84.</description>
+      <title>Written Question (Department of Health and Social Care): Surrogacy</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50355</link>
+      <guid isPermaLink="false">mpcheck-4513-wq-1969188</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, if she will introduce safeguards to help ensure that women are not coerced or unduly pressured into becoming surrogates. — Official answer: I refer the Hon. Member to the answer provided on 13 October in response to Question 29395.</description>
     </item>
     <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-4513-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 81, Noes 256.</description>
+      <title>Written Question (Department of Health and Social Care): Surrogacy: Reform</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50354</link>
+      <guid isPermaLink="false">mpcheck-4513-wq-1969187</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment she has made of the potential for the proposed surrogacy reforms to increase the commercialisation of surrogacy in England and Wales. — Official answer: I refer the Hon. Member to the answer provided on 13 October to Question 29398.</description>
     </item>
     <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-4513-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
+      <title>Written Question (Department of Health and Social Care): Surrogacy: Finance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50353</link>
+      <guid isPermaLink="false">mpcheck-4513-wq-1969186</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment she has made of the potential impact of proposed reforms on the proportion of women experiencing financial hardship who are represented among women acting as surrogates. — Official answer: I refer the Hon. Member to the answer provided on 13 October in response to Question 29395.</description>
     </item>
     <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-4513-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 60, Noes 373.</description>
+      <title>Written Question (Department of Health and Social Care): Maternity Services: Standards</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48463</link>
+      <guid isPermaLink="false">mpcheck-4513-wq-1966578</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps she is taking to improve health outcomes in maternal and neonatal care in East Grinstead and Uckfield constituency. — Official answer: The NHS Surrey and Sussex Integrated Care Board (ICB) is working to improve the safety, quality, and outcomes of care for women, babies, and families, including residents of East Grinstead and Uckfield. The ICB’s recent actions have included investment in...</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): Mental Health Services: Children and Young People</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48459</link>
+      <guid isPermaLink="false">mpcheck-4513-wq-1966574</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps she is taking to help improve child and adolescent mental health in East Grinstead and Uckfield constituency. — Official answer: I refer the Hon Member to the upcoming Mental Health Strategy, where these issues will be addressed.</description>
     </item>
     <item>
       <title>Written Question (Department of Health and Social Care): NHS: Sick Leave</title>
@@ -96,78 +168,6 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps she is taking to help reduce levels of sickness absence in the NHS workforce in East Grinstead and Uckfield constituency. — Official answer: As committed in the 10-Year Health Plan, we introduced a series of staff standards that require trusts to take sustained action to improve the working lives of staff in the NHS. Alongside this we will also roll out Staff Treatment Hubs to ensure all staff...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Digital, Culture, Media and Sport): Broadband: East Grinstead and Uckfield</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45069</link>
-      <guid isPermaLink="false">mpcheck-4513-wq-1962276</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what progress her Department has made on reaching gigabit and 5G coverage in the East Grinstead and Uckfield Constituency by 2030. — Official answer: The Government has a target to deliver 99% gigabit broadband coverage by 2032 and an ambition for all populated areas to have access to higher quality standalone 5G coverage by 2030. According to Ofcom’s Connected Nations Spring 2026 report, as of January...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Energy: East Grinstead and Uckfield</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45062</link>
-      <guid isPermaLink="false">mpcheck-4513-wq-1962269</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment he has made of the potential impact of energy prices on the competitiveness of businesses in the East Grinstead and Uckfield Constituency. — Official answer: No specific assessment has been made of the impact of energy prices on the competitiveness of businesses by constituency. The Government supports businesses with their electricity costs through initiatives like the British Industry Supercharger and from 2...</description>
-    </item>
-    <item>
-      <title>Written Question (Cabinet Office): Hospitality Industry: East Grinstead and Uckfield</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45051</link>
-      <guid isPermaLink="false">mpcheck-4513-wq-1962258</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, what assessment she has made of trends in the level of employment in the hospitality sector in East Grinstead and Uckfield constituency. — Official answer: The information requested falls under the remit of the UK Statistics Authority.A response to the Hon. Lady’s Parliamentary Question of 19th November is attached.</description>
-    </item>
-    <item>
-      <title>Written Question (Cabinet Office): Retail Trade: East Grinstead and Uckfield</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45049</link>
-      <guid isPermaLink="false">mpcheck-4513-wq-1962256</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, what assessment she has made of trends in the level of employment in the retail sector in East Grinstead and Uckfield constituency. — Official answer: The information requested falls under the remit of the UK Statistics Authority.A response to the Hon. Lady’s Parliamentary Question of 19th November is attached.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Work and Pensions): Job Creation: East Grinstead and Uckfield</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45044</link>
-      <guid isPermaLink="false">mpcheck-4513-wq-1962251</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what steps he is taking with Cabinet colleagues to help support the creation of jobs for young people in East Grinstead and Uckfield constituency. — Official answer: The Government is working closely with Cabinet colleagues to help create jobs and opportunities for young people in East Grinstead and Uckfield through its Youth Guarantee scheme. We are investing an additional £2.5 billion by 2029 into the Youth Guarante...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Work and Pensions): Personal Independence Payment and Universal Credit: East Grinstead and Uckfield</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/44970</link>
-      <guid isPermaLink="false">mpcheck-4513-wq-1962177</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what recent assessment he has made of trends in the level of people claiming Personal Independence Payment and Universal Credit in the East Grinstead and Uckfield Constituency. — Official answer: No specific assessment has been made, but information on the trends in the level of people claiming Personal Independence Payment and Universal Credit in the East Grinstead and Uckfield Constituency can be found on Stat Xplore.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Energy Security and Net Zero): Great British Energy: Staff</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/44959</link>
-      <guid isPermaLink="false">mpcheck-4513-wq-1962166</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, how many people are employed by Great British Energy in East Grinstead and Uckfield constituency. — Official answer: Great British Energy is headquartered in Aberdeen. No employees are based in East Grinstead and Uckfield.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Energy Security and Net Zero): Energy: Prices</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/44958</link>
-      <guid isPermaLink="false">mpcheck-4513-wq-1962165</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what steps her Department is taking to help reduce industrial energy bills in East Grinstead and Uckfield constituency. — Official answer: The Government recognises the importance of affordable energy for businesses in East Grinstead and Uckfield and across the country. We are taking action to address both immediate and underlying industrial electricity costs. The British Industrial Competit...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Energy Security and Net Zero): Energy: Prices</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/44957</link>
-      <guid isPermaLink="false">mpcheck-4513-wq-1962164</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what steps her Department is taking to help reduce household energy bills in East Grinstead and Uckfield constituency. — Official answer: The Government is taking longer-term action to reduce households’ exposure to volatile international fossil fuel prices and bring down the underlying costs of energy. That said, we know the pressures people are under with the cost of living, which is why ...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Mims Davies</title>

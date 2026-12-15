@@ -6,9 +6,89 @@
     <atom:link href="https://mpcheck.uk/mp/4384/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mike Wood (Conservative, Kingswinford and South Staffordshire): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2530</link>
+      <guid isPermaLink="false">mpcheck-4384-vote-2530</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 155, Noes 302.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill: Amendment 72 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
+      <guid isPermaLink="false">mpcheck-4384-vote-2529</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 102, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Highways (Financing) Bill Report: New Clause 7 (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2528</link>
+      <guid isPermaLink="false">mpcheck-4384-vote-2528</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Written Question (Cabinet Office): Electricity: UK Relations with EU</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51218</link>
+      <guid isPermaLink="false">mpcheck-4384-wq-1970230</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, pursuant to the answer of 30 November 2026, to Question 45570, on Energy: UK relations with the EU, and further to the UK-EU Summit package - factsheet and mythbuster, updated 25 November 2026, if she will make — Official answer: The Cabinet Office will continue to update the “UK - EU Summit package - factsheet and mythbuster” GOV.UK page in response to additional inaccurate claims. The page&apos;s content will be kept under review, as required.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition Day: BBC funding (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2526</link>
+      <guid isPermaLink="false">mpcheck-4384-vote-2526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 95, Noes 289.</description>
+    </item>
+    <item>
+      <title>Commons Division: Opposition day: Curriculum review (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2525</link>
+      <guid isPermaLink="false">mpcheck-4384-vote-2525</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 96, Noes 300.</description>
+    </item>
+    <item>
+      <title>Commons Division: Draft Adult Social Care Negotiating Body for England Regulations 2026 (No)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2524</link>
+      <guid isPermaLink="false">mpcheck-4384-vote-2524</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No. House of Commons division result: Ayes 357, Noes 104.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Litter: Fines</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50784</link>
+      <guid isPermaLink="false">mpcheck-4384-wq-1969862</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment she has made of the suitability of the maximum level of fines for littering that local authorities can issue under sections 87 and 88 of the Environmental Protection Ac — Official answer: This Government is determined to tackle the blight of littering. On 1 September 2026, we increased the maximum fixed penalty for littering in England from £500 to £750. Councils can set littering fixed penalties between the minimum £65 and the maximum £75...</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Television Licences: Lobbying</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50807</link>
+      <guid isPermaLink="false">mpcheck-4384-wq-1969785</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, whether the Defending Democracy Taskforce has made an assessment of whether overseas foreign funding has been financing campaigning groups on lobbying in favour of the BBC Licensing Fee; and whether s — Official answer: This Government is committed to tackling issues that are undermining confidence in our democracy, challenging our democratic integrity and sowing distrust and division in our society. We have recently established a cross-Government Democratic Resilience T...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Manchester City FC</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50798</link>
+      <guid isPermaLink="false">mpcheck-4384-wq-1969776</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, pursuant to the answer of 26 October 2026 to Question 36570, on Manchester City FC, what criteria his Department used when deciding to hold his meeting with Khaldoon Al Mubarak in — Official answer: The Government has longstanding transparency arrangements for the publication of details of relevant ministerial meetings.</description>
+    </item>
     <item>
       <title>Commons Division: Restoration and Renewal of the Palace of Westminster Programme (Motion) (No)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2523</link>
@@ -42,132 +122,52 @@
       <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
     </item>
     <item>
-      <title>Commons Division: European Partnership Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2519</link>
-      <guid isPermaLink="false">mpcheck-4384-vote-2519</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 397, Noes 116.</description>
-    </item>
-    <item>
-      <title>Commons Division: European Partnership Bill Second Reading - Reasoned Amendment (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2518</link>
-      <guid isPermaLink="false">mpcheck-4384-vote-2518</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 116, Noes 400.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Second Reading (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2517</link>
-      <guid isPermaLink="false">mpcheck-4384-vote-2517</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 250, Noes 84.</description>
-    </item>
-    <item>
-      <title>Commons Division: Energy Independence Bill: Reasoned Amendment to Second Reading (Aye)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2516</link>
-      <guid isPermaLink="false">mpcheck-4384-vote-2516</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: Aye. House of Commons division result: Ayes 81, Noes 256.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: Maternity services (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2515</link>
-      <guid isPermaLink="false">mpcheck-4384-vote-2515</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 62, Noes 285.</description>
-    </item>
-    <item>
-      <title>Commons Division: Opposition day: UK-EU cooperation and Income Tax policy (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2514</link>
-      <guid isPermaLink="false">mpcheck-4384-vote-2514</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 60, Noes 373.</description>
-    </item>
-    <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): European IDAHOT+ Forum: Finance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48156</link>
-      <guid isPermaLink="false">mpcheck-4384-wq-1966876</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Foreign, Commonwealth and Development Office): British Council: Jean Monnet Action</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49757</link>
+      <guid isPermaLink="false">mpcheck-4384-wq-1968546</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, pursuant to the answer of 19 November 2026, to Question 42448, on European IDAHOT+ Forum: Finance, whether he will name each of the existing implementing partners selected th — Official answer: I refer the honourable gentleman to the answers given to his questions 47321 and 31232, setting out that, in line with other development programmes, information about the Foreign Commonwealth and Development Office LGBT+ Rights Programme and its implement...</description>
+      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what steps the British Council are taking to promote the Jean Monnet Policy Debate programme for 2027. — Official answer: The British Council is operationally independent from the Foreign, Commonwealth &amp; Development Office (FCDO). They are the UK&apos;s National Agency for Erasmus+. As such, their website provides details about access to the Jean Monnet Policy Debate programm...</description>
     </item>
     <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Nationalisation</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48565</link>
-      <guid isPermaLink="false">mpcheck-4384-wq-1966507</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Cabinet Office): Departmental Coordination</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49744</link>
+      <guid isPermaLink="false">mpcheck-4384-wq-1968533</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, with reference to Item 2e entitled State-owned enterprises: Nationalisation of UK industries of his Department&apos;s joint document entitled Minutes: Trade Specialised Committee on Lev — Official answer: The UK complies with level playing field treaty obligations in the UK-EU Trade and Co-operation Agreement (TCA), and other international trade agreements. The UK-EU TCA Title XI: Level Playing Field for Open and Fair Competition and Sustainable Developmen...</description>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, pursuant to the Answers of 24 November 2026 to Question 43596, and of 3 November 2026 to Question 38222 on Departmental Coordination, for what reason a list of the Inter-Ministerial Groups is not centrally colla — Official answer: The Government collates and publishes a list of Cabinet committees due to their status as forums for collective agreement. Inter-Ministerial Groups do not have this status, and as such there is no collated list.</description>
     </item>
     <item>
-      <title>Written Question (Cabinet Office): National School of Government and Public Services: Marketing</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/48063</link>
-      <guid isPermaLink="false">mpcheck-4384-wq-1965924</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Cabinet Office): Cabinet Office and Labour: Data Protection</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49743</link>
+      <guid isPermaLink="false">mpcheck-4384-wq-1968532</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, pursuant to the answer of 11 November 2026, to Question 37357, and of 30 September 2026, to Question 29135, on National School of Government and Public Services: Consultants, if she will place the brand proposit — Official answer: The visual identity for the National School of Government and Public Services is in use across its website and published materials. I will arrange for the current version of the brand guidelines, which include the brand proposition and set out how the vis...</description>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, pursuant to the Answer of 1 December 2026 to Question HL5742 on Cabinet Office and Labour Party: Data Protection, if she will make it her policy to place the data protection agreement between the Cabinet Office — Official answer: No, we do not publish data handling contracts.</description>
     </item>
     <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): UK Research and Innovation: Finance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-27/47319</link>
-      <guid isPermaLink="false">mpcheck-4384-wq-1965458</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Women and Equalities): Cabinet Office: Expenditure</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-09-03/26930</link>
+      <guid isPermaLink="false">mpcheck-4384-wq-1937897</guid>
+      <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, for what reason UKRI has withdrawn funding from the (a) Large Hadron Collider LHCb programme and (b) Lovell Telescope at Jodrell Bank Observatory; and what assessment his Departmen — Official answer: UK Research and Innovation (UKRI) is responsible for funding prioritisation decisions based on scientific excellence, research impact, strategic importance, international leadership and value for money. These considerations informed STFC’s decision not to...</description>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, with reference to the publication, Expenditure Over £25,000 - July 2026 (Cabinet Office Core), 27 August 2026, what the transaction, EFT Programme, G4S GAOS CCC EQUALITY ADVISORY AND SUPPORT SERVICES, Ref: 103 — Official answer: The spend is for the contract to deliver the Equality Advisory Support Service (EASS). EASS is a Government funded helpline and support service which provides free bespoke information, advice and in-depth support to individuals with discrimination concern...</description>
     </item>
     <item>
-      <title>Written Question (Cabinet Office): Cabinet Office: Marketing</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46549</link>
-      <guid isPermaLink="false">mpcheck-4384-wq-1964275</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Church Commissioners): Church of England: Training</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/21129</link>
+      <guid isPermaLink="false">mpcheck-4384-wq-1931645</guid>
+      <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, how many spending control approvals have been authorised by the Cabinet Office under the Advertising, marketing and communications spend controls approval process since July 2025. — Official answer: There have been 134 approvals via the Advertising, marketing and communications spend controls approval process since July 2025.</description>
+      <description>To Church Commissioners: To ask the hon. Member for Battersea, representing the Church Commissioners, whether the Church of England provides training on (a) unconscious bias, (b) anti-racism, and (c) white privilege. — Official answer: The National Church Institutions (NCIs) can comment only on training provided to its own staff who are primarily based at Church House, Westminster, Lambeth Palace, and Bishopthorpe Palace, as dioceses and parishes are separate charities. As part of their...</description>
     </item>
     <item>
-      <title>Written Question (Cabinet Office): Government Departments: Social Media</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46547</link>
-      <guid isPermaLink="false">mpcheck-4384-wq-1964273</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Women and Equalities): Government Departments: Equality</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/20657</link>
+      <guid isPermaLink="false">mpcheck-4384-wq-1931141</guid>
+      <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, pursuant to the answer of 23 November 2026, to Question 42156, on Government Departments: Social Media, if he will list each creative agency that is on the framework to provide influencer marketing. — Official answer: Under the Government Commercial Agency’s Media and Creative Services framework (RM6364), influencer marketing is available in varying capacities across Lots 1, 3, 4, 5, 6, 7 and 8. A full list of the appointed agencies for each lot is published on the Gov...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Manchester City Council: Best Value</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44513</link>
-      <guid isPermaLink="false">mpcheck-4384-wq-1961586</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, with reference to the Minister’s oral answer of 2 November, Official Report, Column 560, on Ashfield District Council, if she will make it her policy to commission an urgent Best — Official answer: The Best Value Duty encompasses the overall arrangements authorities have in place to secure continuous improvement, rather than individual issues in isolation. The Department routinely engages with and assesses local authorities as part of its stewardshi...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Erasmus+ Programme</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44310</link>
-      <guid isPermaLink="false">mpcheck-4384-wq-1961251</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, pursuant to the answer of 19 October 2026 to Question 31216 on Erasmus+ programmes, what initial estimate has been made of the proportion of inbound EU students who will participate in the (a) school education, — Official answer: I refer the hon. Member for Kingswinford and South Staffordshire to the answer of 19 October 2026 to Question 31216.</description>
-    </item>
-    <item>
-      <title>Written Question (Cabinet Office): Cabinet Office: Freedom of Information</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43598</link>
-      <guid isPermaLink="false">mpcheck-4384-wq-1960468</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, pursuant to the Answer of 30 October 2026 to Question 31231 on Cabinet Office: Freedom of Information, for what reason the meetings of the Information Rights Forum of Freedom of Information practitioners are not — Official answer: The Information Rights Forum provides a space for FOI practitioners across Government to discuss live issues. It does not have a decision-making role.The Code of Practice on the management of records issued under section 46 of the FOI Act, sets out the pr...</description>
-    </item>
-    <item>
-      <title>Written Question (Cabinet Office): Public Appointments</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-11/42462</link>
-      <guid isPermaLink="false">mpcheck-4384-wq-1958984</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, what is the Government&apos;s policy on appointing delivery advisers in private office. — Official answer: While central guidance is currently not available, departments may progress with the appointment of delivery advisors. OPMC will continue to work with departments where needed to support delivery capability.</description>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, pursuant to the answer of 17 July 2026 to Question 16928 on Equality: Impact Assessments, through what mechanism have other government departments been informed of the approach to equalities impact assessments — Official answer: The government is taking forward a new programme of work to accelerate decision making and delivery, as reflected in the Cabinet statement on rewiring the state of 31 July and more recent announcements by the First Secretary of State.Equalities Impact Ass...</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Mike Wood</title>

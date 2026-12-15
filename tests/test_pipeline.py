@@ -3,11 +3,14 @@
 from __future__ import annotations
 
 import json
+import re
+import shutil
 import sqlite3
 import tempfile
 import unittest
 import xml.etree.ElementTree as ET
 from datetime import date
+from html.parser import HTMLParser
 from pathlib import Path
 
 from fetch_data import run_pipeline
@@ -22,6 +25,7 @@ from pipeline.peer_analysis import (
     run_peer_comparison,
     was_in_parliament_on_date,
 )
+from pipeline.prerender import prerender_static_pages
 from pipeline.rss import build_mp_rss_xml, escape_rss_text
 from pipeline.sources import (
     normalize_constituency_name,
@@ -577,6 +581,148 @@ class ConstituencyContextAndRssFeedTests(unittest.TestCase):
         self.assertTrue(feed_file.exists())
         live_root = ET.fromstring(feed_file.read_text(encoding="utf-8"))
         self.assertEqual(live_root.tag, "rss")
+
+
+class PrerenderMethodologyAndSitemapV25Tests(unittest.TestCase):
+    def setUp(self) -> None:
+        self.root_dir = Path(__file__).resolve().parent.parent
+        self.public_dir = self.root_dir / "public"
+        self.index_html = (self.public_dir / "index.html").read_text(encoding="utf-8")
+        self.methodology_html = (self.public_dir / "methodology.html").read_text(encoding="utf-8")
+        self.sitemap_xml = (self.public_dir / "sitemap.xml").read_text(encoding="utf-8")
+
+    def test_banner_and_cards_prerendered_without_loading(self) -> None:
+        banner_m = re.search(r'<div id="dataBannerText"[^>]*>(.*?)</div>', self.index_html, re.S)
+        self.assertIsNotNone(banner_m)
+        banner_text = banner_m.group(1)
+        self.assertNotIn("Loading", banner_text)
+        self.assertIn("Last Sync: 8 Dec 2026", banner_text)
+        self.assertIn("Next Sync: 1 Jan 2027", banner_text)
+        self.assertIn("IPSA Period: 2023–27", banner_text)
+
+        leaders_m = re.search(r'<div id="featuredLeadersGrid"[^>]*>(.*?)</div>\s*</section>', self.index_html, re.S)
+        self.assertIsNotNone(leaders_m)
+        self.assertEqual(len(re.findall(r'class="leader-card"', leaders_m.group(1))), 7)
+        self.assertEqual(len(re.findall(r'<a href="/mp/\d+" class="card-profile-link"', leaders_m.group(1))), 7)
+
+        mp_grid_m = re.search(r'<div id="mpGrid"[^>]*>(.*?)</div>\s*<nav id="paginationBar"', self.index_html, re.S)
+        self.assertIsNotNone(mp_grid_m)
+        self.assertEqual(len(re.findall(r'class="mp-card"', mp_grid_m.group(1))), 9)
+        self.assertEqual(len(re.findall(r'<a href="/mp/\d+" class="card-profile-link"', mp_grid_m.group(1))), 9)
+
+    def test_missing_or_unparseable_metadata_fails_build(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_pub = Path(tmp) / "public"
+            (tmp_pub / "data").mkdir(parents=True)
+            shutil.copy2(self.public_dir / "index.html", tmp_pub / "index.html")
+            shutil.copy2(self.public_dir / "templates.js", tmp_pub / "templates.js")
+            shutil.copy2(self.public_dir / "data" / "methodology.json", tmp_pub / "data" / "methodology.json")
+
+            bad_mps = {"metadata": {"mp_count": 1, "financial_years": ["2025-26"]}, "mps": []}
+            (tmp_pub / "data" / "mps.json").write_text(json.dumps(bad_mps), encoding="utf-8")
+            with self.assertRaises(ValueError):
+                prerender_static_pages(public_dir=tmp_pub)
+
+            unparseable_mps = {
+                "metadata": {"generated_at": "not-a-date", "mp_count": 1, "financial_years": ["2025-26"]},
+                "mps": [],
+            }
+            (tmp_pub / "data" / "mps.json").write_text(json.dumps(unparseable_mps), encoding="utf-8")
+            with self.assertRaises(ValueError):
+                prerender_static_pages(public_dir=tmp_pub)
+
+    def test_rebuild_without_data_change_is_identical(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_pub = Path(tmp) / "public"
+            (tmp_pub / "data").mkdir(parents=True)
+            shutil.copy2(self.public_dir / "index.html", tmp_pub / "index.html")
+            shutil.copy2(self.public_dir / "templates.js", tmp_pub / "templates.js")
+            shutil.copy2(self.public_dir / "data" / "mps.json", tmp_pub / "data" / "mps.json")
+            shutil.copy2(self.public_dir / "data" / "methodology.json", tmp_pub / "data" / "methodology.json")
+
+            res1 = prerender_static_pages(public_dir=tmp_pub)
+            res2 = prerender_static_pages(public_dir=tmp_pub)
+            self.assertEqual(res1["banner_text"], res2["banner_text"])
+            self.assertEqual(res1["last_sync"], res2["last_sync"])
+            self.assertEqual(res1["next_sync"], res2["next_sync"])
+
+    def test_attribute_context_escaping_roundtrip(self) -> None:
+        from pipeline.prerender import _render_via_node
+
+        tricky_name = 'O"Brien <x> & \'Co\''
+        tricky_mp = {
+            "member_id": 9999,
+            "name": tricky_name,
+            "party": 'Labour & "Co-op" <Test>',
+            "constituency": "St. Mary's & <North>",
+            "expenses": {
+                "primary_year": "2025-26",
+                "primary_year_summary": {"in_office": True, "discretionary_gbp": 1000.0, "staffing_gbp": 2000.0},
+            },
+            "interests": {"total_declared_gbp": 0.0},
+            "comparison": {
+                "comparison_category": "Within interquartile range",
+                "percentile_rank": 50.0,
+                "assigned_band_label": "London",
+            },
+            "edge_cases": {},
+        }
+        rendered = _render_via_node(
+            {"metadata": {"generated_at": "2026-12-08T10:20:24Z", "financial_years": ["2025-26"], "mp_count": 1}, "mps": [tricky_mp]},
+            None,
+            templates_js_path=self.public_dir / "templates.js",
+        )
+        card_html = rendered["mpGridHtml"]
+
+        class AttrCollector(HTMLParser):
+            def __init__(self) -> None:
+                super().__init__()
+                self.links: list[dict[str, str | None]] = []
+                self.buttons: list[dict[str, str | None]] = []
+                self.tags: list[str] = []
+
+            def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+                self.tags.append(tag)
+                attr_map = dict(attrs)
+                if tag == "a":
+                    self.links.append(attr_map)
+                elif tag == "button":
+                    self.buttons.append(attr_map)
+
+        parser = AttrCollector()
+        parser.feed(card_html)
+        self.assertEqual(len(parser.links), 1)
+        self.assertEqual(parser.links[0]["href"], "/mp/9999")
+        self.assertEqual(parser.links[0]["aria-label"], f"View MP Profile for {tricky_name}, St. Mary's & <North>")
+        self.assertEqual(set(parser.links[0].keys()), {"href", "class", "data-member-id", "aria-label", "style"})
+        self.assertNotIn("x", parser.tags)
+
+    def test_governance_methodology_and_secret_scrub(self) -> None:
+        self.assertIn('id="governanceFunding"', self.index_html)
+        self.assertIn("solo-maintained by an independent UK developer", self.index_html)
+        self.assertIn('href="/methodology.html"', self.index_html)
+
+        for required in (
+            "Westminster Distance Bands",
+            "Percentile &amp; Interquartile Range (IQR) Comparisons",
+            "Discretionary Spending vs. Demand-Led Staffing Budgets",
+            "Exclusion Rules",
+            "Official Data Sources, Reconciliation &amp; Update Schedule",
+            "1st of the month at 04:00 UTC",
+        ):
+            self.assertIn(required, self.methodology_html)
+
+        for forbidden in ("github.com", ".github", "workflows"):
+            self.assertNotIn(forbidden, self.methodology_html.lower())
+            self.assertNotIn(forbidden, self.index_html.lower())
+
+    def test_sitemap_has_652_urls_including_methodology(self) -> None:
+        root = ET.fromstring(self.sitemap_xml)
+        ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+        locs = [el.text.strip() for el in root.findall(".//s:loc", ns)]
+        self.assertEqual(len(locs), 652)
+        self.assertIn("https://mpcheck.uk/", locs)
+        self.assertIn("https://mpcheck.uk/methodology.html", locs)
 
 
 if __name__ == "__main__":

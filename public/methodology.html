@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Methodology &amp; Verification Rules — MPCheckUK</title>
+  <meta name="description" content="How MPCheckUK groups UK MPs by Westminster distance band, calculates neutral interquartile ranges, separates staffing from discretionary spending, applies exclusion rules, and verifies official IPSA and Parliament datasets." />
+  <link rel="canonical" href="https://mpcheck.uk/methodology.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="MPCheckUK" />
+  <meta property="og:title" content="Methodology &amp; Verification Rules — MPCheckUK" />
+  <meta property="og:description" content="How MPCheckUK groups UK MPs by Westminster distance band, calculates neutral interquartile ranges, separates staffing from discretionary spending, applies exclusion rules, and verifies official IPSA and Parliament datasets." />
+  <meta property="og:url" content="https://mpcheck.uk/methodology.html" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Methodology &amp; Verification Rules — MPCheckUK" />
+  <meta name="twitter:description" content="How MPCheckUK groups UK MPs by Westminster distance band, calculates neutral interquartile ranges, separates staffing from discretionary spending, applies exclusion rules, and verifies official IPSA and Parliament datasets." />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Source+Serif+4:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <a href="#mainContent" class="skip-link">Skip to main content</a>
+
+  <div id="dataBanner" class="data-banner" role="region" aria-label="Dataset status and official sources">
+    <div class="container data-banner-inner">
+      <div id="dataBannerText" class="data-banner-line" title="650 MPs · 195,306 IPSA claims · 3,949 registered interests · 676 Commons divisions · IPSA Period: 2023–27 · Last Sync: 8 Dec 2026 · Next Sync: 1 Jan 2027 · Open Parliament Licence v3.0 &amp; IPSA">650 MPs · 195,306 IPSA claims · 3,949 registered interests · 676 Commons divisions · IPSA Period: 2023–27 · Last Sync: 8 Dec 2026 · Next Sync: 1 Jan 2027 · Open Parliament Licence v3.0 &amp; IPSA</div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="header-top-row">
+        <a href="/" class="brand-link">
+          <span class="brand-mark" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="44" height="44" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#1e293b"/>
+                  <stop offset="100%" stop-color="#0f172a"/>
+                </linearGradient>
+              </defs>
+              <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bgGrad)" stroke="#334155" stroke-width="2"/>
+              <text x="31" y="43" text-anchor="middle" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="25" letter-spacing="-0.5">MP</text>
+              <circle cx="49" cy="15" r="7.5" fill="#10b981" stroke="#182232" stroke-width="2"/>
+              <path d="M45.5 15.2 L47.8 17.5 L52.5 12.8" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <div>
+            <h1 class="brand-title">Methodology &amp; Verification</h1>
+            <p class="brand-sub">How MPCheckUK groups MPs fairly, separates budgets, and verifies official parliamentary datasets.</p>
+          </div>
+        </a>
+        <button
+          type="button"
+          id="themeToggleBtn"
+          class="theme-switch"
+          role="switch"
+          aria-checked="true"
+          aria-label="Toggle light or dark mode"
+          title="Toggle light or dark mode"
+        >
+          <span class="theme-switch-icon theme-switch-icon-moon" aria-hidden="true">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </span>
+          <span class="theme-switch-icon theme-switch-icon-sun" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.2M12 19.8V22M4.93 4.93l1.55 1.55M17.52 17.52l1.55 1.55M2 12h2.2M19.8 12H22M4.93 19.07l1.55-1.55M17.52 6.48l1.55-1.55"/></svg>
+          </span>
+          <span class="theme-switch-thumb" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="/" class="nav-btn">Browse MPs</a>
+        <a href="/#compare" class="nav-btn">Compare MPs</a>
+        <a href="/methodology.html" class="nav-btn" aria-current="page">Methodology</a>
+        <a href="/#about-methodology" class="nav-btn">About &amp; FAQ</a>
+        <a href="/#contact" class="nav-btn">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="mainContent" class="container main-content" tabindex="-1">
+    <section class="profile-section" aria-labelledby="meth-intro">
+      <div class="section-kicker">Neutral Civic Reference</div>
+      <h2 id="meth-intro">How MPCheckUK Contextualises MP Spending</h2>
+      <p>
+        MPCheckUK applies one fixed, transparent rulebook identically across all <strong>650</strong> sitting Members of the House of Commons. No editorial scoring, traffic-light labels, or manual exceptions are ever used.
+      </p>
+      <div class="context-box" style="margin-top: 0.85rem;">
+        <p><strong>IPSA Period Covered:</strong> 2023–27 &middot; <strong>Last Sync:</strong> 8 Dec 2026 &middot; <strong>Next Scheduled Sync:</strong> 1 Jan 2027 (monthly on the 1st of the month at 04:00 UTC).</p>
+      </div>
+    </section>
+
+    <section id="distance-bands" class="profile-section" aria-labelledby="meth-bands">
+      <div class="section-kicker">1. Geographic Context</div>
+      <h2 id="meth-bands">Westminster Distance Bands</h2>
+      <p>
+        An MP representing a remote Scottish or Northern Irish constituency incurs very different travel and accommodation costs from a London MP. Rather than ranking all MPs in a single raw table, MPCheckUK groups MPs into four distance bands measured from the Palace of Westminster to each constituency's geographic centroid:
+      </p>
+      <ul>
+        <li><strong>London</strong> (up to 16 miles from Westminster)</li>
+        <li><strong>Under 100 Miles</strong> (16 to 100 miles from Westminster)</li>
+        <li><strong>100–250 Miles</strong> (100 to 250 miles from Westminster)</li>
+        <li><strong>250+ Miles</strong> (over 250 miles from Westminster)</li>
+      </ul>
+      <p>
+        Each band requires a minimum peer group size of <strong>n &ge; 15</strong> comparable MPs. We also run a sensitivity check using alternative band cutoffs (20, 85, and 220 miles); any MP whose peer category changes across those boundary definitions (77 MPs) is marked <strong>Unstable across band definitions</strong> with the band label withheld.
+      </p>
+    </section>
+
+    <section id="iqr-math" class="profile-section" aria-labelledby="meth-iqr">
+      <div class="section-kicker">2. Statistical Method</div>
+      <h2 id="meth-iqr">Percentile &amp; Interquartile Range (IQR) Comparisons</h2>
+      <p>
+        Within each Westminster distance band, MPCheckUK computes the empirical percentile rank and the <strong>interquartile range (IQR)</strong>—the middle 50% of comparable peers between the <strong>25th percentile (Q25)</strong> and <strong>75th percentile (Q75)</strong>—alongside the median (50th) and 90th percentile. Using quartiles prevents extreme outliers from skewing the peer benchmark.
+      </p>
+      <p>Every comparable MP receives one of five neutral, non-judgmental status descriptions for 2025–26:</p>
+      <ul>
+        <li><strong>Below interquartile range:</strong> below the 25th percentile of peers in the same band</li>
+        <li><strong>Within interquartile range:</strong> between the 25th and 75th percentiles (the typical middle 50%)</li>
+        <li><strong>Above interquartile range:</strong> above the 75th percentile up to the 90th percentile</li>
+        <li><strong>Well above interquartile range:</strong> above the 90th percentile</li>
+        <li><strong>Not enough data to compare:</strong> excluded due to part-year service or parliamentary role</li>
+      </ul>
+    </section>
+
+    <section id="budget-separation" class="profile-section" aria-labelledby="meth-budgets">
+      <div class="section-kicker">3. Budget Separation</div>
+      <h2 id="meth-budgets">Discretionary Spending vs. Demand-Led Staffing Budgets</h2>
+      <p>
+        IPSA splits parliamentary funding into distinct budgets with different drivers. MPCheckUK never merges staffing payroll into peer expense comparisons:
+      </p>
+      <ul>
+        <li><strong>Discretionary Expenses (compared across peers):</strong> Office running costs, MP accommodation, and MP parliamentary travel.</li>
+        <li><strong>Staffing Payroll &amp; Staff Travel (shown separately):</strong> Caseworker and parliamentary assistant payroll and pooled staffing services, which reflect constituency caseload rather than personal MP spending.</li>
+        <li><strong>Demand-Led &amp; Specialist Costs (shown separately):</strong> Security equipment, disability assistance, dependant travel, winding-up costs, and contingency support.</li>
+      </ul>
+    </section>
+
+    <section id="exclusion-rules" class="profile-section" aria-labelledby="meth-exclusions">
+      <div class="section-kicker">4. Fairness &amp; Cohort Rules</div>
+      <h2 id="meth-exclusions">Exclusion Rules</h2>
+      <p>
+        Currently <strong>633</strong> MPs are included in peer-group comparisons and <strong>17</strong> MPs are excluded to prevent misleading comparisons:
+      </p>
+      <ul>
+        <li><strong>Non-sitting MPs:</strong> Abstentionist MPs (Sinn F&eacute;in) who do not take their seats in the House of Commons or draw an MP salary.</li>
+        <li><strong>Speaker &amp; Deputy Speakers:</strong> The Speaker and Deputy Speakers hold impartial House-wide officeholder roles with distinct operational arrangements.</li>
+        <li><strong>First-year, part-year &amp; mid-term by-election cohorts:</strong> MPs with fewer than 330 days of continuous service in the primary comparison financial year (2025–26) are excluded from peer benchmarking until a full financial year of IPSA claims is published.</li>
+      </ul>
+    </section>
+
+    <section id="sources-verification" class="profile-section" aria-labelledby="meth-sources">
+      <div class="section-kicker">5. Sources &amp; Audits</div>
+      <h2 id="meth-sources">Official Data Sources, Reconciliation &amp; Update Schedule</h2>
+      <p>
+        All records are joined strictly by official numeric <strong>UK Parliament Member ID</strong>—never by name matching—so MPs with similar names or changed constituencies are never conflated.
+      </p>
+      <ul>
+        <li><strong>Independent Parliamentary Standards Authority (IPSA):</strong> Annual and quarterly business costs, total spend reconciliation files, and parliamentary salary publications (<a href="https://www.theipsa.org.uk/mp-staffing-business-costs/annual-publications" target="_blank" rel="noopener noreferrer">theipsa.org.uk &nearr;</a>).</li>
+        <li><strong>UK Parliament APIs:</strong> Members, Register of Members' Financial Interests, Commons Votes, Written Questions, Committees, and Contact records (<a href="https://developer.parliament.uk/" target="_blank" rel="noopener noreferrer">developer.parliament.uk &nearr;</a>), republished under the <a href="https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/" target="_blank" rel="noopener noreferrer">Open Parliament Licence v3.0 &nearr;</a>.</li>
+        <li><strong>ONS &amp; Boundary Commissions:</strong> Post-July 2024 parliamentary constituency codes, registered electorates, and land area measurements.</li>
+      </ul>
+      <p>
+        <strong>Update schedule &amp; verification:</strong> Data refreshes run automatically once a month on the <strong>1st of the month at 04:00 UTC</strong> via a scheduled automated workflow. Before any update is published, automated checks verify all 650 Member IDs, reconcile summed IPSA claim lines to within &pound;0.01 against official annual totals, validate a 50-MP stratified pilot sample, and run unit tests.
+      </p>
+
+      <h3>Official IPSA Total Spend Reconciliation</h3>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Financial Year</th>
+              <th class="num-cell">MPs in Release</th>
+              <th class="num-cell">Office (Official)</th>
+              <th class="num-cell">Office Diff</th>
+              <th class="num-cell">Accommodation</th>
+              <th class="num-cell">Accom Diff</th>
+              <th class="num-cell">Staffing</th>
+              <th class="num-cell">Staffing Diff</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>2023-24</strong></td><td class="num-cell">0</td><td class="num-cell">&pound;0.00</td><td class="num-cell">&pound;930,140.03</td><td class="num-cell">&pound;0.00</td><td class="num-cell">&pound;281,099.64</td><td class="num-cell">&pound;0.00</td><td class="num-cell">&pound;6,601.51</td></tr>
+              <tr><td><strong>2024-25</strong></td><td class="num-cell">0</td><td class="num-cell">&pound;0.00</td><td class="num-cell">&pound;313,577.67</td><td class="num-cell">&pound;0.00</td><td class="num-cell">&pound;61,384.00</td><td class="num-cell">&pound;0.00</td><td class="num-cell">&pound;97,726.55</td></tr>
+              <tr><td><strong>2025-26</strong></td><td class="num-cell">0</td><td class="num-cell">&pound;0.00</td><td class="num-cell">&pound;178,192.93</td><td class="num-cell">&pound;0.00</td><td class="num-cell">&pound;29,396.70</td><td class="num-cell">&pound;0.00</td><td class="num-cell">&pound;-56,119.69</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="coffee-bar">
+        <p class="coffee-text">
+          This civic transparency tool is 100% free with no signups or tracking. If it helped you check your MP's record today, consider buying me a coffee to help keep the servers and data updates running.
+        </p>
+        <a
+          class="btn-coffee"
+          href="https://buymeacoffee.com/mpcheckuk"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Buy me a coffee to support MPCheckUK"
+        >&#9749; Buy me a coffee</a>
+      </div>
+      <div class="footer-meta">
+        <span>MPCheckUK &mdash; MP Spending in Context &middot; Non-partisan UK civic transparency reference</span>
+        <span>Last Sync: 8 Dec 2026 UTC</span>
+        <span>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 &middot; IPSA Publication Terms &middot; <a href="/#contact">Corrections &amp; Contact</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById("themeToggleBtn");
+      var saved = null;
+      try { saved = localStorage.getItem("mpcheckuk_theme"); } catch (e) {}
+      var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      var theme = saved || (prefersDark ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+      if (btn) {
+        btn.setAttribute("aria-checked", String(theme === "light"));
+        btn.addEventListener("click", function () {
+          var curr = document.documentElement.getAttribute("data-theme") || "light";
+          var next = curr === "dark" ? "light" : "dark";
+          document.documentElement.setAttribute("data-theme", next);
+          btn.setAttribute("aria-checked", String(next === "light"));
+          try { localStorage.setItem("mpcheckuk_theme", next); } catch (e) {}
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -125,49 +125,22 @@
     toast: document.getElementById("toast"),
   };
 
+  const T = (typeof window !== "undefined" && window.MPCheckTemplates) || {};
+
   function escapeHtml(value) {
-    return String(value ?? "")
-      .replace(/&/g, "&amp;")
-      .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;")
-      .replace(/'/g, "&#39;");
+    return T.escapeHtml(value);
   }
 
   function formatGBP(amount) {
-    const num = Number(amount || 0);
-    return new Intl.NumberFormat("en-GB", {
-      style: "currency",
-      currency: "GBP",
-      minimumFractionDigits: 2,
-      maximumFractionDigits: 2,
-    }).format(num);
+    return T.formatGBP(amount);
   }
 
   function formatInt(n) {
-    return Number(n || 0).toLocaleString("en-GB");
+    return T.formatInt(n);
   }
 
   function formatOrdinal(value) {
-    const str = String(value);
-    const num = Number(value);
-    if (!Number.isFinite(num)) return `${str}th`;
-    if (str.includes(".")) {
-      const dec = str.split(".")[1];
-      if (dec.endsWith("11") || dec.endsWith("12") || dec.endsWith("13")) return `${str}th`;
-      if (dec.endsWith("1")) return `${str}st`;
-      if (dec.endsWith("2")) return `${str}nd`;
-      if (dec.endsWith("3")) return `${str}rd`;
-      return `${str}th`;
-    }
-    const absInt = Math.abs(Math.trunc(num));
-    const mod100 = absInt % 100;
-    if (mod100 >= 11 && mod100 <= 13) return `${str}th`;
-    const mod10 = absInt % 10;
-    if (mod10 === 1) return `${str}st`;
-    if (mod10 === 2) return `${str}nd`;
-    if (mod10 === 3) return `${str}rd`;
-    return `${str}th`;
+    return T.formatOrdinal(value);
   }
 
   function normalizeText(value) {
@@ -661,18 +634,24 @@
     if (resolvedView === "methodology") renderMethodologyView();
   }
 
-  /* Data Banner */
+  /* Data Banner (strictly derived from snapshot metadata; never resets to "Loading...") */
   function renderBanner() {
-    const meta = state.dataset.metadata || {};
-    const dt = meta.generated_at ? new Date(meta.generated_at) : null;
-    const validDt = dt && !Number.isNaN(dt.getTime());
-    const dateOnlyStr = validDt ? dt.toLocaleDateString("en-GB") : (meta.generated_at || "Unknown").slice(0, 10);
-    const fullDtStr = validDt ? dt.toLocaleString("en-GB") : (meta.generated_at || "Unknown");
-    const divCount = Number(meta.activity_division_count_since_2024 || 676);
-    const lineText = `${formatInt(meta.mp_count)} MPs · ${formatInt(meta.claim_count)} IPSA claims · ${formatInt(meta.interest_count)} registered interests · ${formatInt(divCount)} Commons divisions · Updated ${dateOnlyStr} · Open Parliament Licence v3.0 & IPSA`;
-    els.dataBannerText.textContent = lineText;
-    els.dataBannerText.title = lineText;
-    els.footerGeneratedAt.textContent = `Last retrieved: ${fullDtStr}`;
+    const meta = state.dataset?.metadata;
+    if (!meta || !meta.generated_at) return;
+    try {
+      const lineText = T.buildFreshnessBannerText(meta);
+      if (els.dataBannerText && els.dataBannerText.textContent.trim() !== lineText) {
+        els.dataBannerText.textContent = lineText;
+        els.dataBannerText.title = lineText;
+      }
+      const syncInfo = T.parseSnapshotTimestamp(meta.generated_at);
+      const footerSync = `Last Sync: ${T.formatUtcDateDMonY(syncInfo.dateUtc)} UTC`;
+      if (els.footerGeneratedAt && els.footerGeneratedAt.textContent.trim() !== footerSync) {
+        els.footerGeneratedAt.textContent = footerSync;
+      }
+    } catch (_) {
+      // Preserve pre-rendered static banner if metadata is incomplete
+    }
   }
 
   /* Featured Officeholders & Commons Party Leaders (strictly by Parliament Member ID) */
@@ -687,46 +666,7 @@
     const cardsHtml = roster
       .map((entry) => {
         const mp = mpById.get(Number(entry.member_id));
-        if (!mp) return "";
-        const comp = mp.comparison || {};
-        const stateLabel = comp.comparison_category || "Not enough data to compare";
-        const isUnstable = comp.comparison_stability === "Unstable";
-        const bandNote = isUnstable
-          ? "Band withheld (Unstable)"
-          : comp.assigned_band_label || (stateLabel === "Not enough data to compare" ? "Part-year / excluded" : "");
-        const isPm = Number(mp.member_id) === 1427;
-
-        return `
-          <article class="leader-card" data-member-id="${mp.member_id}">
-            <div class="mp-card-top">
-              <div class="mp-avatar" style="width: 42px; height: 42px; font-size: 0.85rem;">
-                ${
-                  mp.thumbnail_url
-                    ? `<img src="${escapeHtml(mp.thumbnail_url)}" alt="" loading="lazy" onerror="this.remove();" />`
-                    : ""
-                }
-                <span aria-hidden="true">${escapeHtml(getInitials(mp.name))}</span>
-              </div>
-              <div>
-                ${isPm ? `<div class="leader-pm-label">Prime Minister</div>` : ""}
-                <h3 class="mp-name">${escapeHtml(mp.name)}</h3>
-                <div class="mp-sub">${escapeHtml(mp.constituency)} · ID #${mp.member_id}</div>
-              </div>
-            </div>
-
-            <div class="role-badges-row" style="margin-top: 0.1rem;">
-              ${renderPartyBadge(mp.party)}
-              <span class="peer-badge ${(stateLabel === "Above interquartile range" || stateLabel === "Well above interquartile range") ? "is-strong" : ""}">
-                ${escapeHtml(stateLabel)}
-              </span>
-              ${bandNote ? `<span class="role-chip">${escapeHtml(bandNote)}</span>` : ""}
-            </div>
-
-            <div class="mp-card-footer" style="justify-content: flex-end;">
-              <a href="/mp/${mp.member_id}" class="card-profile-link" data-member-id="${mp.member_id}" aria-label="View MP Profile for ${escapeHtml(mp.name)}, ${escapeHtml(mp.constituency)}" style="font-weight: 700; text-decoration: none;">View MP Profile →</a>
-            </div>
-          </article>
-        `;
+        return mp ? T.renderLeaderCardHtml(mp) : "";
       })
       .join("");
 
@@ -964,89 +904,24 @@
     document.getElementById("exportCsvBtn")?.addEventListener("click", exportFilteredCsv);
   }
 
-  function renderDirectory() {
-    const filtered = getFilteredMps();
-    renderDirectoryKpis(filtered);
+  function hasDefaultDirectoryState() {
+    const f = state.filters;
+    return (
+      !f.query.trim() &&
+      f.peerState === "All" &&
+      f.band === "All" &&
+      f.party === "All" &&
+      !f.minister &&
+      !f.committee &&
+      !f.unstable &&
+      !f.firstYear &&
+      !f.partYear &&
+      !f.highCo2 &&
+      state.currentPage === 1
+    );
+  }
 
-    const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
-    if (state.currentPage > totalPages) state.currentPage = totalPages;
-    if (state.currentPage < 1) state.currentPage = 1;
-
-    const startIdx = (state.currentPage - 1) * PAGE_SIZE;
-    const visible = filtered.slice(startIdx, startIdx + PAGE_SIZE);
-
-    if (filtered.length === 0) {
-      els.directoryCount.textContent = `Showing 0 of ${formatInt(state.dataset.mps.length)} MPs`;
-      els.mpGrid.innerHTML = "";
-      els.paginationBar.hidden = true;
-      els.directoryEmpty.hidden = false;
-      return;
-    }
-
-    const rangeStart = startIdx + 1;
-    const rangeEnd = startIdx + visible.length;
-    els.directoryCount.textContent = `Showing ${formatInt(rangeStart)}–${formatInt(rangeEnd)} of ${formatInt(filtered.length)} matching MPs (${formatInt(state.dataset.mps.length)} total)`;
-
-    els.directoryEmpty.hidden = true;
-    els.mpGrid.setAttribute("aria-busy", "false");
-    els.mpGrid.innerHTML = visible
-      .map((mp) => {
-        const expYr = mp.expenses.primary_year_summary;
-        const comp = mp.comparison;
-        const roles = getRoleBadges(mp);
-        const bandTxt =
-          comp.comparison_stability === "Unstable"
-            ? "Unstable across bands"
-            : comp.assigned_band_label || comp.primary_band_candidate || "Distance N/A";
-
-        return `
-          <article class="mp-card" data-member-id="${mp.member_id}">
-            <div class="mp-card-top">
-              <div class="mp-avatar">
-                ${
-                  mp.thumbnail_url
-                    ? `<img src="${escapeHtml(mp.thumbnail_url)}" alt="" loading="lazy" onerror="this.remove();" />`
-                    : ""
-                }
-                <span aria-hidden="true">${escapeHtml(getInitials(mp.name))}</span>
-              </div>
-              <div>
-                <h2 class="mp-name">${escapeHtml(mp.name)}</h2>
-                <div class="mp-sub">${escapeHtml(mp.constituency)}</div>
-              </div>
-            </div>
-
-            <div class="role-badges-row">
-              ${renderPartyBadge(mp.party)}
-              <span class="role-chip">ID #${mp.member_id}</span>
-              <span class="role-chip">${escapeHtml(bandTxt)}</span>
-              ${roles.slice(0, 2).map((r) => `<span class="role-chip">${escapeHtml(r)}</span>`).join("")}
-            </div>
-
-            ${renderPercentileBarHtml(mp, true)}
-
-            <div class="mp-card-metrics">
-              <div>
-                <div class="kpi-label">Discretionary (${escapeHtml(mp.expenses.primary_year)})</div>
-                <div style="font-family: var(--font-mono); font-weight: 700;">${isYearNotInOffice(expYr) ? "Not in office" : formatGBP(expYr.discretionary_gbp)}</div>
-              </div>
-              <div>
-                <div class="kpi-label">Declared Interests &amp; Support</div>
-                <div style="font-family: var(--font-mono); font-weight: 700;">${formatGBP(mp.interests.total_declared_gbp)}</div>
-              </div>
-            </div>
-
-            <div class="card-staffing-line">Staffing (excluded): ${isYearNotInOffice(expYr) ? "Not in office" : formatGBP(expYr.staffing_gbp)}</div>
-
-            <div class="mp-card-footer">
-              <button type="button" class="btn-secondary card-compare-btn" data-member-id="${mp.member_id}" aria-label="Add ${escapeHtml(mp.name)} to Compare">Add to Compare</button>
-              <a href="/mp/${mp.member_id}" class="card-profile-link" data-member-id="${mp.member_id}" aria-label="View MP Profile for ${escapeHtml(mp.name)}, ${escapeHtml(mp.constituency)}" style="font-weight: 700; text-decoration: none;">View MP Profile →</a>
-            </div>
-          </article>
-        `;
-      })
-      .join("");
-
+  function renderPaginationBar(totalPages) {
     if (totalPages > 1) {
       els.paginationBar.hidden = false;
       els.paginationBar.innerHTML = `
@@ -1071,6 +946,54 @@
     } else {
       els.paginationBar.hidden = true;
     }
+  }
+
+  function renderDirectory(options = {}) {
+    const hydrateOnly = Boolean(options.hydrateOnly);
+    const filtered = getFilteredMps();
+    renderDirectoryKpis(filtered);
+
+    const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+    if (state.currentPage > totalPages) state.currentPage = totalPages;
+    if (state.currentPage < 1) state.currentPage = 1;
+
+    const startIdx = (state.currentPage - 1) * PAGE_SIZE;
+    const visible = filtered.slice(startIdx, startIdx + PAGE_SIZE);
+
+    if (filtered.length === 0) {
+      els.directoryCount.textContent = `Showing 0 of ${formatInt(state.dataset.mps.length)} MPs`;
+      els.mpGrid.innerHTML = "";
+      els.paginationBar.hidden = true;
+      els.directoryEmpty.hidden = false;
+      return;
+    }
+
+    const rangeStart = startIdx + 1;
+    const rangeEnd = startIdx + visible.length;
+    const countText = `Showing ${formatInt(rangeStart)}–${formatInt(rangeEnd)} of ${formatInt(filtered.length)} matching MPs (${formatInt(state.dataset.mps.length)} total)`;
+    if (els.directoryCount.textContent.trim() !== countText) {
+      els.directoryCount.textContent = countText;
+    }
+
+    els.directoryEmpty.hidden = true;
+    els.mpGrid.setAttribute("aria-busy", "false");
+
+    if (!hydrateOnly) {
+      const prevHeight = els.mpGrid.offsetHeight;
+      if (prevHeight > 0) {
+        els.mpGrid.style.minHeight = `${prevHeight}px`;
+      }
+      els.mpGrid.innerHTML = visible.map((mp) => T.renderMpCardHtml(mp)).join("");
+      if (prevHeight > 0 && typeof window.requestAnimationFrame === "function") {
+        window.requestAnimationFrame(() => {
+          els.mpGrid.style.minHeight = "";
+        });
+      } else {
+        els.mpGrid.style.minHeight = "";
+      }
+    }
+
+    renderPaginationBar(totalPages);
   }
 
   /* Postcode Lookup via https://api.postcodes.io */
@@ -3215,10 +3138,23 @@
       renderBanner();
       populatePartyFilter();
       initCompareSelectors();
-      renderFeaturedLeaders();
-      renderDirectory();
 
-      routeFromLocation();
+      const hasPrerenderedLeaders = Boolean(els.featuredLeadersGrid?.querySelector(".leader-card"));
+      if (hasPrerenderedLeaders) {
+        els.featuredLeadersGrid.setAttribute("aria-busy", "false");
+      } else {
+        renderFeaturedLeaders();
+      }
+
+      const hasPrerenderedCards = Boolean(els.mpGrid?.querySelector(".mp-card"));
+      const hasUrlFilters = applyFiltersFromUrlParams(true);
+      if (hasPrerenderedCards && !hasUrlFilters && hasDefaultDirectoryState()) {
+        renderDirectory({ hydrateOnly: true });
+      } else {
+        renderDirectory();
+      }
+
+      routeFromLocation(true);
     } catch (err) {
       els.dataBannerText.textContent = `Unable to load official dataset (${err.message}).`;
       els.directoryEmpty.hidden = false;

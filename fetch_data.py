@@ -29,6 +29,7 @@ from pipeline.emissions import estimate_mp_emissions
 from pipeline.expenses import aggregate_mp_expenses
 from pipeline.interests_analysis import analyze_member_interests
 from pipeline.peer_analysis import run_peer_comparison
+from pipeline.prerender import prerender_static_pages
 from pipeline.rss import write_all_mp_rss_feeds
 from pipeline.seo import write_seo_files, write_seo_index
 from pipeline.sources import (
@@ -249,6 +250,7 @@ def run_pipeline(
         )
         write_seo_index(mp_records, pub_dir)
         write_all_mp_rss_feeds(mp_records, pub_dir, generated_at=retrieved_at)
+        prerender_static_pages(public_dir=pub_dir, mps_json_path=saved_json, methodology_path=saved_meth)
     saved_meth = save_methodology_json(
         cfg=cfg,
         peer_summary=peer_summary,

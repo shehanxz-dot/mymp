@@ -419,6 +419,29 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
+    // 301 Redirect /methodology (and /methodology/) -> /methodology.html
+    if (url.pathname === "/methodology" || url.pathname === "/methodology/") {
+      return Response.redirect(`${url.origin}/methodology.html`, 301);
+    }
+
+    // Serve /methodology.html directly as a static asset with security & cache headers
+    if (url.pathname === "/methodology.html") {
+      const method = request.method === "HEAD" ? "HEAD" : "GET";
+      const methResp = await env.ASSETS.fetch(new Request(`${url.origin}/methodology.html`, { method }));
+      if (!methResp.ok) {
+        return new Response("404 Not Found\n", {
+          status: 404,
+          headers: { "Content-Type": "text/plain; charset=utf-8" },
+        });
+      }
+      const headers = new Headers(methResp.headers);
+      headers.set("Content-Type", "text/html; charset=utf-8");
+      headers.set("Cache-Control", "public, max-age=3600");
+      headers.set("X-Content-Type-Options", "nosniff");
+      headers.set("Referrer-Policy", "strict-origin-when-cross-origin");
+      return new Response(method === "HEAD" ? null : methResp.body, { status: 200, headers });
+    }
+
     // Stateless Per-MP RSS 2.0 Feeds: /mp/{id}/feed.xml (with strict 404 on unknown/invalid Member IDs)
     const feedMatch = url.pathname.match(/^\/mp\/([^/]+)\/feed\.xml$/);
     if (feedMatch) {

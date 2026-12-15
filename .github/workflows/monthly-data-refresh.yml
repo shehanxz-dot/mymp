@@ -39,14 +39,15 @@ jobs:
       - name: Refresh Parliamentary Activity (Votes, Written Questions & Committees)
         run: python scripts/fetch_activity.py
 
-      - name: Regenerate seo-index.json and sitemap.xml with activity summaries
-        run: |
-          python -c "from pathlib import Path; from pipeline.seo import generate_from_existing_dataset; print(generate_from_existing_dataset(Path('public/data/mps.json'), Path('public')))"
+      - name: Regenerate seo-index.json, sitemap.xml, RSS feeds, and static HTML pages
+        run: python scripts/build_static.py
 
       - name: Verify JavaScript syntax and run unit tests
         run: |
+          node --check public/templates.js
           node --check public/app.js
           node --check src/index.js
+          TZ=UTC node --test tests/test_v25.mjs
           python -m unittest discover -s tests
 
       - name: Deploy updated Worker and static assets to Cloudflare
@@ -59,7 +60,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/data/ public/mp/ public/sitemap.xml public/robots.txt data/constituency_context_cache.json
+          git add public/data/ public/mp/ public/index.html public/methodology.html public/sitemap.xml public/robots.txt data/constituency_context_cache.json
           if git diff --cached --quiet; then
             echo "No dataset changes to commit."
           else

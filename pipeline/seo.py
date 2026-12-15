@@ -29,7 +29,10 @@ def write_seo_files(
         encoding="utf-8",
     )
 
-    urls = [f"{site_url}/"] + [f"{site_url}/mp/{int(mid)}" for mid in sorted(set(member_ids))]
+    urls = (
+        [f"{site_url}/", f"{site_url}/methodology.html"]
+        + [f"{site_url}/mp/{int(mid)}" for mid in sorted(set(member_ids))]
+    )
     body = "\n".join(
         f"  <url><loc>{escape(u)}</loc><lastmod>{lastmod_day}</lastmod></url>" for u in urls
     )
@@ -92,7 +95,7 @@ def generate_from_existing_dataset(mps_json_path: Path, public_dir: Path) -> dic
     seo_idx = write_seo_index(mps, public_dir)
     rss_stats = write_all_mp_rss_feeds(mps, public_dir, generated_at=gen_at)
     return {
-        "urls": len(ids) + 1,
+        "urls": len(ids) + 2,
         "seo_index_bytes": seo_idx.stat().st_size,
         "rss_feeds": rss_stats["feeds_written"],
     }

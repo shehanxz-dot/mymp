@@ -2058,8 +2058,16 @@ html[data-initial-view="profile"] #view-profile {
 }
 
 .vote-cell,
-.division-result-cell {
+.division-result-cell,
+.source-cell,
+.source-cell a {
   white-space: nowrap;
+}
+
+.compare-card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
 }
 
 /* Two-Column Grids (Compare & Methodology) */
@@ -2306,14 +2314,44 @@ dialog.civic-modal::backdrop {
 
 .directory-mp-link {
   display: flex;
-  flex-direction: column;
-  gap: 0.15rem;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.65rem;
   padding: 0.6rem 0.75rem;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border-subtle);
   background: var(--bg-surface);
   color: var(--text-primary);
   text-decoration: none;
+}
+
+.directory-mp-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--bg-surface-muted);
+  border: 1px solid var(--border-strong);
+  display: grid;
+  place-items: center;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.directory-mp-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.directory-mp-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
 }
 
 .directory-mp-link:hover,

@@ -1608,7 +1608,7 @@
                     <td>${escapeHtml(v.title)}</td>
                     <td class="vote-cell"><strong>${escapeHtml(formatVoteLabel(mp, v))}</strong></td>
                     <td class="division-result-cell">Ayes ${formatInt(v.aye_count)} / Noes ${formatInt(v.no_count)}</td>
-                    <td><a href="${escapeHtml(v.source_url)}" target="_blank" rel="noopener noreferrer">Parliament Votes ↗</a></td>
+                    <td class="source-cell"><a href="${escapeHtml(v.source_url)}" target="_blank" rel="noopener noreferrer">Parliament Votes ↗</a></td>
                   </tr>
                 `
                   )
@@ -1679,7 +1679,7 @@
                       }
                     </td>
                     <td><code>${escapeHtml(q.date_answered || "Pending")}</code></td>
-                    <td><a href="${escapeHtml(q.source_url)}" target="_blank" rel="noopener noreferrer">Question ↗</a></td>
+                    <td class="source-cell"><a href="${escapeHtml(q.source_url)}" target="_blank" rel="noopener noreferrer">Question ↗</a></td>
                   </tr>
                 `;
                   })
@@ -1728,7 +1728,7 @@
                   <tr>
                     <td><strong>${escapeHtml(c.name)}</strong></td>
                     <td><code>${escapeHtml(c.start_date ? String(c.start_date).slice(0, 10) : "—")}</code></td>
-                    <td><a href="${escapeHtml(c.source_url)}" target="_blank" rel="noopener noreferrer">Committee ↗</a></td>
+                    <td class="source-cell"><a href="${escapeHtml(c.source_url)}" target="_blank" rel="noopener noreferrer">Committee ↗</a></td>
                   </tr>
                 `
                   )
@@ -1870,15 +1870,30 @@
     const card = (mp) => {
       const exp = mp.expenses;
       const sum = exp.primary_year_summary;
+      const comp = mp.comparison || {};
+      const isUnstable = comp.comparison_stability === "Unstable";
+      const bandBadge = isUnstable
+        ? "Band unstable"
+        : comp.assigned_band_label || comp.primary_band_candidate || "";
+      const thumbUrl =
+        mp.thumbnail_url ||
+        `https://members-api.parliament.uk/api/Members/${encodeURIComponent(String(mp.member_id))}/Thumbnail`;
       const roles = getRoleBadges(mp);
       return `
         <div class="kpi-card">
-          <h3 style="margin: 0 0 0.3rem; font-family: var(--font-serif);">${escapeHtml(mp.name)}</h3>
-          <div class="role-badges-row" style="margin-bottom: 0.45rem; align-items: center;">
-            ${renderPartyBadge(mp.party)}
-            <span class="mp-sub">${escapeHtml(mp.constituency)} · ID #${mp.member_id}</span>
+          <div class="compare-card-header">
+            <div class="mp-avatar" style="width: 48px; height: 48px; font-size: 0.9rem;">
+              <img src="${escapeHtml(thumbUrl)}" alt="" loading="eager" decoding="async" onerror="this.remove();" />
+              <span aria-hidden="true">${escapeHtml(getInitials(mp.name))}</span>
+            </div>
+            <div style="min-width: 0;">
+              <h3 style="margin: 0 0 0.25rem; font-family: var(--font-serif);">${escapeHtml(mp.name)}</h3>
+              <div class="mp-sub">${escapeHtml(mp.constituency)} · ID #${mp.member_id}</div>
+            </div>
           </div>
-          <div class="role-badges-row" style="margin-bottom: 0.75rem;">
+          <div class="role-badges-row" style="margin-top: 0.55rem; margin-bottom: 0.75rem; align-items: center;">
+            ${renderPartyBadge(mp.party)}
+            ${bandBadge ? `<span class="role-chip">${escapeHtml(bandBadge)}</span>` : ""}
             <span class="role-chip">Commons start: ${escapeHtml(mp.earliest_commons_start_date || "N/A")}</span>
             ${roles.map((r) => `<span class="role-chip">${escapeHtml(r)}</span>`).join("")}
           </div>

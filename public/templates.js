@@ -495,7 +495,7 @@
                       ? escapeHtml(it.amount_band)
                       : "Not stated"
                 }</td>
-                <td><a href="${escapeHtml(it.source_url)}" target="_blank" rel="noopener noreferrer">Register ↗</a></td>
+                <td class="source-cell"><a href="${escapeHtml(it.source_url)}" target="_blank" rel="noopener noreferrer">Register ↗</a></td>
               </tr>
             `
               )
@@ -536,7 +536,7 @@
                   <td>${escapeHtml(v.title)}</td>
                   <td class="vote-cell"><strong>${escapeHtml(formatVoteLabel(mp, v))}</strong></td>
                   <td class="division-result-cell">Ayes ${formatInt(v.aye_count)} / Noes ${formatInt(v.no_count)}</td>
-                  <td><a href="${escapeHtml(v.source_url)}" target="_blank" rel="noopener noreferrer">Parliament Votes ↗</a></td>
+                  <td class="source-cell"><a href="${escapeHtml(v.source_url)}" target="_blank" rel="noopener noreferrer">Parliament Votes ↗</a></td>
                 </tr>
               `
                 )

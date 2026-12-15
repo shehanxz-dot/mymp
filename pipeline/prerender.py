@@ -1080,17 +1080,38 @@ def _build_directory_shell(
 """
 
 
+def _initials(name: str) -> str:
+    parts = [p for p in str(name or "").strip().split() if p]
+    if not parts:
+        return "MP"
+    if len(parts) == 1:
+        return parts[0][:2].upper()
+    return (parts[0][0] + parts[-1][0]).upper()
+
+
 def _render_mp_link_list_html(mps: list[dict[str, Any]]) -> str:
     items = []
     for m in mps:
         mid = int(m["member_id"])
-        name = _esc(m.get("name") or f"MP #{mid}")
+        raw_name = m.get("name") or f"MP #{mid}"
+        name = _esc(raw_name)
         const = _esc(m.get("constituency") or "")
         party = _esc(m.get("party") or "Independent")
+        thumb_url = _esc(
+            m.get("thumbnail_url")
+            or f"https://members-api.parliament.uk/api/Members/{mid}/Thumbnail"
+        )
+        initials = _esc(_initials(raw_name))
         items.append(
             f'<li><a href="/mp/{mid}" class="directory-mp-link">'
-            f'<strong>{name}</strong>'
+            f'<span class="directory-mp-avatar">'
+            f'<img src="{thumb_url}" alt="" loading="lazy" decoding="async" onerror="this.remove();" />'
+            f'<span aria-hidden="true">{initials}</span>'
+            f"</span>"
+            f'<span class="directory-mp-text">'
+            f"<strong>{name}</strong>"
             f'<span class="directory-mp-meta">{const} &middot; {party}</span>'
+            f"</span>"
             f"</a></li>"
         )
     return f'<ul class="directory-list-grid">{"".join(items)}</ul>'

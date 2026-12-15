@@ -35,10 +35,10 @@ home_html=$(curl -sS "${BASE_URL}/")
 meth_html=$(curl -sS "${BASE_URL}/methodology.html")
 mp_html=$(curl -sS "${BASE_URL}/mp/1427")
 
-echo "${home_html}" | grep -q "members-api.parliament.uk" || { echo "FAIL: homepage missing portrait privacy wording" >&2; exit 1; }
-echo "${meth_html}" | grep -q "members-api.parliament.uk" || { echo "FAIL: methodology.html missing portrait privacy wording" >&2; exit 1; }
-echo "${mp_html}" | grep -q 'data-prerendered-mp-id="1427"' || { echo "FAIL: /mp/1427 missing pre-rendered profile" >&2; exit 1; }
-echo "${mp_html}" | grep -q '<link rel="canonical" href="https://mpcheck.uk/mp/1427"' || { echo "FAIL: /mp/1427 missing canonical" >&2; exit 1; }
+[[ "${home_html}" == *"members-api.parliament.uk"* ]] || { echo "FAIL: homepage missing portrait privacy wording" >&2; exit 1; }
+[[ "${meth_html}" == *"members-api.parliament.uk"* ]] || { echo "FAIL: methodology.html missing portrait privacy wording" >&2; exit 1; }
+[[ "${mp_html}" == *'data-prerendered-mp-id="1427"'* ]] || { echo "FAIL: /mp/1427 missing pre-rendered profile" >&2; exit 1; }
+[[ "${mp_html}" == *'<link rel="canonical" href="https://mpcheck.uk/mp/1427"'* ]] || { echo "FAIL: /mp/1427 missing canonical" >&2; exit 1; }
 
 # 2. 301 Redirects & query-string preservation
 check_redirect "${BASE_URL}/directory" "${BASE_URL}/directory/"

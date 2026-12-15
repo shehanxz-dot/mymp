@@ -63,7 +63,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/data/ public/api/ public/mp/ public/party/ public/feed.xml public/index.html public/methodology.html public/sitemap.xml public/robots.txt src/slug_map.json data/constituency_context_cache.json data/og_cards_manifest.json
+          git add public/data/ public/api/ public/directory/ public/mp/ public/party/ public/feed.xml public/index.html public/methodology.html public/sitemap.xml public/robots.txt src/slug_map.json data/constituency_context_cache.json data/og_cards_manifest.json
           if git diff --cached --quiet; then
             echo "No dataset changes to commit."
           else

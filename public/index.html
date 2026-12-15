@@ -17,7 +17,7 @@
         "name": "MPCheckUK",
         "alternateName": ["MPCheck UK", "MPCheck", "MPCheckUK — MP Spending in Context"],
         "url": "https://mpcheck.uk/",
-        "description": "Free, non-partisan UK civic transparency tool to check any of the 650 Members of Parliament's official IPSA expenses, staffing costs, declared financial interests, parliamentary voting record, and Westminster distance peer-group comparisons.",
+        "description": "Free, non-partisan UK civic transparency tool to check any sitting Member of Parliament's official IPSA expenses, staffing costs, declared financial interests, parliamentary voting record, and Westminster distance peer-group comparisons.",
         "potentialAction": {
           "@type": "SearchAction",
           "target": {
@@ -36,7 +36,7 @@
             "name": "What is MPCheckUK?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "MPCheckUK (mpcheck.uk) is a free, non-partisan UK civic transparency website that lets voters, journalists, and researchers look up any of the 650 sitting Members of Parliament by name, constituency, or UK postcode to view their official expenses, declared interests, and voting record in context."
+              "text": "MPCheckUK (mpcheck.uk) is a free, non-partisan UK civic transparency website that lets voters, journalists, and researchers look up any sitting Member of Parliament by name, constituency, or UK postcode to view their official expenses, declared interests, and voting record in context."
             }
           },
           {
@@ -132,6 +132,7 @@
 
       <nav class="main-nav" aria-label="Primary navigation">
         <button type="button" class="nav-btn" data-view="directory" aria-current="page">Browse MPs</button>
+        <a href="/directory/" class="nav-btn">Directory</a>
         <button type="button" class="nav-btn" data-view="compare">Compare MPs</button>
         <button type="button" class="nav-btn" data-view="methodology">Data &amp; Corrections</button>
         <a href="#about-methodology" id="navAboutFaqLink" class="nav-btn">About &amp; FAQ</a>
@@ -374,7 +375,7 @@
       </section>
 
       <div id="kpiGrid" class="summary-strip" aria-label="Directory summary counts">
-        <div class="summary-metric"><span class="summary-metric-label">Showing:</span><span class="summary-metric-value">650 MPs</span></div>
+        <div class="summary-metric"><span class="summary-metric-label">Showing:</span><span class="summary-metric-value"><!-- PRERENDER:MP_COUNT -->650<!-- /PRERENDER:MP_COUNT --> MPs</span></div>
       </div>
 
       <section class="filter-bar" aria-label="Directory filters">
@@ -946,7 +947,7 @@
         <div id="governanceFunding" class="context-box governance-box">
           <h3>Governance &amp; Funding</h3>
           <p>
-            MPCheckUK is <strong>solo-maintained by an independent UK developer</strong> and is <strong>100% self-funded</strong>, with no outside investors or political affiliations. The site is completely <strong>ad-free, cookie-free, and tracker-free</strong>, and operates on a <strong>strictly non-partisan</strong> basis—applying identical rules to all 650 MPs.
+            MPCheckUK is <strong>solo-maintained by an independent UK developer</strong> and is <strong>100% self-funded</strong>, with no outside investors or political affiliations. The site uses <strong>no cookies, no analytics, no ads, and no trackers</strong>; MP portrait photos load directly from UK Parliament's servers (<code>members-api.parliament.uk</code>) and typography loads from Google Fonts (<code>fonts.googleapis.com</code>). It operates on a <strong>strictly non-partisan</strong> basis—applying identical rules to all sitting MPs.
           </p>
           <p style="margin-bottom: 0;">
             <a href="/methodology.html" class="methodology-page-link">Read the full Methodology &amp; Verification Rules &rarr;</a>
@@ -961,7 +962,7 @@
         <div class="faq-list">
           <article class="faq-item">
             <h3>What is MPCheckUK?</h3>
-            <p>MPCheckUK (mpcheck.uk) is a free, non-partisan UK civic transparency website that lets voters, journalists, and researchers look up any of the 650 sitting Members of Parliament by name, constituency, or UK postcode to view their official expenses, declared interests, and voting record in context.</p>
+            <p>MPCheckUK (mpcheck.uk) is a free, non-partisan UK civic transparency website that lets voters, journalists, and researchers look up any sitting Member of Parliament by name, constituency, or UK postcode to view their official expenses, declared interests, and voting record in context.</p>
           </article>
           <article class="faq-item">
             <h3>Where does MPCheckUK get its data?</h3>
@@ -997,6 +998,11 @@
               </tr>
             </thead>
             <tbody>
+              <tr>
+                <td><code>2026-12-15</code></td>
+                <td><strong>v2.7</strong></td>
+                <td>Published full MP profile pages directly in the initial page HTML, added plain-link A–Z, party, and distance-band directory pages for easier browsing and indexing, and clarified privacy wording on external UK Parliament portrait photos.</td>
+              </tr>
               <tr>
                 <td><code>2026-12-15</code></td>
                 <td><strong>v2.6</strong></td>
@@ -1104,8 +1110,14 @@
             <tbody>
               <tr>
                 <td><code>2026-12-15</code></td>
+                <td><strong>v2.7</strong></td>
+                <td>Pre-rendered full MP profile pages into static HTML with plain-English comparison summaries and peer links, launched crawlable A–Z, party, and distance-band directory pages, and updated privacy wording to document direct UK Parliament portrait photo requests.</td>
+                <td>Published</td>
+              </tr>
+              <tr>
+                <td><code>2026-12-15</code></td>
                 <td><strong>v2.6</strong></td>
-                <td>Launched the public v1 JSON API, 301 redirects for readable MP and constituency web addresses, site-wide and major-party RSS feeds, and custom 1200&times;630 social preview cards for all 650 MP profiles.</td>
+                <td>Launched the public v1 JSON API, 301 redirects for readable MP and constituency web addresses, site-wide and major-party RSS feeds, and custom 1200&times;630 social preview cards for all sitting MP profiles.</td>
                 <td>Published</td>
               </tr>
               <tr>
@@ -1155,9 +1167,9 @@
               Full implementation and data-reconciliation log preserved for researchers, journalists, and auditors:
             </p>
             <ul>
-              <li><strong>v2.4 ONS Constituency Join &amp; Stateless RSS 2.0 Feeds:</strong> Deterministically joins post-July 2024 ONS / Boundary Commission constituency records (<code>parliament_con_2025</code>: <code>PCON24CD</code> / <code>gssCode</code>, <code>electorate</code>, <code>areaKm2</code>, and <code>electorDensityKm2</code>) across all 650 sitting MPs via GSS code, Parliament <code>constituency_id</code>, and normalised constituency-name fallback; pre-generates 650 stateless RSS 2.0 XML feeds at <code>/mp/{id}/feed.xml</code> (<code>application/rss+xml; charset=utf-8</code>) with deterministic <code>mpcheck-{id}-{type}-{recordId}</code> GUIDs, Worker <code>&lt;link rel="alternate"&gt;</code> autodiscovery, and strict HTTP 404 handling for invalid Member IDs.</li>
+              <li><strong>v2.4 ONS Constituency Join &amp; Stateless RSS 2.0 Feeds:</strong> Deterministically joins post-July 2024 ONS / Boundary Commission constituency records (<code>parliament_con_2025</code>: <code>PCON24CD</code> / <code>gssCode</code>, <code>electorate</code>, <code>areaKm2</code>, and <code>electorDensityKm2</code>) across all sitting MPs via GSS code, Parliament <code>constituency_id</code>, and normalised constituency-name fallback; pre-generates individual stateless RSS 2.0 XML feeds at <code>/mp/{id}/feed.xml</code> (<code>application/rss+xml; charset=utf-8</code>) with deterministic <code>mpcheck-{id}-{type}-{recordId}</code> GUIDs, Worker <code>&lt;link rel="alternate"&gt;</code> autodiscovery, and strict HTTP 404 handling for invalid Member IDs.</li>
               <li><strong>v2.3 Official Contact Ingestion &amp; Hygiene:</strong> Fetches <code>https://members-api.parliament.uk/api/Members/{id}/Contact</code> strictly by numeric Parliament Member ID; prepends <code>https://</code> when public website/social URLs omit a protocol; maps <code>Twitter</code> / <code>X (formerly Twitter)</code> contact types to <code>X (Twitter)</code>; and enriches Cloudflare Worker <code>Person</code> JSON-LD with cleaned <code>email</code>, <code>telephone</code>, and <code>url</code> properties when published.</li>
-              <li><strong>v2.2 Edge SSR &amp; Structured Data:</strong> Cloudflare Worker <code>HTMLRewriter</code> injects server-rendered <code>&lt;title&gt;</code>, <code>&lt;meta name="description"&gt;</code>, canonical tags, Open Graph metadata, header <code>&lt;h1&gt;</code> context, and <code>Person</code> / <code>BreadcrumbList</code> JSON-LD across all 650 <code>/mp/{id}</code> routes, alongside homepage <code>WebSite</code> + <code>FAQPage</code> JSON-LD, <code>/sitemap.xml</code> (651 URLs), <code>/llms.txt</code>, and <code>/.well-known/ard.json</code> (ARD v0.91).</li>
+              <li><strong>v2.2 Edge SSR &amp; Structured Data:</strong> Cloudflare Worker <code>HTMLRewriter</code> injects server-rendered <code>&lt;title&gt;</code>, <code>&lt;meta name="description"&gt;</code>, canonical tags, Open Graph metadata, header <code>&lt;h1&gt;</code> context, and <code>Person</code> / <code>BreadcrumbList</code> JSON-LD across all sitting <code>/mp/{id}</code> routes, alongside homepage <code>WebSite</code> + <code>FAQPage</code> JSON-LD, <code>/sitemap.xml</code>, <code>/llms.txt</code>, and <code>/.well-known/ard.json</code> (ARD v0.91).</li>
               <li><strong>v2.1 Parliamentary Activity Joins:</strong> Joined strictly on numeric Member ID across <code>commonsvotes-api.parliament.uk</code> (eligible division windows bounded by continuous Commons service start), <code>questions-statements-api.parliament.uk</code> (with HTML-sanitised ministerial answer text), and <code>committees-api.parliament.uk</code>.</li>
               <li><strong>v2.0 IPSA Reconciliation &amp; Sensitivity Checks:</strong> Multi-year IPSA claim rows reconciled to &le; &pound;0.01 against annual <code>totalSpend</code> CSV releases; distance-band sensitivity re-tested at 20 / 85 / 220 miles to flag boundary-unstable constituencies; £0.00 drawn salary verified for abstentionist Sinn F&eacute;in MPs; and <code>www.parliament.uk</code> HTML HTTP 403 scraping blocks documented with official rectifications sourced via <code>interests-api.parliament.uk</code>.</li>
               <li><strong>Zero-Tracking Static Architecture &amp; Monthly CI:</strong> Zero cookies, analytics beacons, or third-party tracking scripts; a scheduled automated workflow runs on the 1st of each month at 04:00 UTC, executes unit tests, deploys static assets, and commits refreshed JSON snapshots.</li>

@@ -603,6 +603,16 @@
       syncPageHeaderAndTitle(null);
       if (resolvedView !== "compare") setMetaDescription(DEFAULT_META_DESC);
     }
+    if (!document.getElementById(`view-${resolvedView}`)) {
+      if (resolvedView === "directory") {
+        window.location.href = "/";
+        return;
+      }
+      if (resolvedView === "compare" || resolvedView === "contact") {
+        window.location.href = `/#${resolvedView}`;
+        return;
+      }
+    }
     const views = ["directory", "profile", "compare", "methodology", "contact"];
     for (const v of views) {
       const sec = document.getElementById(`view-${v}`);
@@ -698,6 +708,7 @@
 
   /* Directory Filtering */
   function populatePartyFilter() {
+    if (!els.partyFilter || !state.dataset?.mps) return;
     const parties = Array.from(new Set(state.dataset.mps.map((m) => m.party))).sort();
     els.partyFilter.innerHTML =
       `<option value="All">All Parties (${parties.length})</option>` +
@@ -949,6 +960,7 @@
   }
 
   function renderDirectory(options = {}) {
+    if (!els.mpGrid || !els.directoryCount || !state.dataset?.mps) return;
     const hydrateOnly = Boolean(options.hydrateOnly);
     const filtered = getFilteredMps();
     renderDirectoryKpis(filtered);
@@ -1128,8 +1140,23 @@
     `;
   }
 
+  function getMajorPartySlugsSet() {
+    const mps = state.dataset?.mps || [];
+    const counts = new Map();
+    for (const m of mps) {
+      const p = String(m.party || "").trim();
+      if (!p || p === "Independent" || p === "Speaker") continue;
+      counts.set(p, (counts.get(p) || 0) + 1);
+    }
+    const out = new Set();
+    for (const [p, cnt] of counts.entries()) {
+      if (cnt >= 4) out.add(T.slugify(p));
+    }
+    return out;
+  }
+
   /* MP Profile Page (7 Required Sections) */
-  function openProfile(memberId, updateHash = true) {
+  function openProfile(memberId, updateHash = true, options = {}) {
     const mp = state.dataset.mps.find((m) => Number(m.member_id) === Number(memberId));
     if (!mp) return;
     state.selectedMp = mp;
@@ -1138,119 +1165,37 @@
       category: "All",
       keyword: "",
     };
-    renderProfile(mp);
+    renderProfile(mp, options);
     showView("profile", updateHash);
     syncPageHeaderAndTitle(mp);
     setMetaDescription(
       `Explore official IPSA expenses, registered financial interests, voting record, and peer-group spending context for ${mp.name} (${mp.party}, ${mp.constituency}) on MPCheckUK.`
     );
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    if (!options.hydrateOnly) {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
   }
 
-  function renderProfile(mp) {
-    const sal = mp.salary;
+  function renderProfile(mp, options = {}) {
+    const hydrateOnly = Boolean(options.hydrateOnly);
     const exp = mp.expenses;
     const primaryYr = exp.primary_year;
     const primarySum = exp.primary_year_summary;
     const comp = mp.comparison;
-    const stats = comp.peer_group_stats;
     const ints = mp.interests;
-    const edge = mp.edge_cases;
-    const meta = state.dataset.metadata;
-    const roles = getRoleBadges(mp);
-
-    const peerDefText =
-      comp.comparison_stability === "Unstable"
-        ? `Band label withheld (Unstable between primary and alternative distance bands; candidate band: ${comp.primary_band_candidate || "N/A"})`
-        : comp.assigned_band_label
-          ? `${comp.assigned_band_label} Westminster distance band (${mp.distance_from_westminster_miles != null ? `${mp.distance_from_westminster_miles} miles from Westminster` : "distance N/A"})`
-          : comp.primary_band_candidate
-            ? `${comp.primary_band_candidate} distance band (${mp.distance_from_westminster_miles != null ? `${mp.distance_from_westminster_miles} miles from Westminster` : "distance N/A"})`
-            : "Westminster distance band unavailable";
-
-    const bandExplanation = explainDistanceBand(comp, stats);
     const primaryNotInOffice = isYearNotInOffice(primarySum);
-    const totalAllYearClaims = exp.multi_year.reduce((acc, y) => acc + Number(y.claim_count || 0), 0);
-    const isSpeakerExcluded = Boolean(edge.is_speaker_or_deputy);
-    const isNonSittingExcluded = Boolean(edge.is_non_sitting) && !isSpeakerExcluded;
-    const isRoleExcluded = isSpeakerExcluded || isNonSittingExcluded;
-    // Non-taking MPs show actual IPSA totals whenever claims exist; "Not applicable" only when none are published
-    const nonSittingNoClaims = isNonSittingExcluded && totalAllYearClaims === 0;
-    // Limited-data panel is reserved strictly for part-year / recent by-election MPs
-    const isLimitedNoClaimsMp = !isRoleExcluded && primaryNotInOffice && totalAllYearClaims === 0;
-    const roleExclusionNoticeHtml = isSpeakerExcluded
-      ? `<p><strong>Speaker / Deputy Speaker — excluded from standard MP peer comparison.</strong> Expense claims are published normally below; only peer benchmarking is excluded.</p>`
-      : isNonSittingExcluded
-        ? `<p><strong>Non-sitting MP (abstentionist)</strong> — Member has not taken their seat in the House of Commons, does not draw an MP salary, and is excluded from standard MP peer benchmarking.</p>`
-        : "";
-    const seatStartMonthYr = formatMonthYear(edge.current_seat_start_date || mp.membership_start_date);
-    const seatStartFull = formatDateShort(edge.current_seat_start_date || mp.membership_start_date);
-    const interestEntries = getInterestCategoryEntries(ints);
-    const interestEntryCount = Number(ints.entry_count_counted || (ints.items || []).length || 0);
-    const interestBreakdownHtml = renderInterestBreakdownListHtml(interestEntries, ints.total_declared_gbp, interestEntryCount);
-    const candidateBand = comp.primary_band_candidate || comp.assigned_band_label;
-    const candidatePeerCount = getCandidateBandPeerCount(candidateBand);
-
-    // Pre-office years collapsed into a single summary note
-    const preOfficeYears = exp.multi_year.filter((y) => isYearNotInOffice(y)).map((y) => y.financial_year);
-    const preOfficeRangeStr = formatYearRangeList(preOfficeYears);
-    const inOfficeYears = exp.multi_year.filter((y) => !isYearNotInOffice(y));
-
-    // Default headline cards to the most recent in-office year when not in office during primaryYr
     const latestInOfficeYearObj = primaryNotInOffice
       ? [...exp.multi_year].reverse().find((y) => !isYearNotInOffice(y)) || null
       : primarySum;
-    const headlineYearLabel = latestInOfficeYearObj
-      ? `${latestInOfficeYearObj.financial_year}${latestInOfficeYearObj.is_complete_year ? "" : " YTD"}`
-      : primaryYr;
     const headlineNoClaimsYet = Boolean(
       latestInOfficeYearObj &&
         !latestInOfficeYearObj.is_complete_year &&
         Number(latestInOfficeYearObj.claim_count || 0) === 0
     );
 
-    const discHeadlineVal = nonSittingNoClaims ? "Not applicable (seat not taken)" : primaryNotInOffice
-      ? headlineNoClaimsYet
-        ? "No claims published yet"
-        : latestInOfficeYearObj
-          ? formatGBP(latestInOfficeYearObj.discretionary_gbp)
-          : "Not in office"
-      : formatGBP(primarySum.discretionary_gbp);
-    const isZeroDiscWithStaffing =
-      !primaryNotInOffice &&
-      !nonSittingNoClaims &&
-      Number(primarySum.discretionary_gbp || 0) === 0 &&
-      Number(primarySum.staffing_gbp || 0) > 0;
-    const discHeadlineSub = nonSittingNoClaims
-      ? "Member has not taken their seat"
-      : primaryNotInOffice
-        ? `Seat started ${seatStartMonthYr} · IPSA publishes with a reporting lag`
-        : isZeroDiscWithStaffing
-          ? "No discretionary claims recorded; staffing costs are published separately."
-          : "Office, Accommodation &amp; MP Travel";
-
-    const staffHeadlineVal = nonSittingNoClaims ? "Not applicable (seat not taken)" : primaryNotInOffice
-      ? headlineNoClaimsYet
-        ? "No claims published yet"
-        : latestInOfficeYearObj
-          ? formatGBP(latestInOfficeYearObj.staffing_gbp)
-          : "Not in office"
-      : formatGBP(primarySum.staffing_gbp);
-    const staffHeadlineSub = nonSittingNoClaims ? "Member has not taken their seat" : primaryNotInOffice
-      ? `Excluded from peer comparisons · IPSA reporting lag`
-      : "Excluded from peer comparisons";
-
-    const demandHeadlineVal = nonSittingNoClaims ? "Not applicable (seat not taken)" : primaryNotInOffice
-      ? headlineNoClaimsYet
-        ? "No claims published yet"
-        : latestInOfficeYearObj
-          ? formatGBP(latestInOfficeYearObj.demand_led_gbp)
-          : "Not in office"
-      : formatGBP(primarySum.demand_led_gbp);
-
     // Disable Share Card button when full-year comparison data is insufficient
     const insufficientData = comp.comparison_category === "Not enough data to compare";
-    if (els.openShareCardBtn) {
+    if (els.openShareCardBtn && !hydrateOnly) {
       els.openShareCardBtn.disabled = insufficientData;
       els.openShareCardBtn.textContent = insufficientData
         ? "Share Card Unavailable (Insufficient Data)"
@@ -1260,149 +1205,19 @@
         : "";
     }
 
-    // Multi-year trend rows (in-office years only; pre-office years collapsed into one summary note)
-    const maxYearDisc = Math.max(...inOfficeYears.map((y) => Number(y.discretionary_gbp || 0)), 1);
-    const multiYearRowsHtml = inOfficeYears
-      .map((y) => {
-        if (!y.is_complete_year && Number(y.claim_count || 0) === 0) {
-          return `
-            <tr>
-              <td><strong>${escapeHtml(y.financial_year)}</strong> <span class="role-chip">In progress (YTD)</span></td>
-              <td colspan="4">
-                <strong>No claims published yet</strong>
-                <span class="kpi-sub" style="margin-left: 0.45rem;">IPSA publishes with a reporting lag</span>
-              </td>
-              <td class="num-cell" style="color: var(--text-muted);">—</td>
-            </tr>
-          `;
-        }
-        const discVal = Number(y.discretionary_gbp || 0);
-        const zeroDiscYearWithStaff = discVal === 0 && Number(y.staffing_gbp || 0) > 0;
-        const w = discVal > 0 ? Math.max(2, Math.round((discVal / maxYearDisc) * 100)) : 0;
-        return `
-          <tr>
-            <td><strong>${escapeHtml(y.financial_year)}</strong>${y.is_complete_year ? "" : " <span class='role-chip'>In progress (YTD)</span>"}</td>
-            <td class="num-cell">${formatGBP(y.discretionary_gbp)}</td>
-            <td>
-              ${
-                zeroDiscYearWithStaff
-                  ? `<span class="kpi-sub" style="margin: 0;">No discretionary claims recorded; staffing costs are published separately.</span>`
-                  : `<div class="pct-track" role="img" aria-label="${escapeHtml(y.financial_year)} discretionary expenses: ${formatGBP(y.discretionary_gbp)}"><div class="pct-fill" style="width: ${w}%;"></div></div>`
-              }
-            </td>
-            <td class="num-cell">${formatGBP(y.staffing_gbp)}</td>
-            <td class="num-cell">${formatGBP(y.demand_led_gbp)}</td>
-            <td class="num-cell">${formatInt(y.claim_count)}</td>
-          </tr>
-        `;
-      })
-      .join("");
+    if (!hydrateOnly) {
+      const rendered = T.renderProfileBodyHtml(mp, state.dataset.metadata, {
+        allMps: state.dataset.mps,
+        methodology: state.methodology,
+        majorPartySlugs: getMajorPartySlugsSet(),
+        isStaticPrerender: false,
+      });
 
-    // One-off drivers
-    const driversHtml =
-      (exp.one_off_drivers || []).length > 0
-        ? `<ul>${exp.one_off_drivers.map((d) => `<li>${escapeHtml(d)}</li>`).join("")}</ul>`
-        : `<p class="kpi-sub">No automated one-off expense drivers flagged for ${escapeHtml(primaryYr)}.</p>`;
-
-    // Staffing & Demand-led claims mount (omitted when cards already show "No claims published yet")
-    const staffingMountHtml = headlineNoClaimsYet
-      ? `<div id="staffingTableMount"></div>`
-      : `<div id="staffingTableMount"><p class="compact-notice" role="status" aria-live="polite">Loading individual staffing and demand-led IPSA records...</p></div>`;
-
-    // Interests table
-    const interestItems = ints.items || [];
-    const overlapNotes = ints.committee_overlap_notes || [];
-    const isRecentEntryOrReturn = Boolean(
-      edge.is_first_year ||
-        primaryNotInOffice ||
-        (edge.current_seat_start_date && String(edge.current_seat_start_date).slice(0, 10) >= "2025-04-01")
-    );
-    const lateTimingNote = isRecentEntryOrReturn
-      ? "Published >28 days after receipt/event (includes initial declarations upon entering/returning to Parliament)."
-      : "Published >28 days after receipt/event based on Register dates.";
-
-    // Votes & Emissions context
-    const allVotes = mp.votes || [];
-    const eligibleVotes = allVotes.filter((v) => wasInParliamentOnDate(mp, v.date));
-    const recordedVotesCount = eligibleVotes.filter(
-      (v) => String(v.vote || "").trim().toLowerCase() !== "no vote recorded"
-    ).length;
-    const unrecordedVotesCount = Math.max(0, eligibleVotes.length - recordedVotesCount);
-    const votesHtml =
-      allVotes.length > 0
-        ? `
-          <h3 style="margin-top: 1.25rem;">Sample of Recent Commons Divisions (Context)</h3>
-          <p class="votes-summary">${
-            isSpeakerExcluded
-              ? "The Speaker and Deputy Speakers do not normally vote in Commons divisions, except to break a tie."
-              : isNonSittingExcluded
-                ? "Member has not taken their seat in the House of Commons and does not participate in Commons divisions."
-                : mp.is_minister
-                  ? `Sample of recent divisions: <strong>${formatInt(eligibleVotes.length)}</strong> (${formatInt(recordedVotesCount)} votes recorded; ${formatInt(unrecordedVotesCount)} without a recorded vote — Government Ministers may be absent on official government business or formally paired).`
-                  : `Sample of recent divisions: <strong>${formatInt(eligibleVotes.length)}</strong> (${formatInt(recordedVotesCount)} votes recorded; ${formatInt(unrecordedVotesCount)} without a recorded vote).`
-          } This table shows a recent sample of key divisions rather than the MP's complete Commons voting record.</p>
-          <div class="table-wrap">
-            <table class="data-table">
-              <thead>
-                <tr><th>Date</th><th>Division</th><th>Recorded Vote</th><th>Division Result</th><th>Source</th></tr>
-              </thead>
-              <tbody>
-                ${allVotes
-                  .map(
-                    (v) => `
-                  <tr>
-                    <td><code>${escapeHtml(v.date || "—")}</code></td>
-                    <td>${escapeHtml(v.title)}</td>
-                    <td class="vote-cell"><strong>${escapeHtml(formatVoteLabel(mp, v))}</strong></td>
-                    <td class="division-result-cell">Ayes ${formatInt(v.aye_count)} / Noes ${formatInt(v.no_count)}</td>
-                    <td><a href="${escapeHtml(v.source_url)}" target="_blank" rel="noopener noreferrer">Parliament Votes ↗</a></td>
-                  </tr>
-                `
-                  )
-                  .join("")}
-              </tbody>
-            </table>
-          </div>
-          <p class="votes-footnote">${
-            isSpeakerExcluded
-              ? "Note: By constitutional convention the Speaker and Deputy Speakers remain strictly impartial and only cast a tie-breaking vote."
-              : isNonSittingExcluded
-                ? "Note: Members who have not taken their seat do not participate in Commons divisions."
-                : mp.is_minister
-                  ? `Note: "No vote recorded" for a sitting Government Minister may reflect absence on official government business, a formal pair, or an abstention.`
-                  : `Note: "No vote recorded" may reflect an abstention, a formal pair, or parliamentary/ministerial absence.`
-          }</p>
-        `
-        : "";
-
-    const emis = mp.emissions || { total_kg_co2e: 0, total_tonnes_co2e: 0, flight_count: 0, methodology_label: "Estimated CO2e (UK Gov DESNZ factors)" };
-    const totalSections = isLimitedNoClaimsMp ? 5 : 6;
-    const activitySectionNum = isLimitedNoClaimsMp ? 4 : 5;
-    const actSum = mp.activity_summary || null;
-    const actWinStart = actSum?.division_window_start || "2024-07-04";
-    const actPart = Number(actSum?.divisions_participated || 0);
-    const actElig = Number(actSum?.eligible_divisions || 0);
-    const actPct = actElig > 0 ? ((actPart / actElig) * 100).toFixed(1) : null;
-    const actWqTotal = Number(actSum?.written_questions_total || 0);
-    const actCommCount = actSum != null
-      ? Number(actSum.active_committee_count || 0)
-      : (mp.committee_memberships || []).filter((c) => c.is_current).length;
-
-    const hasFullYearComparison = comp.comparison_category !== "Not enough data to compare";
-    const whatThisShowsTimeframe = hasFullYearComparison
-      ? `during ${escapeHtml(String(primaryYr).replace("-", "–"))}`
-      : isRoleExcluded
-        ? `during ${escapeHtml(String(primaryYr).replace("-", "–"))} (peer benchmarking is not applied to this role)`
-        : "once a full financial year of IPSA claims is published";
-
-    const mpContactHtml = renderMpContactCardHtml(mp);
-    const contactJumpLink = mpContactHtml ? `<a href="#sec-mp-contact">Contact MP</a>` : "";
-
-    // Keep sticky jump-pill bar synced with active section structure (5 vs 6 sections)
-    const jumpNav = document.querySelector("#view-profile .section-jump-nav");
-    if (jumpNav) {
-      jumpNav.innerHTML = isLimitedNoClaimsMp
-        ? `
+      const contactJumpLink = rendered.hasContactCard ? `<a href="#sec-mp-contact">Contact MP</a>` : "";
+      const jumpNav = document.querySelector("#view-profile .section-jump-nav");
+      if (jumpNav) {
+        jumpNav.innerHTML = rendered.isLimitedNoClaimsMp
+          ? `
           <a href="#sec-overview">1. Overview &amp; Context</a>
           ${contactJumpLink}
           <a href="#sec-expenses">2. Expenses &amp; Peer Band</a>
@@ -1410,7 +1225,7 @@
           <a href="#sec-activity">4. Activity &amp; Voting</a>
           <a href="#sec-sources">5. Sources &amp; Corrections</a>
         `
-        : `
+          : `
           <a href="#sec-overview">1. Overview &amp; Context</a>
           ${contactJumpLink}
           <a href="#sec-expenses">2. Discretionary Expenses</a>
@@ -1419,447 +1234,10 @@
           <a href="#sec-activity">5. Activity &amp; Voting</a>
           <a href="#sec-sources">6. Sources &amp; Corrections</a>
         `;
-    }
-
-    els.profileContainer.innerHTML = `
-      <!-- SECTION 1: MEMBER OVERVIEW & CONTEXT -->
-      <section id="sec-overview" class="profile-section" aria-labelledby="h-sec-1">
-        <div class="section-kicker">Section 1 of ${totalSections}</div>
-        <div class="member-overview-head">
-          <div class="member-overview-id">
-            <div class="profile-avatar">
-              ${
-                mp.thumbnail_url
-                  ? `<img src="${escapeHtml(mp.thumbnail_url)}" alt="${escapeHtml(mp.name)}" onerror="this.remove();" />`
-                  : ""
-              }
-              <span aria-hidden="true">${escapeHtml(getInitials(mp.name))}</span>
-            </div>
-            <div>
-              <h2 id="h-sec-1" style="margin: 0;">${escapeHtml(mp.name)}</h2>
-              <div class="role-badges-row" style="margin-top: 0.35rem; align-items: center;">
-                ${renderPartyBadge(mp.party)}
-                <span class="mp-sub"><strong>${escapeHtml(mp.constituency)}</strong> · Parliament Member ID <code>#${mp.member_id}</code></span>
-              </div>
-              <p class="kpi-sub" style="margin: 0.25rem 0 0;">
-                Commons start: <code>${escapeHtml(mp.earliest_commons_start_date || "N/A")}</code> ·
-                Current seat start: <code>${escapeHtml(edge.current_seat_start_date || mp.membership_start_date || "N/A")}</code>
-                ${edge.tenure_years != null ? ` (${edge.tenure_years} years since first elected)` : ""}
-              </p>
-              ${edge.tenure_note ? `<p class="tenure-note">${escapeHtml(String(edge.tenure_note).replace(/,([^\s\d])/g, ", $1"))}</p>` : ""}
-              <div class="role-badges-row">
-                ${roles.length ? roles.map((r) => `<span class="role-chip">${escapeHtml(r)}</span>`).join("") : `<span class="role-chip">Backbench MP</span>`}
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Peer Percentile Visual Spectrum Summary -->
-        <div class="profile-overview-spectrum">
-          ${renderPercentileBarHtml(mp, true)}
-        </div>
-
-        <!-- Post-2024 Constituency Geography & Electorate Context -->
-        <div class="constituency-context-card" aria-label="Constituency geography and electorate context">
-          <div class="constituency-context-grid">
-            <div class="constituency-context-metric">
-              <span class="kpi-label">Westminster Distance${infoTipBtnHtml("Westminster Distance Band", "distanceBand")}</span>
-              <span class="constituency-context-val">${
-                mp.distance_from_westminster_miles != null ? `${mp.distance_from_westminster_miles} mi` : "N/A"
-              }</span>
-              <span class="kpi-sub">${escapeHtml(
-                comp.comparison_stability === "Unstable"
-                  ? "Unstable across band cutoffs"
-                  : comp.assigned_band_label || comp.primary_band_candidate || "Distance band N/A"
-              )}</span>
-            </div>
-            <div class="constituency-context-metric">
-              <span class="kpi-label">Registered Electorate</span>
-              <span class="constituency-context-val">${mp.electorate != null ? formatInt(mp.electorate) : "N/A"}</span>
-              <span class="kpi-sub">${mp.gssCode ? `ONS GSS <code>${escapeHtml(mp.gssCode)}</code>` : "ONS Electoral Statistics"}</span>
-            </div>
-            <div class="constituency-context-metric">
-              <span class="kpi-label">Constituency Area</span>
-              <span class="constituency-context-val">${
-                mp.areaKm2 != null
-                  ? `${Number(mp.areaKm2).toLocaleString("en-GB", { minimumFractionDigits: 1, maximumFractionDigits: 1 })} km²`
-                  : "N/A"
-              }</span>
-              <span class="kpi-sub">Post-2024 boundary land area</span>
-            </div>
-            <div class="constituency-context-metric">
-              <span class="kpi-label">Elector Density${infoTipBtnHtml("Constituency Geography & Electorate", "constituencyContext")}</span>
-              <span class="constituency-context-val">${
-                mp.electorDensityKm2 != null
-                  ? `${
-                      Number(mp.electorDensityKm2) >= 100
-                        ? formatInt(Math.round(Number(mp.electorDensityKm2)))
-                        : Number(mp.electorDensityKm2).toFixed(1)
-                    } / km²`
-                  : "N/A"
-              }</span>
-              <span class="kpi-sub">Registered electors per km²</span>
-            </div>
-          </div>
-          <p class="constituency-context-note">
-            Geographic land area and registered electorate help contextualise constituency travel and casework demand among MPs within the same Westminster distance band.
-          </p>
-        </div>
-
-        <!-- How to Read This Data (placed above financial figures) -->
-        <div id="sec-context" class="context-box" style="margin-bottom: 1.15rem;">
-          <h3>How to Read This Data</h3>
-          <p>
-            <strong>What this shows:</strong> How an MP’s office, accommodation, and travel costs compare with peers at a similar distance from Westminster, plus their full itemized Register of Interests below.
-          </p>
-          <p>
-            <strong>Important context:</strong> IPSA claims fund legitimate parliamentary work and <strong>do not imply misconduct or waste</strong>. Because Register totals combine personal earnings, gifts, and campaign support, check the Section 4 breakdown below for individual entries.
-          </p>
-        </div>
-
-        <!-- 4-Card Official Compensation & Context Overview -->
-        <div class="kpi-grid" style="margin-bottom: 0;">
-          <div class="kpi-card">
-            <div class="kpi-label">MP Base Salary (${escapeHtml(sal.salary_year)})</div>
-            <div class="kpi-value" style="${isNonSittingExcluded ? "font-size: 1.05rem;" : ""}">${isNonSittingExcluded ? "Not drawn (abstentionist MP)" : formatGBP(sal.base_salary_gbp)}</div>
-            <div class="kpi-sub">
-              ${
-                isNonSittingExcluded
-                  ? "Sinn Féin MPs do not take their seats or draw an MP salary"
-                  : sal.additional_salary_gbp > 0
-                  ? `+ ${formatGBP(sal.additional_salary_gbp)} (${escapeHtml(String(sal.additional_salary_reason || "Additional parliamentary salary").replace(/,([^\s\d])/g, ", $1"))})`
-                  : sal.is_standard_default
-                    ? "IPSA standard MP base rate"
-                    : "IPSA Individual Financial Data"
-              }
-            </div>
-          </div>
-          <div class="kpi-card">
-            <div class="kpi-label">Discretionary Expenses (${escapeHtml(headlineYearLabel)})${infoTipBtnHtml("Discretionary Expenses", "discretionary")}</div>
-            <div class="kpi-value" style="${(headlineNoClaimsYet || nonSittingNoClaims) ? "font-size: 1.05rem;" : ""}">${escapeHtml(discHeadlineVal)}</div>
-            <div class="kpi-sub">${discHeadlineSub}</div>
-          </div>
-          <div class="kpi-card">
-            <div class="kpi-label">Declared Interests &amp; Support</div>
-            ${interestBreakdownHtml}
-          </div>
-          <div class="kpi-card">
-            <div class="kpi-label">Staffing Payroll (${escapeHtml(headlineYearLabel)})</div>
-            <div class="kpi-value" style="${(headlineNoClaimsYet || nonSittingNoClaims) ? "font-size: 1.05rem;" : ""}">${escapeHtml(staffHeadlineVal)}</div>
-            <div class="kpi-sub">${escapeHtml(staffHeadlineSub)}</div>
-          </div>
-        </div>
-      </section>
-
-      ${mpContactHtml}
-
-      <!-- SECTION 2: DISCRETIONARY EXPENSES IN CONTEXT -->
-      <section id="sec-expenses" class="profile-section" aria-labelledby="h-sec-2">
-        <div class="section-kicker">Section 2 of ${totalSections}</div>
-        <h2 id="h-sec-2">${isLimitedNoClaimsMp ? "Discretionary Expenses, Staffing &amp; Peer Band" : `Discretionary Expenses in Context (${escapeHtml(primaryYr)})`}</h2>
-
-        ${
-          isLimitedNoClaimsMp
-            ? `
-          <div class="limited-data-panel">
-            <div><span class="peer-badge">Not enough data to compare yet</span></div>
-            <p>
-              <strong>${escapeHtml(mp.name)}</strong> was not in the House of Commons during ${escapeHtml(preOfficeRangeStr || "2023-24 to 2025-26")}.
-              Their current seat (${escapeHtml(mp.constituency)}) started on <strong>${escapeHtml(seatStartFull)}</strong>.
-              No discretionary, staffing, or demand-led IPSA claims have been published yet for <strong>2026–27 YTD</strong> (IPSA publishes business costs with a reporting lag).
-            </p>
-            <p style="font-size: 0.85rem; color: var(--text-secondary);">
-              Once published, constituency staffing payroll and demand-led costs (security, disability assistance, dependant travel) are shown in a separate section and excluded from peer comparisons.
-            </p>
-            ${
-              candidateBand
-                ? `<div class="limited-data-band-preview"><strong>Assigned distance band (once a full year is published):</strong> ${escapeHtml(candidateBand)}${candidatePeerCount ? ` (n = ${formatInt(candidatePeerCount)} MPs)` : ""}${mp.distance_from_westminster_miles != null ? ` · ${mp.distance_from_westminster_miles} miles from Westminster` : ""}.</div>`
-                : ""
-            }
-          </div>
-        `
-            : `
-          ${
-            isRoleExcluded
-              ? `<div class="limited-data-panel" style="margin-bottom: 1rem;">
-                  <div><span class="peer-badge">${isSpeakerExcluded ? "Excluded from peer comparison" : "Not taking seat — excluded from peer comparison"}</span></div>
-                  ${roleExclusionNoticeHtml}
-                  <div class="limited-data-band-preview">
-                    <strong>Estimated Travel CO₂e (${escapeHtml(primaryYr)}):</strong>
-                    ${
-                      nonSittingNoClaims
-                        ? "N/A (seat not taken)"
-                        : Number(emis.flight_count || 0) === 0 && Number(emis.total_tonnes_co2e || 0) === 0
-                          ? "No flight claims recorded"
-                          : `${emis.total_tonnes_co2e.toFixed(2)} t CO₂e (${formatInt(emis.flight_count)} flight record(s) · ${escapeHtml(emis.methodology_label)})`
-                    }
-                  </div>
-                </div>`
-              : `${renderPercentileBarHtml(mp, false)}
-          ${bandExplanation ? `<p class="kpi-sub" style="margin-top: 0.55rem;">${escapeHtml(bandExplanation)}</p>` : ""}
-
-          <div class="kpi-grid" style="margin-top: 1rem;">
-            <div class="kpi-card">
-              <div class="kpi-label">Peer Group Definition${infoTipBtnHtml("Westminster Distance Band", "distanceBand")}</div>
-              <div style="font-weight: 700; font-size: 0.92rem; margin-top: 0.25rem;">${escapeHtml(peerDefText)}</div>
-              <div class="kpi-sub">${stats ? `Peer group size: n = ${formatInt(stats.peer_count)}` : `Excluded from ${escapeHtml(primaryYr)} full-year peer comparison`}</div>
-            </div>
-            <div class="kpi-card">
-              <div class="kpi-label">Interquartile Range (IQR)${infoTipBtnHtml("Interquartile Range (25th–75th)", "iqr")}</div>
-              <div class="kpi-value" style="font-size: 1.05rem;">${stats ? `${formatGBP(stats.q25_gbp)} – ${formatGBP(stats.q75_gbp)}` : "N/A"}</div>
-              <div class="kpi-sub">${stats ? `IQR width: ${formatGBP(stats.iqr_gbp)} · Median: ${formatGBP(stats.median_gbp)}` : "N/A"}</div>
-            </div>
-            <div class="kpi-card">
-              <div class="kpi-label">Peer Min / Max Range</div>
-              <div class="kpi-value" style="font-size: 1.05rem;">${stats ? `${formatGBP(stats.min_gbp)} – ${formatGBP(stats.max_gbp)}` : "N/A"}</div>
-              <div class="kpi-sub">${stats ? `90th percentile: ${formatGBP(stats.p90_gbp)}` : "N/A"}</div>
-            </div>
-            <div class="kpi-card">
-              <div class="kpi-label">Estimated Travel CO₂e</div>
-              <div class="kpi-value" style="font-size: 1.05rem;">${primaryNotInOffice ? "N/A" : Number(emis.flight_count || 0) === 0 && Number(emis.total_tonnes_co2e || 0) === 0 ? "No flight claims recorded" : `${emis.total_tonnes_co2e.toFixed(2)} t CO₂e`}</div>
-              <div class="kpi-sub">${primaryNotInOffice ? `Not in office during ${escapeHtml(primaryYr)}` : `${escapeHtml(emis.methodology_label)} (${formatInt(emis.flight_count)} flight record(s))`}</div>
-            </div>
-          </div>`
-          }
-
-          <h3>Multi-Year Expense Trend</h3>
-          ${preOfficeRangeStr ? `<p class="pre-office-note">Not in the House of Commons during <strong>${escapeHtml(preOfficeRangeStr)}</strong>.</p>` : ""}
-          <div class="table-wrap">
-            <table class="data-table">
-              <thead>
-                <tr>
-                  <th>Financial Year</th>
-                  <th class="num-cell">Discretionary</th>
-                  <th style="min-width: 140px;">Relative Scale</th>
-                  <th class="num-cell">Staffing (Excl.)</th>
-                  <th class="num-cell">Demand-Led (Excl.)</th>
-                  <th class="num-cell">All Claims</th>
-                </tr>
-              </thead>
-              <tbody>${multiYearRowsHtml}</tbody>
-            </table>
-          </div>
-
-          <h3 style="margin-top: 1.1rem;">Documented One-Off Drivers</h3>
-          ${driversHtml}
-
-          <h3 style="margin-top: 1.2rem;">Discretionary Expense Claims (IPSA Budget Lines)</h3>
-          <div id="claimsToolbar" class="table-toolbar">
-            <select id="claimYearFilter" aria-label="Filter claims by financial year">
-              <option value="All">All Financial Years</option>
-              ${inOfficeYears.map((y) => `<option value="${escapeHtml(y.financial_year)}">${escapeHtml(y.financial_year)}</option>`).join("")}
-            </select>
-            <select id="claimCatFilter" aria-label="Filter claims by IPSA budget category">
-              <option value="All">All Discretionary IPSA Categories</option>
-              <option value="Office Costs">Office Costs</option>
-              <option value="Accommodation">Accommodation</option>
-              <option value="MP Travel">MP Travel</option>
-            </select>
-            <input id="claimKwFilter" type="search" placeholder="Search cost type or description..." aria-label="Search claims by keyword" />
-          </div>
-          <div id="claimsTableMount"><p class="compact-notice" role="status" aria-live="polite">Loading individual IPSA claim lines...</p></div>
-        `
-        }
-      </section>
-
-      ${
-        isLimitedNoClaimsMp
-          ? ""
-          : `
-      <!-- SECTION 3: DEMAND-LED & STAFFING COSTS (SHOWN SEPARATELY) -->
-      <section id="sec-staffing" class="profile-section" aria-labelledby="h-sec-3">
-        <div class="section-kicker">Section 3 of ${totalSections}</div>
-        <h2 id="h-sec-3">Demand-Led &amp; Staffing Costs (Excluded from Peer Comparisons)${infoTipBtnHtml("Demand-Led and Staffing Costs", "demandLed")}</h2>
-        <div class="context-box" style="margin-bottom: 1rem;">
-          <p>
-            Constituency caseworker payroll, staff travel, security measures, disability / reasonable adjustments, dependant travel, and winding-up costs are shown here for full transparency and are <strong>excluded from peer comparisons</strong>.
-          </p>
-        </div>
-
-        <div class="two-col-grid" style="margin-bottom: 1rem;">
-          <div class="kpi-card">
-            <div class="kpi-label">Staffing Costs (${escapeHtml(headlineYearLabel)})</div>
-            <div class="kpi-value" style="${(headlineNoClaimsYet || nonSittingNoClaims) ? "font-size: 1.05rem;" : ""}">${escapeHtml(staffHeadlineVal)}</div>
-            <div class="kpi-sub">Staffing payroll, bought-in staffing, staff travel &amp; pooled staffing</div>
-          </div>
-          <div class="kpi-card">
-            <div class="kpi-label">Demand-Led Context Costs (${escapeHtml(headlineYearLabel)})</div>
-            <div class="kpi-value" style="${(headlineNoClaimsYet || nonSittingNoClaims) ? "font-size: 1.05rem;" : ""}">${escapeHtml(demandHeadlineVal)}</div>
-            <div class="kpi-sub">Security, disability assistance, dependant travel &amp; uncapped demand-led lines</div>
-          </div>
-        </div>
-
-        ${staffingMountHtml}
-      </section>
-      `
       }
 
-      <!-- SECTION ${isLimitedNoClaimsMp ? 3 : 4}: DECLARED INTERESTS & SUPPORT -->
-      <section id="sec-interests" class="profile-section" aria-labelledby="h-sec-4">
-        <div class="section-kicker">Section ${isLimitedNoClaimsMp ? 3 : 4} of ${totalSections}</div>
-        <h2 id="h-sec-4" style="margin-bottom: 0.25rem;">Declared Interests &amp; Support</h2>
-        <p class="kpi-sub" style="margin-top: 0;">
-          Includes personal earnings/royalties, hospitality/gifts, and non-cash support for office or campaign activities.
-        </p>
-
-        <div class="kpi-grid" style="margin-top: 0.75rem; margin-bottom: 0.5rem;">
-          <div class="kpi-card">
-            <div class="kpi-label">Category Breakdown</div>
-            ${interestBreakdownHtml}
-          </div>
-          <div class="kpi-card">
-            <div class="kpi-label">Counted Declarations</div>
-            <div class="kpi-value">${formatInt(ints.entry_count_counted)}</div>
-            <div class="kpi-sub">Register period: ${escapeHtml(ints.register_period)} (zero double-counting)</div>
-          </div>
-          ${
-            interestItems.length === 0
-              ? ""
-              : `<div class="kpi-card">
-            <div class="kpi-label">Published &gt;28 Days After Event</div>
-            <div class="kpi-value">${formatInt(ints.late_registration_count)}</div>
-            <div class="kpi-sub">${escapeHtml(lateTimingNote)}</div>
-          </div>`
-          }
-          <div class="kpi-card">
-            <div class="kpi-label">Rectified Records</div>
-            <div class="kpi-value">${formatInt(ints.rectified_count)}</div>
-            <div class="kpi-sub">Never merged into expense peer comparisons</div>
-          </div>
-        </div>
-
-        ${
-          overlapNotes.length > 0
-            ? `
-          <div class="context-box" style="margin: 0.9rem 0;">
-            <h3>Documented Select Committee &amp; Register Overlaps</h3>
-            ${overlapNotes
-              .map(
-                (o) => `
-              <p>
-                ${escapeHtml(o.context_note)}
-                <a href="${escapeHtml(o.committee_source_url)}" target="_blank" rel="noopener noreferrer">Committee record ↗</a> ·
-                <a href="${escapeHtml(o.interest_source_url)}" target="_blank" rel="noopener noreferrer">Register entry ↗</a>
-              </p>
-            `
-              )
-              .join("")}
-          </div>
-        `
-            : ""
-        }
-
-        <div id="interestsTableMount"></div>
-      </section>
-
-      <!-- SECTION ${activitySectionNum}: PARLIAMENTARY ACTIVITY & VOTING (STRICTLY SEPARATE FROM FINANCES) -->
-      <section id="sec-activity" class="profile-section" aria-labelledby="h-sec-activity">
-        <div class="section-kicker">Section ${activitySectionNum} of ${totalSections}</div>
-        <h2 id="h-sec-activity">Parliamentary Activity &amp; Voting</h2>
-
-        <div class="activity-kpi-grid">
-          <div class="kpi-card">
-            <div class="kpi-label">Divisions Participated</div>
-            <div class="kpi-value">${
-              actSum
-                ? isSpeakerExcluded
-                  ? "Speaker / Deputy"
-                  : isNonSittingExcluded
-                    ? "Seat not taken"
-                    : `${formatInt(actPart)} / ${formatInt(actElig)}`
-                : "Loading..."
-            }</div>
-            <div class="kpi-sub">${
-              actSum
-                ? isSpeakerExcluded
-                  ? "Does not normally vote (impartial Chair)"
-                  : isNonSittingExcluded
-                    ? "Does not participate in Commons divisions"
-                    : `${actPct != null ? `${actPct}% of ` : ""}${formatInt(actElig)} eligible divisions since ${escapeHtml(formatDateShort(actWinStart))}`
-                : "Commons Votes API"
-            }</div>
-          </div>
-          <div class="kpi-card">
-            <div class="kpi-label">Written Questions Tabled</div>
-            <div id="activityWqTotalVal" class="kpi-value">${actSum ? formatInt(actWqTotal) : "—"}</div>
-            <div class="kpi-sub">Official UK Parliament Written Questions record</div>
-          </div>
-          <div class="kpi-card">
-            <div class="kpi-label">Active Select Committees</div>
-            <div class="kpi-value">${formatInt(actCommCount)}</div>
-            <div class="kpi-sub">Current House of Commons committee roles</div>
-          </div>
-        </div>
-
-        <div class="context-box" style="margin-bottom: 0.9rem;">
-          <p>
-            <strong>Context:</strong> Eligible divisions are counted strictly from this MP’s active tenure start (<strong>${escapeHtml(formatDateShort(actWinStart))}</strong>) onward so recent by-election MPs are not penalised. Speakers, Deputy Speakers, non-sitting MPs, paired MPs, and Ministers on official government business do not vote in every division. Financial figures and parliamentary activity are strictly separated—MPCheckUK never calculates cost-per-vote ratios.
-          </p>
-          <p>
-            <strong>Spoken contributions (Hansard):</strong>
-            <a href="https://hansard.parliament.uk/search/MemberContributions?memberId=${encodeURIComponent(mp.member_id)}&amp;type=Spoken" target="_blank" rel="noopener noreferrer">View spoken contributions in Hansard ↗</a> ·
-            <a href="https://members.parliament.uk/member/${encodeURIComponent(mp.member_id)}/contributions" target="_blank" rel="noopener noreferrer">Debate index on parliament.uk ↗</a>.
-            Parliamentary rules restrict the Speaker, Deputy Speakers, Whips, and non-sitting MPs from speaking in standard debates; MPCheckUK does not count or rank speeches.
-          </p>
-        </div>
-
-        <div class="activity-tabs-bar">
-          <div class="activity-tab-buttons" role="tablist" aria-label="Parliamentary activity records">
-            <button type="button" class="activity-tab-btn" role="tab" data-activity-tab="votes" aria-selected="true">Recent Votes (${formatInt(Math.min(15, actElig))})</button>
-            <button type="button" class="activity-tab-btn" role="tab" data-activity-tab="questions" aria-selected="false">Written Questions (${formatInt(actWqTotal)})</button>
-            <button type="button" class="activity-tab-btn" role="tab" data-activity-tab="committees" aria-selected="false">Active Committees (${formatInt(actCommCount)})</button>
-          </div>
-          <input id="activitySearchInput" type="search" class="activity-search-input" placeholder="Filter votes, questions, or committees..." aria-label="Filter parliamentary activity" />
-        </div>
-
-        <div id="activityContentMount">
-          <p class="compact-notice" role="status" aria-live="polite">Loading official UK Parliament activity records...</p>
-        </div>
-      </section>
-
-      <!-- SECTION ${totalSections}: COMPACT SOURCES, LICENCE & CORRECTIONS FOOTER -->
-      <section id="sec-sources" class="profile-section" aria-labelledby="h-sec-5">
-        <div class="section-kicker">Section ${totalSections} of ${totalSections}</div>
-        <h2 id="h-sec-5" style="margin-bottom: 0.65rem;">Data Period, Official Sources &amp; Corrections</h2>
-        <div id="sec-corrections" class="profile-footer-block">
-          <div>
-            <strong>Data period:</strong> ${escapeHtml((meta.financial_years || []).join(", "))} (${
-              isSpeakerExcluded
-                ? "comparison status: <strong>Excluded by parliamentary role</strong>"
-                : isNonSittingExcluded
-                  ? "comparison status: <strong>Excluded — non-sitting MP</strong>"
-                  : isLimitedNoClaimsMp
-                    ? "comparison status: <strong>Not enough full-year data yet</strong>"
-                    : `primary comparison: <strong>${escapeHtml(primaryYr)}</strong>`
-            }) ·
-            <strong>Retrieved:</strong> <code>${escapeHtml((meta.generated_at || "N/A").slice(0, 10))}</code> ·
-            <strong>Sources:</strong>
-            <a href="${escapeHtml(mp.source_links.parliament_profile)}" target="_blank" rel="noopener noreferrer">UK Parliament Profile ↗</a> ·
-            <a href="https://hansard.parliament.uk/search/MemberContributions?memberId=${encodeURIComponent(mp.member_id)}&amp;type=Spoken" target="_blank" rel="noopener noreferrer">Hansard Spoken Contributions ↗</a> ·
-            <a href="${escapeHtml(mp.source_links.financial_interests)}" target="_blank" rel="noopener noreferrer">Register of Interests ↗</a> ·
-            <a href="${escapeHtml(mp.source_links.ipsa_publications)}" target="_blank" rel="noopener noreferrer">IPSA Releases ↗</a> ·
-            <a href="${escapeHtml(sal.source_url)}" target="_blank" rel="noopener noreferrer">IPSA Salary ↗</a>
-          </div>
-          <div class="profile-rss-row">
-            <span class="profile-rss-copy">
-              <strong>Follow Updates via RSS:</strong> Follow official expense, interest, and voting updates for this MP in a feed reader (e.g. Feedly, NetNewsWire):
-            </span>
-            <div class="profile-rss-actions">
-              <button type="button" id="copyMpRssBtn" class="btn-secondary" data-rss-url="https://mpcheck.uk/mp/${encodeURIComponent(mp.member_id)}/feed.xml">Copy RSS URL</button>
-              <a href="/mp/${encodeURIComponent(mp.member_id)}/feed.xml" class="profile-rss-preview-link" target="_blank" rel="noopener noreferrer">Preview Feed ↗</a>
-            </div>
-          </div>
-          <div class="profile-footer-row">
-            <span>
-              ${escapeHtml(meta.licences?.parliament?.attribution || "Contains Parliamentary information licensed under the Open Parliament Licence v3.0.")}
-              (<a href="${escapeHtml(mp.source_links.open_parliament_licence)}" target="_blank" rel="noopener noreferrer">Open Parliament Licence v3.0 ↗</a>).
-              Spotted an error or IPSA repayment for ${escapeHtml(mp.name)} (<code>#${mp.member_id}</code>)?
-            </span>
-            <button type="button" id="profileCorrectionsBtn" class="btn-secondary">Report a correction / Right of Reply →</button>
-          </div>
-        </div>
-      </section>
-    `;
+      els.profileContainer.innerHTML = rendered.html;
+    }
 
     // Wire claims filter toolbar inside Section 2 (when present) and lazy-load per-MP claims JSON
     const yrSel = document.getElementById("claimYearFilter");
@@ -1947,11 +1325,25 @@
       `;
       document.getElementById("toggleInterestsBtn")?.addEventListener("click", () => {
         showAllInterests = !showAllInterests;
+        if (!hydrateOnly) {
+      renderInterestsTable();
+    } else {
+      document.getElementById("toggleInterestsBtn")?.addEventListener("click", () => {
+        showAllInterests = !showAllInterests;
         renderInterestsTable();
+      });
+    }
       });
     };
 
-    renderInterestsTable();
+    if (!hydrateOnly) {
+      renderInterestsTable();
+    } else {
+      document.getElementById("toggleInterestsBtn")?.addEventListener("click", () => {
+        showAllInterests = !showAllInterests;
+        renderInterestsTable();
+      });
+    }
 
     const renderStaffingTable = (claimsList) => {
       const staffMount = document.getElementById("staffingTableMount");
@@ -2155,7 +1547,16 @@
       }
     };
 
-    loadClaimsForMp();
+    if (!hydrateOnly) {
+      loadClaimsForMp();
+    } else {
+      const triggerClaimsHydrate = () => {
+        loadClaimsForMp();
+      };
+      yrSel?.addEventListener("change", triggerClaimsHydrate, { once: true });
+      catSel?.addEventListener("change", triggerClaimsHydrate, { once: true });
+      kwIn?.addEventListener("input", triggerClaimsHydrate, { once: true });
+    }
 
     // Lazy-load and render Section 5: Parliamentary Activity & Voting
     let loadedActivity = null;
@@ -2382,7 +1783,17 @@
         }
       }
     };
-    loadActivityForMp();
+    if (!hydrateOnly) {
+      loadActivityForMp();
+    } else {
+      const triggerActivityHydrate = () => {
+        loadActivityForMp();
+      };
+      document.querySelectorAll(".activity-tab-btn").forEach((btn) => {
+        btn.addEventListener("click", triggerActivityHydrate, { once: true });
+      });
+      actSearchIn?.addEventListener("input", triggerActivityHydrate, { once: true });
+    }
 
     document.getElementById("copyMpRssBtn")?.addEventListener("click", async (e) => {
       const btn = e.currentTarget;
@@ -2418,6 +1829,7 @@
 
   /* Compare Two MPs View */
   function initCompareSelectors() {
+    if (!els.compareSelectA || !els.compareSelectB || !state.dataset?.mps) return;
     const opts = state.dataset.mps
       .map((m) => `<option value="${m.member_id}">${escapeHtml(m.name)} — ${escapeHtml(m.constituency)} (${escapeHtml(m.party)})</option>`)
       .join("");
@@ -3091,7 +2503,10 @@
   function routeFromLocation() {
     const pathMatch = (window.location.pathname || "").match(/^\/mp\/(\d+)\/?$/);
     if (pathMatch) {
-      openProfile(Number(pathMatch[1]), false);
+      const mid = Number(pathMatch[1]);
+      const isPrerenderedProfile =
+        els.profileContainer?.getAttribute("data-prerendered-mp-id") === String(mid);
+      openProfile(mid, false, { hydrateOnly: isPrerenderedProfile });
       return;
     }
     const hash = window.location.hash || "";

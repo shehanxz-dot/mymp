@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import difflib
 import json
 import re
 import shutil
@@ -28,7 +29,7 @@ from pipeline.peer_analysis import (
     run_peer_comparison,
     was_in_parliament_on_date,
 )
-from pipeline.prerender import prerender_static_pages
+from pipeline.prerender import get_directory_urls, prerender_static_pages
 from pipeline.rss import build_global_rss_xml, build_mp_rss_xml, escape_rss_text
 from pipeline.sources import (
     normalize_constituency_name,
@@ -719,14 +720,19 @@ class PrerenderMethodologyAndSitemapV25Tests(unittest.TestCase):
             self.assertNotIn(forbidden, self.methodology_html.lower())
             self.assertNotIn(forbidden, self.index_html.lower())
 
-    def test_sitemap_has_653_urls_including_methodology_and_feed(self) -> None:
+    def test_sitemap_matches_derived_url_count_and_includes_directory(self) -> None:
+        mps_doc = json.loads((self.public_dir / "data" / "mps.json").read_text(encoding="utf-8"))
+        dir_urls = get_directory_urls(mps_doc)
+        expected_count = len(mps_doc["mps"]) + 3 + len(dir_urls)
         root = ET.fromstring(self.sitemap_xml)
         ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
         locs = [el.text.strip() for el in root.findall(".//s:loc", ns)]
-        self.assertEqual(len(locs), 653)
+        self.assertEqual(len(locs), expected_count)
         self.assertIn("https://mpcheck.uk/", locs)
         self.assertIn("https://mpcheck.uk/methodology.html", locs)
         self.assertIn("https://mpcheck.uk/feed.xml", locs)
+        for d_url in dir_urls:
+            self.assertIn(d_url, locs)
 
 
 class ApiSlugsFeedsAndOgCardsV26Tests(unittest.TestCase):
@@ -764,6 +770,23 @@ class ApiSlugsFeedsAndOgCardsV26Tests(unittest.TestCase):
             d = detail["data"]
             self.assertEqual(d["member_id"], mid)
             self.assertEqual(d["name"], item["name"])
+            self.assertIn("edge_cases", d)
+            for csv_key in (
+                "gss_code",
+                "electorate",
+                "area_km2",
+                "elector_density_km2",
+                "distance_from_westminster_miles",
+                "percentile_rank",
+                "demand_led_gbp",
+                "counted_interests",
+                "divisions_participated",
+                "eligible_divisions",
+                "written_questions_total",
+                "active_committee_count",
+                "is_non_sitting",
+            ):
+                self.assertIn(csv_key, item)
             for ui_only in ("templated_summary", "thumbnail_url", "source_links"):
                 self.assertNotIn(ui_only, d)
             self.assertNotIn("claims_file", d["expenses"])
@@ -870,6 +893,125 @@ class ApiSlugsFeedsAndOgCardsV26Tests(unittest.TestCase):
             low = doc_text.lower()
             for forbidden in ("github.com", ".github", "workflows"):
                 self.assertNotIn(forbidden, low)
+
+
+class PrerenderedMpProfilesAndDirectoryV27Tests(unittest.TestCase):
+    def setUp(self) -> None:
+        self.root_dir = Path(__file__).resolve().parent.parent
+        self.public_dir = self.root_dir / "public"
+        self.mps_doc = json.loads((self.public_dir / "data" / "mps.json").read_text(encoding="utf-8"))
+        self.mps = self.mps_doc["mps"]
+
+    def test_prerendered_mp_profile_html_structure_escaping_and_weight(self) -> None:
+        longest_mp = max(self.mps, key=lambda m: len(str(m.get("name") or "")))
+        special_mp = next(
+            (m for m in self.mps if "'" in str(m.get("name") or "") or "&" in str(m.get("constituency") or "")),
+            self.mps[0],
+        )
+        sample_ids = sorted({1427, 4597, int(longest_mp["member_id"]), int(special_mp["member_id"])})
+
+        for mid in sample_ids:
+            p = self.public_dir / "mp" / str(mid) / "index.html"
+            self.assertTrue(p.exists(), f"Missing pre-rendered profile {p}")
+            raw_bytes = p.read_bytes()
+            self.assertLess(len(raw_bytes), 250 * 1024, f"Profile {mid} exceeds 250 KB")
+            html = raw_bytes.decode("utf-8")
+
+            self.assertEqual(len(re.findall(r"<h1\b", html)), 1, f"Expected exactly 1 <h1> on /mp/{mid}")
+            self.assertIn(f'<link rel="canonical" href="https://mpcheck.uk/mp/{mid}" />', html)
+            for sec_id in ("sec-overview", "sec-expenses", "sec-interests", "sec-activity", "sec-sources", "sec-peer-links", "profileComparisonSummary"):
+                self.assertIn(f'id="{sec_id}"', html)
+            for home_only in ("featuredLeadersGrid", 'id="mpGrid"', 'id="faqHeading"', 'id="homeJsonLd"'):
+                self.assertNotIn(home_only, html)
+            self.assertNotIn("&amp;amp;", html)
+            self.assertNotIn("&amp;#39;", html)
+
+    def test_mp_profile_bodies_differ_across_mps(self) -> None:
+        sample_ids = [1427, 4597, 188, 5091, 4736]
+        bodies: list[str] = []
+        for mid in sample_ids:
+            html = (self.public_dir / "mp" / str(mid) / "index.html").read_text(encoding="utf-8")
+            m = re.search(r'<div id="profileContainer"[^>]*>(.*?)</div>\s*</section>', html, re.DOTALL)
+            self.assertIsNotNone(m)
+            text = re.sub(r"<[^>]+>", " ", m.group(1))
+            text = re.sub(r"\s+", " ", text).strip()
+            bodies.append(text)
+
+        for i in range(len(bodies)):
+            for j in range(i + 1, len(bodies)):
+                sim = difflib.SequenceMatcher(None, bodies[i], bodies[j]).ratio()
+                self.assertLess(sim, 0.85, f"Profile bodies {sample_ids[i]} and {sample_ids[j]} too similar ({sim:.2f})")
+
+    def test_directory_pages_and_three_hop_reachability(self) -> None:
+        index_html = (self.public_dir / "index.html").read_text(encoding="utf-8")
+        self.assertIn('href="/directory/"', index_html)
+
+        hub_html = (self.public_dir / "directory" / "index.html").read_text(encoding="utf-8")
+        found_ids = [int(x) for x in re.findall(r'href="/mp/(\d+)"', hub_html)]
+        expected_ids = sorted(int(m["member_id"]) for m in self.mps)
+        self.assertEqual(sorted(found_ids), expected_ids, "Directory hub must link to every MP exactly once")
+
+        for d_url in get_directory_urls(self.mps_doc):
+            rel = d_url.replace("https://mpcheck.uk/", "")
+            target = self.public_dir / (f"{rel}index.html" if rel.endswith("/") else rel)
+            self.assertTrue(target.exists(), f"Missing directory file {target}")
+
+        from pipeline.seo import verify_sitemap_and_static_outputs
+        self.assertEqual(verify_sitemap_and_static_outputs(self.public_dir), len(self.mps) + 3 + len(get_directory_urls(self.mps_doc)))
+
+    def test_no_hardcoded_650_in_templates_and_synthetic_649_651_counts(self) -> None:
+        index_raw = (self.public_dir / "index.html").read_text(encoding="utf-8")
+        stripped_index = re.sub(r"<!-- PRERENDER:\w+ -->.*?<!-- /PRERENDER:\w+ -->", "", index_raw, flags=re.DOTALL)
+        self.assertNotIn("650", stripped_index)
+        for src_path in (
+            self.root_dir / "pipeline" / "prerender.py",
+            self.root_dir / "pipeline" / "seo.py",
+            self.public_dir / "templates.js",
+        ):
+            self.assertNotIn("650", src_path.read_text(encoding="utf-8"), f"Hardcoded 650 found in {src_path}")
+
+        from pipeline.seo import generate_from_existing_dataset
+
+        for target_n in (649, 651):
+            with tempfile.TemporaryDirectory() as tmp:
+                tmp_pub = Path(tmp) / "public"
+                (tmp_pub / "data").mkdir(parents=True)
+                shutil.copy2(self.public_dir / "index.html", tmp_pub / "index.html")
+                shutil.copy2(self.public_dir / "templates.js", tmp_pub / "templates.js")
+                shutil.copy2(self.public_dir / "data" / "methodology.json", tmp_pub / "data" / "methodology.json")
+
+                if target_n == 649:
+                    syn_mps = list(self.mps[:649])
+                else:
+                    extra = json.loads(json.dumps(self.mps[0]))
+                    extra["member_id"] = 999001
+                    extra["name"] = "Synthetic Test MP"
+                    extra["constituency"] = "Synthetic Test Seat"
+                    syn_mps = list(self.mps) + [extra]
+
+                syn_doc = dict(self.mps_doc)
+                syn_doc["metadata"] = dict(self.mps_doc["metadata"])
+                syn_doc["metadata"]["mp_count"] = target_n
+                syn_doc["mps"] = syn_mps
+                syn_path = tmp_pub / "data" / "mps.json"
+                syn_path.write_text(json.dumps(syn_doc), encoding="utf-8")
+
+                seo_res = generate_from_existing_dataset(syn_path, tmp_pub)
+                pre_res = prerender_static_pages(public_dir=tmp_pub, mps_json_path=syn_path)
+                self.assertEqual(pre_res["mp_pages_written"], target_n)
+                self.assertEqual(seo_res["urls"], target_n + 3 + len(get_directory_urls(syn_doc)))
+                self.assertIn(f"all {target_n} sitting", (tmp_pub / "llms.txt").read_text(encoding="utf-8"))
+                self.assertIn(f"All {target_n} UK MPs", (tmp_pub / ".well-known" / "ard.json").read_text(encoding="utf-8"))
+                self.assertIn(f">{target_n}<", (tmp_pub / "index.html").read_text(encoding="utf-8"))
+
+    def test_privacy_wording_and_no_analytics_beacon(self) -> None:
+        for fname in ("index.html", "methodology.html"):
+            html = (self.public_dir / fname).read_text(encoding="utf-8")
+            self.assertIn("members-api.parliament.uk", html)
+            self.assertIn("fonts.googleapis.com", html)
+            low = html.lower()
+            for tracker in ("cloudflareinsights", "gtag(", "plausible", "matomo"):
+                self.assertNotIn(tracker, low)
 
 
 if __name__ == "__main__":

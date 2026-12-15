@@ -7,11 +7,15 @@
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",
+    "html_handling": "none",
     "not_found_handling": "single-page-application",
     "run_worker_first": [
+      "/api/v1",
       "/api/v1/*",
       "/mp/*",
       "/constituency/*",
+      "/directory",
+      "/directory/*",
       "/feed.xml",
       "/party/*",
       "/methodology",

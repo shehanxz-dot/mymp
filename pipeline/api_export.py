@@ -180,6 +180,7 @@ def _build_mp_detail(mp: dict[str, Any], mp_slug: str, site_url: str) -> dict[st
     sal = mp.get("salary") or {}
     act = mp.get("activity_summary") or {}
     con = mp.get("contact") or {}
+    edge = mp.get("edge_cases") or {}
 
     return {
         "member_id": mid,
@@ -198,6 +199,15 @@ def _build_mp_detail(mp: dict[str, Any], mp_slug: str, site_url: str) -> dict[st
         "earliest_commons_start_date": mp.get("earliest_commons_start_date"),
         "is_minister": bool(mp.get("is_minister")),
         "is_chair_or_deputy": bool(mp.get("is_chair_or_deputy")),
+        "edge_cases": {
+            "is_non_sitting": bool(edge.get("is_non_sitting")),
+            "is_speaker_or_deputy": bool(edge.get("is_speaker_or_deputy")),
+            "is_part_year": bool(edge.get("is_part_year")),
+            "is_first_year": bool(edge.get("is_first_year")),
+            "in_office_primary_fy": edge.get("in_office_primary_fy", True),
+            "days_in_primary_fy": edge.get("days_in_primary_fy"),
+            "exclusion_reason": edge.get("exclusion_reason"),
+        },
         "salary": {
             "base_salary_gbp": sal.get("base_salary_gbp"),
             "additional_salary_gbp": sal.get("additional_salary_gbp"),
@@ -300,6 +310,14 @@ def write_v1_api_and_slugs(
         psum = exp.get("primary_year_summary") or {}
         comp = mp.get("comparison") or {}
         ints = mp.get("interests") or {}
+        act = mp.get("activity_summary") or {}
+        edge = mp.get("edge_cases") or {}
+        in_office = psum.get("in_office", True)
+        band_val = (
+            "Unstable (withheld)"
+            if comp.get("comparison_stability") == "Unstable"
+            else (comp.get("assigned_band_label") or comp.get("primary_band_candidate"))
+        )
 
         index_items.append(
             {
@@ -310,11 +328,25 @@ def write_v1_api_and_slugs(
                 "party_slug": slugify(mp.get("party")),
                 "constituency": mp.get("constituency"),
                 "constituency_slug": slugify(mp.get("constituency")),
-                "distance_band": comp.get("assigned_band_label") or comp.get("primary_band_candidate"),
+                "gss_code": mp.get("gssCode"),
+                "electorate": mp.get("electorate"),
+                "area_km2": mp.get("areaKm2"),
+                "elector_density_km2": mp.get("electorDensityKm2"),
+                "distance_from_westminster_miles": mp.get("distance_from_westminster_miles"),
+                "distance_band": band_val,
                 "comparison_category": comp.get("comparison_category"),
-                "discretionary_gbp": psum.get("discretionary_gbp") if psum.get("in_office", True) else None,
-                "staffing_gbp": psum.get("staffing_gbp") if psum.get("in_office", True) else None,
+                "comparison_stability": comp.get("comparison_stability"),
+                "percentile_rank": comp.get("percentile_rank"),
+                "discretionary_gbp": psum.get("discretionary_gbp") if in_office else None,
+                "staffing_gbp": psum.get("staffing_gbp") if in_office else None,
+                "demand_led_gbp": psum.get("demand_led_gbp") if in_office else None,
                 "declared_interests_gbp": ints.get("total_declared_gbp"),
+                "counted_interests": ints.get("entry_count_counted"),
+                "divisions_participated": act.get("divisions_participated"),
+                "eligible_divisions": act.get("eligible_divisions"),
+                "written_questions_total": act.get("written_questions_total"),
+                "active_committee_count": act.get("active_committee_count"),
+                "is_non_sitting": bool(edge.get("is_non_sitting")),
                 "profile_url": f"{site_url}/mp/{mid}",
             }
         )

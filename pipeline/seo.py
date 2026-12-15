@@ -3,11 +3,14 @@
 from __future__ import annotations
 
 import json
+import re
+import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 from xml.sax.saxutils import escape
 
+from .prerender import get_directory_urls
 from .rss import write_all_mp_rss_feeds, write_global_and_party_rss_feeds
 
 SITE_URL = "https://mpcheck.uk"
@@ -18,8 +21,9 @@ def write_seo_files(
     public_dir: Path,
     lastmod: str | None = None,
     site_url: str = SITE_URL,
+    extra_urls: list[str] | None = None,
 ) -> tuple[Path, Path]:
-    """Write public/robots.txt and public/sitemap.xml (home + one URL per MP profile)."""
+    """Write public/robots.txt and public/sitemap.xml (home + methodology + feed + directory + MP profiles)."""
     public_dir.mkdir(parents=True, exist_ok=True)
     lastmod_day = (lastmod or datetime.now(timezone.utc).isoformat())[:10]
 
@@ -31,6 +35,7 @@ def write_seo_files(
 
     urls = (
         [f"{site_url}/", f"{site_url}/methodology.html", f"{site_url}/feed.xml"]
+        + list(extra_urls or [])
         + [f"{site_url}/mp/{int(mid)}" for mid in sorted(set(member_ids))]
     )
     body = "\n".join(
@@ -91,13 +96,58 @@ def generate_from_existing_dataset(mps_json_path: Path, public_dir: Path) -> dic
     mps = doc["mps"]
     ids = [int(m["member_id"]) for m in mps]
     gen_at = doc.get("metadata", {}).get("generated_at")
-    write_seo_files(ids, public_dir, lastmod=gen_at)
+    dir_urls = get_directory_urls(doc, SITE_URL)
+    write_seo_files(ids, public_dir, lastmod=gen_at, extra_urls=dir_urls)
     seo_idx = write_seo_index(mps, public_dir)
     rss_stats = write_all_mp_rss_feeds(mps, public_dir, generated_at=gen_at)
     gp_stats = write_global_and_party_rss_feeds(doc, public_dir)
     return {
-        "urls": len(ids) + 3,
+        "urls": len(ids) + 3 + len(dir_urls),
+        "directory_urls": len(dir_urls),
         "seo_index_bytes": seo_idx.stat().st_size,
         "rss_feeds": rss_stats["feeds_written"],
         "party_feeds": gp_stats["party_feeds"],
     }
+
+
+def verify_sitemap_and_static_outputs(public_dir: Path, site_url: str = SITE_URL) -> int:
+    """Verify every sitemap.xml URL maps to a generated file with a self-referencing canonical and non-homepage body."""
+    sitemap_path = public_dir / "sitemap.xml"
+    if not sitemap_path.exists():
+        raise FileNotFoundError(f"Missing sitemap.xml: {sitemap_path}")
+    home_html = (public_dir / "index.html").read_text(encoding="utf-8")
+
+    root = ET.fromstring(sitemap_path.read_text(encoding="utf-8"))
+    ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+    locs = [el.text.strip() for el in root.findall(".//s:loc", ns) if el.text]
+    if not locs:
+        raise ValueError("sitemap.xml contains zero <loc> entries.")
+
+    canonical_re = re.compile(r'<link\s+rel=["\']canonical["\']\s+href=["\']([^"\']+)["\']', re.I)
+
+    for loc in locs:
+        if not loc.startswith(site_url):
+            raise ValueError(f"Unexpected sitemap origin in {loc}")
+        rel = loc[len(site_url):]
+        if rel == "/":
+            target = public_dir / "index.html"
+        elif rel.endswith("/"):
+            target = public_dir / rel.lstrip("/") / "index.html"
+        elif re.fullmatch(r"/mp/\d+", rel):
+            target = public_dir / rel.lstrip("/") / "index.html"
+        else:
+            target = public_dir / rel.lstrip("/")
+
+        if not target.exists():
+            raise FileNotFoundError(f"Sitemap URL {loc} has no generated static file at {target}")
+
+        if target.suffix == ".html":
+            html = target.read_text(encoding="utf-8")
+            m = canonical_re.search(html)
+            if not m or m.group(1) != loc:
+                found = m.group(1) if m else "<missing>"
+                raise ValueError(f"Canonical mismatch for {loc}: found {found!r} in {target}")
+            if rel != "/" and html == home_html:
+                raise ValueError(f"Static file {target} for {loc} is identical to homepage shell")
+
+    return len(locs)

@@ -32,7 +32,7 @@ from pipeline.expenses import aggregate_mp_expenses
 from pipeline.interests_analysis import analyze_member_interests
 from pipeline.og_cards import check_static_file_budget, generate_og_pngs
 from pipeline.peer_analysis import run_peer_comparison
-from pipeline.prerender import prerender_static_pages
+from pipeline.prerender import get_directory_urls, prerender_static_pages
 from pipeline.rss import write_all_mp_rss_feeds, write_global_and_party_rss_feeds
 from pipeline.seo import write_seo_files, write_seo_index
 from pipeline.sources import (
@@ -256,6 +256,7 @@ def run_pipeline(
             [m["member_id"] for m in mp_records],
             pub_dir,
             lastmod=retrieved_at,
+            extra_urls=get_directory_urls(mps_doc_for_export),
         )
         write_seo_index(mp_records, pub_dir)
         write_all_mp_rss_feeds(mp_records, pub_dir, generated_at=retrieved_at)

@@ -5,6 +5,7 @@ All records are matched strictly by official UK Parliament numeric Member ID and
 
 ## Site Navigation
 - [MP Directory](https://mpcheck.uk/): Search and filter all 650 sitting UK MPs by name, constituency, UK postcode, party, parliamentary role, or Westminster distance band.
+- [A–Z, Party & Distance-Band Directory](https://mpcheck.uk/directory/): Plain-link HTML directory of all sitting UK MPs.
 - [Compare Two MPs](https://mpcheck.uk/#compare): Side-by-side comparison of official IPSA multi-year spending, peer-group interquartile position, declared interests, and role context.
 - [Methodology & Verification Rules](https://mpcheck.uk/methodology.html): Full peer-group thresholds, quartile math, budget separation, exclusion rules, and verification checks.
 - [Contact & Right-of-Reply](https://mpcheck.uk/#contact): Report data corrections, IPSA repayments, or right-of-reply notes.
@@ -34,7 +35,7 @@ curl -s "https://mpcheck.uk/mp/1427/feed.xml?format=xml"
 - [All 650 MPs Full Dataset](https://mpcheck.uk/data/mps.json): Full dataset with multi-year IPSA summaries, peer-group percentiles, Register of Interests items, and parliamentary activity summaries.
 - [Methodology & Reconciliation Metadata](https://mpcheck.uk/data/methodology.json): Committed config thresholds, peer-band statistics, IPSA totalSpend reconciliation, and pilot validation results.
 - [Global RSS 2.0 Feed](https://mpcheck.uk/feed.xml): Monthly sync updates and recent Register of Financial Interests declarations across all 650 MPs.
-- [Sitemap](https://mpcheck.uk/sitemap.xml): Canonical URLs for the homepage, methodology page, global feed, and all 650 `/mp/{member_id}` profiles.
+- [Sitemap](https://mpcheck.uk/sitemap.xml): Canonical URLs for the homepage, methodology page, directory pages, global feed, and all 650 `/mp/{member_id}` profiles.
 
 ## Official Licences & Attribution
 - [Open Parliament Licence v3.0](https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/): UK Parliament Members, Interests, Commons Votes, Written Questions, Committees, and Contact APIs.

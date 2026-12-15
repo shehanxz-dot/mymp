@@ -70,7 +70,7 @@
     {
       "identifier": "urn:air:mpcheck:dataset:sitemap",
       "displayName": "MPCheckUK Sitemap",
-      "description": "Canonical URLs for the homepage, methodology page, global feed, and all 650 sitting House of Commons MPs.",
+      "description": "Canonical URLs for the homepage, methodology page, directory pages, global feed, and all 650 sitting House of Commons MPs.",
       "type": "dataset",
       "url": "https://mpcheck.uk/sitemap.xml",
       "mediaType": "application/xml",

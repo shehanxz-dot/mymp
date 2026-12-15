@@ -76,6 +76,7 @@
 
       <nav class="main-nav" aria-label="Primary navigation">
         <a href="/" class="nav-btn">Browse MPs</a>
+        <a href="/directory/" class="nav-btn">Directory</a>
         <a href="/#compare" class="nav-btn">Compare MPs</a>
         <a href="/methodology.html" class="nav-btn" aria-current="page">Methodology</a>
         <a href="/#about-methodology" class="nav-btn">About &amp; FAQ</a>
@@ -169,6 +170,9 @@
       <p>
         <strong>Update schedule &amp; verification:</strong> Data refreshes run automatically once a month on the <strong>1st of the month at 04:00 UTC</strong> via a scheduled automated workflow. Before any update is published, automated checks verify all 650 Member IDs, reconcile summed IPSA claim lines to within &pound;0.01 against official annual totals, validate a 50-MP stratified pilot sample, and run unit tests.
       </p>
+      <p>
+        <strong>Privacy &amp; third-party requests:</strong> MPCheckUK uses <strong>no cookies, no analytics, no ads, and no trackers</strong> (including no Cloudflare Web Analytics beacon). MP portrait photos load directly from UK Parliament's servers (<code>members-api.parliament.uk</code>) and typography loads from Google Fonts (<code>fonts.googleapis.com</code>).
+      </p>
 
       <h3>Official IPSA Total Spend Reconciliation</h3>
       <div class="table-wrap">
@@ -203,13 +207,13 @@
       <p>
         Human-readable URLs such as <code>/mp/andy-burnham</code> and <code>/constituency/makerfield</code> issue permanent <code>301</code> redirects to canonical <code>/mp/&#123;member_id&#125;</code> profile pages.
       </p>
-      <pre class="api-examples-pre"><code># 1. All 650 sitting MPs index
+      <pre class="api-examples-pre"><code># 1. All sitting MPs index (650 MPs)
 curl -s https://mpcheck.uk/api/v1/mps.json
 
 # 2. Single MP snapshot by numeric Parliament Member ID
 curl -s https://mpcheck.uk/api/v1/mp/1427.json
 
-# 3. Global RSS 2.0 feed across all 650 MPs
+# 3. Global RSS 2.0 feed across all sitting MPs
 curl -s https://mpcheck.uk/feed.xml
 
 # 4. Major-party RSS 2.0 feed

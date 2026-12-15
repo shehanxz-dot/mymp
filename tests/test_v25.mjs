@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { spawn } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import test from "node:test";
@@ -403,14 +404,14 @@ test("v2.6 Worker routing: slugs, precedence, API headers, global/party feeds, a
     },
   };
 
-  // 1. Slug redirects drop query string & unknown slugs return 404
+  // 1. Slug redirects preserve query string & unknown slugs return 404
   const rName = await worker.fetch(new Request("https://mpcheck.uk/mp/andy-burnham?utm=test"), mockEnv);
   assert.equal(rName.status, 301);
-  assert.equal(rName.headers.get("Location"), "https://mpcheck.uk/mp/1427");
+  assert.equal(rName.headers.get("Location"), "https://mpcheck.uk/mp/1427?utm=test");
 
-  const rConst = await worker.fetch(new Request("https://mpcheck.uk/constituency/Makerfield"), mockEnv);
+  const rConst = await worker.fetch(new Request("https://mpcheck.uk/constituency/Makerfield?utm=test"), mockEnv);
   assert.equal(rConst.status, 301);
-  assert.equal(rConst.headers.get("Location"), "https://mpcheck.uk/mp/1427");
+  assert.equal(rConst.headers.get("Location"), "https://mpcheck.uk/mp/1427?utm=test");
 
   const rUnknown = await worker.fetch(new Request("https://mpcheck.uk/mp/nonexistent-mp"), mockEnv);
   assert.equal(rUnknown.status, 404);
@@ -427,12 +428,23 @@ test("v2.6 Worker routing: slugs, precedence, API headers, global/party feeds, a
   assert.equal(rOg.status, 200);
   assert.equal(rOg.headers.get("Content-Type"), "image/png");
 
-  // 3. /api/v1/ CORS & security headers
+  // 3. /api/v1/ CORS, security headers, and strict 404s even when ASSETS falls back to SPA HTML
   const rApi = await worker.fetch(new Request("https://mpcheck.uk/api/v1/mps.json"), mockEnv);
   assert.equal(rApi.status, 200);
   assert.equal(rApi.headers.get("Access-Control-Allow-Origin"), "*");
   assert.equal(rApi.headers.get("Content-Type"), "application/json; charset=utf-8");
   assert.equal(rApi.headers.get("X-Content-Type-Options"), "nosniff");
+
+  const rApiMissing = await worker.fetch(new Request("https://mpcheck.uk/api/v1/nonexistent.json"), mockEnv);
+  assert.equal(rApiMissing.status, 404);
+  assert.equal(rApiMissing.headers.get("Content-Type"), "application/json; charset=utf-8");
+
+  const rApiRoot = await worker.fetch(new Request("https://mpcheck.uk/api/v1"), mockEnv);
+  assert.equal(rApiRoot.status, 404);
+  assert.equal(rApiRoot.headers.get("Content-Type"), "application/json; charset=utf-8");
+
+  const rApiUnknownMp = await worker.fetch(new Request("https://mpcheck.uk/api/v1/mp/999999.json"), mockEnv);
+  assert.equal(rApiUnknownMp.status, 404);
 
   // 4. Global & party feeds: browser HTML preview vs ?format=xml, unknown party -> 404
   const rGlobalHtml = await worker.fetch(
@@ -472,4 +484,307 @@ test("v2.6 SVG escaping & 1200x630 PNG rendering for O'Brien & <Co> \"Ltd\"", as
   assert.equal(res.width, 1200);
   assert.equal(res.height, 630);
   assert.equal(res.png.slice(0, 8).toString("hex"), "89504e470d0a1a0a");
+});
+
+test("v2.7 Profile hydration skips re-render on pre-rendered /mp/{id} and never double-escapes", async () => {
+  const trickyMp = {
+    member_id: 1427,
+    name: `Liam O'Brien & <Test>`,
+    party: "Labour",
+    constituency: "Makerfield & North",
+    distance_from_westminster_miles: 185,
+    thumbnail_url: "",
+    salary: { salary_year: "2025-26", base_salary_gbp: 91346, additional_salary_gbp: 0, is_standard_default: true },
+    edge_cases: { current_seat_start_date: "2024-07-04", eligible_for_peer_comparison: true },
+    comparison: {
+      comparison_category: "Within interquartile range",
+      assigned_band_label: "100–250 Miles",
+      primary_band_candidate: "100–250 Miles",
+      percentile_rank: 50,
+      peer_group_stats: { peer_count: 100, q25_gbp: 20000, median_gbp: 25000, q75_gbp: 30000, iqr_gbp: 10000, min_gbp: 5000, max_gbp: 45000, p90_gbp: 38000 },
+    },
+    expenses: {
+      primary_year: "2025-26",
+      primary_year_summary: { financial_year: "2025-26", discretionary_gbp: 25000, staffing_gbp: 180000, demand_led_gbp: 0, claim_count: 10, in_office: true, is_complete_year: true },
+      multi_year: [{ financial_year: "2025-26", discretionary_gbp: 25000, staffing_gbp: 180000, demand_led_gbp: 0, claim_count: 10, in_office: true, is_complete_year: true }],
+      one_off_drivers: [],
+    },
+    interests: { total_declared_gbp: 0, entry_count_counted: 0, register_period: "2024-26", items: [], late_registration_count: 0, rectified_count: 0 },
+    activity_summary: { divisions_participated: 100, eligible_divisions: 120, written_questions_total: 5, active_committee_count: 0 },
+    committee_memberships: [],
+    votes: [],
+    source_links: {
+      parliament_profile: "https://members.parliament.uk/member/1427",
+      financial_interests: "https://members.parliament.uk/member/1427/registeredinterests",
+      ipsa_publications: "https://www.theipsa.org.uk/",
+      open_parliament_licence: "https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/",
+    },
+  };
+
+  const renderedProfile = tpl.renderProfileBodyHtml(trickyMp, { generated_at: "2026-12-08T10:20:24Z", financial_years: ["2023-24", "2024-25", "2025-26", "2026-27"] }, {
+    allMps: [trickyMp],
+    majorPartySlugs: new Set(["labour"]),
+    isStaticPrerender: true,
+  });
+
+  const escapeCalls = [];
+  const spyTpl = Object.assign({}, tpl, {
+    escapeHtml(val) {
+      escapeCalls.push(String(val));
+      return tpl.escapeHtml(val);
+    },
+  });
+
+  const dom = createFakeDom(trickyMp);
+  const profContainer = dom.elements.get("profileContainer");
+  profContainer.innerHTML = renderedProfile.html;
+  const writesBefore = profContainer.innerWrites;
+  const htmlBefore = profContainer.innerHTML;
+  profContainer.setAttribute("data-prerendered-mp-id", "1427");
+
+  let domReadyCb = null;
+  const sandbox = {
+    window: {
+      location: { pathname: "/mp/1427", search: "", hash: "", href: "https://mpcheck.uk/mp/1427" },
+      addEventListener() {},
+      scrollTo() {},
+      matchMedia: () => ({ matches: false }),
+      history: { replaceState() {}, pushState() {} },
+      requestAnimationFrame: (fn) => fn(),
+    },
+    document: {
+      documentElement: { setAttribute() {}, getAttribute: () => "light" },
+      title: "",
+      addEventListener(ev, fn) {
+        if (ev === "DOMContentLoaded") domReadyCb = fn;
+      },
+      getElementById: (id) => dom.elements.get(id) || null,
+      querySelector: (sel) => {
+        if (sel === 'meta[name="description"]') return { setAttribute() {} };
+        return null;
+      },
+      querySelectorAll: () => [],
+    },
+    history: { replaceState() {}, pushState() {} },
+    localStorage: { getItem: () => null, setItem() {} },
+    MPCheckTemplates: spyTpl,
+    fetch: async (url) => {
+      if (String(url).includes("mps.json")) {
+        return {
+          ok: true,
+          status: 200,
+          json: async () => ({
+            metadata: { generated_at: "2026-12-08T10:20:24Z", financial_years: ["2023-24", "2024-25", "2025-26", "2026-27"], mp_count: 1 },
+            mps: [trickyMp],
+          }),
+        };
+      }
+      return { ok: true, status: 200, json: async () => ({}) };
+    },
+    URLSearchParams,
+    Intl,
+    Map,
+    Set,
+    console,
+    setTimeout,
+    clearTimeout,
+    requestAnimationFrame: (fn) => fn(),
+  };
+
+  const appCode = fs.readFileSync(path.join(ROOT, "public", "app.js"), "utf8");
+  vm.runInNewContext(appCode, sandbox);
+  await domReadyCb();
+
+  assert.equal(profContainer.innerWrites, writesBefore, "Hydration must not rewrite #profileContainer.innerHTML");
+  assert.equal(profContainer.innerHTML, htmlBefore);
+  assert.ok(!escapeCalls.some((arg) => arg.includes("&amp;") || arg.includes("&#39;")), "escapeHtml must not be called on pre-rendered DOM text");
+});
+
+test("v2.7 Worker routing: /directory, pre-rendered /mp/{id}, and all sitemap URLs return 200 & are indexable", async () => {
+  const workerMod = await import(`${pathToFileURL(path.join(ROOT, "src", "index.js")).href}?v27=1`);
+  const worker = workerMod.default;
+  const pubDir = path.join(ROOT, "public");
+
+  const mockEnv = {
+    ASSETS: {
+      fetch: async (req) => {
+        const u = new URL(req.url);
+        let rel = u.pathname === "/" ? "index.html" : u.pathname.replace(/^\/+/, "");
+        if (rel.endsWith("/")) rel += "index.html";
+        const filePath = path.join(pubDir, rel);
+        if (!fs.existsSync(filePath) || fs.statSync(filePath).isDirectory()) {
+          return new Response("Not Found", { status: 404, headers: { "Content-Type": "text/plain" } });
+        }
+        const ct = filePath.endsWith(".json")
+          ? "application/json; charset=utf-8"
+          : filePath.endsWith(".xml")
+            ? "application/xml; charset=utf-8"
+            : filePath.endsWith(".png")
+              ? "image/png"
+              : "text/html; charset=utf-8";
+        return new Response(fs.readFileSync(filePath), { status: 200, headers: { "Content-Type": ct } });
+      },
+    },
+  };
+
+  const rDirRedir = await worker.fetch(new Request("https://mpcheck.uk/directory"), mockEnv);
+  assert.equal(rDirRedir.status, 301);
+  assert.equal(rDirRedir.headers.get("Location"), "https://mpcheck.uk/directory/");
+
+  const rDirPartyIdxRedir = await worker.fetch(
+    new Request("https://mpcheck.uk/directory/party/labour/index.html?x=1"),
+    mockEnv
+  );
+  assert.equal(rDirPartyIdxRedir.status, 301);
+  assert.equal(rDirPartyIdxRedir.headers.get("Location"), "https://mpcheck.uk/directory/party/labour/?x=1");
+
+  const rDir = await worker.fetch(new Request("https://mpcheck.uk/directory/"), mockEnv);
+  assert.equal(rDir.status, 200);
+  const dirHtml = await rDir.text();
+  assert.ok(dirHtml.includes('href="/mp/1427"'));
+
+  const rPartyDir = await worker.fetch(new Request("https://mpcheck.uk/directory/party/labour/"), mockEnv);
+  assert.equal(rPartyDir.status, 200);
+  const partyHtml = await rPartyDir.text();
+  assert.ok(partyHtml.includes('<link rel="canonical" href="https://mpcheck.uk/directory/party/labour/"'));
+
+  const rBandDir = await worker.fetch(new Request("https://mpcheck.uk/directory/band/london/"), mockEnv);
+  assert.equal(rBandDir.status, 200);
+  const bandHtml = await rBandDir.text();
+  assert.ok(bandHtml.includes('<link rel="canonical" href="https://mpcheck.uk/directory/band/london/"'));
+
+  const rMpSlash = await worker.fetch(new Request("https://mpcheck.uk/mp/1427/?ref=test"), mockEnv);
+  assert.equal(rMpSlash.status, 301);
+  assert.equal(rMpSlash.headers.get("Location"), "https://mpcheck.uk/mp/1427?ref=test");
+
+  const rMpIndex = await worker.fetch(new Request("https://mpcheck.uk/mp/1427/index.html?ref=test"), mockEnv);
+  assert.equal(rMpIndex.status, 301);
+  assert.equal(rMpIndex.headers.get("Location"), "https://mpcheck.uk/mp/1427?ref=test");
+
+  const rMp = await worker.fetch(new Request("https://mpcheck.uk/mp/1427"), mockEnv);
+  assert.equal(rMp.status, 200);
+  const mpHtml = await rMp.text();
+  assert.ok(mpHtml.includes('id="sec-mp-contact"'));
+  assert.ok(mpHtml.includes('id="profileComparisonSummary"'));
+
+  const homeBody = fs.readFileSync(path.join(pubDir, "index.html"), "utf8");
+
+  // Verify every URL in sitemap.xml returns 200, self-referencing canonical, non-homepage body, and is indexable
+  const sitemapXml = fs.readFileSync(path.join(pubDir, "sitemap.xml"), "utf8");
+  const urls = Array.from(sitemapXml.matchAll(/<loc>(.*?)<\/loc>/g)).map((m) => m[1]);
+  assert.equal(urls.length, 668);
+  for (const u of urls) {
+    const isXml = u.endsWith(".xml");
+    const resp = await worker.fetch(
+      new Request(u, { headers: { Accept: isXml ? "application/rss+xml" : "text/html" } }),
+      mockEnv
+    );
+    assert.equal(resp.status, 200, `Expected 200 for sitemap URL ${u}`);
+    const xRobots = (resp.headers.get("X-Robots-Tag") || "").toLowerCase();
+    assert.ok(!xRobots.includes("noindex"), `Unexpected noindex header on ${u}`);
+    if (!isXml && (resp.headers.get("Content-Type") || "").includes("text/html")) {
+      const body = await resp.text();
+      assert.ok(!/<meta[^>]+name=["']robots["'][^>]*noindex/i.test(body), `Unexpected noindex meta on ${u}`);
+      const canMatch = body.match(/<link\s+rel=["']canonical["']\s+href=["']([^"']+)["']/i);
+      assert.equal(canMatch?.[1], u, `Canonical mismatch on ${u}`);
+      if (new URL(u).pathname !== "/") {
+        assert.notEqual(body, homeBody, `Sitemap URL ${u} returned homepage shell`);
+      }
+    }
+  }
+});
+
+function findWranglerCli() {
+  const localAppData = process.env.LOCALAPPDATA || "";
+  const npxCache = path.join(localAppData, "npm-cache", "_npx");
+  if (fs.existsSync(npxCache)) {
+    for (const entry of fs.readdirSync(npxCache)) {
+      const candidate = path.join(npxCache, entry, "node_modules", "wrangler", "bin", "wrangler.js");
+      if (fs.existsSync(candidate)) return candidate;
+    }
+  }
+  return null;
+}
+
+test("v2.7.1 Wrangler local dev production-assets integration test", { timeout: 60000 }, async (t) => {
+  const wranglerJs = findWranglerCli();
+  if (!wranglerJs) {
+    t.skip("wrangler CLI not found in local npx cache");
+    return;
+  }
+
+  const port = 18787 + Math.floor(Math.random() * 1000);
+  const baseUrl = `http://127.0.0.1:${port}`;
+  const proc = spawn(
+    process.execPath,
+    [wranglerJs, "dev", "--local", "--port", String(port), "--inspector-port", "0"],
+    { cwd: ROOT, stdio: ["ignore", "pipe", "pipe"] }
+  );
+
+  let logs = "";
+  proc.stdout.on("data", (d) => {
+    logs += d.toString();
+  });
+  proc.stderr.on("data", (d) => {
+    logs += d.toString();
+  });
+
+  try {
+    // Wait until local server responds
+    let ready = false;
+    for (let i = 0; i < 60; i += 1) {
+      if (proc.exitCode !== null) break;
+      try {
+        const probe = await fetch(`${baseUrl}/`, { redirect: "manual" });
+        if (probe.status === 200) {
+          ready = true;
+          break;
+        }
+      } catch {
+        // still starting
+      }
+      await new Promise((r) => setTimeout(r, 500));
+    }
+    assert.ok(ready, `wrangler dev failed to start:\n${logs}`);
+
+    const homeResp = await fetch(`${baseUrl}/`, { redirect: "manual" });
+    assert.equal(homeResp.status, 200);
+    const homeBody = await homeResp.text();
+
+    const dirRedir = await fetch(`${baseUrl}/directory`, { redirect: "manual" });
+    assert.equal(dirRedir.status, 301);
+    assert.equal(dirRedir.headers.get("location"), `${baseUrl}/directory/`);
+
+    for (const [p, expectedCanon] of [
+      ["/directory/", "https://mpcheck.uk/directory/"],
+      ["/directory/party/labour/", "https://mpcheck.uk/directory/party/labour/"],
+      ["/directory/band/london/", "https://mpcheck.uk/directory/band/london/"],
+      ["/mp/1427", "https://mpcheck.uk/mp/1427"],
+    ]) {
+      const resp = await fetch(`${baseUrl}${p}`, { redirect: "manual" });
+      assert.equal(resp.status, 200, `Expected 200 for ${p}`);
+      const html = await resp.text();
+      assert.notEqual(html, homeBody, `${p} must not return homepage shell`);
+      assert.ok(html.includes(`<link rel="canonical" href="${expectedCanon}"`), `Missing canonical ${expectedCanon} on ${p}`);
+      assert.equal((html.match(/<h1\b/g) || []).length, 1, `Expected single <h1> on ${p}`);
+    }
+
+    const mpSlash = await fetch(`${baseUrl}/mp/1427/?ref=test`, { redirect: "manual" });
+    assert.equal(mpSlash.status, 301);
+    assert.equal(mpSlash.headers.get("location"), `${baseUrl}/mp/1427?ref=test`);
+
+    const mpIdx = await fetch(`${baseUrl}/mp/1427/index.html?ref=test`, { redirect: "manual" });
+    assert.equal(mpIdx.status, 301);
+    assert.equal(mpIdx.headers.get("location"), `${baseUrl}/mp/1427?ref=test`);
+
+    const mpFeed = await fetch(`${baseUrl}/mp/1427/feed.xml?format=xml`, { redirect: "manual" });
+    assert.equal(mpFeed.status, 200);
+    assert.match(mpFeed.headers.get("content-type") || "", /application\/rss\+xml/);
+
+    const mpOg = await fetch(`${baseUrl}/mp/1427/og.png`, { redirect: "manual" });
+    assert.equal(mpOg.status, 200);
+    assert.equal(mpOg.headers.get("content-type"), "image/png");
+  } finally {
+    proc.kill("SIGTERM");
+  }
 });

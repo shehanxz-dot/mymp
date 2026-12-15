@@ -13,7 +13,7 @@ if str(ROOT_DIR) not in sys.path:
 from pipeline.api_export import write_v1_api_and_slugs
 from pipeline.og_cards import check_static_file_budget, generate_og_pngs
 from pipeline.prerender import prerender_static_pages
-from pipeline.seo import generate_from_existing_dataset
+from pipeline.seo import generate_from_existing_dataset, verify_sitemap_and_static_outputs
 
 
 def main() -> int:
@@ -29,11 +29,15 @@ def main() -> int:
     seo_stats = generate_from_existing_dataset(mps_path, public_dir)
     og_stats = generate_og_pngs(mps_doc, public_dir=public_dir)
     pre_stats = prerender_static_pages(public_dir=public_dir, mps_json_path=mps_path)
+    verified_urls = verify_sitemap_and_static_outputs(public_dir)
     budget = check_static_file_budget(public_dir)
 
     print(
-        f"Static build complete: sitemap_urls={seo_stats['urls']}, "
+        f"Static build complete: sitemap_urls={seo_stats['urls']} (verified={verified_urls}), "
         f"api_files={api_stats['api_files_written']}, "
+        f"mp_pages={pre_stats['mp_pages_written']} "
+        f"(avg={pre_stats['mp_page_avg_bytes']}B, max={pre_stats['mp_page_max_bytes']}B), "
+        f"directory_pages={pre_stats['directory_pages_written']}, "
         f"mp_rss={seo_stats['rss_feeds']}, party_rss={seo_stats['party_feeds']}, "
         f"og_rendered={og_stats['renderedCount']}, og_skipped={og_stats['skippedCount']}, "
         f"total_static_files={budget['total_files']}/{budget['ceiling']} ({budget['total_mb']} MiB), "

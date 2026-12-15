@@ -356,72 +356,12 @@ function renderRssHtmlPreview(xmlText, canonicalFeedUrl, fallbackProfileUrl = `$
 </html>`;
 }
 
-function formatGbpSimple(val) {
-  const n = Number(val);
-  if (!Number.isFinite(n)) return null;
-  return `£${n.toLocaleString("en-GB", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
-}
-
 async function getSeoIndex(env, origin) {
   if (cachedSeoIndex) return cachedSeoIndex;
   const resp = await env.ASSETS.fetch(new Request(`${origin}/data/seo-index.json`));
   if (!resp.ok) return null;
   cachedSeoIndex = await resp.json();
   return cachedSeoIndex;
-}
-
-function buildMpMeta(mid, mp) {
-  const canonicalUrl = `${SITE_ORIGIN}/mp/${mid}`;
-  const title = `${mp.n} (${mp.c}) — Expenses, Interests & Voting | MPCheckUK`;
-
-  const parts = [];
-  if (mp.in_off === false) {
-    parts.push("Recent entrant (not in office during 2025-26)");
-  } else if (mp.disc != null) {
-    const discStr = formatGbpSimple(mp.disc);
-    if (discStr) {
-      parts.push(`${discStr} 2025-26 discretionary IPSA expenses${mp.cat ? ` (${mp.cat})` : ""}`);
-    }
-  }
-  if (mp.int_n > 0) {
-    parts.push(`${mp.int_n} declared Register of Interests ${mp.int_n === 1 ? "entry" : "entries"}`);
-  }
-  if (mp.ve > 0 && mp.vp != null) {
-    parts.push(`${mp.vp}/${mp.ve} Commons divisions voted`);
-  }
-  const summaryTail = parts.length ? `: ${parts.join("; ")}.` : ".";
-  const description = `Official UK Parliament & IPSA profile for ${mp.n} (${mp.p}, ${mp.c})${summaryTail} Neutral reference under Open Parliament Licence v3.0.`;
-
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Person",
-        "@id": `${canonicalUrl}#person`,
-        name: mp.n,
-        jobTitle: "Member of Parliament",
-        description: `MP for ${mp.c} (${mp.p})`,
-        url: mp.web || canonicalUrl,
-        mainEntityOfPage: canonicalUrl,
-        ...(mp.em ? { email: mp.em } : {}),
-        ...(mp.tel ? { telephone: mp.tel } : {}),
-        ...(mp.img ? { image: mp.img } : {}),
-        memberOf: [
-          { "@type": "Organization", name: mp.p },
-          { "@type": "GovernmentOrganization", name: "House of Commons" },
-        ],
-      },
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "MPCheckUK", item: `${SITE_ORIGIN}/` },
-          { "@type": "ListItem", position: 2, name: `${mp.n} (${mp.c})`, item: canonicalUrl },
-        ],
-      },
-    ],
-  };
-
-  return { title, description, canonicalUrl, jsonLd };
 }
 
 async function serveRssFeedResponse(request, env, url, assetPath, canonicalFeedUrl, fallbackProfileUrl, fallbackTitle) {
@@ -468,12 +408,9 @@ export default {
     const url = new URL(request.url);
 
     // 1. Exact static and subresource routes first
-    if (url.pathname.startsWith("/api/v1/")) {
-      const method = request.method === "HEAD" ? "HEAD" : "GET";
-      const apiResp = await env.ASSETS.fetch(new Request(`${url.origin}${url.pathname}`, { method }));
-      const ct = apiResp.headers.get("Content-Type") || "";
-      if (!apiResp.ok || ct.includes("text/html")) {
-        return new Response(JSON.stringify({ error: "Not Found" }), {
+    if (url.pathname === "/api/v1" || url.pathname.startsWith("/api/v1/")) {
+      const json404 = () =>
+        new Response(JSON.stringify({ error: "Not Found" }), {
           status: 404,
           headers: {
             "Content-Type": "application/json; charset=utf-8",
@@ -481,6 +418,22 @@ export default {
             "X-Content-Type-Options": "nosniff",
           },
         });
+      const isIndexApi = url.pathname === "/api/v1/mps.json";
+      const mpApiMatch = url.pathname.match(/^\/api\/v1\/mp\/(\d+)\.json$/);
+      if (!isIndexApi && !mpApiMatch) {
+        return json404();
+      }
+      if (mpApiMatch) {
+        const seoIndex = await getSeoIndex(env, url.origin);
+        if (!seoIndex || !seoIndex[mpApiMatch[1]]) {
+          return json404();
+        }
+      }
+      const method = request.method === "HEAD" ? "HEAD" : "GET";
+      const apiResp = await env.ASSETS.fetch(new Request(`${url.origin}${url.pathname}`, { method }));
+      const ct = apiResp.headers.get("Content-Type") || "";
+      if (!apiResp.ok || ct.includes("text/html")) {
+        return json404();
       }
       return new Response(method === "HEAD" ? null : apiResp.body, {
         status: 200,
@@ -613,8 +566,50 @@ export default {
       return new Response(method === "HEAD" ? null : methResp.body, { status: 200, headers });
     }
 
-    // 2. Numeric /mp/{id} handling (strict 404 for unknown numeric Member IDs)
-    const mpNumericMatch = url.pathname.match(/^\/mp\/(\d+)\/?$/);
+    if (url.pathname === "/directory" || url.pathname === "/directory/index.html") {
+      return Response.redirect(`${url.origin}/directory/${url.search}`, 301);
+    }
+
+    const dirBareOrHtmlMatch = url.pathname.match(/^\/directory\/(party|band)\/([a-z0-9-]+)(?:\/index\.html|\.html)?$/);
+    if (dirBareOrHtmlMatch) {
+      return Response.redirect(
+        `${url.origin}/directory/${dirBareOrHtmlMatch[1]}/${dirBareOrHtmlMatch[2]}/${url.search}`,
+        301
+      );
+    }
+
+    if (url.pathname === "/directory/" || /^\/directory\/(?:party|band)\/[a-z0-9-]+\/$/.test(url.pathname)) {
+      const method = request.method === "HEAD" ? "HEAD" : "GET";
+      const assetPath = `${url.pathname}index.html`;
+      const dirResp = await env.ASSETS.fetch(new Request(`${url.origin}${assetPath}`, { method }));
+      if (!dirResp.ok) {
+        return new Response("404 Not Found\n", {
+          status: 404,
+          headers: { "Content-Type": "text/plain; charset=utf-8" },
+        });
+      }
+      const headers = new Headers(dirResp.headers);
+      headers.set("Content-Type", "text/html; charset=utf-8");
+      headers.set("Cache-Control", "public, max-age=3600");
+      headers.set("X-Content-Type-Options", "nosniff");
+      headers.set("Referrer-Policy", "strict-origin-when-cross-origin");
+      return new Response(method === "HEAD" ? null : dirResp.body, { status: 200, headers });
+    }
+
+    if (url.pathname.startsWith("/directory/")) {
+      return new Response("404 Not Found\n", {
+        status: 404,
+        headers: { "Content-Type": "text/plain; charset=utf-8" },
+      });
+    }
+
+    // 2. Numeric /mp/{id} handling (301 variants first, strict 404 for unknown numeric Member IDs)
+    const mpVariantMatch = url.pathname.match(/^\/mp\/(\d+)(?:\/|\/index\.html)$/);
+    if (mpVariantMatch) {
+      return Response.redirect(`${url.origin}/mp/${mpVariantMatch[1]}${url.search}`, 301);
+    }
+
+    const mpNumericMatch = url.pathname.match(/^\/mp\/(\d+)$/);
     if (mpNumericMatch) {
       const mid = mpNumericMatch[1];
       const seoIndex = await getSeoIndex(env, url.origin);
@@ -626,83 +621,26 @@ export default {
         });
       }
 
-      const indexResp = await env.ASSETS.fetch(new Request(`${url.origin}/`, { method: "GET" }));
-      if (!indexResp.ok) {
-        return indexResp;
+      const method = request.method === "HEAD" ? "HEAD" : "GET";
+      const prerenderedResp = await env.ASSETS.fetch(
+        new Request(`${url.origin}/mp/${mid}/index.html`, { method })
+      );
+      if (prerenderedResp.ok && (prerenderedResp.headers.get("Content-Type") || "").includes("text/html")) {
+        const headers = new Headers(prerenderedResp.headers);
+        headers.set("Content-Type", "text/html; charset=utf-8");
+        headers.set("Cache-Control", "public, max-age=3600");
+        headers.set("X-Content-Type-Options", "nosniff");
+        headers.set("Referrer-Policy", "strict-origin-when-cross-origin");
+        return new Response(method === "HEAD" ? null : prerenderedResp.body, { status: 200, headers });
       }
 
-      const meta = buildMpMeta(mid, mp);
-      const feedUrl = `${SITE_ORIGIN}/mp/${mid}/feed.xml`;
-      const feedTitle = `${mp.n} — MPCheckUK Updates`;
-      const ogImageUrl = `${SITE_ORIGIN}/mp/${mid}/og.png`;
-      const ogImageAlt = `MPCheckUK summary card for ${mp.n}, MP for ${mp.c} (${mp.p})`;
-      const safeJsonLd = JSON.stringify(meta.jsonLd).replace(/</g, "\\u003c");
-      const injectedTags = [
-        `<link rel="canonical" href="${escapeAttr(meta.canonicalUrl)}" />`,
-        `<link rel="alternate" type="application/rss+xml" title="${escapeAttr(feedTitle)}" href="${escapeAttr(feedUrl)}" />`,
-        `<meta property="og:type" content="profile" />`,
-        `<meta property="og:site_name" content="MPCheckUK" />`,
-        `<meta property="og:title" content="${escapeAttr(meta.title)}" />`,
-        `<meta property="og:description" content="${escapeAttr(meta.description)}" />`,
-        `<meta property="og:url" content="${escapeAttr(meta.canonicalUrl)}" />`,
-        `<meta property="og:image" content="${escapeAttr(ogImageUrl)}" />`,
-        `<meta property="og:image:width" content="1200" />`,
-        `<meta property="og:image:height" content="630" />`,
-        `<meta property="og:image:alt" content="${escapeAttr(ogImageAlt)}" />`,
-        `<meta name="twitter:card" content="summary_large_image" />`,
-        `<meta name="twitter:title" content="${escapeAttr(meta.title)}" />`,
-        `<meta name="twitter:description" content="${escapeAttr(meta.description)}" />`,
-        `<meta name="twitter:image" content="${escapeAttr(ogImageUrl)}" />`,
-        `<script type="application/ld+json">${safeJsonLd}</script>`,
-      ].join("\n  ");
-
-      const headingText = `${mp.n} (${mp.c})`;
-      const subHeadingText = "MPCheckUK — Official UK Parliament & IPSA profile";
-
-      const rewritten = new HTMLRewriter()
-        .on("title", {
-          element(el) {
-            el.setInnerContent(escapeHtml(meta.title), { html: true });
-          },
-        })
-        .on('meta[name="description"]', {
-          element(el) {
-            el.setAttribute("content", meta.description);
-          },
-        })
-        .on('link[rel="canonical"]', {
-          element(el) {
-            el.remove();
-          },
-        })
-        .on("script#homeJsonLd", {
-          element(el) {
-            el.remove();
-          },
-        })
-        .on("head", {
-          element(el) {
-            el.append(`\n  ${injectedTags}\n`, { html: true });
-          },
-        })
-        .on("h1.brand-title", {
-          element(el) {
-            el.setInnerContent(headingText);
-          },
-        })
-        .on("p.brand-sub", {
-          element(el) {
-            el.setInnerContent(subHeadingText);
-          },
-        })
-        .transform(indexResp);
-
-      const headers = new Headers(rewritten.headers);
-      headers.set("Content-Type", "text/html; charset=utf-8");
-      return new Response(rewritten.body, { status: 200, headers });
+      return new Response("404 Not Found — Pre-rendered MP profile unavailable\n", {
+        status: 404,
+        headers: { "Content-Type": "text/plain; charset=utf-8" },
+      });
     }
 
-    // 3. Non-numeric /mp/{slug} and /constituency/{slug} 301 redirects (drop query string)
+    // 3. Non-numeric /mp/{slug} and /constituency/{slug} 301 redirects (preserve query string)
     const mpSlugMatch = url.pathname.match(/^\/mp\/([^/]+)\/?$/);
     if (mpSlugMatch) {
       let normSlug = "";
@@ -713,7 +651,7 @@ export default {
       }
       const targetId = normSlug ? slugMap.mp_slugs?.[normSlug] : null;
       if (targetId) {
-        return Response.redirect(`${url.origin}/mp/${targetId}`, 301);
+        return Response.redirect(`${url.origin}/mp/${targetId}${url.search}`, 301);
       }
       return new Response("404 Not Found — Unknown MP\n", {
         status: 404,
@@ -731,7 +669,7 @@ export default {
       }
       const targetId = normConst ? slugMap.constituency_slugs?.[normConst] : null;
       if (targetId) {
-        return Response.redirect(`${url.origin}/mp/${targetId}`, 301);
+        return Response.redirect(`${url.origin}/mp/${targetId}${url.search}`, 301);
       }
       return new Response("404 Not Found — Unknown Constituency\n", {
         status: 404,
@@ -740,6 +678,6 @@ export default {
     }
 
     // 4. Existing fallbacks
-    return env.ASSETS.fetch(new Request(`${url.origin}/`, { method: "GET" }));
+    return env.ASSETS.fetch(new Request(`${url.origin}/index.html`, { method: "GET" }));
   },
 };

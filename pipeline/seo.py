@@ -8,7 +8,7 @@ from pathlib import Path
 from typing import Any
 from xml.sax.saxutils import escape
 
-from .rss import write_all_mp_rss_feeds
+from .rss import write_all_mp_rss_feeds, write_global_and_party_rss_feeds
 
 SITE_URL = "https://mpcheck.uk"
 
@@ -30,7 +30,7 @@ def write_seo_files(
     )
 
     urls = (
-        [f"{site_url}/", f"{site_url}/methodology.html"]
+        [f"{site_url}/", f"{site_url}/methodology.html", f"{site_url}/feed.xml"]
         + [f"{site_url}/mp/{int(mid)}" for mid in sorted(set(member_ids))]
     )
     body = "\n".join(
@@ -94,8 +94,10 @@ def generate_from_existing_dataset(mps_json_path: Path, public_dir: Path) -> dic
     write_seo_files(ids, public_dir, lastmod=gen_at)
     seo_idx = write_seo_index(mps, public_dir)
     rss_stats = write_all_mp_rss_feeds(mps, public_dir, generated_at=gen_at)
+    gp_stats = write_global_and_party_rss_feeds(doc, public_dir)
     return {
-        "urls": len(ids) + 2,
+        "urls": len(ids) + 3,
         "seo_index_bytes": seo_idx.stat().st_size,
         "rss_feeds": rss_stats["feeds_written"],
+        "party_feeds": gp_stats["party_feeds"],
     }

@@ -1714,6 +1714,19 @@ select {
   font-weight: 700;
 }
 
+.api-examples-pre {
+  margin: 0.85rem 0 0;
+  padding: 0.9rem 1rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface-muted);
+  border: 1px solid var(--border-subtle);
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  line-height: 1.55;
+  overflow-x: auto;
+  color: var(--text-primary);
+}
+
 .faq-list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

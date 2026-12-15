@@ -11,6 +11,7 @@ public/data/methodology.json.
 from __future__ import annotations
 
 import argparse
+import json
 import logging
 import sys
 from datetime import date, datetime, timezone
@@ -25,12 +26,14 @@ from pipeline.config import (
     DEFAULT_SNAPSHOTS_DIR,
     load_config,
 )
+from pipeline.api_export import write_v1_api_and_slugs
 from pipeline.emissions import estimate_mp_emissions
 from pipeline.expenses import aggregate_mp_expenses
 from pipeline.interests_analysis import analyze_member_interests
+from pipeline.og_cards import check_static_file_budget, generate_og_pngs
 from pipeline.peer_analysis import run_peer_comparison
 from pipeline.prerender import prerender_static_pages
-from pipeline.rss import write_all_mp_rss_feeds
+from pipeline.rss import write_all_mp_rss_feeds, write_global_and_party_rss_feeds
 from pipeline.seo import write_seo_files, write_seo_index
 from pipeline.sources import (
     SnapshotRecorder,
@@ -243,6 +246,12 @@ def run_pipeline(
     # SEO files are only written for the real public/ build (not temp test outputs)
     if Path(json_path) == Path(DEFAULT_JSON_PATH):
         pub_dir = Path(DEFAULT_JSON_PATH).parent.parent
+        mps_doc_for_export = json.loads(Path(saved_json).read_text(encoding="utf-8"))
+        write_v1_api_and_slugs(
+            mps_doc_for_export,
+            public_dir=pub_dir,
+            slug_map_out_path=Path(__file__).resolve().parent / "src" / "slug_map.json",
+        )
         write_seo_files(
             [m["member_id"] for m in mp_records],
             pub_dir,
@@ -250,7 +259,10 @@ def run_pipeline(
         )
         write_seo_index(mp_records, pub_dir)
         write_all_mp_rss_feeds(mp_records, pub_dir, generated_at=retrieved_at)
+        write_global_and_party_rss_feeds(mps_doc_for_export, pub_dir)
+        generate_og_pngs(mps_doc_for_export, public_dir=pub_dir)
         prerender_static_pages(public_dir=pub_dir, mps_json_path=saved_json, methodology_path=saved_meth)
+        check_static_file_budget(pub_dir)
     saved_meth = save_methodology_json(
         cfg=cfg,
         peer_summary=peer_summary,

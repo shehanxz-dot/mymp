@@ -6,7 +6,40 @@
     "url": "https://mpcheck.uk",
     "contact": "mailto:contact@mpcheck.uk"
   },
+  "documentation": {
+    "section": "Open Data API & Feeds",
+    "schedule": "Monthly on the 1st of the month at 04:00 UTC",
+    "license": "Open Parliament Licence v3.0",
+    "envelope_fields": [
+      "meta.source",
+      "meta.license",
+      "meta.api_version",
+      "meta.last_sync",
+      "meta.ipsa_period",
+      "data"
+    ],
+    "slug_redirects": {
+      "mp_profile": "301 redirect from /mp/{name-slug} to /mp/{member_id}",
+      "constituency": "301 redirect from /constituency/{constituency-slug} to /mp/{member_id}"
+    },
+    "curl_examples": [
+      "curl -s https://mpcheck.uk/api/v1/mps.json",
+      "curl -s https://mpcheck.uk/api/v1/mp/1427.json",
+      "curl -s https://mpcheck.uk/feed.xml",
+      "curl -s https://mpcheck.uk/party/labour/feed.xml",
+      "curl -s \"https://mpcheck.uk/mp/1427/feed.xml?format=xml\""
+    ]
+  },
   "entries": [
+    {
+      "identifier": "urn:air:mpcheck:api:v1:mps",
+      "displayName": "MPCheckUK Open Data API v1 (650 MPs Index)",
+      "description": "CORS-enabled lightweight JSON index of all 650 sitting UK MPs wrapped in the v1 envelope with snapshot-derived last_sync and ipsa_period.",
+      "type": "dataset",
+      "url": "https://mpcheck.uk/api/v1/mps.json",
+      "mediaType": "application/json",
+      "license": "https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/"
+    },
     {
       "identifier": "urn:air:mpcheck:dataset:mps-summary",
       "displayName": "MPCheckUK All 650 UK MPs Summary Dataset",
@@ -26,9 +59,18 @@
       "license": "https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/"
     },
     {
+      "identifier": "urn:air:mpcheck:feed:global",
+      "displayName": "MPCheckUK Global RSS 2.0 Feed",
+      "description": "RSS 2.0 XML feed of monthly dataset syncs and major Register of Financial Interests declarations across all 650 MPs.",
+      "type": "dataset",
+      "url": "https://mpcheck.uk/feed.xml",
+      "mediaType": "application/rss+xml",
+      "license": "https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/"
+    },
+    {
       "identifier": "urn:air:mpcheck:dataset:sitemap",
-      "displayName": "MPCheckUK 650 MP Profiles Sitemap",
-      "description": "Canonical /mp/{member_id} URLs for all 650 sitting House of Commons MPs.",
+      "displayName": "MPCheckUK Sitemap",
+      "description": "Canonical URLs for the homepage, methodology page, global feed, and all 650 sitting House of Commons MPs.",
       "type": "dataset",
       "url": "https://mpcheck.uk/sitemap.xml",
       "mediaType": "application/xml",

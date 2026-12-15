@@ -363,3 +363,113 @@ test("Worker routing: /methodology -> 301, /methodology.html -> 200 + headers, /
   const invalidFeed = await worker.fetch(new Request("https://mpcheck.uk/mp/invalid/feed.xml"), mockEnv);
   assert.equal(invalidFeed.status, 404);
 });
+
+test("v2.6 Worker routing: slugs, precedence, API headers, global/party feeds, and OG meta tags", async () => {
+  const workerMod = await import(pathToFileURL(path.join(ROOT, "src", "index.js")).href);
+  const worker = workerMod.default;
+  const sampleRss =
+    '<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Test Feed</title><link>https://mpcheck.uk/</link><description>Test</description><lastBuildDate>Tue, 08 Dec 2026 10:20:24 GMT</lastBuildDate><item><title>Item 1</title><link>https://mpcheck.uk/</link><guid isPermaLink="false">g1</guid><pubDate>Tue, 08 Dec 2026 10:20:24 GMT</pubDate><description>Desc</description></item></channel></rss>';
+
+  const mockEnv = {
+    ASSETS: {
+      async fetch(req) {
+        const u = new URL(req.url);
+        if (u.pathname === "/data/seo-index.json") {
+          return new Response(
+            JSON.stringify({ "1427": { n: "Andy Burnham", c: "Makerfield", p: "Labour" } }),
+            { status: 200, headers: { "Content-Type": "application/json" } }
+          );
+        }
+        if (u.pathname === "/api/v1/mps.json") {
+          return new Response('{"meta":{"api_version":"v1"},"data":{"count":650}}', {
+            status: 200,
+            headers: { "Content-Type": "application/json" },
+          });
+        }
+        if (u.pathname === "/mp/1427/og.png") {
+          return new Response(new Uint8Array([0x89, 0x50, 0x4e, 0x47]), {
+            status: 200,
+            headers: { "Content-Type": "image/png" },
+          });
+        }
+        if (u.pathname === "/mp/1427/feed.xml" || u.pathname === "/feed.xml" || u.pathname === "/party/labour/feed.xml") {
+          return new Response(sampleRss, { status: 200, headers: { "Content-Type": "application/xml" } });
+        }
+        return new Response("<html><head><title>MPCheckUK</title><meta name=\"description\" content=\"Base\" /></head><body><h1 class=\"brand-title\">MPCheckUK</h1><p class=\"brand-sub\">Sub</p></body></html>", {
+          status: 200,
+          headers: { "Content-Type": "text/html" },
+        });
+      },
+    },
+  };
+
+  // 1. Slug redirects drop query string & unknown slugs return 404
+  const rName = await worker.fetch(new Request("https://mpcheck.uk/mp/andy-burnham?utm=test"), mockEnv);
+  assert.equal(rName.status, 301);
+  assert.equal(rName.headers.get("Location"), "https://mpcheck.uk/mp/1427");
+
+  const rConst = await worker.fetch(new Request("https://mpcheck.uk/constituency/Makerfield"), mockEnv);
+  assert.equal(rConst.status, 301);
+  assert.equal(rConst.headers.get("Location"), "https://mpcheck.uk/mp/1427");
+
+  const rUnknown = await worker.fetch(new Request("https://mpcheck.uk/mp/nonexistent-mp"), mockEnv);
+  assert.equal(rUnknown.status, 404);
+
+  const rUnknownConst = await worker.fetch(new Request("https://mpcheck.uk/constituency/nonexistent-seat"), mockEnv);
+  assert.equal(rUnknownConst.status, 404);
+
+  // 2. Route precedence: subresources never caught by slug redirect or invalid-ID 404
+  const rMpFeed = await worker.fetch(new Request("https://mpcheck.uk/mp/1427/feed.xml"), mockEnv);
+  assert.equal(rMpFeed.status, 200);
+  assert.equal(rMpFeed.headers.get("Content-Type"), "application/rss+xml; charset=utf-8");
+
+  const rOg = await worker.fetch(new Request("https://mpcheck.uk/mp/1427/og.png"), mockEnv);
+  assert.equal(rOg.status, 200);
+  assert.equal(rOg.headers.get("Content-Type"), "image/png");
+
+  // 3. /api/v1/ CORS & security headers
+  const rApi = await worker.fetch(new Request("https://mpcheck.uk/api/v1/mps.json"), mockEnv);
+  assert.equal(rApi.status, 200);
+  assert.equal(rApi.headers.get("Access-Control-Allow-Origin"), "*");
+  assert.equal(rApi.headers.get("Content-Type"), "application/json; charset=utf-8");
+  assert.equal(rApi.headers.get("X-Content-Type-Options"), "nosniff");
+
+  // 4. Global & party feeds: browser HTML preview vs ?format=xml, unknown party -> 404
+  const rGlobalHtml = await worker.fetch(
+    new Request("https://mpcheck.uk/feed.xml", { headers: { Accept: "text/html" } }),
+    mockEnv
+  );
+  assert.equal(rGlobalHtml.status, 200);
+  assert.equal(rGlobalHtml.headers.get("Content-Type"), "text/html; charset=utf-8");
+
+  const rPartyXml = await worker.fetch(
+    new Request("https://mpcheck.uk/party/labour/feed.xml?format=xml", { headers: { Accept: "text/html" } }),
+    mockEnv
+  );
+  assert.equal(rPartyXml.status, 200);
+  assert.equal(rPartyXml.headers.get("Content-Type"), "application/rss+xml; charset=utf-8");
+
+  const rUnknownParty = await worker.fetch(new Request("https://mpcheck.uk/party/unknown-party/feed.xml"), mockEnv);
+  assert.equal(rUnknownParty.status, 404);
+});
+
+test("v2.6 SVG escaping & 1200x630 PNG rendering for O'Brien & <Co> \"Ltd\"", async () => {
+  const { buildOgSvg, renderCardPng } = await import(pathToFileURL(path.join(ROOT, "scripts", "render_og.mjs")).href);
+  const res = renderCardPng({
+    member_id: 9999,
+    name: `O'Brien & <Co> "Ltd"`,
+    constituency: "Montgomeryshire & Glyndŵr",
+    party: "Labour (Co-op)",
+    distance_band: "100–250 Miles",
+    comparison_category: "Within interquartile range",
+    discretionary_display: "£24,500.50",
+    discretionary_sub: "DISCRETIONARY (2025-26)",
+    interests_display: "£1,200.00",
+    staffing_display: "£198,000.00",
+    ipsa_period: "2023–27",
+  });
+  assert.ok(res.svg.includes("O&#39;Brien &amp; &lt;Co&gt; &quot;Ltd&quot;"));
+  assert.equal(res.width, 1200);
+  assert.equal(res.height, 630);
+  assert.equal(res.png.slice(0, 8).toString("hex"), "89504e470d0a1a0a");
+});

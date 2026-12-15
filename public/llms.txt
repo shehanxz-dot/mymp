@@ -6,14 +6,36 @@ All records are matched strictly by official UK Parliament numeric Member ID and
 ## Site Navigation
 - [MP Directory](https://mpcheck.uk/): Search and filter all 650 sitting UK MPs by name, constituency, UK postcode, party, parliamentary role, or Westminster distance band.
 - [Compare Two MPs](https://mpcheck.uk/#compare): Side-by-side comparison of official IPSA multi-year spending, peer-group interquartile position, declared interests, and role context.
-- [Data, Methodology & Public Changelog](https://mpcheck.uk/#methodology): Full peer-group thresholds, sensitivity checks, IPSA totalSpend reconciliation tables, and known limitations.
+- [Methodology & Verification Rules](https://mpcheck.uk/methodology.html): Full peer-group thresholds, quartile math, budget separation, exclusion rules, and verification checks.
 - [Contact & Right-of-Reply](https://mpcheck.uk/#contact): Report data corrections, IPSA repayments, or right-of-reply notes.
 
-## Public Machine-Readable Datasets (JSON)
-- [All 650 MPs Summary Dataset](https://mpcheck.uk/data/mps.json): Complete index of all 650 sitting MPs with salary, multi-year IPSA summaries, peer-group percentiles, Register of Interests totals, and parliamentary activity summaries.
+## Open Data API & Feeds
+Static, CORS-enabled JSON endpoints (`v1` envelope with `meta.source`, `meta.license`, `meta.api_version`, `meta.last_sync`, and `meta.ipsa_period`) and RSS 2.0 XML feeds. Data refreshes automatically on the 1st of each month at 04:00 UTC. Clean human-readable URLs (`/mp/{name-slug}` and `/constituency/{constituency-slug}`) issue 301 redirects to canonical `/mp/{member_id}` pages.
+
+```bash
+# All 650 sitting MPs index
+curl -s https://mpcheck.uk/api/v1/mps.json
+
+# Single MP snapshot by numeric Parliament Member ID
+curl -s https://mpcheck.uk/api/v1/mp/1427.json
+
+# Global RSS 2.0 feed (all 650 MPs)
+curl -s https://mpcheck.uk/feed.xml
+
+# Party RSS 2.0 feed (major parliamentary parties)
+curl -s https://mpcheck.uk/party/labour/feed.xml
+
+# Force raw RSS 2.0 XML in a browser or HTTP client
+curl -s "https://mpcheck.uk/mp/1427/feed.xml?format=xml"
+```
+
+## Public Machine-Readable Datasets (JSON & XML)
+- [Open Data API v1 Index](https://mpcheck.uk/api/v1/mps.json): Lightweight index of all 650 sitting MPs with Member ID, slugs, party, constituency, distance band, and headline totals.
+- [All 650 MPs Full Dataset](https://mpcheck.uk/data/mps.json): Full dataset with multi-year IPSA summaries, peer-group percentiles, Register of Interests items, and parliamentary activity summaries.
 - [Methodology & Reconciliation Metadata](https://mpcheck.uk/data/methodology.json): Committed config thresholds, peer-band statistics, IPSA totalSpend reconciliation, and pilot validation results.
-- [MP Profile Pages Pattern](https://mpcheck.uk/sitemap.xml): Canonical `/mp/{member_id}` profile URLs for all 650 MPs (individual itemized claims live at `/data/claims/{member_id}.json` and voting/questions/committees live at `/data/activity/{member_id}.json`).
+- [Global RSS 2.0 Feed](https://mpcheck.uk/feed.xml): Monthly sync updates and recent Register of Financial Interests declarations across all 650 MPs.
+- [Sitemap](https://mpcheck.uk/sitemap.xml): Canonical URLs for the homepage, methodology page, global feed, and all 650 `/mp/{member_id}` profiles.
 
 ## Official Licences & Attribution
-- [Open Parliament Licence v3.0](https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/): UK Parliament Members, Interests, Commons Votes, Written Questions, and Committees APIs.
+- [Open Parliament Licence v3.0](https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/): UK Parliament Members, Interests, Commons Votes, Written Questions, Committees, and Contact APIs.
 - [IPSA Annual Publications](https://www.theipsa.org.uk/mp-staffing-business-costs/annual-publications): Independent Parliamentary Standards Authority business costs and pay data.

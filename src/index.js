@@ -4,8 +4,20 @@
  * directly by Cloudflare Static Assets before this Worker runs.
  */
 
+import slugMap from "./slug_map.json" with { type: "json" };
+
 const SITE_ORIGIN = "https://mpcheck.uk";
 let cachedSeoIndex = null;
+
+function slugify(str) {
+  return String(str ?? "")
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/['\u2018\u2019`]/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
 
 function escapeAttr(val) {
   return String(val ?? "")
@@ -44,10 +56,7 @@ function safeHref(rawUrl, fallback = "https://mpcheck.uk/") {
   return fallback;
 }
 
-function renderRssHtmlPreview(xmlText, mid) {
-  const canonicalFeedUrl = `${SITE_ORIGIN}/mp/${mid}/feed.xml`;
-  const canonicalProfileUrl = `${SITE_ORIGIN}/mp/${mid}`;
-
+function renderRssHtmlPreview(xmlText, canonicalFeedUrl, fallbackProfileUrl = `${SITE_ORIGIN}/`, fallbackTitle = "MPCheckUK Updates") {
   // Strip <item> blocks first so channel-level tags don't match item children
   const itemBlocks = [];
   const channelOnly = xmlText.replace(/<item\b[^>]*>[\s\S]*?<\/item>/gi, (match) => {
@@ -55,9 +64,9 @@ function renderRssHtmlPreview(xmlText, mid) {
     return "";
   });
 
-  const channelTitle = extractXmlTag(channelOnly, "title") || `MP #${mid} — MPCheckUK Updates`;
+  const channelTitle = extractXmlTag(channelOnly, "title") || fallbackTitle;
   const channelDesc = extractXmlTag(channelOnly, "description");
-  const channelLink = safeHref(extractXmlTag(channelOnly, "link"), canonicalProfileUrl);
+  const channelLink = safeHref(extractXmlTag(channelOnly, "link"), fallbackProfileUrl);
   const lastBuildDate = extractXmlTag(channelOnly, "lastBuildDate");
   const copyright =
     extractXmlTag(channelOnly, "copyright") ||
@@ -66,7 +75,7 @@ function renderRssHtmlPreview(xmlText, mid) {
   const itemsHtml = itemBlocks
     .map((blk) => {
       const title = extractXmlTag(blk, "title") || "Official Update";
-      const link = safeHref(extractXmlTag(blk, "link"), canonicalProfileUrl);
+      const link = safeHref(extractXmlTag(blk, "link"), fallbackProfileUrl);
       const pubDate = extractXmlTag(blk, "pubDate");
       const category = extractXmlTag(blk, "category");
       const desc = extractXmlTag(blk, "description");
@@ -415,16 +424,178 @@ function buildMpMeta(mid, mp) {
   return { title, description, canonicalUrl, jsonLd };
 }
 
+async function serveRssFeedResponse(request, env, url, assetPath, canonicalFeedUrl, fallbackProfileUrl, fallbackTitle) {
+  const isHead = request.method === "HEAD";
+  const accept = request.headers.get("Accept") || "";
+  const formatParam = (url.searchParams.get("format") || "").toLowerCase();
+  const wantsHtmlPreview = accept.includes("text/html") && formatParam !== "xml";
+
+  const assetMethod = wantsHtmlPreview ? "GET" : isHead ? "HEAD" : "GET";
+  const feedResp = await env.ASSETS.fetch(new Request(`${url.origin}${assetPath}`, { method: assetMethod }));
+  const ct = feedResp.headers.get("Content-Type") || "";
+  if (!feedResp.ok || ct.includes("text/html")) {
+    return new Response("404 Not Found — RSS feed unavailable\n", {
+      status: 404,
+      headers: { "Content-Type": "text/plain; charset=utf-8" },
+    });
+  }
+
+  if (wantsHtmlPreview) {
+    const xmlText = isHead ? "" : await feedResp.text();
+    const htmlBody = isHead ? null : renderRssHtmlPreview(xmlText, canonicalFeedUrl, fallbackProfileUrl, fallbackTitle);
+    return new Response(htmlBody, {
+      status: 200,
+      headers: {
+        "Content-Type": "text/html; charset=utf-8",
+        "Cache-Control": "public, max-age=3600",
+        "Vary": "Accept",
+      },
+    });
+  }
+
+  return new Response(isHead ? null : feedResp.body, {
+    status: 200,
+    headers: {
+      "Content-Type": "application/rss+xml; charset=utf-8",
+      "Cache-Control": "public, max-age=3600",
+      "Vary": "Accept",
+    },
+  });
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
-    // 301 Redirect /methodology (and /methodology/) -> /methodology.html
+    // 1. Exact static and subresource routes first
+    if (url.pathname.startsWith("/api/v1/")) {
+      const method = request.method === "HEAD" ? "HEAD" : "GET";
+      const apiResp = await env.ASSETS.fetch(new Request(`${url.origin}${url.pathname}`, { method }));
+      const ct = apiResp.headers.get("Content-Type") || "";
+      if (!apiResp.ok || ct.includes("text/html")) {
+        return new Response(JSON.stringify({ error: "Not Found" }), {
+          status: 404,
+          headers: {
+            "Content-Type": "application/json; charset=utf-8",
+            "Access-Control-Allow-Origin": "*",
+            "X-Content-Type-Options": "nosniff",
+          },
+        });
+      }
+      return new Response(method === "HEAD" ? null : apiResp.body, {
+        status: 200,
+        headers: {
+          "Content-Type": "application/json; charset=utf-8",
+          "Access-Control-Allow-Origin": "*",
+          "X-Content-Type-Options": "nosniff",
+          "Cache-Control": "public, max-age=300, s-maxage=3600",
+        },
+      });
+    }
+
+    const mpFeedMatch = url.pathname.match(/^\/mp\/([^/]+)\/feed\.xml$/);
+    if (mpFeedMatch) {
+      const rawFeedId = mpFeedMatch[1];
+      if (!/^\d+$/.test(rawFeedId)) {
+        return new Response("404 Not Found — Invalid Parliament Member ID\n", {
+          status: 404,
+          headers: { "Content-Type": "text/plain; charset=utf-8" },
+        });
+      }
+      const seoIndex = await getSeoIndex(env, url.origin);
+      if (!seoIndex || !seoIndex[rawFeedId]) {
+        return new Response("404 Not Found — Unknown Parliament Member ID\n", {
+          status: 404,
+          headers: { "Content-Type": "text/plain; charset=utf-8" },
+        });
+      }
+      return serveRssFeedResponse(
+        request,
+        env,
+        url,
+        `/mp/${rawFeedId}/feed.xml`,
+        `${SITE_ORIGIN}/mp/${rawFeedId}/feed.xml`,
+        `${SITE_ORIGIN}/mp/${rawFeedId}`,
+        `MP #${rawFeedId} — MPCheckUK Updates`
+      );
+    }
+
+    const ogMatch = url.pathname.match(/^\/mp\/([^/]+)\/og\.png$/);
+    if (ogMatch) {
+      const rawOgId = ogMatch[1];
+      if (!/^\d+$/.test(rawOgId)) {
+        return new Response("404 Not Found — Invalid Parliament Member ID\n", {
+          status: 404,
+          headers: { "Content-Type": "text/plain; charset=utf-8" },
+        });
+      }
+      const seoIndex = await getSeoIndex(env, url.origin);
+      if (!seoIndex || !seoIndex[rawOgId]) {
+        return new Response("404 Not Found — Unknown Parliament Member ID\n", {
+          status: 404,
+          headers: { "Content-Type": "text/plain; charset=utf-8" },
+        });
+      }
+      const method = request.method === "HEAD" ? "HEAD" : "GET";
+      const ogResp = await env.ASSETS.fetch(new Request(`${url.origin}/mp/${rawOgId}/og.png`, { method }));
+      const ct = ogResp.headers.get("Content-Type") || "";
+      if (!ogResp.ok || ct.includes("text/html")) {
+        return new Response("404 Not Found — OG card unavailable\n", {
+          status: 404,
+          headers: { "Content-Type": "text/plain; charset=utf-8" },
+        });
+      }
+      return new Response(method === "HEAD" ? null : ogResp.body, {
+        status: 200,
+        headers: {
+          "Content-Type": "image/png",
+          "X-Content-Type-Options": "nosniff",
+          "Cache-Control": "public, max-age=86400, s-maxage=604800",
+        },
+      });
+    }
+
+    if (url.pathname === "/feed.xml") {
+      return serveRssFeedResponse(
+        request,
+        env,
+        url,
+        "/feed.xml",
+        `${SITE_ORIGIN}/feed.xml`,
+        `${SITE_ORIGIN}/`,
+        "MPCheckUK — All UK MPs Official Updates"
+      );
+    }
+
+    const partyFeedMatch = url.pathname.match(/^\/party\/([^/]+)\/feed\.xml$/);
+    if (partyFeedMatch) {
+      let normPartySlug = "";
+      try {
+        normPartySlug = slugify(decodeURIComponent(partyFeedMatch[1]));
+      } catch {
+        normPartySlug = "";
+      }
+      if (!normPartySlug || !slugMap.party_slugs?.[normPartySlug]) {
+        return new Response("404 Not Found — Unknown Parliamentary Party\n", {
+          status: 404,
+          headers: { "Content-Type": "text/plain; charset=utf-8" },
+        });
+      }
+      return serveRssFeedResponse(
+        request,
+        env,
+        url,
+        `/party/${normPartySlug}/feed.xml`,
+        `${SITE_ORIGIN}/party/${normPartySlug}/feed.xml`,
+        `${SITE_ORIGIN}/`,
+        `${slugMap.party_slugs[normPartySlug]} MPs — MPCheckUK Updates`
+      );
+    }
+
     if (url.pathname === "/methodology" || url.pathname === "/methodology/") {
       return Response.redirect(`${url.origin}/methodology.html`, 301);
     }
 
-    // Serve /methodology.html directly as a static asset with security & cache headers
     if (url.pathname === "/methodology.html") {
       const method = request.method === "HEAD" ? "HEAD" : "GET";
       const methResp = await env.ASSETS.fetch(new Request(`${url.origin}/methodology.html`, { method }));
@@ -442,140 +613,133 @@ export default {
       return new Response(method === "HEAD" ? null : methResp.body, { status: 200, headers });
     }
 
-    // Stateless Per-MP RSS 2.0 Feeds: /mp/{id}/feed.xml (with strict 404 on unknown/invalid Member IDs)
-    const feedMatch = url.pathname.match(/^\/mp\/([^/]+)\/feed\.xml$/);
-    if (feedMatch) {
-      const rawFeedId = feedMatch[1];
-      if (!/^\d+$/.test(rawFeedId)) {
-        return new Response("404 Not Found — Invalid Parliament Member ID\n", {
-          status: 404,
-          headers: { "Content-Type": "text/plain; charset=utf-8" },
-        });
-      }
+    // 2. Numeric /mp/{id} handling (strict 404 for unknown numeric Member IDs)
+    const mpNumericMatch = url.pathname.match(/^\/mp\/(\d+)\/?$/);
+    if (mpNumericMatch) {
+      const mid = mpNumericMatch[1];
       const seoIndex = await getSeoIndex(env, url.origin);
-      if (!seoIndex || !seoIndex[rawFeedId]) {
+      const mp = seoIndex ? seoIndex[mid] : null;
+      if (!mp) {
         return new Response("404 Not Found — Unknown Parliament Member ID\n", {
           status: 404,
           headers: { "Content-Type": "text/plain; charset=utf-8" },
         });
       }
-      const isHead = request.method === "HEAD";
-      const accept = request.headers.get("Accept") || "";
-      const formatParam = (url.searchParams.get("format") || "").toLowerCase();
-      const wantsHtmlPreview = accept.includes("text/html") && formatParam !== "xml";
 
-      // Fetch static feed.xml via GET when rendering HTML preview, or preserve HEAD for RSS readers
-      const assetMethod = wantsHtmlPreview ? "GET" : isHead ? "HEAD" : "GET";
-      const feedResp = await env.ASSETS.fetch(
-        new Request(`${url.origin}/mp/${rawFeedId}/feed.xml`, { method: assetMethod })
-      );
-      const ct = feedResp.headers.get("Content-Type") || "";
-      if (!feedResp.ok || ct.includes("text/html")) {
-        return new Response("404 Not Found — RSS feed unavailable\n", {
-          status: 404,
-          headers: { "Content-Type": "text/plain; charset=utf-8" },
-        });
+      const indexResp = await env.ASSETS.fetch(new Request(`${url.origin}/`, { method: "GET" }));
+      if (!indexResp.ok) {
+        return indexResp;
       }
 
-      if (wantsHtmlPreview) {
-        const xmlText = isHead ? "" : await feedResp.text();
-        const htmlBody = isHead ? null : renderRssHtmlPreview(xmlText, rawFeedId);
-        return new Response(htmlBody, {
-          status: 200,
-          headers: {
-            "Content-Type": "text/html; charset=utf-8",
-            "Cache-Control": "public, max-age=3600",
-            "Vary": "Accept",
+      const meta = buildMpMeta(mid, mp);
+      const feedUrl = `${SITE_ORIGIN}/mp/${mid}/feed.xml`;
+      const feedTitle = `${mp.n} — MPCheckUK Updates`;
+      const ogImageUrl = `${SITE_ORIGIN}/mp/${mid}/og.png`;
+      const ogImageAlt = `MPCheckUK summary card for ${mp.n}, MP for ${mp.c} (${mp.p})`;
+      const safeJsonLd = JSON.stringify(meta.jsonLd).replace(/</g, "\\u003c");
+      const injectedTags = [
+        `<link rel="canonical" href="${escapeAttr(meta.canonicalUrl)}" />`,
+        `<link rel="alternate" type="application/rss+xml" title="${escapeAttr(feedTitle)}" href="${escapeAttr(feedUrl)}" />`,
+        `<meta property="og:type" content="profile" />`,
+        `<meta property="og:site_name" content="MPCheckUK" />`,
+        `<meta property="og:title" content="${escapeAttr(meta.title)}" />`,
+        `<meta property="og:description" content="${escapeAttr(meta.description)}" />`,
+        `<meta property="og:url" content="${escapeAttr(meta.canonicalUrl)}" />`,
+        `<meta property="og:image" content="${escapeAttr(ogImageUrl)}" />`,
+        `<meta property="og:image:width" content="1200" />`,
+        `<meta property="og:image:height" content="630" />`,
+        `<meta property="og:image:alt" content="${escapeAttr(ogImageAlt)}" />`,
+        `<meta name="twitter:card" content="summary_large_image" />`,
+        `<meta name="twitter:title" content="${escapeAttr(meta.title)}" />`,
+        `<meta name="twitter:description" content="${escapeAttr(meta.description)}" />`,
+        `<meta name="twitter:image" content="${escapeAttr(ogImageUrl)}" />`,
+        `<script type="application/ld+json">${safeJsonLd}</script>`,
+      ].join("\n  ");
+
+      const headingText = `${mp.n} (${mp.c})`;
+      const subHeadingText = "MPCheckUK — Official UK Parliament & IPSA profile";
+
+      const rewritten = new HTMLRewriter()
+        .on("title", {
+          element(el) {
+            el.setInnerContent(escapeHtml(meta.title), { html: true });
           },
-        });
-      }
+        })
+        .on('meta[name="description"]', {
+          element(el) {
+            el.setAttribute("content", meta.description);
+          },
+        })
+        .on('link[rel="canonical"]', {
+          element(el) {
+            el.remove();
+          },
+        })
+        .on("script#homeJsonLd", {
+          element(el) {
+            el.remove();
+          },
+        })
+        .on("head", {
+          element(el) {
+            el.append(`\n  ${injectedTags}\n`, { html: true });
+          },
+        })
+        .on("h1.brand-title", {
+          element(el) {
+            el.setInnerContent(headingText);
+          },
+        })
+        .on("p.brand-sub", {
+          element(el) {
+            el.setInnerContent(subHeadingText);
+          },
+        })
+        .transform(indexResp);
 
-      return new Response(isHead ? null : feedResp.body, {
-        status: 200,
-        headers: {
-          "Content-Type": "application/rss+xml; charset=utf-8",
-          "Cache-Control": "public, max-age=3600",
-          "Vary": "Accept",
-        },
+      const headers = new Headers(rewritten.headers);
+      headers.set("Content-Type", "text/html; charset=utf-8");
+      return new Response(rewritten.body, { status: 200, headers });
+    }
+
+    // 3. Non-numeric /mp/{slug} and /constituency/{slug} 301 redirects (drop query string)
+    const mpSlugMatch = url.pathname.match(/^\/mp\/([^/]+)\/?$/);
+    if (mpSlugMatch) {
+      let normSlug = "";
+      try {
+        normSlug = slugify(decodeURIComponent(mpSlugMatch[1]));
+      } catch {
+        normSlug = "";
+      }
+      const targetId = normSlug ? slugMap.mp_slugs?.[normSlug] : null;
+      if (targetId) {
+        return Response.redirect(`${url.origin}/mp/${targetId}`, 301);
+      }
+      return new Response("404 Not Found — Unknown MP\n", {
+        status: 404,
+        headers: { "Content-Type": "text/plain; charset=utf-8" },
       });
     }
 
-    const mpMatch = url.pathname.match(/^\/mp\/(\d+)\/?$/);
-
-    // Fetch root HTML from static assets (requesting /index.html triggers a 307 redirect to /)
-    const indexResp = await env.ASSETS.fetch(new Request(`${url.origin}/`, { method: "GET" }));
-    if (!mpMatch || !indexResp.ok) {
-      return indexResp;
+    const constSlugMatch = url.pathname.match(/^\/constituency\/([^/]+)\/?$/);
+    if (constSlugMatch) {
+      let normConst = "";
+      try {
+        normConst = slugify(decodeURIComponent(constSlugMatch[1]));
+      } catch {
+        normConst = "";
+      }
+      const targetId = normConst ? slugMap.constituency_slugs?.[normConst] : null;
+      if (targetId) {
+        return Response.redirect(`${url.origin}/mp/${targetId}`, 301);
+      }
+      return new Response("404 Not Found — Unknown Constituency\n", {
+        status: 404,
+        headers: { "Content-Type": "text/plain; charset=utf-8" },
+      });
     }
 
-    const mid = mpMatch[1];
-    const seoIndex = await getSeoIndex(env, url.origin);
-    const mp = seoIndex ? seoIndex[mid] : null;
-    if (!mp) {
-      return indexResp;
-    }
-
-    const meta = buildMpMeta(mid, mp);
-    const feedUrl = `${SITE_ORIGIN}/mp/${mid}/feed.xml`;
-    const feedTitle = `${mp.n} — MPCheckUK Updates`;
-    const safeJsonLd = JSON.stringify(meta.jsonLd).replace(/</g, "\\u003c");
-    const injectedTags = [
-      `<link rel="canonical" href="${escapeAttr(meta.canonicalUrl)}" />`,
-      `<link rel="alternate" type="application/rss+xml" title="${escapeAttr(feedTitle)}" href="${escapeAttr(feedUrl)}" />`,
-      `<meta property="og:type" content="profile" />`,
-      `<meta property="og:site_name" content="MPCheckUK" />`,
-      `<meta property="og:title" content="${escapeAttr(meta.title)}" />`,
-      `<meta property="og:description" content="${escapeAttr(meta.description)}" />`,
-      `<meta property="og:url" content="${escapeAttr(meta.canonicalUrl)}" />`,
-      `<meta name="twitter:card" content="summary" />`,
-      `<meta name="twitter:title" content="${escapeAttr(meta.title)}" />`,
-      `<meta name="twitter:description" content="${escapeAttr(meta.description)}" />`,
-      `<script type="application/ld+json">${safeJsonLd}</script>`,
-    ].join("\n  ");
-
-    const headingText = `${mp.n} (${mp.c})`;
-    const subHeadingText = "MPCheckUK — Official UK Parliament & IPSA profile";
-
-    const rewritten = new HTMLRewriter()
-      .on("title", {
-        element(el) {
-          el.setInnerContent(escapeHtml(meta.title), { html: true });
-        },
-      })
-      .on('meta[name="description"]', {
-        element(el) {
-          el.setAttribute("content", meta.description);
-        },
-      })
-      .on('link[rel="canonical"]', {
-        element(el) {
-          el.remove();
-        },
-      })
-      .on("script#homeJsonLd", {
-        element(el) {
-          el.remove();
-        },
-      })
-      .on("head", {
-        element(el) {
-          el.append(`\n  ${injectedTags}\n`, { html: true });
-        },
-      })
-      .on("h1.brand-title", {
-        element(el) {
-          el.setInnerContent(headingText);
-        },
-      })
-      .on("p.brand-sub", {
-        element(el) {
-          el.setInnerContent(subHeadingText);
-        },
-      })
-      .transform(indexResp);
-
-    const headers = new Headers(rewritten.headers);
-    headers.set("Content-Type", "text/html; charset=utf-8");
-    return new Response(rewritten.body, { status: 200, headers });
+    // 4. Existing fallbacks
+    return env.ASSETS.fetch(new Request(`${url.origin}/`, { method: "GET" }));
   },
 };

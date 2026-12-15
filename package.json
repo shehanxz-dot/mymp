@@ -1,0 +1,28 @@
+{
+  "name": "mp-transparency-tracker",
+  "version": "1.0.0",
+  "description": "A neutral, reproducible, WCAG AA accessible civic reference tool for UK House of Commons MP expenses, parliamentary remuneration, registered financial interests, and division votes. Built with Python 3.12 standard library only (zero external `pip` dependencies) and a zero-build static frontend ready for Cloudflare Pages.",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shehanxz-dot/mymp.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/shehanxz-dot/mymp/issues"
+  },
+  "homepage": "https://github.com/shehanxz-dot/mymp#readme",
+  "devDependencies": {
+    "@fontsource/inter": "^5.3.2",
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}

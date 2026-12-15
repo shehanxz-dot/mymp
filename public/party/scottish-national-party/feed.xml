@@ -1,0 +1,333 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Scottish National Party MPs — MPCheckUK Updates</title>
+    <link>https://mpcheck.uk/</link>
+    <atom:link href="https://mpcheck.uk/party/scottish-national-party/feed.xml" rel="self" type="application/rss+xml" />
+    <description>Official UK Parliament &amp; IPSA transparency updates for sitting Scottish National Party MPs (8 members).</description>
+    <language>en-gb</language>
+    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
+    <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Scottish National Party MPs — Dataset Sync (2026-12-08, IPSA 2023–27)</title>
+      <link>https://mpcheck.uk/?party=Scottish National Party</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-sync-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 10:20:24 +0000</pubDate>
+      <category>Dataset Sync</category>
+      <description>Covers 8 sitting Scottish National Party MPs for IPSA period 2023–27.</description>
+    </item>
+    <item>
+      <title>Lara Bird voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-vote-5449-2523</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Lara Bird (Arbroath and Broughty Ferry) — Recorded position: No Vote Recorded.</description>
+    </item>
+    <item>
+      <title>Lara Bird voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-vote-5449-2522</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Lara Bird (Arbroath and Broughty Ferry) — Recorded position: No Vote Recorded.</description>
+    </item>
+    <item>
+      <title>Seamus Logan voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-vote-5280-2523</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Seamus Logan (Aberdeenshire North and Moray East) — Recorded position: No.</description>
+    </item>
+    <item>
+      <title>Seamus Logan voted Aye: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-vote-5280-2522</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Seamus Logan (Aberdeenshire North and Moray East) — Recorded position: Aye.</description>
+    </item>
+    <item>
+      <title>Graham Leadbitter voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-vote-5277-2523</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Graham Leadbitter (Moray West, Nairn and Strathspey) — Recorded position: No.</description>
+    </item>
+    <item>
+      <title>Graham Leadbitter voted Aye (Teller): Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-vote-5277-2522</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Graham Leadbitter (Moray West, Nairn and Strathspey) — Recorded position: Aye (Teller).</description>
+    </item>
+    <item>
+      <title>Dave Doogan voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-vote-4736-2523</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Dave Doogan (Angus and Perthshire Glens) — Recorded position: No.</description>
+    </item>
+    <item>
+      <title>Dave Doogan voted Aye: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-vote-4736-2522</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Dave Doogan (Angus and Perthshire Glens) — Recorded position: Aye.</description>
+    </item>
+    <item>
+      <title>Chris Law voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-vote-4403-2523</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Chris Law (Dundee Central) — Recorded position: No.</description>
+    </item>
+    <item>
+      <title>Chris Law voted Aye: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-vote-4403-2522</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Chris Law (Dundee Central) — Recorded position: Aye.</description>
+    </item>
+    <item>
+      <title>Brendan O&apos;Hara voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-vote-4371-2523</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Brendan O&apos;Hara (Argyll, Bute and South Lochaber) — Recorded position: No.</description>
+    </item>
+    <item>
+      <title>Brendan O&apos;Hara voted Aye (Teller): Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-vote-4371-2522</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Brendan O&apos;Hara (Argyll, Bute and South Lochaber) — Recorded position: Aye (Teller).</description>
+    </item>
+    <item>
+      <title>Kirsty Blackman voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-vote-4357-2523</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Kirsty Blackman (Aberdeen North) — Recorded position: No.</description>
+    </item>
+    <item>
+      <title>Kirsty Blackman voted Aye: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-vote-4357-2522</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Kirsty Blackman (Aberdeen North) — Recorded position: Aye.</description>
+    </item>
+    <item>
+      <title>Pete Wishart voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-vote-1440-2523</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Pete Wishart (Perth and Kinross-shire) — Recorded position: No.</description>
+    </item>
+    <item>
+      <title>Pete Wishart voted Aye: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-vote-1440-2522</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Pete Wishart (Perth and Kinross-shire) — Recorded position: Aye.</description>
+    </item>
+    <item>
+      <title>Lara Bird (Arbroath and Broughty Ferry): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/5449#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-interest-5449-17593</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Jordan between 24 October 2026 and 30 October 2026 (To attend a conference with Global Justice Now and Progressive International. To visit UNWRA refugee camps in Amman.)</description>
+    </item>
+    <item>
+      <title>Dave Doogan (Angus and Perthshire Glens): Gifts, benefits and hospitality from UK sources</title>
+      <link>https://mpcheck.uk/mp/4736#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-interest-4736-16903</guid>
+      <pubDate>Mon, 07 Sep 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £1,860.00 — Silverstone Circuit - £1,860.00 (two tickets for the Sprint Race at Silverstone, including hospitality)</description>
+    </item>
+    <item>
+      <title>Lara Bird (Arbroath and Broughty Ferry): Employment and earnings - Ongoing paid employment</title>
+      <link>https://mpcheck.uk/mp/5449#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-interest-5449-16312</guid>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £4,556.33 — Agreement - £4,556.33</description>
+    </item>
+    <item>
+      <title>Pete Wishart (Perth and Kinross-shire): Gifts, benefits and hospitality from UK sources</title>
+      <link>https://mpcheck.uk/mp/1440#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-interest-1440-15789</guid>
+      <pubDate>Wed, 24 Jun 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £984.00 — British Academy of Songwriters, Composers and Authors, trading as The Ivors Academy - £984.00 (The Ivors Academy provided a ticket and hospitality for the Ivor Novello Awards on 21 May 2026)</description>
+    </item>
+    <item>
+      <title>Chris Law (Dundee Central): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/4403#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-interest-4403-15785</guid>
+      <pubDate>Tue, 23 Jun 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to India between 24 May 2026 and 30 May 2026 (To visit Dharamshala, abode of His Holiness the Dalai Lama and seat of the Tibetan government-in-exile, to attend the inauguration of Sikyong Penpa Tsering and meet with representatives of the Central Tibetan Administration.)</description>
+    </item>
+    <item>
+      <title>Brendan O&apos;Hara (Argyll, Bute and South Lochaber): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/4371#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-interest-4371-15711</guid>
+      <pubDate>Mon, 22 Jun 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Germany between 03 June 2026 and 05 June 2026 (As chair of the APPG on Greenland I was invited by the Korber Stifung to attend their annual  Korber Policy Game in Neuhardenberg, Germany.   Along with politicians, security experts, diplomats and academics from the UK, Denmark/Greenland, Norway and Germany, we were there to discuss and scenario-plan a European response to a potential crisis in the Arctic.)</description>
+    </item>
+    <item>
+      <title>Kirsty Blackman (Aberdeen North): Miscellaneous</title>
+      <link>https://mpcheck.uk/mp/4357#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-interest-4357-15513</guid>
+      <pubDate>Sat, 20 Jun 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Member of Investment Systems Council for New Capital Consensus. This is an unpaid role.</description>
+    </item>
+    <item>
+      <title>Chris Law (Dundee Central): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/4403#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-interest-4403-14591</guid>
+      <pubDate>Fri, 20 Feb 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to India between 23 January 2026 and 26 January 2026 (To attend the Global Buddhist Summit)</description>
+    </item>
+    <item>
+      <title>Brendan O&apos;Hara (Argyll, Bute and South Lochaber): Gifts, benefits and hospitality from UK sources</title>
+      <link>https://mpcheck.uk/mp/4371#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-interest-4371-14518</guid>
+      <pubDate>Mon, 09 Feb 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £900.00 — Enersoft International Limited - £900.00 (Single ticket and matchday hospitality at Tottenham Hotspur v Borussia Dortmund)</description>
+    </item>
+    <item>
+      <title>Seamus Logan (Aberdeenshire North and Moray East): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/5280#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-interest-5280-14356</guid>
+      <pubDate>Mon, 19 Jan 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Ireland between 08 January 2026 and 11 January 2026 (Peace and Reconciliation Conference)</description>
+    </item>
+    <item>
+      <title>Brendan O&apos;Hara (Argyll, Bute and South Lochaber): Gifts, benefits and hospitality from UK sources</title>
+      <link>https://mpcheck.uk/mp/4371#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-interest-4371-14296</guid>
+      <pubDate>Thu, 08 Jan 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £625.00 — Enersoft International Ltd - £625.00 (Two tickets and hospitality for myself and a guest to attend the League Cup Final at Hampden Park)</description>
+    </item>
+    <item>
+      <title>Brendan O&apos;Hara (Argyll, Bute and South Lochaber): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/4371#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-interest-4371-14295</guid>
+      <pubDate>Thu, 08 Jan 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Thailand between 30 November 2025 and 06 December 2025 (The purpose of the trip was ascertain the progress for refugees, including a lack of recognised refugee status, limited access to adequate healthcare and education, and restrictions on free religious worship.)</description>
+    </item>
+    <item>
+      <title>Graham Leadbitter (Moray West, Nairn and Strathspey): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/5277#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-interest-5277-13887</guid>
+      <pubDate>Sun, 16 Nov 2025 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Switzerland between 05 November 2025 and 08 November 2025 (Cross Party MP delegation visit with focus on Switzerland’s rail and transport network and Vocational and Professional Education and Training (VPET) system.)</description>
+    </item>
+    <item>
+      <title>Graham Leadbitter (Moray West, Nairn and Strathspey): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/5277#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-interest-5277-13721</guid>
+      <pubDate>Sat, 01 Nov 2025 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Denmark between 23 October 2025 and 24 October 2025 (APPG visit to high-level meetings and site visits in Copenhagen cross-channel cooperation for decarbonising heat and energy.)</description>
+    </item>
+    <item>
+      <title>Chris Law (Dundee Central): Miscellaneous</title>
+      <link>https://mpcheck.uk/mp/4403#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-interest-4403-13190</guid>
+      <pubDate>Fri, 29 Aug 2025 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Non-executive Board Member of the Parliamentary Knowledge Schemes. This is an unpaid role.</description>
+    </item>
+    <item>
+      <title>Seamus Logan (Aberdeenshire North and Moray East): Miscellaneous</title>
+      <link>https://mpcheck.uk/mp/5280#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-interest-5280-6338</guid>
+      <pubDate>Tue, 16 Jul 2024 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Board Member, Fraserburgh South Links Sports Development Trust. This is an unpaid role.</description>
+    </item>
+    <item>
+      <title>Pete Wishart (Perth and Kinross-shire): Employment and earnings</title>
+      <link>https://mpcheck.uk/mp/1440#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-interest-1440-5020</guid>
+      <pubDate>Mon, 18 Mar 2024 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Ridge Records - Royalty payments - Ridge Records Limited</description>
+    </item>
+    <item>
+      <title>Chris Law (Dundee Central): Miscellaneous</title>
+      <link>https://mpcheck.uk/mp/4403#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-interest-4403-3496</guid>
+      <pubDate>Fri, 24 Nov 2023 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>A Member of the Executive Committee of the British Group of the Inter-Parliamentary Union. This is an unpaid role.</description>
+    </item>
+    <item>
+      <title>Brendan O&apos;Hara (Argyll, Bute and South Lochaber): Miscellaneous</title>
+      <link>https://mpcheck.uk/mp/4371#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-interest-4371-1615</guid>
+      <pubDate>Wed, 19 May 2021 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>A Director of the Westminster Foundation for Democracy. This is an unpaid role.</description>
+    </item>
+    <item>
+      <title>Dave Doogan (Angus and Perthshire Glens): Miscellaneous</title>
+      <link>https://mpcheck.uk/mp/4736#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-interest-4736-1422</guid>
+      <pubDate>Tue, 07 Jan 2020 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Councillor, Perth and Kinross Council from 1st January 2020. I receive no allowances for this role.</description>
+    </item>
+    <item>
+      <title>Chris Law (Dundee Central): Miscellaneous</title>
+      <link>https://mpcheck.uk/mp/4403#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-interest-4403-1842</guid>
+      <pubDate>Wed, 27 Feb 2019 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Unpaid director of CMAL Ltd, financial services company.</description>
+    </item>
+    <item>
+      <title>Brendan O&apos;Hara (Argyll, Bute and South Lochaber): Family members employed</title>
+      <link>https://mpcheck.uk/mp/4371#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-interest-4371-2732</guid>
+      <pubDate>Tue, 19 Jan 2016 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Catherine O&apos;Hara employed (Office Manager)</description>
+    </item>
+    <item>
+      <title>Brendan O&apos;Hara (Argyll, Bute and South Lochaber): Shareholdings</title>
+      <link>https://mpcheck.uk/mp/4371#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-interest-4371-2573</guid>
+      <pubDate>Mon, 11 Jan 2016 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Shares in Oh! Television (not trading)</description>
+    </item>
+  </channel>
+</rss>

@@ -361,6 +361,31 @@ def build_methodology_html(
         </table>
       </div>
     </section>
+
+    <section id="open-data-api" class="profile-section" aria-labelledby="meth-api">
+      <div class="section-kicker">6. Open Data &amp; Subscriptions</div>
+      <h2 id="meth-api">Open Data API &amp; Feeds</h2>
+      <p>
+        All public datasets are served as static, CORS-enabled JSON (<code>v1</code> envelope) and RSS 2.0 XML feeds, updated monthly on the <strong>1st of the month at 04:00 UTC</strong> under the <a href="https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/" target="_blank" rel="noopener noreferrer">Open Parliament Licence v3.0 &nearr;</a>. Every JSON response includes <code>meta.source</code>, <code>meta.license</code>, <code>meta.api_version</code>, <code>meta.last_sync</code>, and <code>meta.ipsa_period</code>.
+      </p>
+      <p>
+        Human-readable URLs such as <code>/mp/andy-burnham</code> and <code>/constituency/makerfield</code> issue permanent <code>301</code> redirects to canonical <code>/mp/&#123;member_id&#125;</code> profile pages.
+      </p>
+      <pre class="api-examples-pre"><code># 1. All 650 sitting MPs index
+curl -s https://mpcheck.uk/api/v1/mps.json
+
+# 2. Single MP snapshot by numeric Parliament Member ID
+curl -s https://mpcheck.uk/api/v1/mp/1427.json
+
+# 3. Global RSS 2.0 feed across all 650 MPs
+curl -s https://mpcheck.uk/feed.xml
+
+# 4. Major-party RSS 2.0 feed
+curl -s https://mpcheck.uk/party/labour/feed.xml
+
+# 5. Force raw RSS 2.0 XML instead of browser HTML preview
+curl -s &quot;https://mpcheck.uk/mp/1427/feed.xml?format=xml&quot;</code></pre>
+    </section>
   </main>
 
   <footer class="site-footer">

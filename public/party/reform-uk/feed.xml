@@ -1,0 +1,333 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Reform UK MPs — MPCheckUK Updates</title>
+    <link>https://mpcheck.uk/</link>
+    <atom:link href="https://mpcheck.uk/party/reform-uk/feed.xml" rel="self" type="application/rss+xml" />
+    <description>Official UK Parliament &amp; IPSA transparency updates for sitting Reform UK MPs (8 members).</description>
+    <language>en-gb</language>
+    <lastBuildDate>Tue, 08 Dec 2026 10:20:24 +0000</lastBuildDate>
+    <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
+    <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Reform UK MPs — Dataset Sync (2026-12-08, IPSA 2023–27)</title>
+      <link>https://mpcheck.uk/?party=Reform UK</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-sync-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 10:20:24 +0000</pubDate>
+      <category>Dataset Sync</category>
+      <description>Covers 8 sitting Reform UK MPs for IPSA period 2023–27.</description>
+    </item>
+    <item>
+      <title>Sarah Pochin voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-5403-2523</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Sarah Pochin (Runcorn and Helsby) — Recorded position: No Vote Recorded.</description>
+    </item>
+    <item>
+      <title>Sarah Pochin voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-5403-2522</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Sarah Pochin (Runcorn and Helsby) — Recorded position: No Vote Recorded.</description>
+    </item>
+    <item>
+      <title>Richard Tice voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-5161-2523</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Richard Tice (Boston and Skegness) — Recorded position: No.</description>
+    </item>
+    <item>
+      <title>Richard Tice voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-5161-2522</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Richard Tice (Boston and Skegness) — Recorded position: No.</description>
+    </item>
+    <item>
+      <title>Nigel Farage voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-5091-2523</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Nigel Farage (Clacton) — Recorded position: No Vote Recorded.</description>
+    </item>
+    <item>
+      <title>Nigel Farage voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-5091-2522</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Nigel Farage (Clacton) — Recorded position: No Vote Recorded.</description>
+    </item>
+    <item>
+      <title>Danny Kruger voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-4858-2523</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Danny Kruger (East Wiltshire) — Recorded position: No Vote Recorded.</description>
+    </item>
+    <item>
+      <title>Danny Kruger voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-4858-2522</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Danny Kruger (East Wiltshire) — Recorded position: No Vote Recorded.</description>
+    </item>
+    <item>
+      <title>Lee Anderson voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-4743-2523</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Lee Anderson (Ashfield) — Recorded position: No Vote Recorded.</description>
+    </item>
+    <item>
+      <title>Lee Anderson voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-4743-2522</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Lee Anderson (Ashfield) — Recorded position: No Vote Recorded.</description>
+    </item>
+    <item>
+      <title>Suella Braverman voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-4475-2523</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Suella Braverman (Fareham and Waterlooville) — Recorded position: No Vote Recorded.</description>
+    </item>
+    <item>
+      <title>Suella Braverman voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-4475-2522</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Suella Braverman (Fareham and Waterlooville) — Recorded position: No Vote Recorded.</description>
+    </item>
+    <item>
+      <title>Robert Jenrick voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-4320-2523</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Robert Jenrick (Newark) — Recorded position: No.</description>
+    </item>
+    <item>
+      <title>Robert Jenrick voted No Vote Recorded: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-4320-2522</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Robert Jenrick (Newark) — Recorded position: No Vote Recorded.</description>
+    </item>
+    <item>
+      <title>Andrew Rosindell voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2523</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-1447-2523</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Andrew Rosindell (Romford) — Recorded position: No.</description>
+    </item>
+    <item>
+      <title>Andrew Rosindell voted No: Restoration and Renewal of the Palace of Westminster Programme (Motion): Amendment (b)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2522</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-vote-1447-2522</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Andrew Rosindell (Romford) — Recorded position: No.</description>
+    </item>
+    <item>
+      <title>Sarah Pochin (Runcorn and Helsby): Donations and other support (including loans) for activities as an MP</title>
+      <link>https://mpcheck.uk/mp/5403#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-interest-5403-17567</guid>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £15,000.00 — David McNaughtan - £15,000.00 (To support the Parliamentary Office of Sarah Pochin MP)</description>
+    </item>
+    <item>
+      <title>Robert Jenrick (Newark): Donations and other support (including loans) for activities as an MP</title>
+      <link>https://mpcheck.uk/mp/4320#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-interest-4320-17469</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £160.00 — Simon A Richardson - £160.00 (To support my duties)</description>
+    </item>
+    <item>
+      <title>Suella Braverman (Fareham and Waterlooville): Employment and earnings - Ad hoc payments</title>
+      <link>https://mpcheck.uk/mp/4475#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-interest-4475-17443</guid>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £800.00 — Payment received on 09 October 2026 - £800.00</description>
+    </item>
+    <item>
+      <title>Suella Braverman (Fareham and Waterlooville): Employment and earnings - Ad hoc payments</title>
+      <link>https://mpcheck.uk/mp/4475#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-interest-4475-17383</guid>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £100,000.00 — Payment received on 14 October 2026 - £100,000.00</description>
+    </item>
+    <item>
+      <title>Nigel Farage (Clacton): Employment and earnings - Ad hoc payments</title>
+      <link>https://mpcheck.uk/mp/5091#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-interest-5091-17353</guid>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £50.75 — Payment received on 08 October 2026 - £50.75</description>
+    </item>
+    <item>
+      <title>Suella Braverman (Fareham and Waterlooville): Gifts, benefits and hospitality from UK sources</title>
+      <link>https://mpcheck.uk/mp/4475#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-interest-4475-17366</guid>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £6,990.85 — Prosperity Institute - £6,990.85 (Hosting an event to launch my book, including a panel discussion on policy matters, a drinks reception and book signing)</description>
+    </item>
+    <item>
+      <title>Andrew Rosindell (Romford): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/1447#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-interest-1447-17225</guid>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to India between 14 September 2026 and 20 September 2026 (To visit the Vantara animal reserve to discuss animal welfare and conservation issues.)</description>
+    </item>
+    <item>
+      <title>Andrew Rosindell (Romford): Donations and other support (including loans) for activities as an MP</title>
+      <link>https://mpcheck.uk/mp/1447#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-interest-1447-17118</guid>
+      <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £2,000.00 — Andrew Perloff - £2,000.00 (Sponsorship of community event.)</description>
+    </item>
+    <item>
+      <title>Robert Jenrick (Newark): Donations and other support (including loans) for activities as an MP</title>
+      <link>https://mpcheck.uk/mp/4320#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-interest-4320-17088</guid>
+      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £2,000.00 — Simon A Richardson - £2,000.00 (To support any duties.)</description>
+    </item>
+    <item>
+      <title>Andrew Rosindell (Romford): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/1447#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-interest-1447-17006</guid>
+      <pubDate>Sat, 19 Sep 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Gibraltar between 06 September 2026 and 11 September 2026 (Attending as part of an official parliamentary delegation for Gibraltar Day 2026 alongside meetings with various government officials.)</description>
+    </item>
+    <item>
+      <title>Andrew Rosindell (Romford): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/1447#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-interest-1447-17005</guid>
+      <pubDate>Sat, 19 Sep 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Cayman Islands between 22 August 2026 and 28 August 2026 (To attend the launch of The Caymanian Journal alongside meetings with government officials.)</description>
+    </item>
+    <item>
+      <title>Nigel Farage (Clacton): Employment and earnings - Ad hoc payments</title>
+      <link>https://mpcheck.uk/mp/5091#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-interest-5091-14765</guid>
+      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £116.20 — Payment received on 25 February 2026 - £116.20</description>
+    </item>
+    <item>
+      <title>Nigel Farage (Clacton): Employment and earnings - Ad hoc payments</title>
+      <link>https://mpcheck.uk/mp/5091#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-interest-5091-16950</guid>
+      <pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £289.51 — Payment received on 09 September 2026 - £289.51</description>
+    </item>
+    <item>
+      <title>Nigel Farage (Clacton): Employment and earnings - Ad hoc payments</title>
+      <link>https://mpcheck.uk/mp/5091#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-interest-5091-16948</guid>
+      <pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £1,161.58 — Payment received on 25 August 2026 - £1,161.58</description>
+    </item>
+    <item>
+      <title>Nigel Farage (Clacton): Employment and earnings - Ad hoc payments</title>
+      <link>https://mpcheck.uk/mp/5091#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-interest-5091-16947</guid>
+      <pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £129.36 — Payment received on 23 July 2026 - £129.36</description>
+    </item>
+    <item>
+      <title>Lee Anderson (Ashfield): Employment and earnings - Ad hoc payments</title>
+      <link>https://mpcheck.uk/mp/4743#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-interest-4743-16925</guid>
+      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £93.81 — Payment received on 19 August 2026 - £93.81</description>
+    </item>
+    <item>
+      <title>Lee Anderson (Ashfield): Employment and earnings - Ad hoc payments</title>
+      <link>https://mpcheck.uk/mp/4743#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-interest-4743-16924</guid>
+      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £211.51 — Payment received on 03 September 2026 - £211.51</description>
+    </item>
+    <item>
+      <title>Andrew Rosindell (Romford): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/1447#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-interest-1447-16829</guid>
+      <pubDate>Mon, 24 Aug 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Jersey between 14 August 2026 and 20 August 2026 (To meet with business leaders as well as serving and former members of the Jersey Government.)</description>
+    </item>
+    <item>
+      <title>Lee Anderson (Ashfield): Employment and earnings - Ad hoc payments</title>
+      <link>https://mpcheck.uk/mp/4743#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-interest-4743-16754</guid>
+      <pubDate>Thu, 13 Aug 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £184.62 — Payment received on 22 July 2026 - £184.62</description>
+    </item>
+    <item>
+      <title>Lee Anderson (Ashfield): Employment and earnings - Ad hoc payments</title>
+      <link>https://mpcheck.uk/mp/4743#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-interest-4743-16753</guid>
+      <pubDate>Thu, 13 Aug 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £189.69 — Payment received on 05 August 2026 - £189.69</description>
+    </item>
+    <item>
+      <title>Andrew Rosindell (Romford): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/1447#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-interest-1447-16550</guid>
+      <pubDate>Tue, 21 Jul 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Isle of Man between 03 July 2026 and 07 July 2026 (Visit to the Isle of Man to meet dignitaries and officials for Tynwald Day 2026.)</description>
+    </item>
+    <item>
+      <title>Danny Kruger (East Wiltshire): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/4858#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-interest-4858-16677</guid>
+      <pubDate>Fri, 03 Jul 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Italy between 08 July 2026 and 09 July 2026 (The purpose of my visit was to attend a day-long discussion of global affairs.)</description>
+    </item>
+    <item>
+      <title>Robert Jenrick (Newark): Donations and other support (including loans) for activities as an MP</title>
+      <link>https://mpcheck.uk/mp/4320#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-reform-uk-interest-4320-16077</guid>
+      <pubDate>Thu, 02 Jul 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £30,000.00 — Vikram Kumar - £30,000.00 (To support my activities as an MP)</description>
+    </item>
+  </channel>
+</rss>

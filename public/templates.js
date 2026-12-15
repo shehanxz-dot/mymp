@@ -19,6 +19,21 @@
       .replace(/'/g, "&#39;");
   }
 
+  /**
+   * Normalise a name, constituency, or party into a URL-safe slug:
+   * lowercase, strip diacritics, remove apostrophes, collapse any other
+   * non-alphanumeric run to a single hyphen, trim hyphens.
+   */
+  function slugify(str) {
+    return String(str ?? "")
+      .normalize("NFKD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase()
+      .replace(/['\u2018\u2019`]/g, "")
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "");
+  }
+
   function formatInt(n) {
     return Number(n || 0).toLocaleString("en-GB");
   }
@@ -376,6 +391,7 @@
 
   return {
     escapeHtml,
+    slugify,
     formatInt,
     formatGBP,
     formatOrdinal,

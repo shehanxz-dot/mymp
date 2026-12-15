@@ -6,6 +6,7 @@ import json
 import re
 import shutil
 import sqlite3
+import struct
 import tempfile
 import unittest
 import xml.etree.ElementTree as ET
@@ -14,10 +15,12 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 from fetch_data import run_pipeline
+from pipeline.api_export import build_slug_lookup, slugify, write_v1_api_and_slugs
 from pipeline.config import load_config
 from pipeline.emissions import estimate_mp_emissions
 from pipeline.expenses import aggregate_mp_expenses, classify_ipsa_budget_bucket
 from pipeline.interests_analysis import analyze_member_interests
+from pipeline.og_cards import MAX_STATIC_FILES_CEILING, check_static_file_budget
 from pipeline.peer_analysis import (
     compute_robust_group_stats,
     evaluate_edge_cases,
@@ -26,7 +29,7 @@ from pipeline.peer_analysis import (
     was_in_parliament_on_date,
 )
 from pipeline.prerender import prerender_static_pages
-from pipeline.rss import build_mp_rss_xml, escape_rss_text
+from pipeline.rss import build_global_rss_xml, build_mp_rss_xml, escape_rss_text
 from pipeline.sources import (
     normalize_constituency_name,
     normalize_contact_platform,
@@ -716,13 +719,157 @@ class PrerenderMethodologyAndSitemapV25Tests(unittest.TestCase):
             self.assertNotIn(forbidden, self.methodology_html.lower())
             self.assertNotIn(forbidden, self.index_html.lower())
 
-    def test_sitemap_has_652_urls_including_methodology(self) -> None:
+    def test_sitemap_has_653_urls_including_methodology_and_feed(self) -> None:
         root = ET.fromstring(self.sitemap_xml)
         ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
         locs = [el.text.strip() for el in root.findall(".//s:loc", ns)]
-        self.assertEqual(len(locs), 652)
+        self.assertEqual(len(locs), 653)
         self.assertIn("https://mpcheck.uk/", locs)
         self.assertIn("https://mpcheck.uk/methodology.html", locs)
+        self.assertIn("https://mpcheck.uk/feed.xml", locs)
+
+
+class ApiSlugsFeedsAndOgCardsV26Tests(unittest.TestCase):
+    def setUp(self) -> None:
+        self.root_dir = Path(__file__).resolve().parent.parent
+        self.public_dir = self.root_dir / "public"
+        self.mps_doc = json.loads((self.public_dir / "data" / "mps.json").read_text(encoding="utf-8"))
+
+    def test_v1_api_schema_determinism_and_headers(self) -> None:
+        api_dir = self.public_dir / "api" / "v1"
+        idx_path = api_dir / "mps.json"
+        self.assertTrue(idx_path.exists())
+        idx_doc = json.loads(idx_path.read_text(encoding="utf-8"))
+
+        meta = idx_doc["meta"]
+        self.assertEqual(meta["source"], "MPCheckUK (mpcheck.uk)")
+        self.assertEqual(meta["license"], "Open Parliament Licence v3.0")
+        self.assertEqual(meta["api_version"], "v1")
+        self.assertEqual(meta["last_sync"], self.mps_doc["metadata"]["generated_at"])
+        self.assertEqual(meta["ipsa_period"], "2023–27")
+
+        api_mps = idx_doc["data"]["mps"]
+        self.assertEqual(idx_doc["data"]["count"], 650)
+        self.assertEqual(len(api_mps), 650)
+
+        # Verify sorted by member_id and matching 650 individual files
+        ids = [m["member_id"] for m in api_mps]
+        self.assertEqual(ids, sorted(ids))
+        for item in api_mps:
+            mid = item["member_id"]
+            mp_file = api_dir / "mp" / f"{mid}.json"
+            self.assertTrue(mp_file.exists())
+            detail = json.loads(mp_file.read_text(encoding="utf-8"))
+            self.assertEqual(detail["meta"], meta)
+            d = detail["data"]
+            self.assertEqual(d["member_id"], mid)
+            self.assertEqual(d["name"], item["name"])
+            for ui_only in ("templated_summary", "thumbnail_url", "source_links"):
+                self.assertNotIn(ui_only, d)
+            self.assertNotIn("claims_file", d["expenses"])
+            self.assertNotIn("activity_file", d["activity_summary"])
+
+        # Determinism & metadata validation failure
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_pub = Path(tmp) / "pub"
+            write_v1_api_and_slugs(self.mps_doc, tmp_pub)
+            first_idx = (tmp_pub / "api" / "v1" / "mps.json").read_bytes()
+            first_mp = (tmp_pub / "api" / "v1" / "mp" / "1427.json").read_bytes()
+            write_v1_api_and_slugs(self.mps_doc, tmp_pub)
+            self.assertEqual(first_idx, (tmp_pub / "api" / "v1" / "mps.json").read_bytes())
+            self.assertEqual(first_mp, (tmp_pub / "api" / "v1" / "mp" / "1427.json").read_bytes())
+
+            with self.assertRaises(ValueError):
+                write_v1_api_and_slugs({"metadata": {}, "mps": self.mps_doc["mps"]}, tmp_pub)
+
+        headers_txt = (self.public_dir / "_headers").read_text(encoding="utf-8")
+        self.assertIn("/api/v1/*", headers_txt)
+        self.assertIn("Access-Control-Allow-Origin: *", headers_txt)
+        self.assertIn("Content-Type: application/json; charset=utf-8", headers_txt)
+        self.assertIn("/mp/*/og.png", headers_txt)
+
+    def test_slug_lookup_collision_and_duplicate_name_rules(self) -> None:
+        self.assertEqual(slugify("Montgomeryshire & Glyndŵr"), "montgomeryshire-glyndwr")
+        self.assertEqual(slugify("St. Mary's 'Test'"), "st-marys-test")
+
+        # Real dataset builds cleanly with zero collisions
+        real_lookup = build_slug_lookup(self.mps_doc["mps"])
+        self.assertGreater(len(real_lookup["mp_slugs"]), 630)
+        self.assertGreater(len(real_lookup["constituency_slugs"]), 630)
+
+        # Duplicate name fixture -> both disambiguated, bare slug omitted
+        dup_mps = [
+            {"member_id": 101, "name": "John Smith", "constituency": "Seat Alpha", "party": "Labour", "edge_cases": {}},
+            {"member_id": 102, "name": "John Smith", "constituency": "Seat Beta", "party": "Conservative", "edge_cases": {}},
+            {"member_id": 103, "name": "Jane Doe", "constituency": "Seat Gamma", "party": "Sinn Féin", "edge_cases": {"is_non_sitting": True}},
+        ]
+        dup_lookup = build_slug_lookup(dup_mps)
+        self.assertNotIn("john-smith", dup_lookup["mp_slugs"])
+        self.assertEqual(dup_lookup["mp_slugs"]["john-smith-seat-alpha"], 101)
+        self.assertEqual(dup_lookup["mp_slugs"]["john-smith-seat-beta"], 102)
+        self.assertNotIn("jane-doe", dup_lookup["mp_slugs"])
+        self.assertNotIn("seat-gamma", dup_lookup["constituency_slugs"])
+
+        # Constituency collision must fail build
+        with self.assertRaises(ValueError):
+            build_slug_lookup([
+                {"member_id": 1, "name": "A", "constituency": "Same Seat", "edge_cases": {}},
+                {"member_id": 2, "name": "B", "constituency": "Same Seat", "edge_cases": {}},
+            ])
+
+        # Numeric-looking slug must fail build
+        with self.assertRaises(ValueError):
+            build_slug_lookup([
+                {"member_id": 1, "name": "12345", "constituency": "Valid Seat", "edge_cases": {}},
+            ])
+
+    def test_global_and_party_rss_feeds_and_autodiscovery(self) -> None:
+        global_xml = (self.public_dir / "feed.xml").read_text(encoding="utf-8")
+        g_root = ET.fromstring(global_xml)
+        self.assertEqual(g_root.tag, "rss")
+        self.assertEqual(g_root.attrib.get("version"), "2.0")
+        self.assertGreater(len(g_root.findall("./channel/item")), 10)
+        self.assertEqual(global_xml, build_global_rss_xml(self.mps_doc))
+
+        labour_feed = self.public_dir / "party" / "labour" / "feed.xml"
+        self.assertTrue(labour_feed.exists())
+        l_root = ET.fromstring(labour_feed.read_text(encoding="utf-8"))
+        self.assertEqual(l_root.tag, "rss")
+        self.assertGreater(len(l_root.findall("./channel/item")), 5)
+
+        index_html = (self.public_dir / "index.html").read_text(encoding="utf-8")
+        self.assertIn('href="https://mpcheck.uk/feed.xml"', index_html)
+
+    def test_all_650_og_pngs_and_static_budget(self) -> None:
+        for mp in self.mps_doc["mps"]:
+            mid = int(mp["member_id"])
+            png_path = self.public_dir / "mp" / str(mid) / "og.png"
+            self.assertTrue(png_path.exists(), f"Missing OG PNG for {mid}")
+            header = png_path.read_bytes()[:24]
+            self.assertEqual(header[:8], b"\x89PNG\r\n\x1a\n")
+            w, h = struct.unpack(">II", header[16:24])
+            self.assertEqual((w, h), (1200, 630))
+
+        budget = check_static_file_budget(self.public_dir, max_files=MAX_STATIC_FILES_CEILING)
+        self.assertLessEqual(budget["total_files"], MAX_STATIC_FILES_CEILING)
+
+    def test_docs_open_data_section_and_zero_disclosure(self) -> None:
+        meth_html = (self.public_dir / "methodology.html").read_text(encoding="utf-8")
+        llms_txt = (self.public_dir / "llms.txt").read_text(encoding="utf-8")
+        ard_raw = (self.public_dir / ".well-known" / "ard.json").read_text(encoding="utf-8")
+        ard_doc = json.loads(ard_raw)
+        self.assertIn("entries", ard_doc)
+        index_html = (self.public_dir / "index.html").read_text(encoding="utf-8")
+
+        for doc_text in (meth_html, llms_txt, ard_raw):
+            self.assertIn("Open Data API &amp; Feeds" if "<" in doc_text else "Open Data API & Feeds", doc_text)
+            self.assertIn("/api/v1/mps.json", doc_text)
+            self.assertIn("?format=xml", doc_text)
+
+        for doc_text in (meth_html, llms_txt, ard_raw, index_html):
+            low = doc_text.lower()
+            for forbidden in ("github.com", ".github", "workflows"):
+                self.assertNotIn(forbidden, low)
 
 
 if __name__ == "__main__":

@@ -8,6 +8,15 @@
     "directory": "./public",
     "binding": "ASSETS",
     "not_found_handling": "single-page-application",
-    "run_worker_first": ["/mp/*", "/methodology", "/methodology/", "/methodology.html"]
+    "run_worker_first": [
+      "/api/v1/*",
+      "/mp/*",
+      "/constituency/*",
+      "/feed.xml",
+      "/party/*",
+      "/methodology",
+      "/methodology/",
+      "/methodology.html"
+    ]
   }
 }

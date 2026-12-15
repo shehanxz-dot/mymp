@@ -599,8 +599,13 @@ class PrerenderMethodologyAndSitemapV25Tests(unittest.TestCase):
         banner_m = re.search(r'<div id="dataBannerText"[^>]*>(.*?)</div>', self.index_html, re.S)
         self.assertIsNotNone(banner_m)
         banner_text = banner_m.group(1)
+        from datetime import datetime, timezone
+
+        mps_meta = json.loads((self.public_dir / "data" / "mps.json").read_text(encoding="utf-8"))["metadata"]
+        gen_dt = datetime.fromisoformat(mps_meta["generated_at"].replace("Z", "+00:00")).astimezone(timezone.utc)
+        expected_date = f"{gen_dt.day} {gen_dt.strftime('%b %Y')}"
         self.assertNotIn("Loading", banner_text)
-        self.assertIn("Data Updated: 8 Dec 2026", banner_text)
+        self.assertIn(f"Data Updated: {expected_date}", banner_text)
         self.assertIn("Checked Daily (04:00 UTC)", banner_text)
         self.assertIn("IPSA Period: 2023–27", banner_text)
 

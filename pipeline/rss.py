@@ -18,8 +18,9 @@ _ILLEGAL_XML_CHARS_RE = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]")
 
 
 def escape_rss_text(value: Any) -> str:
-    """Strip illegal XML 1.0 control characters and escape &, <, >, \", and '."""
-    cleaned = _ILLEGAL_XML_CHARS_RE.sub("", str(value or ""))
+    """Strip illegal XML 1.0 control characters, normalize newlines, and escape &, <, >, \", and '."""
+    normalized = str(value or "").replace("\r\n", "\n").replace("\r", "\n")
+    cleaned = _ILLEGAL_XML_CHARS_RE.sub("", normalized)
     return xml_escape(cleaned, {'"': "&quot;", "'": "&apos;"})
 
 

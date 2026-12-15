@@ -198,9 +198,14 @@ def build_methodology_html(
   <meta property="og:title" content="{_esc(page_title)}" />
   <meta property="og:description" content="{_esc(page_desc)}" />
   <meta property="og:url" content="{canonical_url}" />
-  <meta name="twitter:card" content="summary" />
+  <meta property="og:image" content="https://mpcheck.uk/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="MPCheckUK — Official UK Parliament &amp; IPSA Reference" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="{_esc(page_title)}" />
   <meta name="twitter:description" content="{_esc(page_desc)}" />
+  <meta name="twitter:image" content="https://mpcheck.uk/og-default.png" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -945,6 +950,14 @@ def _build_directory_shell(
   <meta property="og:title" content="{_esc(page_title)}" />
   <meta property="og:description" content="{_esc(description)}" />
   <meta property="og:url" content="{_esc(canonical_url)}" />
+  <meta property="og:image" content="https://mpcheck.uk/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="MPCheckUK — Official UK Parliament &amp; IPSA Reference" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{_esc(page_title)}" />
+  <meta name="twitter:description" content="{_esc(description)}" />
+  <meta name="twitter:image" content="https://mpcheck.uk/og-default.png" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

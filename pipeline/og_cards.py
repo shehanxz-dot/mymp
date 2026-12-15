@@ -71,10 +71,17 @@ def generate_og_pngs(
         raise FileNotFoundError(f"OG PNG renderer script not found: {renderer_js_path}")
 
     cards = build_og_card_inputs(mps_doc)
+    meta = mps_doc.get("metadata") or {}
+    _, ipsa_period = validate_snapshot_metadata(meta)
     payload = {
         "mpRootDir": str((public_dir / "mp").resolve()),
         "manifestPath": str(manifest_path.resolve()) if manifest_path else str((ROOT_DIR / "data" / "og_cards_manifest.json").resolve()),
         "cards": cards,
+        "defaultCard": {
+            "mp_count": len(cards),
+            "ipsa_period": ipsa_period,
+        },
+        "defaultOutPath": str((public_dir / "og-default.png").resolve()),
     }
 
     proc = subprocess.run(

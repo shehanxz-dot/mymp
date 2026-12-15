@@ -1012,6 +1012,10 @@ class PrerenderedMpProfilesAndDirectoryV27Tests(unittest.TestCase):
                 self.assertIn(f">{target_n}<", (tmp_pub / "index.html").read_text(encoding="utf-8"))
 
     def test_privacy_wording_and_no_analytics_beacon(self) -> None:
+        self.assertTrue((self.public_dir / "og-default.png").exists())
+        for fname in ("index.html", "methodology.html", "directory/index.html"):
+            html = (self.public_dir / fname).read_text(encoding="utf-8")
+            self.assertIn("https://mpcheck.uk/og-default.png", html)
         for fname in ("index.html", "methodology.html"):
             html = (self.public_dir / fname).read_text(encoding="utf-8")
             self.assertIn("members-api.parliament.uk", html)

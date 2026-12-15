@@ -77,11 +77,17 @@ try {
 
   await page.locator("#themeToggleBtn").click();
 
-  // 4. /directory/ -> Compare MPs
+  // 4. /directory/ -> Compare MPs & shareable /#compare=1427,4597
   await page.goto(`${BASE_URL}/directory/`, { waitUntil: "networkidle" });
   await page.locator('a.nav-btn[href="/#compare"]').click();
   await page.waitForSelector("#view-compare:not([hidden])");
   assert.equal(await page.locator("#view-directory:not([hidden])").count(), 0);
+
+  await page.goto(`${BASE_URL}/#compare=1427,4597`, { waitUntil: "networkidle" });
+  await page.waitForSelector("#view-compare:not([hidden])");
+  assert.equal(await page.locator("#compareSelectA").inputValue(), "1427");
+  assert.equal(await page.locator("#compareSelectB").inputValue(), "4597");
+  await page.locator("#copyCompareLinkBtn").click();
 
   // 5. 375x812 mobile horizontal overflow check
   await page.setViewportSize({ width: 375, height: 812 });

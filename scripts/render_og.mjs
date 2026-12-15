@@ -121,8 +121,52 @@ function buildOgSvg(card) {
 </svg>`;
 }
 
-function renderCardPng(card) {
-  const svg = buildOgSvg(card);
+function buildDefaultOgSvg(info) {
+  const esc = tpl.escapeHtml;
+  const mpCount = Number(info?.mp_count || 650).toLocaleString("en-GB");
+  const ipsaPeriod = String(info?.ipsa_period || "2023–27");
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b111b"/>
+      <stop offset="100%" stop-color="#131c2b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#60a5fa"/>
+
+  <rect x="64" y="54" width="52" height="52" rx="12" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+  <text x="90" y="88" text-anchor="middle" font-family="Inter" font-size="22" font-weight="700" fill="#ffffff">MP</text>
+  <circle cx="109" cy="61" r="7" fill="#10b981"/>
+  <text x="134" y="79" font-family="Inter" font-size="26" font-weight="700" fill="#f8fafc">MPCheckUK</text>
+  <text x="134" y="104" font-family="Inter" font-size="16" font-weight="400" fill="#94a3b8">Official UK Parliament &amp; IPSA Reference</text>
+
+  <rect x="64" y="140" width="1072" height="396" rx="16" fill="#162133" stroke="#2a3950" stroke-width="2"/>
+  <rect x="64" y="140" width="10" height="396" rx="4" fill="#60a5fa"/>
+
+  <text x="108" y="220" font-family="Inter" font-size="46" font-weight="700" fill="#f8fafc">UK MP Spending in Context</text>
+  <text x="108" y="268" font-family="Inter" font-size="23" font-weight="400" fill="#cbd5e1">Neutral, peer-grouped IPSA expenses, registered interests &amp; voting records</text>
+
+  <rect x="108" y="316" width="300" height="168" rx="12" fill="#0f172a" stroke="#2a3950" stroke-width="1.5"/>
+  <text x="132" y="356" font-family="Inter" font-size="15" font-weight="700" fill="#94a3b8">COVERAGE</text>
+  <text x="132" y="414" font-family="Inter" font-size="34" font-weight="700" fill="#f8fafc">${esc(mpCount)} MPs</text>
+  <text x="132" y="456" font-family="Inter" font-size="15" font-weight="400" fill="#cbd5e1">Matched by Parliament ID</text>
+
+  <rect x="432" y="316" width="320" height="168" rx="12" fill="#0f172a" stroke="#2a3950" stroke-width="1.5"/>
+  <text x="456" y="356" font-family="Inter" font-size="15" font-weight="700" fill="#94a3b8">IPSA BUSINESS COSTS</text>
+  <text x="456" y="414" font-family="Inter" font-size="34" font-weight="700" fill="#f8fafc">${esc(ipsaPeriod)}</text>
+  <text x="456" y="456" font-family="Inter" font-size="15" font-weight="400" fill="#cbd5e1">Staffing kept strictly separate</text>
+
+  <rect x="776" y="316" width="324" height="168" rx="12" fill="#0f172a" stroke="#2a3950" stroke-width="1.5"/>
+  <text x="800" y="356" font-family="Inter" font-size="15" font-weight="700" fill="#94a3b8">VERIFIED OPEN DATA</text>
+  <text x="800" y="414" font-family="Inter" font-size="34" font-weight="700" fill="#f8fafc">JSON &amp; RSS</text>
+  <text x="800" y="456" font-family="Inter" font-size="15" font-weight="400" fill="#cbd5e1">Zero cookies or tracking</text>
+
+  <text x="64" y="592" font-family="Inter" font-size="16" font-weight="400" fill="#94a3b8">mpcheck.uk  ·  Open Parliament Licence v3.0 &amp; IPSA Publication Terms</text>
+</svg>`;
+}
+
+function renderSvgToPng(svg) {
   const resvg = new Resvg(svg, {
     fitTo: { mode: "width", value: 1200 },
     font: {
@@ -133,6 +177,14 @@ function renderCardPng(card) {
   });
   const rendered = resvg.render();
   return { svg, png: rendered.asPng(), width: rendered.width, height: rendered.height };
+}
+
+function renderCardPng(card) {
+  return renderSvgToPng(buildOgSvg(card));
+}
+
+function renderDefaultOgPng(info) {
+  return renderSvgToPng(buildDefaultOgSvg(info));
 }
 
 const isDirectCli = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
@@ -172,6 +224,22 @@ if (isDirectCli) {
     totalBytes += png.length;
   }
 
+  if (input.defaultCard && input.defaultOutPath) {
+    const defOutPath = path.resolve(input.defaultOutPath);
+    const defHash = crypto.createHash("sha256").update(JSON.stringify(input.defaultCard)).digest("hex");
+    nextManifest._default = defHash;
+    if (prevManifest._default === defHash && fs.existsSync(defOutPath)) {
+      skippedCount += 1;
+      totalBytes += fs.statSync(defOutPath).size;
+    } else {
+      const { png } = renderDefaultOgPng(input.defaultCard);
+      fs.mkdirSync(path.dirname(defOutPath), { recursive: true });
+      fs.writeFileSync(defOutPath, png);
+      renderedCount += 1;
+      totalBytes += png.length;
+    }
+  }
+
   if (manifestPath) {
     fs.mkdirSync(path.dirname(manifestPath), { recursive: true });
     fs.writeFileSync(manifestPath, JSON.stringify(nextManifest, null, 2));
@@ -179,4 +247,4 @@ if (isDirectCli) {
   process.stdout.write(JSON.stringify({ renderedCount, skippedCount, totalBytes }));
 }
 
-export { buildOgSvg, renderCardPng };
+export { buildDefaultOgSvg, buildOgSvg, renderCardPng, renderDefaultOgPng };

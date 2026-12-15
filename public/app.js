@@ -103,6 +103,7 @@
     openShareCardBtn: document.getElementById("openShareCardBtn"),
     compareSelectA: document.getElementById("compareSelectA"),
     compareSelectB: document.getElementById("compareSelectB"),
+    copyCompareLinkBtn: document.getElementById("copyCompareLinkBtn"),
     compareResult: document.getElementById("compareResult"),
     methodologyContainer: document.getElementById("methodologyContainer"),
     footerGeneratedAt: document.getElementById("footerGeneratedAt"),
@@ -639,7 +640,11 @@
       let targetUrl = "/";
       if (resolvedView === "profile" && state.selectedMp) {
         targetUrl = `/mp/${state.selectedMp.member_id}`;
-      } else if (resolvedView === "compare" || resolvedView === "methodology" || resolvedView === "contact") {
+      } else if (resolvedView === "compare") {
+        const aVal = els.compareSelectA?.value;
+        const bVal = els.compareSelectB?.value;
+        targetUrl = aVal && bVal ? `/#compare=${aVal},${bVal}` : "/#compare";
+      } else if (resolvedView === "methodology" || resolvedView === "contact") {
         targetUrl = `/#${resolvedView}`;
       }
       const currentFull = `${window.location.pathname}${window.location.hash}`;
@@ -1856,6 +1861,10 @@
       setMetaDescription(
         `Side-by-side comparison of official IPSA expenses, registered interests, and peer-group spending context for ${mpA.name} and ${mpB.name} on MPCheckUK.`
       );
+      const nextHash = `/#compare=${mpA.member_id},${mpB.member_id}`;
+      if (`${window.location.pathname}${window.location.hash}` !== nextHash) {
+        history.replaceState(null, "", nextHash);
+      }
     }
 
     const card = (mp) => {
@@ -2343,6 +2352,10 @@
     els.compareThisMpBtn?.addEventListener("click", () => {
       if (state.selectedMp && els.compareSelectA) {
         els.compareSelectA.value = String(state.selectedMp.member_id);
+        if (els.compareSelectB && els.compareSelectB.value === els.compareSelectA.value && state.dataset?.mps?.length >= 2) {
+          const other = state.dataset.mps.find((m) => String(m.member_id) !== els.compareSelectA.value);
+          if (other) els.compareSelectB.value = String(other.member_id);
+        }
       }
       showView("compare");
     });
@@ -2353,6 +2366,17 @@
 
     els.compareSelectA?.addEventListener("change", renderCompareView);
     els.compareSelectB?.addEventListener("change", renderCompareView);
+    els.copyCompareLinkBtn?.addEventListener("click", async () => {
+      const a = els.compareSelectA?.value;
+      const b = els.compareSelectB?.value;
+      const shareUrl = a && b ? `https://mpcheck.uk/#compare=${a},${b}` : "https://mpcheck.uk/#compare";
+      try {
+        await navigator.clipboard?.writeText(shareUrl);
+        showToast("Copied comparison link!");
+      } catch (_) {
+        showToast(shareUrl);
+      }
+    });
 
     els.closeShareModalBtn?.addEventListener("click", () => els.shareModal?.close());
     els.shareModal?.addEventListener("click", (e) => {
@@ -2527,7 +2551,25 @@
       openProfile(id, false);
       return;
     }
-    if (hash === "#compare") {
+    const compareMatch = hash.match(/^#compare(?:=(\d+),(\d+))?$/);
+    if (compareMatch) {
+      if (compareMatch[1] && compareMatch[2] && state.dataset?.mps?.length && els.compareSelectA && els.compareSelectB) {
+        const idA = compareMatch[1];
+        const idB = compareMatch[2];
+        const hasA = state.dataset.mps.some((m) => String(m.member_id) === idA);
+        const hasB = state.dataset.mps.some((m) => String(m.member_id) === idB);
+        if (hasA && hasB) {
+          els.compareSelectA.value = idA;
+          if (idA === idB && state.dataset.mps.length >= 2) {
+            const other = state.dataset.mps.find((m) => String(m.member_id) !== idA);
+            els.compareSelectB.value = other ? String(other.member_id) : idB;
+          } else {
+            els.compareSelectB.value = idB;
+          }
+        } else {
+          showToast("One or more MP IDs in the comparison link were not found; showing default comparison.");
+        }
+      }
       showView("compare", false);
     } else if (hash === "#methodology") {
       showView("methodology", false);
@@ -2549,7 +2591,7 @@
     const path = window.location.pathname || "";
     let initial = null;
     if (/^\/mp\/\d+\/?$/.test(path) || /^#mp-\d+$/.test(hash)) initial = "profile";
-    else if (hash === "#compare") initial = "compare";
+    else if (/^#compare(?:=\d+,\d+)?$/.test(hash)) initial = "compare";
     else if (hash === "#methodology") initial = "methodology";
     else if (hash === "#contact" || hash === "#corrections") initial = "contact";
     if (!initial) return;

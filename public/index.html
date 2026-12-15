@@ -7,6 +7,19 @@
   <meta name="description" content="Explore official UK MP expenses, registered financial interests, voting records, and peer-group spending comparisons from IPSA and UK Parliament datasets." />
   <link rel="canonical" href="https://mpcheck.uk/" />
   <link rel="alternate" type="application/rss+xml" title="MPCheckUK — All UK MPs Official Updates" href="https://mpcheck.uk/feed.xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="MPCheckUK" />
+  <meta property="og:title" content="MPCheckUK — MP Spending in Context" />
+  <meta property="og:description" content="Explore official UK MP expenses, registered financial interests, voting records, and peer-group spending comparisons from IPSA and UK Parliament datasets." />
+  <meta property="og:url" content="https://mpcheck.uk/" />
+  <meta property="og:image" content="https://mpcheck.uk/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="MPCheckUK — Official UK Parliament &amp; IPSA Spending in Context" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="MPCheckUK — MP Spending in Context" />
+  <meta name="twitter:description" content="Explore official UK MP expenses, registered financial interests, voting records, and peer-group spending comparisons from IPSA and UK Parliament datasets." />
+  <meta name="twitter:image" content="https://mpcheck.uk/og-default.png" />
   <script id="homeJsonLd" type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -81,7 +94,7 @@
       var p = window.location.pathname || "";
       var v = "";
       if (/^\/mp\/\d+\/?$/.test(p) || /^#mp-\d+$/.test(h)) v = "profile";
-      else if (h === "#compare") v = "compare";
+      else if (/^#compare(?:=\d+,\d+)?$/.test(h)) v = "compare";
       else if (h === "#methodology") v = "methodology";
       else if (h === "#contact" || h === "#corrections") v = "contact";
       if (v) document.documentElement.setAttribute("data-initial-view", v);
@@ -1038,6 +1051,11 @@
             <tbody>
               <tr>
                 <td><code>2026-12-15</code></td>
+                <td><strong>v2.8</strong></td>
+                <td>Added shareable two-MP comparison links (<code>/#compare=idA,idB</code>) with a Copy Comparison Link button, added the sitting Speaker of the House of Commons to the Quick Access officeholders grid, fixed direct MP profile controls, and switched to daily automated upstream data checks.</td>
+              </tr>
+              <tr>
+                <td><code>2026-12-15</code></td>
                 <td><strong>v2.7</strong></td>
                 <td>Published full MP profile pages directly in the initial page HTML, added plain-link A–Z, party, and distance-band directory pages for easier browsing and indexing, and clarified privacy wording on external UK Parliament portrait photos.</td>
               </tr>
@@ -1122,6 +1140,9 @@
             <label for="compareSelectB">Second MP</label>
             <select id="compareSelectB" class="filter-select"></select>
           </div>
+          <div class="filter-group" style="justify-content: flex-end;">
+            <button type="button" id="copyCompareLinkBtn" class="btn-secondary">Copy Comparison Link</button>
+          </div>
         </div>
 
         <div id="compareResult"></div>
@@ -1146,6 +1167,12 @@
               </tr>
             </thead>
             <tbody>
+              <tr>
+                <td><code>2026-12-15</code></td>
+                <td><strong>v2.8</strong></td>
+                <td>Added shareable <code>/#compare=idA,idB</code> comparison URLs and Copy Comparison Link, added Speaker (#467) to the 4&times;2 Quick Access grid, added a default 1200&times;630 social preview card (<code>/og-default.png</code>), fixed direct <code>/mp/{id}</code> initialization, and enabled daily upstream data checks at 04:00 UTC.</td>
+                <td>Published</td>
+              </tr>
               <tr>
                 <td><code>2026-12-15</code></td>
                 <td><strong>v2.7</strong></td>

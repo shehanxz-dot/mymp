@@ -809,6 +809,7 @@ test("Initial /#compare route hint prevents Browse MPs flash before data loads",
 
   for (const [hash, pathname, expected] of [
     ["#compare", "/", "compare"],
+    ["#compare=1427,4597", "/", "compare"],
     ["#contact", "/", "contact"],
     ["#methodology", "/", "methodology"],
     ["", "/mp/1427", "profile"],
@@ -1122,4 +1123,121 @@ test("Clicking leader cards, directory MP cards, and View MP Profile links opens
   });
   assert.equal(gridLinkPrevented, true);
   assert.equal(getEl("view-profile").hidden, false);
+});
+
+test("v2.8 Shareable /#compare=1427,4597 routing, invalid-ID fallback, and default OG PNG", async () => {
+  const { renderDefaultOgPng } = await import(pathToFileURL(path.join(ROOT, "scripts", "render_og.mjs")).href);
+  const defOg = renderDefaultOgPng({ mp_count: 650, ipsa_period: "2023–27" });
+  assert.equal(defOg.width, 1200);
+  assert.equal(defOg.height, 630);
+  assert.equal(defOg.png.slice(0, 8).toString("hex"), "89504e470d0a1a0a");
+
+  const mpA = {
+    member_id: 1427,
+    name: "Andy Burnham",
+    party: "Labour (Co-op)",
+    constituency: "Makerfield",
+    earliest_commons_start_date: "2001-06-07",
+    salary: { salary_year: "2025-26", base_salary_gbp: 98599 },
+    edge_cases: {},
+    comparison: { comparison_category: "Not enough data to compare" },
+    expenses: { primary_year: "2025-26", primary_year_summary: { discretionary_gbp: 0, staffing_gbp: 0, demand_led_gbp: 0 }, multi_year: [] },
+    interests: { total_declared_gbp: 0, entry_count_counted: 0 },
+  };
+  const mpB = { ...mpA, member_id: 4597, name: "Mrs Kemi Badenoch", party: "Conservative", constituency: "North West Essex" };
+
+  const elMap = new Map();
+  const makeEl = (id) => ({
+    id,
+    hidden: id !== "view-directory",
+    disabled: false,
+    open: false,
+    value: "",
+    textContent: "",
+    innerHTML: "",
+    options: [],
+    dataset: {},
+    style: {},
+    classList: { add() {}, remove() {}, toggle() {}, contains: () => false },
+    setAttribute() {},
+    removeAttribute() {},
+    querySelector: () => null,
+    querySelectorAll: () => [],
+    addEventListener() {},
+  });
+  const getEl = (id) => {
+    if (!elMap.has(id)) elMap.set(id, makeEl(id));
+    return elMap.get(id);
+  };
+
+  let domReadyCb;
+  let replacedUrl = "";
+  const ctx = {
+    window: {
+      location: { pathname: "/", search: "", hash: "#compare=1427,4597" },
+      MPCheckTemplates: tpl,
+      matchMedia: () => ({ matches: false }),
+      addEventListener() {},
+      scrollTo() {},
+    },
+    document: {
+      documentElement: { setAttribute() {}, getAttribute: () => "light", removeAttribute() {} },
+      title: "MPCheckUK",
+      getElementById: getEl,
+      querySelector: () => null,
+      querySelectorAll: () => [],
+      addEventListener(evt, cb) {
+        if (evt === "DOMContentLoaded") domReadyCb = cb;
+      },
+    },
+    history: {
+      replaceState(_s, _t, url) { replacedUrl = url; },
+      pushState() {},
+    },
+    localStorage: { getItem: () => "light", setItem() {} },
+    navigator: { clipboard: { writeText: async () => {} } },
+    fetch: async (url) => ({
+      ok: true,
+      status: 200,
+      json: async () =>
+        url.includes("mps.json")
+          ? {
+              metadata: {
+                generated_at: "2026-12-15T14:00:00Z",
+                financial_years: ["2023-24", "2024-25", "2025-26", "2026-27"],
+                mp_count: 2,
+                claim_count: 10,
+                interest_count: 0,
+              },
+              mps: [mpA, mpB],
+            }
+          : { featured_officeholders: [] },
+    }),
+    URLSearchParams,
+    Intl,
+    Map,
+    Set,
+    Date,
+    setTimeout,
+    clearTimeout,
+    requestAnimationFrame: (fn) => fn(),
+  };
+
+  vm.runInNewContext(fs.readFileSync(path.join(ROOT, "public", "app.js"), "utf8"), ctx);
+  await domReadyCb();
+
+  assert.equal(getEl("view-compare").hidden, false);
+  assert.equal(getEl("compareSelectA").value, "1427");
+  assert.equal(getEl("compareSelectB").value, "4597");
+  assert.ok(getEl("compareResult").innerHTML.includes("Andy Burnham"));
+  assert.ok(getEl("compareResult").innerHTML.includes("Mrs Kemi Badenoch"));
+
+  // Unknown ID falls back to default pair and shows toast
+  ctx.window.location.hash = "#compare=999999,4597";
+  let popstateCb;
+  // Re-run with unknown ID hash at init
+  vm.runInNewContext(fs.readFileSync(path.join(ROOT, "public", "app.js"), "utf8"), ctx);
+  await domReadyCb();
+  assert.ok(getEl("toast").textContent.includes("not found"));
+  assert.equal(replacedUrl, "/#compare=1427,4597");
 });

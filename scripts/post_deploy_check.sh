@@ -62,6 +62,9 @@ check_status "${BASE_URL}/party/labour/feed.xml" "200"
 og_ct=$(curl -s -o /dev/null -w "%{http_code} %{content_type}" "${BASE_URL}/mp/1427/og.png")
 [[ "${og_ct}" == 200*image/png* ]] || { echo "FAIL: /mp/1427/og.png -> ${og_ct}" >&2; exit 1; }
 
+og_def_ct=$(curl -s -o /dev/null -w "%{http_code} %{content_type}" "${BASE_URL}/og-default.png")
+[[ "${og_def_ct}" == 200*image/png* ]] || { echo "FAIL: /og-default.png -> ${og_def_ct}" >&2; exit 1; }
+
 # 5. Sitemap URLs spot-check (all non-MP + sample MPs)
 sitemap=$(curl -sS "${BASE_URL}/sitemap.xml")
 urls=$(echo "${sitemap}" | grep -oE '<loc>[^<]+</loc>' | sed -E 's/<\/?loc>//g')

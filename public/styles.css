@@ -593,6 +593,18 @@ html[data-initial-view="profile"] #view-profile {
   line-height: 1.25;
 }
 
+.leader-card .mp-card-top {
+  min-height: 4.5rem;
+  align-items: flex-start;
+}
+
+.leader-id-line {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  margin-top: 0.1rem;
+}
+
 .card-staffing-line {
   font-size: 0.85rem;
   color: var(--text-secondary);

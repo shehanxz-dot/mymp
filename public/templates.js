@@ -1453,7 +1453,8 @@
           <div>
             ${roleKicker ? `<div class="leader-pm-label">${escapeHtml(roleKicker)}</div>` : ""}
             <h3 class="mp-name">${escapeHtml(mp.name)}</h3>
-            <div class="mp-sub">${escapeHtml(mp.constituency)} · ID #${idAttr}</div>
+            <div class="mp-sub">${escapeHtml(mp.constituency)}</div>
+            <div class="leader-id-line">ID #${idAttr}</div>
           </div>
         </div>
 

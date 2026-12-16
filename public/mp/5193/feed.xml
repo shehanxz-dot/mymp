@@ -10,6 +10,14 @@
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
+      <title>Commons Division: National register of asylum accommodation: Ten minute rule motion (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2531</link>
+      <guid isPermaLink="false">mpcheck-5193-vote-2531</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-5193-vote-2530</guid>
@@ -34,12 +42,20 @@
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Fires: Public Spaces Protection Orders</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51623</link>
-      <guid isPermaLink="false">mpcheck-5193-wq-1970435</guid>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Agriculture: Unmanned Air Vehicles</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51620</link>
+      <guid isPermaLink="false">mpcheck-5193-wq-1970432</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what guidance her Department provides to local authorities on the use of Public Space Protection Orders to restrict activities that increase wildfire risks. — Official answer: The Home Office has published updated statutory guidance, in October 2026, for frontline professionals on the use of the powers, including Public Spaces Protection Orders (PSPOs), in the Anti-social Behaviour, Crime and Policing Act 2014.Local authorities...</description>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment she has made of the potential for precision agriculture drones to reduce fertiliser and pesticide use. — Official answer: The Government recognises the potential of agricultural drone technology to support more efficient, sustainable and productive farming practices. More precise and timely application of fertiliser and pesticides can contribute to a reduction in farming inp...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Agriculture: Unmanned Air Vehicles</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51619</link>
+      <guid isPermaLink="false">mpcheck-5193-wq-1970431</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment she has made of the potential for commercial drone technology to (i) improve agricultural productivity and (ii) reduce farming input costs. — Official answer: The Government recognises the potential of agricultural drone technology to support more efficient, sustainable and productive farming practices. More precise and timely application of fertiliser and pesticides can contribute to a reduction in farming inp...</description>
     </item>
     <item>
       <title>Commons Division: Opposition Day: BBC funding (No)</title>
@@ -90,12 +106,12 @@
       <description>Recorded position: No. House of Commons division result: Ayes 114, Noes 305.</description>
     </item>
     <item>
-      <title>Commons Division: Northern Ireland poll (criteria and evidence): Ten Minute Rule (No Vote Recorded)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2520</link>
-      <guid isPermaLink="false">mpcheck-5193-vote-2520</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 38, Noes 162.</description>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Quantum Technology: Business</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50424</link>
+      <guid isPermaLink="false">mpcheck-5193-wq-1969157</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what steps his Department is taking to accelerate the commercialisation of quantum technologies developed by UK businesses. — Official answer: This Government sees quantum as a frontier technology with real potential for growth.In March, we announced a commitment of over £2 billion to put quantum into action – investing at scale in technology development across our National Quantum Missions, as ...</description>
     </item>
     <item>
       <title>Written Question (Department for Business, Innovation, Science and Trade): Semiconductors: Skilled Workers</title>
@@ -106,20 +122,12 @@
       <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what steps his Department is taking with (a) government departments, (b) educational institutions and (c) employers to develop the specialist skills required to support the growth — Official answer: Through the AI Hardware Plan, the Government is investing £80 million in semiconductor skills. This includes the Semiconductor Talent Award, providing undergraduate bursaries and industry engagement to 700 students in 2026-27, and a £3 million Semiconduct...</description>
     </item>
     <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Artificial Intelligence and Semiconductors: Manufacturing Industries</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50422</link>
-      <guid isPermaLink="false">mpcheck-5193-wq-1969155</guid>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Trade Agreements: Switzerland</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50420</link>
+      <guid isPermaLink="false">mpcheck-5193-wq-1969153</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment his Department has made of the potential impact of domestic AI chip manufacturing on productivity growth. — Official answer: The UK has an opportunity to build the technologies on which the future of the global economy will depend, so the Government is accelerating its drive to rebuild Britain’s industrial strength by backing the AI hardware sector. The UK already has strengths...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Artificial Intelligence and Semiconductors: Supply Chains</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50421</link>
-      <guid isPermaLink="false">mpcheck-5193-wq-1969154</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what steps his Department is taking to strengthen domestic supply chains for artificial intelligence hardware and semiconductors. — Official answer: The Government is strengthening the UK&apos;s role in global AI hardware and semiconductor supply chains by building on our strengths in chip design and research, and working with industry and international partners.Over £300 million has been delivered in the ...</description>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what steps his Department is taking to support companies in Buckingham and Bletchley constituency in utilising the new services trade agreement with Switzerland. — Official answer: The Department is committed to helping businesses across the UK, including those in Buckingham and Bletchley, take advantage of the UK-Switzerland Free Trade Agreement. We are now focused on completing the ratification process so the FTA can enter into fo...</description>
     </item>
     <item>
       <title>Written Question (Treasury): Digital Assets: Investment</title>
@@ -138,12 +146,20 @@
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment her Department has made of the potential impact of general practice appointment availability in Buckingham and Bletchley constituency on demand for hospital emergency departments. — Official answer: In Buckingham and Bletchley and across the country, we have taken action to increase general practice (GP) access and reduce preventable hospital admissions. I refer the Hon. Member to the Written Ministerial Statement HCWS463 on the GP Winter Proactive C...</description>
     </item>
     <item>
-      <title>Written Question (Treasury): Distributed Ledger Technology: Small Businesses</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50428</link>
-      <guid isPermaLink="false">mpcheck-5193-wq-1969081</guid>
+      <title>Written Question (Foreign, Commonwealth and Development Office): Ukraine: Reconstruction</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50427</link>
+      <guid isPermaLink="false">mpcheck-5193-wq-1969080</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, what assessment he has made of the barriers preventing smaller financial services firms from adopting distributed ledger technology. — Official answer: The Government has a wide programme of work to support the adoption of distributed ledger technology (DLT) in financial services under its Project Athena initiative. This includes: the Wholesale Digital Markets Taskforce, which brings together a broad ran...</description>
+      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what steps his Department is taking to monitor the effectiveness of UK-backed World Bank lending in supporting Ukraine’s economic resilience and reconstruction. — Official answer: The Foreign, Commonwealth and Development Office (FCDO) regularly monitors and reports on the effectiveness of UK-backed World Bank lending to Ukraine, in line with its Programme Operating Framework. This includes assessing development outcomes and compli...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Quantum Technology: Investment</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50426</link>
+      <guid isPermaLink="false">mpcheck-5193-wq-1969079</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what steps his Department is taking to encourage private sector investment in UK quantum technology businesses. — Official answer: This Government sees quantum as a frontier technology with real potential for growth.In March, we announced a commitment of over £2 billion to put quantum into action – investing at scale in technology development across our National Quantum Missions, as ...</description>
     </item>
     <item>
       <title>Written Question (Ministry of Defence): Defence: Finance</title>
@@ -152,22 +168,6 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Defence: To ask the Secretary of State for Defence, what steps he is taking with Cabinet colleagues to address barriers faced by UK defence businesses seeking access to (i) banking and (ii) lending services. — Official answer: The Defence Finance and Investment Strategy, launched on 1 December, marks a significant step forward in improving access to finance for UK defence businesses. We have listened to the concerns of defence businesses, particularly SMEs, about the barriers t...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Artificial Intelligence: Procurement</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/49049</link>
-      <guid isPermaLink="false">mpcheck-5193-wq-1967293</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what proportion of the £180 million Sovereign AI R&amp;D Procurement Programme he expects to be allocated to small and medium-sized enterprises. — Official answer: The Sovereign AI R&amp;D Procurement Scheme is designed to award contracts to British AI start-ups. It is therefore anticipated that all contracts will go to small and medium-sized enterprises. Sovereign AI has reduced some of the common barriers that SME...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Artificial Intelligence: Procurement</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/49048</link>
-      <guid isPermaLink="false">mpcheck-5193-wq-1967292</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment he has made of the potential contribution of the Sovereign AI R&amp;D Procurement Programme to the growth of the UK’s domestic artificial intelligence industry. — Official answer: The Sovereign AI R&amp;D Procurement Scheme is designed to award contracts to British AI start-ups. It is therefore anticipated that all contracts will go to small and medium-sized enterprises. Sovereign AI has reduced some of the common barriers that SME...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Callum Anderson</title>

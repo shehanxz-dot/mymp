@@ -10,6 +10,14 @@
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
+      <title>Commons Division: National register of asylum accommodation: Ten minute rule motion (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2531</link>
+      <guid isPermaLink="false">mpcheck-4803-vote-2531</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-4803-vote-2530</guid>
@@ -82,28 +90,12 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 114, Noes 305.</description>
     </item>
     <item>
-      <title>Commons Division: Northern Ireland poll (criteria and evidence): Ten Minute Rule (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2520</link>
-      <guid isPermaLink="false">mpcheck-4803-vote-2520</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
-    </item>
-    <item>
       <title>Written Question (Church Commissioners): Church of England: Council Tax</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49994</link>
       <guid isPermaLink="false">mpcheck-4803-wq-1968283</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Church Commissioners: To ask the hon. Member for Battersea, representing the Church Commissioners, with reference to the answer of 20 March 2026, to Question 118770, on Church of England: Council Tax, whether the National Church Institutions of the Church of England have under — Official answer: The Church of England’s Pensions Board has assessed the impact of the changes to the High Value Council Tax Surcharge announced in the autumn budget 2026 on its portfolio of properties managed on behalf of retiring clergy. No retirement properties operate...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Young People: Part-time Employment</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49993</link>
-      <guid isPermaLink="false">mpcheck-4803-wq-1968282</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what assessment has been made of the new child work permit requirements on part-time jobs by teenagers; and whether new burdens funding has been given to local authorities. — Official answer: The changes in the Children’s Wellbeing and Schools Act 2026 allow my right hon. Friend, the Secretary of State for Education to make provision in regulations relating to child employment in England, including the requirement for permits. These will repla...</description>
     </item>
     <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Visitor Levy: Camping Sites</title>
@@ -162,12 +154,20 @@
       <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, pursuant to the answer of 13 November 2026, to Question 39860, on Building Safety Levy, what is the planned number of units that will be built in each of those years on which the — Official answer: The Building Safety Levy revenue forecasts published in the October 2026 Office for Budget Responsibility (OBR) Economic and Fiscal Outlook are informed by OBR housing supply forecasts.Levy receipts are expected to gradually increase over the first six ye...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Visitor Levy</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49398</link>
-      <guid isPermaLink="false">mpcheck-4803-wq-1967997</guid>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Ministry of Housing, Communities and Local Government: Public Consultation</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49414</link>
+      <guid isPermaLink="false">mpcheck-4803-wq-1968013</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, for what reason VAT was not applied to her Department&apos;s calculations on the cost of a 5% levy on the increased cost of overnight accommodation. — Official answer: The visitor levy is calculated on the accommodation element of the price before VAT is applied. The Department&apos;s estimates of the cost of a 5% levy therefore reflect the levy itself.It will be for providers to determine whether to pass on any increased co...</description>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, with which organisations her Department has a policy of non-engagement. — Official answer: As the Department with responsibility for Counter Extremism policy since 2024, Home Office oversees the engagement principles for government and will advise and share information to help inform the decisions of other departments, including MHCLG. The resp...</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Council Tax: Surcharges</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-27/47418</link>
+      <guid isPermaLink="false">mpcheck-4803-wq-1965356</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, pursuant to the answer of 16 November 2026, to Question 32522, on Council Tax: Surcharges, how many HMRC and VOA staff have been recruited to assist work on the surcharge to date; and whether there is a total recrui — Official answer: As some staff work on Council Tax and HVCTS, it is not possible to provide the specific number of people who have been recruited to work on HVCTS. There is no total recruitment number target.</description>
     </item>
     <item>
       <title>Register of Interests (Visits outside the UK) — Paul Holmes</title>

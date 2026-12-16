@@ -10,6 +10,14 @@
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
+      <title>Commons Division: National register of asylum accommodation: Ten minute rule motion (No Vote Recorded)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2531</link>
+      <guid isPermaLink="false">mpcheck-5285-vote-2531</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-5285-vote-2530</guid>
@@ -34,12 +42,20 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Speaker&apos;s Committee on the Electoral Commission): Electoral Commission: Surveys</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51089</link>
-      <guid isPermaLink="false">mpcheck-5285-wq-1970401</guid>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Business Rates</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51053</link>
+      <guid isPermaLink="false">mpcheck-5285-wq-1970365</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Speaker&apos;s Committee on the Electoral Commission: To ask the Right hon. Member for Kenilworth and Southam, representing the Speaker&apos;s Committee on the Electoral Commission, further to the answer of 26 November 2026, to Question 45162, on Electoral Commission: Surveys, if the Electoral Commission will ens — Official answer: The Electoral Commission invited all candidates who stood in the 2026 local elections in England to take part in a post-election survey. It was a joint project between the Mile End Institute at Queen Mary University of London and the Electoral Commission....</description>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, pursuant to the Answer of 26 November 2026 to Question 44634, on Business Rates: Stockton on Tees, what information her Department holds at the local authority level on this topi — Official answer: The Department undertakes modelling of business rates bills to support policy development. It also publishes a range of information on business rates at the local authority level in the National Non-Domestic Rates (NNDR) statistics collected by local coun...</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Ministry of Housing, Communities and Local Government: Departmental Responsibilities</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51051</link>
+      <guid isPermaLink="false">mpcheck-5285-wq-1970363</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, pursuant to the Answer of 26 November 2026 to Question 43677 on Ministry of Housing, Communities and Local Government: Departmental responsibilities, where the Department’s Perma — Official answer: The Permanent Secretary’s objectives are not published.</description>
     </item>
     <item>
       <title>Commons Division: Opposition Day: BBC funding (Aye)</title>
@@ -90,14 +106,6 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 114, Noes 305.</description>
     </item>
     <item>
-      <title>Commons Division: Northern Ireland poll (criteria and evidence): Ten Minute Rule (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2520</link>
-      <guid isPermaLink="false">mpcheck-5285-vote-2520</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
-    </item>
-    <item>
       <title>Written Question (Church Commissioners): Church of England: Council Tax</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49955</link>
       <guid isPermaLink="false">mpcheck-5285-wq-1968344</guid>
@@ -114,12 +122,12 @@
       <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, whether (a) VisitBritain and (b) VisitEngland has made an estimate of the average hotel price per night in (i) England and (ii) Great Britain. — Official answer: VisitBritain publishes monthly estimates for the Average Daily Rate (ADR) for participating hotel rooms in England, which is based on the England Occupancy Survey. This data is publicly available on the VisitBritain website and can be accessed with the fo...</description>
     </item>
     <item>
-      <title>Written Question (Treasury): Visitor Levy: Impact Assessments</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49952</link>
-      <guid isPermaLink="false">mpcheck-5285-wq-1968341</guid>
+      <title>Written Question (Ministry of Justice): Empty Dwelling Management Orders</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49953</link>
+      <guid isPermaLink="false">mpcheck-5285-wq-1968342</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, whether his Department plans to publish a Tax Information and Impact Note to accompany the Visitor Levy (England) Bill. — Official answer: The Visitor Levy Bill will give local leaders a discretionary power to introduce a levy where they determine that it is right for their area.Impacts will depend on decisions taken locally, including whether a levy is introduced, the rate, thresholds and e...</description>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, how many applications for (a) interim and (b) final Empty Dwelling Management Orders were made in each year since 2019-20, in (i) England and (ii) Wales. — Official answer: The First-tier Tribunal (Property Chamber), Residential Property Division, which has jurisdiction in England only, holds information on applications for the authorisation of interim Empty Dwelling Management Orders (EDMOs).The table below sets out the num...</description>
     </item>
     <item>
       <title>Written Question (Treasury): Council Tax: Valuation</title>
@@ -130,14 +138,6 @@
       <description>To Treasury: To ask the Chancellor of the Exchequer, pursuant to the answer of 8 September 2026, to Question 20400, on Council tax: Valuation, if he will list the 37 value significant codes; and whether they will be used for the valuations for the council tax surcharg — Official answer: The Valuation Office uses Value Significant Codes internally to indicate specific features that are likely to affect the value of a property. There are no current plans to publish these.The approach to assessing properties for the High Value Council Tax S...</description>
     </item>
     <item>
-      <title>Written Question (Treasury): Council Tax: Surcharges and Valuation</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49946</link>
-      <guid isPermaLink="false">mpcheck-5285-wq-1968335</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, pursuant to the answer of 28 October 2026, to Question 36647, on Council Tax: Surcharges and Valuation, and with reference to the HMRC Valuation Office, entitled &quot;Model specification document&quot; for the Automated Valu — Official answer: In the Automated Valuation Model developed for council tax reform in Wales, a larger property, both in terms of (a) dwelling area and (b) plot size, would result in a higher model estimate, holding all other factors constant.</description>
-    </item>
-    <item>
       <title>Written Question (Treasury): Revenue and Customs: Publications</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49944</link>
       <guid isPermaLink="false">mpcheck-5285-wq-1968333</guid>
@@ -146,20 +146,28 @@
       <description>To Treasury: To ask the Chancellor of the Exchequer, if he will place in the Library a copy of the Valuation Office Agency’s monthly Local Authority newsletter from the last 12 months. — Official answer: There are no current intentions to publish the Local Authority newsletter from the last 12 months in the Library.</description>
     </item>
     <item>
-      <title>Written Question (Treasury): Social and Affordable Homes Programme: Finance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49929</link>
-      <guid isPermaLink="false">mpcheck-5285-wq-1968318</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, how much (a) CDEL and (b) RDEL funding is there for the Social and Affordable Homes Programme in each financial year of the 2026 to 2030 Spending Review period. — Official answer: The Budget uplifted the Social and Affordable Homes Programme to £40.5 billion of capital investment (CDEL) over 10 years from 2026-27 to 2035-36. Initial allocations of over £9 billion through Homes England were set out in August and a further almost £6 ...</description>
-    </item>
-    <item>
       <title>Written Question (Treasury): Revenue and Customs: Debt Collection</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49926</link>
       <guid isPermaLink="false">mpcheck-5285-wq-1968315</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Treasury: To ask the Chancellor of the Exchequer, whether HMRC will be able to collect (a) unpaid council tax surcharge amounts and (b) unpaid civil penalties through (i) the PAYE tax system and (ii) direct from taxpayers&apos; bank accounts under the enhanced Direct Re — Official answer: Local authorities will be responsible for collecting unpaid High Value Council Tax Surcharge liabilities and related civil penalties.HMRC’s debt recovery powers apply to amounts for which the Commissioners are responsible for collection and management.</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Ministry of Housing, Communities and Local Government: Official Residences</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48986</link>
+      <guid isPermaLink="false">mpcheck-5285-wq-1967349</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, pursuant to the answer of 30 November 2026 to Question 37101 on MHCLG: Official Residences, what the monetary value was of the 2024-25 benefit in kind; on what date in summer 202 — Official answer: The published 2025/26 MHCLG annual accounts disclose the monetary value of the benefit of kind for both 2024/25 and 2025/26. MHCLG, as the employer, are liable for penalties relating to the delay in reporting benefits in kind for the tax year 2024/25. MHC...</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Visitor Levy</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48998</link>
+      <guid isPermaLink="false">mpcheck-5285-wq-1967317</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, pursuant to the answer of 24 November 2026, to Question 43686, on Visitor Levy, whether her Department plans to publish a Regulatory Impact Assessment to consider the potential e — Official answer: I refer the hon. Member to the answer given to Question UIN 44228 on 24 November 2026.</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Katie Lam</title>
@@ -232,14 +240,6 @@
       <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £2,500.00 — Lord (Philip) Harris - £2,500.00</description>
-    </item>
-    <item>
-      <title>Written Question (Cabinet Office): Defending Democracy Taskforce</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-09-09/28652</link>
-      <guid isPermaLink="false">mpcheck-5285-wq-1940007</guid>
-      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, what are the terms of reference of the democracy review. — Official answer: The First Secretary of State and the Secretary of State for Housing, Communities and Local Government have written to the Public Administration and Constitutional Affairs Select Committee and the Housing, Communities and Local Government Committee setting...</description>
     </item>
     <item>
       <title>Register of Interests (Miscellaneous) — Katie Lam</title>

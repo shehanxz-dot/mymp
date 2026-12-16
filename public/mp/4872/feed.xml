@@ -10,6 +10,14 @@
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
+      <title>Commons Division: National register of asylum accommodation: Ten minute rule motion (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2531</link>
+      <guid isPermaLink="false">mpcheck-4872-vote-2531</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-4872-vote-2530</guid>
@@ -82,12 +90,12 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 114, Noes 305.</description>
     </item>
     <item>
-      <title>Commons Division: Northern Ireland poll (criteria and evidence): Ten Minute Rule (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2520</link>
-      <guid isPermaLink="false">mpcheck-4872-vote-2520</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
+      <title>Written Question (Home Office): Demonstrations: Clothing</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50049</link>
+      <guid isPermaLink="false">mpcheck-4872-wq-1968964</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, with reference to the answer of 20 January 2026 to Question 104902 on Public Order Act 1936, what feedback and representations her Department has received from police (a) forces and (b) representative — Official answer: The Government regularly engages with police forces and their representative bodies, on the issues raised by public order policing. The Home Secretary met senior police leaders in September to discuss their response to recent protest activity and the adeq...</description>
     </item>
     <item>
       <title>Written Question (House of Commons Commission): Parliament: Visits</title>
@@ -106,20 +114,12 @@
       <description>To Treasury: To ask the Chancellor of the Exchequer, further to the Freedom of Information Act response by HMRC, Ref: FOI2026/105605, of 16 October 2026, if he will publish the Guidance on Council tax inspection from the Guidance Hub. — Official answer: There are no current plans to publish this guidance.</description>
     </item>
     <item>
-      <title>Written Question (Treasury): Public Houses: Business Rates</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49556</link>
-      <guid isPermaLink="false">mpcheck-4872-wq-1967855</guid>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Business Rates: Transitional Arrangements</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49553</link>
+      <guid isPermaLink="false">mpcheck-4872-wq-1967852</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, whether the 35% business rates pub relief will be subject to a state aid cap for pub chains. — Official answer: The UK&apos;s domestic subsidy control regime is governed by the Subsidy Control Act 2022, which replaced the previous EU State aid framework.The existing 15% pubs relief is provided through a subsidy scheme which is not subject to a cap on individual awards o...</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): JP Morgan: Canary Wharf</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49551</link>
-      <guid isPermaLink="false">mpcheck-4872-wq-1967850</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, pursuant to the answer of 10 November 2026 to Question 39862 on JP Morgan: Canary Wharf, for what reason there are confidentiality provisions for that agreement. — Official answer: Confidentiality provisions have been included within the Memorandum of Understanding (MoU) between HM Government, local authorities and JP Morgan, because there is information of a commercially sensitive nature contained within the MoU.</description>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what advice she has given to billing authorities on publicity on business rate refunds for transitional relief. — Official answer: Transitional relief is applied automatically by billing authorities to eligible ratepayers’ business rates bills. It is for local authorities to determine eligibility for reliefs, having regard to guidance issued by the Government. Decisions on how billin...</description>
     </item>
     <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Council Housing: Waiting Lists</title>

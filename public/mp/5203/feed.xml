@@ -10,6 +10,14 @@
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
+      <title>Commons Division: National register of asylum accommodation: Ten minute rule motion (Aye)</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2531</link>
+      <guid isPermaLink="false">mpcheck-5203-vote-2531</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-5203-vote-2530</guid>
@@ -82,14 +90,6 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 114, Noes 305.</description>
     </item>
     <item>
-      <title>Commons Division: Northern Ireland poll (criteria and evidence): Ten Minute Rule (No)</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2520</link>
-      <guid isPermaLink="false">mpcheck-5203-vote-2520</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Recorded position: No. House of Commons division result: Ayes 38, Noes 162.</description>
-    </item>
-    <item>
       <title>Written Question (Department for Transport): Containers: Wrecks</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50525</link>
       <guid isPermaLink="false">mpcheck-5203-wq-1969048</guid>
@@ -138,6 +138,14 @@
       <description>To Department for Transport: To ask the Secretary of State for Transport, what advice the Maritime and Coastguard Agency has given West Sussex County Council on whether documented out-of-pocket expenses incurred by community and voluntary groups supporting the Baltic Klipper shorelin — Official answer: The Maritime and Coastguard Agency (MCA) has not provided direct or detailed advice to West Sussex County Council. Where advice on cost recovery was sought, the MCA directed local authorities to the relevant sections of the National Contingency Plan cover...</description>
     </item>
     <item>
+      <title>Written Question (Department for Transport): Bus Services: Licensing</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49689</link>
+      <guid isPermaLink="false">mpcheck-5203-wq-1968590</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, pursuant to the Answer of 30 November 2026 to Question 42926 on Bus Services: Licensing, how many vehicles operated by Northern Ireland-licensed operators have been impounded in Great Britain for failing to mee — Official answer: Two vehicles operated by Northern Ireland-licensed operators have been impounded in the last five years in Great Britain. These two vehicles were impounded on 7 July and 16 September this year. Both vehicles have since been released and collected without ...</description>
+    </item>
+    <item>
       <title>Written Question (Department for Transport): Railways: Regulation</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49688</link>
       <guid isPermaLink="false">mpcheck-5203-wq-1968589</guid>
@@ -146,28 +154,20 @@
       <description>To Department for Transport: To ask the Secretary of State for Transport, what steps her Department is taking to ensure that Great British Railways and railway operators remaining outside Great British Railways are subject to equivalent regulatory obligations where they undertake com — Official answer: The Government is working closely with the Office of Rail and Road (ORR) to ensure a coherent and consistent licensing framework across the reformed railway. The Department is currently consulting on the proposed Great British Railways (GBR) licence and t...</description>
     </item>
     <item>
-      <title>Written Question (Department for Transport): Renewable Transport Fuel Obligation</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49687</link>
-      <guid isPermaLink="false">mpcheck-5203-wq-1968588</guid>
+      <title>Written Question (Department for Transport): Railways: Standards</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49685</link>
+      <guid isPermaLink="false">mpcheck-5203-wq-1968586</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, how many obligated fuel suppliers have entered insolvency with outstanding obligations under the Renewable Transport Fuel Obligation in each of the last five years; and what estimate she has made of the value o — Official answer: Relevant information is in the Department’s published ‘Renewable Transport Fuel Obligation annual report 2024’ Further information will be set out in the 2025 annual report due to be published in spring 2027.</description>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, with reference to her Department&apos;s press release entitled Over 700,000 extra train seats every week on publicly owned services from December, published on 30 November 2026, if she will publish the data and meth — Official answer: The Department for Transport has compared the performance of DFTO publicly owned train operators with those yet to transfer to public ownership, using data published by the Office of Rail and Road (ORR). For the year ending 14 November 2026, the analysis ...</description>
     </item>
     <item>
-      <title>Written Question (Department for Transport): Department for Transport: Consultants</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49686</link>
-      <guid isPermaLink="false">mpcheck-5203-wq-1968587</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Transport): Department for Transport: Annual Reports</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49230</link>
+      <guid isPermaLink="false">mpcheck-5203-wq-1968126</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, pursuant to the Answer of 30 November 2026 to Question 46345 on Department for Transport: Consultants, what consultancy expenditure cap was set for her Department at Spending Review 2025 in each financial year; — Official answer: The Department for Transport has indicated that it will not be possible to answer this question within the usual time period. An answer is being prepared and will be provided as soon as it is available.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Flood Control: Bognor Regis and Littlehampton</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41541</link>
-      <guid isPermaLink="false">mpcheck-5203-wq-1957923</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, how many flood and coastal erosion risk management assets maintained by the Environment Agency in Bognor Regis and Littlehampton constituency are below their required target condition — Official answer: The Environment Agency’s Flood and Coastal Risk Management (FCRM) assets are generally assessed against a condition grading scale of 1 to 5 Condition GradeDescription1Very Good2Good3Fair4Poor5Very Poor Most Environment Agency FCRM assets have a target con...</description>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, under which income classifications and accounting headings buy-out payments received under the (a) Renewable Transport Fuel Obligation and (b) Sustainable Aviation Fuel Mandate are recorded in her Department&apos;s — Official answer: Buy-out income from the RTFO and the associated payment to the Consolidated Fund is disclosed in Note SOPS 4.2 of the department’s Annual Report &amp; Accounts (ARA) https://www.gov.uk/government/publications/dft-annual-report-and-accounts-2025-to-2026. R...</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Alison Griffiths</title>

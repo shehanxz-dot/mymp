@@ -10,6 +10,46 @@
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
+      <title>Hannah Spencer voted No Vote Recorded: National register of asylum accommodation: Ten minute rule motion</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2531</link>
+      <guid isPermaLink="false">mpcheck-party-green-party-vote-5447-2531</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Hannah Spencer (Gorton and Denton) — Recorded position: No Vote Recorded.</description>
+    </item>
+    <item>
+      <title>Adrian Ramsay voted No: National register of asylum accommodation: Ten minute rule motion</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2531</link>
+      <guid isPermaLink="false">mpcheck-party-green-party-vote-5320-2531</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Adrian Ramsay (Waveney Valley) — Recorded position: No.</description>
+    </item>
+    <item>
+      <title>Siân Berry voted No: National register of asylum accommodation: Ten minute rule motion</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2531</link>
+      <guid isPermaLink="false">mpcheck-party-green-party-vote-5314-2531</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Siân Berry (Brighton Pavilion) — Recorded position: No.</description>
+    </item>
+    <item>
+      <title>Dr Ellie Chowns voted No Vote Recorded: National register of asylum accommodation: Ten minute rule motion</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2531</link>
+      <guid isPermaLink="false">mpcheck-party-green-party-vote-5249-2531</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Dr Ellie Chowns (North Herefordshire) — Recorded position: No Vote Recorded.</description>
+    </item>
+    <item>
+      <title>Carla Denyer voted No: National register of asylum accommodation: Ten minute rule motion</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2531</link>
+      <guid isPermaLink="false">mpcheck-party-green-party-vote-5102-2531</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Carla Denyer (Bristol Central) — Recorded position: No.</description>
+    </item>
+    <item>
       <title>Green Party MPs — Dataset Sync (2026-12-15, IPSA 2023–27)</title>
       <link>https://mpcheck.uk/?party=Green Party</link>
       <guid isPermaLink="false">mpcheck-party-green-party-sync-2026-12-15</guid>
@@ -26,14 +66,6 @@
       <description>Hannah Spencer (Gorton and Denton) — Recorded position: Aye.</description>
     </item>
     <item>
-      <title>Hannah Spencer voted Aye: Highways (Financing) Bill: Amendment 72</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
-      <guid isPermaLink="false">mpcheck-party-green-party-vote-5447-2529</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Hannah Spencer (Gorton and Denton) — Recorded position: Aye.</description>
-    </item>
-    <item>
       <title>Adrian Ramsay voted No Vote Recorded: Highways (Financing) Bill Report: Amendment 6</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-party-green-party-vote-5320-2530</guid>
@@ -42,25 +74,9 @@
       <description>Adrian Ramsay (Waveney Valley) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
-      <title>Adrian Ramsay voted Aye: Highways (Financing) Bill: Amendment 72</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
-      <guid isPermaLink="false">mpcheck-party-green-party-vote-5320-2529</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Adrian Ramsay (Waveney Valley) — Recorded position: Aye.</description>
-    </item>
-    <item>
       <title>Siân Berry voted Aye: Highways (Financing) Bill Report: Amendment 6</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-party-green-party-vote-5314-2530</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Siân Berry (Brighton Pavilion) — Recorded position: Aye.</description>
-    </item>
-    <item>
-      <title>Siân Berry voted Aye: Highways (Financing) Bill: Amendment 72</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
-      <guid isPermaLink="false">mpcheck-party-green-party-vote-5314-2529</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Siân Berry (Brighton Pavilion) — Recorded position: Aye.</description>
@@ -74,25 +90,9 @@
       <description>Dr Ellie Chowns (North Herefordshire) — Recorded position: Aye.</description>
     </item>
     <item>
-      <title>Dr Ellie Chowns voted Aye: Highways (Financing) Bill: Amendment 72</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
-      <guid isPermaLink="false">mpcheck-party-green-party-vote-5249-2529</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Dr Ellie Chowns (North Herefordshire) — Recorded position: Aye.</description>
-    </item>
-    <item>
       <title>Carla Denyer voted Aye: Highways (Financing) Bill Report: Amendment 6</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-party-green-party-vote-5102-2530</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Carla Denyer (Bristol Central) — Recorded position: Aye.</description>
-    </item>
-    <item>
-      <title>Carla Denyer voted Aye: Highways (Financing) Bill: Amendment 72</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2529</link>
-      <guid isPermaLink="false">mpcheck-party-green-party-vote-5102-2529</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Carla Denyer (Bristol Central) — Recorded position: Aye.</description>

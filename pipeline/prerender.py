@@ -65,7 +65,7 @@ def _render_via_node(
         "if (!meta || typeof meta !== 'object') throw new Error('Snapshot metadata is missing.');\n"
         "const bannerText = tpl.buildFreshnessBannerText(meta);\n"
         "const bannerTooltip = tpl.buildFreshnessBannerTooltip(meta);\n"
-        "const syncInfo = tpl.parseSnapshotTimestamp(meta.generated_at);\n"
+        "const syncInfo = tpl.getLatestSnapshotTimestamp(meta);\n"
         "const lastSyncStr = tpl.formatUtcDateDMonY(syncInfo.dateUtc);\n"
         "const nextSyncStr = 'Checked Daily (04:00 UTC)';\n"
         "const ipsaPeriod = tpl.formatIpsaPeriodCovered(meta.financial_years);\n"

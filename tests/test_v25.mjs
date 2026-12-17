@@ -38,6 +38,17 @@ test("Daily freshness banner & per-source tooltip formatting", () => {
   });
   assert.ok(tip.includes("IPSA: 8 Dec 2026"));
   assert.ok(tip.includes("Register: 7 Dec 2026"));
+
+  const activityBanner = tpl.buildFreshnessBannerText({
+    generated_at: "2026-12-08T10:20:24Z",
+    activity_retrieved_at: "2026-12-17T10:42:50Z",
+    financial_years: ["2023-24", "2024-25", "2025-26", "2026-27"],
+    mp_count: 650,
+    claim_count: 195306,
+    interest_count: 3949,
+    activity_division_count_since_2024: 689,
+  });
+  assert.ok(activityBanner.includes("Data Updated: 17 Dec 2026"));
 });
 
 test("Missing or unparseable metadata throws and never falls back to current date", () => {

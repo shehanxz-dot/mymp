@@ -602,7 +602,12 @@ class PrerenderMethodologyAndSitemapV25Tests(unittest.TestCase):
         from datetime import datetime, timezone
 
         mps_meta = json.loads((self.public_dir / "data" / "mps.json").read_text(encoding="utf-8"))["metadata"]
-        gen_dt = datetime.fromisoformat(mps_meta["generated_at"].replace("Z", "+00:00")).astimezone(timezone.utc)
+        sync_dts = [
+            datetime.fromisoformat(str(mps_meta[k]).replace("Z", "+00:00")).astimezone(timezone.utc)
+            for k in ("generated_at", "activity_retrieved_at", "contacts_retrieved_at")
+            if mps_meta.get(k)
+        ]
+        gen_dt = max(sync_dts)
         expected_date = f"{gen_dt.day} {gen_dt.strftime('%b %Y')}"
         self.assertNotIn("Loading", banner_text)
         self.assertIn(f"Data Updated: {expected_date}", banner_text)

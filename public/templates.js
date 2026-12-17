@@ -1315,12 +1315,28 @@
     return `${startYr}–${endYr}`;
   }
 
+  function getLatestSnapshotTimestamp(meta) {
+    if (!meta || typeof meta !== "object") {
+      throw new Error("Snapshot metadata object is missing.");
+    }
+    let latest = parseSnapshotTimestamp(meta.generated_at);
+    for (const raw of [meta.activity_retrieved_at, meta.contacts_retrieved_at]) {
+      if (!raw) continue;
+      try {
+        const cand = parseSnapshotTimestamp(raw);
+        if (cand.dateUtc.getTime() > latest.dateUtc.getTime()) {
+          latest = cand;
+        }
+      } catch (_) {}
+    }
+    return latest;
+  }
+
   function buildFreshnessBannerText(meta) {
     if (!meta || typeof meta !== "object") {
       throw new Error("Snapshot metadata object is missing.");
     }
-    const rawSync = meta.generated_at;
-    const { dateUtc: syncDt } = parseSnapshotTimestamp(rawSync);
+    const { dateUtc: syncDt } = getLatestSnapshotTimestamp(meta);
     const lastSyncStr = formatUtcDateDMonY(syncDt);
     const ipsaPeriod = formatIpsaPeriodCovered(meta.financial_years);
     const divCount = Number(meta.activity_division_count_since_2024 || 676);
@@ -1580,6 +1596,7 @@
     isYearNotInOffice,
     getRoleBadges,
     parseSnapshotTimestamp,
+    getLatestSnapshotTimestamp,
     formatUtcDateDMonY,
     computeNextScheduledSync,
     formatIpsaPeriodCovered,

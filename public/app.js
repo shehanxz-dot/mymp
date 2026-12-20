@@ -60,6 +60,7 @@
       committee: false,
       unstable: false,
       firstYear: false,
+      intake2024: false,
       partYear: false,
       highCo2: false,
     },
@@ -733,7 +734,7 @@
 
   function getActiveAdvancedFilterCount() {
     const f = state.filters;
-    return [f.unstable, f.firstYear, f.partYear, f.highCo2].filter(Boolean).length;
+    return [f.unstable, f.firstYear, f.intake2024, f.partYear, f.highCo2].filter(Boolean).length;
   }
 
   function updateFilterControlsUi() {
@@ -780,6 +781,7 @@
     if (f.committee) params.set("committee", "1");
     if (f.unstable) params.set("unstable", "1");
     if (f.firstYear) params.set("first_year", "1");
+    if (f.intake2024) params.set("intake_2024", "1");
     if (f.partYear) params.set("part_year", "1");
     if (f.highCo2) params.set("high_co2", "1");
     const qs = params.toString();
@@ -807,6 +809,7 @@
       committee: isTruthyParam(params.get("committee")),
       unstable: isTruthyParam(params.get("unstable")),
       firstYear: isTruthyParam(params.get("first_year")) || isTruthyParam(params.get("firstYear")),
+      intake2024: isTruthyParam(params.get("intake_2024")) || isTruthyParam(params.get("intake2024")),
       partYear: isTruthyParam(params.get("part_year")) || isTruthyParam(params.get("partYear")),
       highCo2: isTruthyParam(params.get("high_co2")) || isTruthyParam(params.get("highCo2")),
     };
@@ -834,6 +837,7 @@
     if (rawRole === "minister") f.minister = true;
     else if (rawRole === "committee") f.committee = true;
     else if (rawRole === "firstyear" || rawRole === "first_year") f.firstYear = true;
+    else if (rawRole === "intake2024" || rawRole === "intake_2024") f.intake2024 = true;
     else if (rawRole === "partyear" || rawRole === "part_year") f.partYear = true;
     else if (rawRole === "highco2" || rawRole === "high_co2") f.highCo2 = true;
 
@@ -842,6 +846,7 @@
       for (const token of rawAdv.split(",").map((s) => s.trim().toLowerCase())) {
         if (token === "unstable") f.unstable = true;
         if (token === "firstyear" || token === "first_year") f.firstYear = true;
+        if (token === "intake2024" || token === "intake_2024") f.intake2024 = true;
         if (token === "partyear" || token === "part_year") f.partYear = true;
         if (token === "highco2" || token === "high_co2") f.highCo2 = true;
       }
@@ -858,7 +863,7 @@
 
   function getFilteredMps() {
     if (!state.dataset) return [];
-    const { query, peerState, band, party, minister, committee, unstable, firstYear, partYear, highCo2 } = state.filters;
+    const { query, peerState, band, party, minister, committee, unstable, firstYear, intake2024, partYear, highCo2 } = state.filters;
     const qTrim = query.trim();
     const normQ = normalizeText(qTrim);
     const isFullPc = UK_FULL_POSTCODE_REGEX.test(qTrim);
@@ -876,6 +881,7 @@
       if (committee && !(mp.committee_memberships || []).some((c) => c.is_current)) return false;
       if (unstable && comp.comparison_stability !== "Unstable") return false;
       if (firstYear && !edge.is_first_year) return false;
+      if (intake2024 && !edge.is_2024_intake) return false;
       if (partYear && edge.eligible_for_peer_comparison) return false;
       if (highCo2 && !mp.emissions?.high_flight_co2) return false;
 
@@ -942,6 +948,7 @@
       !f.committee &&
       !f.unstable &&
       !f.firstYear &&
+      !f.intake2024 &&
       !f.partYear &&
       !f.highCo2 &&
       state.currentPage === 1
@@ -2300,6 +2307,7 @@
         committee: false,
         unstable: false,
         firstYear: false,
+        intake2024: false,
         partYear: false,
         highCo2: false,
       };

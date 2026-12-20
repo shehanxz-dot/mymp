@@ -813,6 +813,15 @@ class PrerenderMethodologyAndSitemapV25Tests(unittest.TestCase):
         self.assertIn("2024-25 → 2025-26:", mp_4597_html)
 
         self.assertIn("Multi-year trends &amp; 2024 intake setup context", self.methodology_html)
+        self.assertIn('data-adv-filter="intake2024"', self.index_html)
+
+        wf_text = (self.root_dir / ".github" / "workflows" / "daily-data-check.yml").read_text(encoding="utf-8")
+        self.assertIn("actions/checkout@v7", wf_text)
+        self.assertIn("actions/setup-python@v7", wf_text)
+        self.assertIn("actions/setup-node@v7", wf_text)
+        self.assertNotIn("actions/checkout@v4", wf_text)
+        self.assertNotIn("actions/setup-python@v5", wf_text)
+        self.assertNotIn("actions/setup-node@v4", wf_text)
 
     def test_methodology_reconciliation_matches_json(self) -> None:
         meth_doc = json.loads((self.public_dir / "data" / "methodology.json").read_text(encoding="utf-8"))

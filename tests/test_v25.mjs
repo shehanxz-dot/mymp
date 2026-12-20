@@ -1370,4 +1370,121 @@ test("v2.10 Trajectory SVG, partial-year YoY suppression for 2024 intake, and se
   const gapHtml = tpl.renderProfileBodyHtml(returningAfterGapMp, baseMeta, { isStaticPrerender: true }).html;
   assert.ok(gapHtml.includes("Partial baseline year (271 days in 2024-25)"));
   assert.equal(gapHtml.includes("2024-25 → 2025-26:"), false);
+
+  const negSetupMp = {
+    ...returningMp,
+    member_id: 9904,
+    expenses: {
+      ...returningMp.expenses,
+      multi_year: returningMp.expenses.multi_year.map((y) =>
+        y.financial_year === "2025-26" ? { ...y, setup_spend_gbp: -73.94 } : y
+      ),
+    },
+  };
+  const negSetupHtml = tpl.renderProfileBodyHtml(negSetupMp, baseMeta, { isStaticPrerender: true }).html;
+  assert.ok(negSetupHtml.includes("-£73.94"));
+  assert.ok(negSetupHtml.includes("(net of credit/refund)"));
+});
+
+test("intake2024 advanced filter filters MPs, updates badge, and resets cleanly", async () => {
+  const mps = JSON.parse(fs.readFileSync(path.join(ROOT, "public", "data", "mps.json"), "utf8")).mps;
+  const mpIntake = mps.find((m) => m.edge_cases?.is_2024_intake);
+  const mpIncumbent = mps.find((m) => !m.edge_cases?.is_2024_intake && m.edge_cases?.eligible_for_peer_comparison);
+  assert.ok(mpIntake && mpIncumbent);
+
+  const elMap = new Map();
+  const makeEl = (id) => ({
+    id,
+    hidden: false,
+    open: false,
+    value: "",
+    textContent: "",
+    innerHTML: "",
+    options: [],
+    dataset: {},
+    style: {},
+    classList: { add() {}, remove() {}, toggle() {}, contains: () => false },
+    attrs: {},
+    listeners: {},
+    setAttribute(k, v) { this.attrs[k] = String(v); },
+    getAttribute(k) { return this.attrs[k]; },
+    removeAttribute(k) { delete this.attrs[k]; },
+    querySelector: () => null,
+    querySelectorAll: () => [],
+    addEventListener(evt, cb) { this.listeners[evt] = cb; },
+  });
+  const getEl = (id) => {
+    if (!elMap.has(id)) elMap.set(id, makeEl(id));
+    return elMap.get(id);
+  };
+  const intakeBtn = makeEl("intakeBtn");
+  intakeBtn.dataset.advFilter = "intake2024";
+
+  let domReadyCb;
+  const ctx = {
+    window: {
+      location: { pathname: "/", search: "?intake_2024=1", hash: "" },
+      MPCheckTemplates: tpl,
+      matchMedia: () => ({ matches: false }),
+      addEventListener() {},
+      scrollTo() {},
+    },
+    document: {
+      documentElement: { setAttribute() {}, getAttribute: () => "light", removeAttribute() {} },
+      title: "MPCheckUK",
+      getElementById: getEl,
+      querySelector: () => null,
+      querySelectorAll(sel) {
+        if (sel === ".adv-filter-toggle[data-adv-filter]") return [intakeBtn];
+        return [];
+      },
+      addEventListener(evt, cb) {
+        if (evt === "DOMContentLoaded") domReadyCb = cb;
+      },
+    },
+    history: { replaceState() {}, pushState() {} },
+    localStorage: { getItem: () => "light", setItem() {} },
+    navigator: { clipboard: { writeText: async () => {} } },
+    fetch: async (url) => ({
+      ok: true,
+      status: 200,
+      json: async () =>
+        url.includes("mps.json")
+          ? {
+              metadata: {
+                generated_at: "2026-12-20T04:00:00Z",
+                financial_years: ["2023-24", "2024-25", "2025-26", "2026-27"],
+                mp_count: 2,
+                claim_count: 10,
+                interest_count: 0,
+              },
+              mps: [mpIntake, mpIncumbent],
+            }
+          : { featured_officeholders: [] },
+    }),
+    URLSearchParams,
+    Intl,
+    Map,
+    Set,
+    Date,
+    setTimeout,
+    clearTimeout,
+    requestAnimationFrame: (fn) => fn(),
+  };
+
+  vm.runInNewContext(fs.readFileSync(path.join(ROOT, "public", "app.js"), "utf8"), ctx);
+  await domReadyCb();
+
+  assert.equal(getEl("advancedFiltersBadge").textContent, "1");
+  assert.equal(getEl("advancedFiltersBadge").hidden, false);
+  assert.equal(intakeBtn.getAttribute("aria-pressed"), "true");
+  assert.ok(getEl("mpGrid").innerHTML.includes(`data-member-id="${mpIntake.member_id}"`));
+  assert.equal(getEl("mpGrid").innerHTML.includes(`data-member-id="${mpIncumbent.member_id}"`), false);
+
+  getEl("resetFiltersBtn").listeners.click();
+  assert.equal(getEl("advancedFiltersBadge").textContent, "0");
+  assert.equal(getEl("advancedFiltersBadge").hidden, true);
+  assert.equal(intakeBtn.getAttribute("aria-pressed"), "false");
+  assert.ok(getEl("mpGrid").innerHTML.includes(`data-member-id="${mpIntake.member_id}"`));
+  assert.ok(getEl("mpGrid").innerHTML.includes(`data-member-id="${mpIncumbent.member_id}"`));
 });

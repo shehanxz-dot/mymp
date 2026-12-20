@@ -780,8 +780,9 @@
     const setupYears = inOfficeYears.filter((y) => y.financial_year === "2024-25" || y.financial_year === "2025-26");
     const hasSetupData = setupYears.some((y) => y.setup_spend_gbp != null);
     const totalSetup2426 = setupYears.reduce((acc, y) => acc + Number(y.setup_spend_gbp || 0), 0);
+    const hasNegSetup = setupYears.some((y) => Number(y.setup_spend_gbp || 0) < 0);
     const setupContextHtml =
-      (is2024Intake || totalSetup2426 >= 3000) && hasSetupData && setupYears.length > 0
+      (is2024Intake || totalSetup2426 >= 3000 || hasNegSetup) && hasSetupData && setupYears.length > 0
         ? `
           <div class="setup-context-box">
             <div class="setup-context-title">${is2024Intake ? "2024 Intake Setup vs. Ongoing Operational Spend" : "Office Equipment &amp; Refurbishment (Setup) Context"}</div>
@@ -791,10 +792,11 @@
                   const disc = Number(y.discretionary_gbp || 0);
                   const setup = Number(y.setup_spend_gbp || 0);
                   const ongoing = Math.round((disc - setup) * 100) / 100;
+                  const creditNote = setup < 0 ? ` <span class="setup-credit-note">(net of credit/refund)</span>` : "";
                   return `
                     <div class="setup-context-item">
                       <strong>${escapeHtml(y.financial_year)}</strong>:
-                      Setup (equipment &amp; refurbishment) <strong>${formatGBP(setup)}</strong> ·
+                      Setup (equipment &amp; refurbishment) <strong>${formatGBP(setup)}</strong>${creditNote} ·
                       Ongoing operational <strong>${formatGBP(ongoing)}</strong>
                     </div>
                   `;

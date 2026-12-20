@@ -2476,6 +2476,12 @@ dialog.civic-modal::backdrop {
   font-size: 0.84rem;
 }
 
+.setup-credit-note {
+  color: var(--text-muted);
+  font-size: 0.8em;
+  font-weight: 400;
+}
+
 @media (max-width: 960px) {
   .kpi-grid,
   .filter-grid,

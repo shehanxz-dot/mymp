@@ -1993,6 +1993,7 @@
           <li><strong>Part-year &amp; first-year MPs:</strong> MPs with &lt; ${escapeHtml(cfg.edge_cases?.part_year_min_days_in_primary_fy)} days in ${escapeHtml(String(cfg.financial_years?.primary_comparison_year || "2025-26").replace("-", "–"))} show <em>Not enough data to compare</em>; MPs with &le; 365 days total tenure are flagged <em>First year in post</em>.</li>
           <li><strong>Excluded roles:</strong> Speaker, Deputy Speakers, and non-sitting MPs are excluded from peer benchmarking (<strong>${formatInt(peerSum.excluded_mp_count)}</strong> MPs excluded; <strong>${formatInt(peerSum.comparable_mp_count)}</strong> compared).</li>
           <li><strong>Separated costs:</strong> Staffing payroll, staff travel, security, disability assistance, dependant travel, and winding-up costs are shown separately and excluded from peer comparisons.</li>
+          <li><strong>July 2024 intake &amp; setup spend (v2.10):</strong> MPs first elected on or after 4 July 2024 (<code>earliest_commons_start_date &gt;= 2024-07-04</code>) served a partial 2024–25 financial year; their 2024–25 &rarr; 2025–26 year-over-year percentage delta is suppressed rather than displaying a skewed partial-year jump, and IPSA-classified <code>equipment - purchase</code> and <code>maintenance, redecorations</code> claims are broken out separately as factual setup context without altering distance-band quartiles.</li>
         </ul>
 
         <h3>3. Official IPSA Total Spend Reconciliation</h3>

@@ -101,3 +101,17 @@ jobs:
             git commit -m "chore(data): daily UK Parliament & IPSA refresh [skip ci]"
             git push origin HEAD:main
           fi
+
+      - name: Keepalive heartbeat if repository idle >= 45 days (prevents 60-day cron suspension)
+        if: steps.probe.outputs.changed != 'true' && inputs.force_refresh != true
+        run: |
+          LAST_COMMIT_TS=$(git log -1 --format=%ct)
+          NOW_TS=$(date +%s)
+          AGE_DAYS=$(( (NOW_TS - LAST_COMMIT_TS) / 86400 ))
+          echo "Last commit age: ${AGE_DAYS} days"
+          if (( AGE_DAYS >= 45 )); then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit --allow-empty -m "chore(ci): keepalive heartbeat to prevent 60-day schedule suspension [skip ci]"
+            git push origin HEAD:main
+          fi

@@ -101,9 +101,31 @@ try {
   assert.equal(await page.locator("#compareSelectB").inputValue(), "4597");
   await page.locator("#copyCompareLinkBtn").click();
 
+  // 4b. v2.10 toggles & partial-year YoY suppression checks
+  await page.goto(`${BASE_URL}/`, { waitUntil: "networkidle" });
+  assert.equal(await page.locator("#public-changelog .older-update-row[hidden]").count(), 6);
+  await page.locator("#toggleOlderHomeUpdatesBtn").click();
+  assert.equal(await page.locator("#public-changelog .older-update-row[hidden]").count(), 0);
+  assert.equal(await page.locator("#toggleOlderHomeUpdatesBtn").getAttribute("aria-expanded"), "true");
+
+  await page.goto(`${BASE_URL}/#methodology`, { waitUntil: "networkidle" });
+  assert.equal(await page.evaluate(() => document.getElementById("technicalDeveloperNotes")?.open), false);
+  assert.equal(await page.locator("#changelogSection .older-release-row[hidden]").count(), 6);
+  await page.locator("#toggleOlderReleasesBtn").click();
+  assert.equal(await page.locator("#changelogSection .older-release-row[hidden]").count(), 0);
+  assert.equal(await page.locator("#toggleOlderReleasesBtn").getAttribute("aria-expanded"), "true");
+
+  await page.goto(`${BASE_URL}/mp/5142`, { waitUntil: "networkidle" });
+  assert.ok((await page.locator(".trend-svg").count()) > 0);
+  assert.ok((await page.locator(".setup-context-box").count()) > 0);
+  assert.ok((await page.locator(".yoy-pill").textContent()).includes("Partial baseline year (elected Jul 2024)"));
+
+  await page.goto(`${BASE_URL}/mp/3909`, { waitUntil: "networkidle" });
+  assert.ok((await page.locator(".yoy-pill").textContent()).includes("Partial baseline year (271 days in 2024-25)"));
+
   // 5. 375x812 mobile horizontal overflow check
   await page.setViewportSize({ width: 375, height: 812 });
-  for (const route of ["/", "/directory/", "/mp/1427", "/methodology.html"]) {
+  for (const route of ["/", "/directory/", "/mp/1427", "/mp/5142", "/methodology.html"]) {
     await page.goto(`${BASE_URL}${route}`, { waitUntil: "networkidle" });
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth > 375);
     assert.equal(overflow, false, `Horizontal overflow detected at 375px on ${route}`);

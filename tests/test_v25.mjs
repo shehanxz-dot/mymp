@@ -1352,4 +1352,22 @@ test("v2.10 Trajectory SVG, partial-year YoY suppression for 2024 intake, and se
   assert.ok(retHtml.includes("2024-25 → 2025-26: +10.0% (+£4,000.00)"));
   assert.ok(retHtml.includes("2024 constituency change"));
   assert.equal(retHtml.includes("Partial baseline year"), false);
+
+  const returningAfterGapMp = {
+    ...intakeMp,
+    member_id: 9903,
+    earliest_commons_start_date: "2010-05-06",
+    constituency_changed_2024: true,
+    edge_cases: { is_2024_intake: false, in_office_primary_fy: true },
+    expenses: {
+      ...intakeMp.expenses,
+      multi_year: intakeMp.expenses.multi_year.map((y) =>
+        y.financial_year === "2024-25" ? { ...y, days_in_office: 271 } : y
+      ),
+      yoy_trend_2024_25_to_2025_26: { change_gbp: 20000, change_pct: 127.2, is_full_year_baseline: false },
+    },
+  };
+  const gapHtml = tpl.renderProfileBodyHtml(returningAfterGapMp, baseMeta, { isStaticPrerender: true }).html;
+  assert.ok(gapHtml.includes("Partial baseline year (271 days in 2024-25)"));
+  assert.equal(gapHtml.includes("2024-25 → 2025-26:"), false);
 });

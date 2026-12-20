@@ -282,6 +282,24 @@ def evaluate_edge_cases(mp: dict[str, Any], cfg: dict[str, Any], ref_date: date)
     min_fy_days = int(edge_cfg["part_year_min_days_in_primary_fy"])
     is_part_year = effective_fy_days < min_fy_days
 
+    yoy_obj = (mp.get("expenses") or {}).get("yoy_trend_2024_25_to_2025_26")
+    if isinstance(yoy_obj, dict):
+        prev_days = int(days_in_office_by_fy.get("2024-25", 0))
+        curr_days = int(days_in_office_by_fy.get(primary_yr, 0))
+        full_baseline = bool(
+            claims_count_by_fy.get("2024-25", 0) > 0
+            and not is_2024_intake
+            and prev_days >= min_fy_days
+            and curr_days >= min_fy_days
+        )
+        yoy_obj["is_full_year_baseline"] = full_baseline
+        if not full_baseline:
+            drivers = (mp.get("expenses") or {}).get("one_off_drivers")
+            if isinstance(drivers, list):
+                mp["expenses"]["one_off_drivers"] = [
+                    d for d in drivers if not str(d).startswith("Year-over-year discretionary shift")
+                ]
+
     exclusion_reason = None
     if is_speaker_or_deputy:
         exclusion_reason = "Speaker or Deputy Speaker (separate parliamentary office arrangements; excluded from standard MP peer comparison)"

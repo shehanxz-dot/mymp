@@ -6,14 +6,14 @@
     <atom:link href="https://mpcheck.uk/party/scottish-national-party/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK Parliament &amp; IPSA transparency updates for sitting Scottish National Party MPs (8 members).</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
       <title>Scottish National Party MPs — Dataset Sync (2026-12-20, IPSA 2023–27)</title>
       <link>https://mpcheck.uk/?party=Scottish National Party</link>
       <guid isPermaLink="false">mpcheck-party-scottish-national-party-sync-2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 04:57:47 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 05:31:43 +0000</pubDate>
       <category>Dataset Sync</category>
       <description>Covers 8 sitting Scottish National Party MPs for IPSA period 2023–27.</description>
     </item>

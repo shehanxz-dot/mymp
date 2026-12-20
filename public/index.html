@@ -1071,7 +1071,7 @@
                 <th>What Changed for Readers</th>
               </tr>
             </thead>
-            <tbody>
+            <tbody id="homeUpdatesBody">
               <tr>
                 <td><code>2026-12-20</code></td>
                 <td><strong>v2.10</strong></td>
@@ -1131,7 +1131,7 @@
           </table>
         </div>
         <div style="margin-top: 0.85rem;">
-          <button type="button" id="toggleOlderHomeUpdatesBtn" class="btn-secondary" aria-expanded="false">Show earlier updates (v2.0–v2.5) ▾</button>
+          <button type="button" id="toggleOlderHomeUpdatesBtn" class="btn-secondary" aria-expanded="false" aria-controls="homeUpdatesBody">Show earlier updates (v2.0–v2.5) ▾</button>
         </div>
       </section>
     </section>
@@ -1202,7 +1202,7 @@
                 <th>Status</th>
               </tr>
             </thead>
-            <tbody>
+            <tbody id="releaseHistoryBody">
               <tr>
                 <td><code>2026-12-20</code></td>
                 <td><strong>v2.10</strong></td>
@@ -1273,7 +1273,7 @@
           </table>
         </div>
         <div style="margin-bottom: 1.15rem;">
-          <button type="button" id="toggleOlderReleasesBtn" class="btn-secondary" aria-expanded="false">Show earlier releases (v2.0–v2.5) ▾</button>
+          <button type="button" id="toggleOlderReleasesBtn" class="btn-secondary" aria-expanded="false" aria-controls="releaseHistoryBody">Show earlier releases (v2.0–v2.5) ▾</button>
         </div>
 
         <details id="technicalDeveloperNotes" class="tech-notes-drawer">

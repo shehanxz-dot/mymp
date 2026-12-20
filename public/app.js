@@ -1993,7 +1993,7 @@
           <li><strong>Part-year &amp; first-year MPs:</strong> MPs with &lt; ${escapeHtml(cfg.edge_cases?.part_year_min_days_in_primary_fy)} days in ${escapeHtml(String(cfg.financial_years?.primary_comparison_year || "2025-26").replace("-", "–"))} show <em>Not enough data to compare</em>; MPs with &le; 365 days total tenure are flagged <em>First year in post</em>.</li>
           <li><strong>Excluded roles:</strong> Speaker, Deputy Speakers, and non-sitting MPs are excluded from peer benchmarking (<strong>${formatInt(peerSum.excluded_mp_count)}</strong> MPs excluded; <strong>${formatInt(peerSum.comparable_mp_count)}</strong> compared).</li>
           <li><strong>Separated costs:</strong> Staffing payroll, staff travel, security, disability assistance, dependant travel, and winding-up costs are shown separately and excluded from peer comparisons.</li>
-          <li><strong>July 2024 intake &amp; setup spend (v2.10):</strong> MPs first elected on or after 4 July 2024 (<code>earliest_commons_start_date &gt;= 2024-07-04</code>) served a partial 2024–25 financial year; their 2024–25 &rarr; 2025–26 year-over-year percentage delta is suppressed rather than displaying a skewed partial-year jump, and IPSA-classified <code>equipment - purchase</code> and <code>maintenance, redecorations</code> claims are broken out separately as factual setup context without altering distance-band quartiles.</li>
+          <li><strong>July 2024 intake &amp; setup spend (v2.10):</strong> Year-over-year <code>2024–25 &rarr; 2025–26</code> percentage deltas are suppressed whenever an MP served fewer than ${escapeHtml(cfg.edge_cases?.part_year_min_days_in_primary_fy)} days in <code>2024–25</code> or <code>${escapeHtml(String(cfg.financial_years?.primary_comparison_year || "2025-26").replace("-", "–"))}</code> (covering July 2024 first-term MPs with <code>earliest_commons_start_date &gt;= 2024-07-04</code>, returning-after-gap MPs, and May 2024 by-election MPs) rather than displaying a skewed partial-year jump. IPSA-classified <code>equipment - purchase</code> and <code>maintenance, redecorations</code> claims are broken out separately as factual setup context without altering distance-band quartiles.</li>
         </ul>
 
         <h3>3. Official IPSA Total Spend Reconciliation</h3>
@@ -2015,7 +2015,7 @@
           </table>
         </div>
         <p class="kpi-sub" style="margin-top: 0.55rem;">
-          Diff columns compare summed claim lines against IPSA’s annual <code>totalSpend</code> release, reflecting negative adjustments, late reconciliations, or non-member entries.
+          <strong>Note:</strong> <em>MPs in Release</em> counts every Member ID in IPSA&#39;s annual <code>totalSpend</code> file (including former, outgoing, and newly elected MPs across election cycles, which is why counts exceed the sitting MP total). The <em>Diff</em> columns equal summed individual IPSA claim CSV rows minus IPSA&#39;s published <code>totalSpend</code> category totals across that full release; positive or negative variances reflect publication timing, adjustments, or rounding between the two official IPSA files.
         </p>
 
         <h3 style="margin-top: 1.25rem;">4. Distribution by Parliamentary Role (Role &amp; Seniority Check)</h3>
@@ -2037,7 +2037,7 @@
 
         <h3 style="margin-top: 1.25rem;">5. Featured Officeholders &amp; Party Leaders</h3>
         <div class="context-box" style="margin-bottom: 1rem;">
-          <p>Front-page Quick Access cards feature the Prime Minister, Leader of the Opposition, and sitting House of Commons leaders of national political parties active across Great Britain. All featured profiles are matched strictly by official Parliament Member ID and are never selected based on spending figures.</p>
+          <p>Front-page Quick Access cards feature the Prime Minister, Leader of the Opposition, the sitting Speaker of the House of Commons, and sitting House of Commons leaders of national political parties active across Great Britain. All featured profiles are matched strictly by official Parliament Member ID and are never selected based on spending figures.</p>
         </div>
 
         <h3 style="margin-top: 1.25rem;">6. Known Limitations &amp; Licence</h3>

@@ -712,6 +712,11 @@
       if (is2024Intake) {
         const isJul2024 = earliestStr === "2024-07-04";
         yoyPillHtml = `<span class="role-chip yoy-pill">${isJul2024 ? "Partial baseline year (elected Jul 2024)" : "Partial baseline year (elected after Jul 2024)"}</span>`;
+      } else if (!isFullYearBaseline) {
+        const prevYrObj = (exp.multi_year || []).find((y) => y.financial_year === "2024-25");
+        if (prevYrObj && Number(prevYrObj.days_in_office || 0) > 0 && Number(prevYrObj.days_in_office || 0) < 330) {
+          yoyPillHtml = `<span class="role-chip yoy-pill">Partial baseline year (${formatInt(prevYrObj.days_in_office)} days in 2024-25)</span>`;
+        }
       } else if (isFullYearBaseline && yoy.change_pct != null && yoy.change_gbp != null) {
         const sign = yoy.change_pct >= 0 ? "+" : "";
         const gbpSign = yoy.change_gbp >= 0 ? "+" : "-";

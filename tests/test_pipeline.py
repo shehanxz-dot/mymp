@@ -774,8 +774,32 @@ class PrerenderMethodologyAndSitemapV25Tests(unittest.TestCase):
         self.assertTrue(m4597["expenses"]["yoy_trend_2024_25_to_2025_26"]["is_full_year_baseline"])
 
         for m in mps:
+            my = {y["financial_year"]: y for y in m["expenses"]["multi_year"]}
             for y in m["expenses"]["multi_year"]:
                 self.assertIn("setup_spend_gbp", y)
+            if m["expenses"]["yoy_trend_2024_25_to_2025_26"].get("is_full_year_baseline"):
+                self.assertGreaterEqual(
+                    int(my["2024-25"].get("days_in_office") or 0),
+                    330,
+                    f"MP #{m['member_id']} ({m['name']}) has full_year_baseline with <330 days in 2024-25",
+                )
+                self.assertGreaterEqual(
+                    int(my["2025-26"].get("days_in_office") or 0),
+                    330,
+                    f"MP #{m['member_id']} ({m['name']}) has full_year_baseline with <330 days in 2025-26",
+                )
+
+        # Returning-after-gap (#3909, 271 days in 2024-25) & May 2024 by-election (#5025, 300 days in 2024-25)
+        for partial_id in (3909, 5025):
+            mp_p = by_id[partial_id]
+            self.assertFalse(mp_p["expenses"]["yoy_trend_2024_25_to_2025_26"]["is_full_year_baseline"])
+            self.assertFalse(
+                any(str(d).startswith("Year-over-year discretionary shift") for d in mp_p["expenses"]["one_off_drivers"])
+            )
+
+        mp_3909_html = (self.public_dir / "mp" / "3909" / "index.html").read_text(encoding="utf-8")
+        self.assertIn("Partial baseline year (271 days in 2024-25)", mp_3909_html)
+        self.assertNotIn("2024-25 → 2025-26:", mp_3909_html)
 
         mp_5142_html = (self.public_dir / "mp" / "5142" / "index.html").read_text(encoding="utf-8")
         self.assertIn("trend-svg", mp_5142_html)

@@ -2337,6 +2337,20 @@
         : "Show earlier releases (v2.0–v2.5) ▾";
     });
 
+    const toggleOlderHomeUpdatesBtn = document.getElementById("toggleOlderHomeUpdatesBtn");
+    toggleOlderHomeUpdatesBtn?.addEventListener("click", () => {
+      const rows = document.querySelectorAll("#public-changelog .older-update-row");
+      const currentlyExpanded = toggleOlderHomeUpdatesBtn.getAttribute("aria-expanded") === "true";
+      const nextExpanded = !currentlyExpanded;
+      rows.forEach((row) => {
+        row.hidden = !nextExpanded;
+      });
+      toggleOlderHomeUpdatesBtn.setAttribute("aria-expanded", String(nextExpanded));
+      toggleOlderHomeUpdatesBtn.textContent = nextExpanded
+        ? "Hide earlier updates (v2.0–v2.5) ▴"
+        : "Show earlier updates (v2.0–v2.5) ▾";
+    });
+
     els.featuredMethodologyLink?.addEventListener("click", () => {
       showView("methodology");
       window.scrollTo({ top: 0, behavior: "smooth" });

@@ -17,6 +17,15 @@ try {
 }
 
 const errors = [];
+const baseHost = new URL(BASE_URL).hostname;
+const ALLOWED_HOSTS = new Set([
+  baseHost,
+  "members-api.parliament.uk",
+  "fonts.googleapis.com",
+  "fonts.gstatic.com",
+]);
+let allowPostcodeApi = false;
+const disallowedRequests = [];
 const browser = await chromium.launch({ headless: true });
 
 try {
@@ -25,6 +34,19 @@ try {
   page.on("pageerror", (err) => errors.push(`pageerror: ${err.message}`));
   page.on("console", (msg) => {
     if (msg.type() === "error") errors.push(`console.error: ${msg.text()}`);
+  });
+  page.on("request", (req) => {
+    const rawUrl = req.url();
+    if (!/^https?:\/\//i.test(rawUrl)) return;
+    try {
+      const host = new URL(rawUrl).hostname;
+      if (allowPostcodeApi && host === "api.postcodes.io") return;
+      if (!ALLOWED_HOSTS.has(host)) {
+        disallowedRequests.push(`${host} (${rawUrl})`);
+      }
+    } catch {
+      disallowedRequests.push(`unparseable (${rawUrl})`);
+    }
   });
 
   // 1. Homepage: leader cards (#1427, #467), main-grid MP card, and View MP Profile link
@@ -44,11 +66,16 @@ try {
   await page.locator("#backToDirectoryBtn").click();
 
   // 2. Postcode search (NW6, M2 5DB)
-  for (const pc of ["NW6", "M2 5DB"]) {
-    await page.fill("#searchInput", pc);
-    await page.click('#searchForm button[type="submit"]');
-    await page.waitForTimeout(400);
-    await page.click("#clearSearchBtn");
+  allowPostcodeApi = true;
+  try {
+    for (const pc of ["NW6", "M2 5DB"]) {
+      await page.fill("#searchInput", pc);
+      await page.click('#searchForm button[type="submit"]');
+      await page.waitForTimeout(400);
+      await page.click("#clearSearchBtn");
+    }
+  } finally {
+    allowPostcodeApi = false;
   }
 
   // 3. Direct /mp/1427 controls: Show All interests, activity tabs, expandable WQ answer, Copy RSS URL, share modal, theme toggle
@@ -131,6 +158,11 @@ try {
     assert.equal(overflow, false, `Horizontal overflow detected at 375px on ${route}`);
   }
 
+  assert.deepEqual(
+    disallowedRequests,
+    [],
+    `Unexpected third-party requests detected:\n${disallowedRequests.join("\n")}`
+  );
   assert.deepEqual(errors, [], `Console/page errors detected:\n${errors.join("\n")}`);
   console.log(`PASS: Headless smoke suite succeeded against ${BASE_URL}`);
 } finally {

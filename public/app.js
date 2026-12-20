@@ -2323,6 +2323,20 @@
       }
     });
 
+    const toggleOlderReleasesBtn = document.getElementById("toggleOlderReleasesBtn");
+    toggleOlderReleasesBtn?.addEventListener("click", () => {
+      const rows = document.querySelectorAll("#changelogSection .older-release-row");
+      const currentlyExpanded = toggleOlderReleasesBtn.getAttribute("aria-expanded") === "true";
+      const nextExpanded = !currentlyExpanded;
+      rows.forEach((row) => {
+        row.hidden = !nextExpanded;
+      });
+      toggleOlderReleasesBtn.setAttribute("aria-expanded", String(nextExpanded));
+      toggleOlderReleasesBtn.textContent = nextExpanded
+        ? "Hide earlier releases (v2.0–v2.5) ▴"
+        : "Show earlier releases (v2.0–v2.5) ▾";
+    });
+
     els.featuredMethodologyLink?.addEventListener("click", () => {
       showView("methodology");
       window.scrollTo({ top: 0, behavior: "smooth" });

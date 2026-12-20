@@ -1203,7 +1203,7 @@
               <tr>
                 <td><code>2026-12-20</code></td>
                 <td><strong>v2.10</strong></td>
-                <td>Added inline SVG multi-year spending trajectory charts on MP profiles, universal 2024–25 &rarr; 2025–26 YoY badges with <code>is_full_year_baseline</code> suppression for <code>is_2024_intake</code> MPs, and separate <code>setup_spend_gbp</code> vs. ongoing operational spend context.</td>
+                <td>Added inline multi-year spending trajectory charts on MP profiles, universal 2024–25 &rarr; 2025–26 year-over-year percentage badges (suppressing skewed partial-year spikes for MPs first elected in July 2024), and a factual breakdown separating one-off office setup costs from ongoing operational spend.</td>
                 <td>Published</td>
               </tr>
               <tr>
@@ -1230,37 +1230,37 @@
                 <td>Launched the public v1 JSON API, 301 redirects for readable MP and constituency web addresses, site-wide and major-party RSS feeds, and custom 1200&times;630 social preview cards for all sitting MP profiles.</td>
                 <td>Published</td>
               </tr>
-              <tr>
+              <tr class="older-release-row" hidden>
                 <td><code>2026-12-15</code></td>
                 <td><strong>v2.5</strong></td>
                 <td>Pre-rendered the top freshness banner, party leader cards, and first page of MPs for instant first paint; added a Governance &amp; Funding statement; and published a standalone <a href="/methodology.html">Methodology</a> page detailing distance bands, quartile math, and exclusion rules.</td>
                 <td>Published</td>
               </tr>
-              <tr>
+              <tr class="older-release-row" hidden>
                 <td><code>2026-12-09</code></td>
                 <td><strong>v2.4</strong></td>
                 <td>Added official post-2024 constituency context (registered electorate, land area in km&sup2;, and elector density) on every MP profile and CSV export, plus per-MP RSS feeds for subscribing to expense, interest, voting, and written-question updates.</td>
                 <td>Published</td>
               </tr>
-              <tr>
+              <tr class="older-release-row" hidden>
                 <td><code>2026-12-09</code></td>
                 <td><strong>v2.3</strong></td>
                 <td>Added official Contact Your MP cards (email, constituency phone/address, website, and verified social links), moved specialist edge-case filters into a collapsible Advanced filters drawer, and separated plain-English release notes from developer audit notes.</td>
                 <td>Published</td>
               </tr>
-              <tr>
+              <tr class="older-release-row" hidden>
                 <td><code>2026-12-08</code></td>
                 <td><strong>v2.2</strong></td>
                 <td>Added visual 0–100th peer percentile bars, plain-English <code>?</code> help buttons, filtered spreadsheet export, direct Hansard spoken debate links, and clearer profile previews for search engines and social sharing.</td>
                 <td>Published</td>
               </tr>
-              <tr>
+              <tr class="older-release-row" hidden>
                 <td><code>2026-12-08</code></td>
                 <td><strong>v2.1</strong></td>
                 <td>Added Parliamentary Activity &amp; Voting (recent Commons divisions, written questions with expandable ministerial answers, and active Select Committee memberships), strictly separated from financial figures.</td>
                 <td>Published</td>
               </tr>
-              <tr>
+              <tr class="older-release-row" hidden>
                 <td><code>2026-12-08</code></td>
                 <td><strong>v2.0</strong></td>
                 <td>Launched distance-band peer comparisons using a neutral 5-state middle-50% scale, separating staff payroll from office and travel costs and excluding non-sitting MPs and Commons Speakers/Deputies from peer averages.</td>
@@ -1268,6 +1268,9 @@
               </tr>
             </tbody>
           </table>
+        </div>
+        <div style="margin-bottom: 1.15rem;">
+          <button type="button" id="toggleOlderReleasesBtn" class="btn-secondary" aria-expanded="false">Show earlier releases (v2.0–v2.5) ▾</button>
         </div>
 
         <details id="technicalDeveloperNotes" class="tech-notes-drawer">
@@ -1277,6 +1280,7 @@
               Full implementation and data-reconciliation log preserved for researchers, journalists, and auditors:
             </p>
             <ul>
+              <li><strong>v2.10 Multi-Year Trajectory &amp; 2024 Intake Context:</strong> Renders inline SVG trajectory charts across completed IPSA financial years (isolating 2026-27 YTD); surfaces universal 2024-25 &rarr; 2025-26 percentage deltas while setting <code>is_full_year_baseline: false</code> when <code>earliest_commons_start_date &gt;= &quot;2024-07-04&quot;</code> (<code>is_2024_intake</code>); and aggregates IPSA <code>equipment - purchase</code> and <code>maintenance, redecorations</code> claims into <code>setup_spend_gbp</code>.</li>
               <li><strong>v2.4 ONS Constituency Join &amp; Stateless RSS 2.0 Feeds:</strong> Deterministically joins post-July 2024 ONS / Boundary Commission constituency records (<code>parliament_con_2025</code>: <code>PCON24CD</code> / <code>gssCode</code>, <code>electorate</code>, <code>areaKm2</code>, and <code>electorDensityKm2</code>) across all sitting MPs via GSS code, Parliament <code>constituency_id</code>, and normalised constituency-name fallback; pre-generates individual stateless RSS 2.0 XML feeds at <code>/mp/{id}/feed.xml</code> (<code>application/rss+xml; charset=utf-8</code>) with deterministic <code>mpcheck-{id}-{type}-{recordId}</code> GUIDs, Worker <code>&lt;link rel="alternate"&gt;</code> autodiscovery, and strict HTTP 404 handling for invalid Member IDs.</li>
               <li><strong>v2.3 Official Contact Ingestion &amp; Hygiene:</strong> Fetches <code>https://members-api.parliament.uk/api/Members/{id}/Contact</code> strictly by numeric Parliament Member ID; prepends <code>https://</code> when public website/social URLs omit a protocol; maps <code>Twitter</code> / <code>X (formerly Twitter)</code> contact types to <code>X (Twitter)</code>; and enriches Cloudflare Worker <code>Person</code> JSON-LD with cleaned <code>email</code>, <code>telephone</code>, and <code>url</code> properties when published.</li>
               <li><strong>v2.2–v2.7.1 Pre-Rendered Static Architecture &amp; Structured Data:</strong> Build-time static pre-rendering generates full HTML for <code>/</code>, <code>/methodology.html</code>, <code>/directory/</code> (A–Z, party, and distance-band hubs), and all sitting <code>/mp/{id}</code> profiles with canonical tags, Open Graph metadata (1200&times;630 PNGs), and <code>Person</code> / <code>BreadcrumbList</code> JSON-LD, alongside homepage <code>WebSite</code> + <code>FAQPage</code> JSON-LD, <code>/sitemap.xml</code>, <code>/llms.txt</code>, and <code>/.well-known/ard.json</code> (ARD v0.91).</li>

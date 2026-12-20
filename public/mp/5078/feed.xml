@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5078/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Pippa Heylings (Liberal Democrat, South Cambridgeshire): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,30 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Ministry of Justice): Prison Accommodation</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53072</link>
+      <guid isPermaLink="false">mpcheck-5078-wq-1972603</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, how many prison places have been permanently taken out of use due to (a) dilapidation, (b) flooding and water damage and (c) overheating in each of the last five years. — Official answer: The information requested is set out in the table below.Places permanently taken out of use due to (a) dilapidation, (b) flooding and water damage and (c) overheating since 2022, by year. Year Dilapidation Flooding and water damage Overheating 2022-172002...</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Justice): Prison Accommodation</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53071</link>
+      <guid isPermaLink="false">mpcheck-5078-wq-1972602</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, whether his Department&apos;s projections of future prison capacity take account of the potential loss of prison places as a result of (a) flooding, (b) overheating and (c) other effects of climate change. — Official answer: The departmental prison capacity projections include an assumption about places lost to dilapidation over time. This is based on historic averages and applied as an average loss per year to future projections. This provides an allowance for unforeseen los...</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Interest Rates: Regulation</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53046</link>
+      <guid isPermaLink="false">mpcheck-5078-wq-1972577</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, what assessment he has made of the adequacy of existing Financial Conduct Authority regulations governing interest rates charged by high-cost consumer credit providers; and whether he will consider introducing furth — Official answer: Lenders offering high-cost credit are regulated by the Financial Conduct Authority (FCA), which requires firms to assess creditworthiness and affordability to protect consumers from unaffordable lending.In 2013, the Government placed a duty on the FCA to ...</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-5078-vote-2530</guid>
@@ -98,14 +122,6 @@
       <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what steps his Department has taken to plan for the changing climate, including forecasting for any increased costs. — Official answer: Climate change and nature loss represent an urgent national security challenge. The UK is working internationally to strengthen resilience and manage the risks to global security and prosperity.International Climate Finance (ICF) is at the core of our app...</description>
     </item>
     <item>
-      <title>Written Question (Department for Work and Pensions): Department for Work and Pensions: Climate Change</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49597</link>
-      <guid isPermaLink="false">mpcheck-5078-wq-1967796</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what steps his Department has taken to plan for the changing climate, including forecasting for any increased costs. — Official answer: The Department has taken key steps to identify, assess and manage the potential impacts of climate risk, including to service delivery, customers, staff, estates and operations. Reflective of its importance, climate was elevated to a Principal Risk in Oct...</description>
-    </item>
-    <item>
       <title>Written Question (Home Office): Home Office: Climate Change</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49595</link>
       <guid isPermaLink="false">mpcheck-5078-wq-1967794</guid>
@@ -120,22 +136,6 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what steps her Department has taken to plan for the changing climate, including forecasting for any increased costs. — Official answer: The Climate Change Act 2008 requires the Government to assess climate risks and respond through National Adaptation Programmes (NAP). This Government is delivering NAP3 and is committed to setting stronger objectives in NAP4 in 2028. The Office for Budget...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Energy Security and Net Zero): Department for Energy Security and Net Zero: Climate Change</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49591</link>
-      <guid isPermaLink="false">mpcheck-5078-wq-1967790</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what steps her Department has taken to plan for the changing climate, including forecasting for any increased costs. — Official answer: DESNZ works with industry to strengthen energy resilience against risks, including extreme weather, and funds research into climate adaptation for buildings. The Government’s Energy Resilience Strategy seeks to embed resilience into our energy system, pro...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Department for Education: Climate Change</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49588</link>
-      <guid isPermaLink="false">mpcheck-5078-wq-1967787</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what steps her Department has taken to plan for the changing climate, including forecasting for any increased costs. — Official answer: The department takes climate change, including periods of hot weather and heatwaves, seriously and has published a climate risk assessment, available at: https://www.gov.uk/government/publications/impact-of-uk-climate-change-risk-on-the-delivery-of-educat...</description>
     </item>
     <item>
       <title>Written Question (Ministry of Justice): Ministry of Justice: Climate Change</title>

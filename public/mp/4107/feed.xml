@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4107/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Dame Harriett Baldwin (Conservative, West Worcestershire): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,6 +90,46 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Flowers: Packaging</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51941</link>
+      <guid isPermaLink="false">mpcheck-4107-wq-1971041</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether non-recyclable floristry plastics and single-use floral foam used in floral tributes at crematoria are accounted for within existing packaging and plastic waste regulations. — Official answer: Under packaging Extended Producer Responsibility, whether floristry plastics and floral foam constitute packaging depends on their function and how they are supplied. Regulation 7 of the 2024 Regulations defines packaging by its role in containing, protec...</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Small Businesses: VAT</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51724</link>
+      <guid isPermaLink="false">mpcheck-4107-wq-1970873</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, whether the Department has conducted any comparative analysis of VAT registration thresholds in OECD countries and their impact on small business growth. — Official answer: At £90,000, the UK has a higher VAT registration threshold than any EU country and the joint highest in the OECD. This means the majority of UK businesses are not in the VAT system at all.We know that some businesses will take legitimate action to avoid r...</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Small Businesses: VAT</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51723</link>
+      <guid isPermaLink="false">mpcheck-4107-wq-1970872</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, what assessment the Department has made of the extent of businesses bunching below the VAT registration threshold in each year since 2010. — Official answer: At £90,000, the UK has a higher VAT registration threshold than any EU country and the joint highest in the OECD. This means the majority of UK businesses are not in the VAT system at all.We know that some businesses will take legitimate action to avoid r...</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Business: Tax Allowances</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51722</link>
+      <guid isPermaLink="false">mpcheck-4107-wq-1970871</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, what comparative assessment the Department has made of the average duration of business tax incentives in (a) the UK and (b) comparator OECD economies. — Official answer: The Government wants the UK to be one of the best places in the world to invest, build and grow a business, supported by a competitive, stable and predictable tax system.The Corporate Tax Roadmap, published in October 2024, sets out the Government&apos;s commi...</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Business: Investment</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51721</link>
+      <guid isPermaLink="false">mpcheck-4107-wq-1970870</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, whether the Department has undertaken any assessment of the impact of tax policy stability on business investment decisions. — Official answer: The Government wants the UK to be one of the best places in the world to invest, build and grow a business, supported by a competitive, stable and predictable tax system.The Corporate Tax Roadmap, published in October 2024, sets out the Government&apos;s commi...</description>
+    </item>
+    <item>
       <title>Written Question (Treasury): Business: Investment</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51720</link>
       <guid isPermaLink="false">mpcheck-4107-wq-1970869</guid>
@@ -98,28 +138,20 @@
       <description>To Treasury: To ask the Chancellor of the Exchequer, what assessment the Department has made of the potential merits of tax incentive regimes used in other OECD countries to encourage investment, innovation and business growth. — Official answer: The government wants the UK to be one of the best places in the world to invest, build and grow a business, and that starts with a tax system that is competitive, predictable and stable, while respecting international obligations to ensure that tax incent...</description>
     </item>
     <item>
+      <title>Written Question (Treasury): Business: Investment</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51719</link>
+      <guid isPermaLink="false">mpcheck-4107-wq-1970868</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, whether officials in the Department have examined Singapore&apos;s Pioneer Certificate Incentive, Development and Expansion Incentive or Enterprise Innovation Scheme as potential models for encouraging investment in the — Official answer: The Government wants the UK to be one of the best places in the world to invest, build and grow a business, supported by a competitive, stable and predictable tax system.The Corporate Tax Roadmap, published in October 2024, sets out the Government&apos;s commi...</description>
+    </item>
+    <item>
       <title>Written Question (Treasury): Nurseries: Tax Allowances</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48961</link>
       <guid isPermaLink="false">mpcheck-4107-wq-1967405</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Treasury: To ask the Chancellor of the Exchequer, how many employees received the exemption for workplace nursery provision under section 318 of the Income Tax (Earnings and Pensions) Act 2003 in the latest year for which figures are available. — Official answer: HMRC does not hold this information. The estimated value of Income Tax and Class 1A National Insurance contributions relief for “Employer Supported Childcare including workplace nurseries” can be found in HMRC’s published tax relief statistics. The figure...</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Nurseries: Tax Allowances</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48965</link>
-      <guid isPermaLink="false">mpcheck-4107-wq-1967312</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, whether his Department has assessed the potential impact of workplace nursery provision qualifying under section 318 of the Income Tax (Earnings and Pensions) Act 2003 on labour market participation among parents of — Official answer: The workplace nursery scheme exemption allows employers to offer childcare support to employees without incurring income tax or National Insurance (NI) charges, provided certain conditions are met. Employers may choose to offer a workplace nursery scheme ...</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Nurseries: Tax Allowances</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48964</link>
-      <guid isPermaLink="false">mpcheck-4107-wq-1967310</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, whether his Department has undertaken a review of awareness among employers of the exemption for workplace nursery provision under section 318 of the Income Tax (Earnings and Pensions) Act 2003. — Official answer: The workplace nursery scheme exemption allows employers to offer childcare support to employees without incurring income tax or National Insurance (NI) charges, provided certain conditions are met. Employers may choose to offer a workplace nursery scheme ...</description>
     </item>
     <item>
       <title>Written Question (Treasury): Nurseries: Tax Allowances</title>
@@ -144,38 +176,6 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £760.00 — Payment received on 26 November 2026 - £760.00 (The whole payment was donated to a charity.)</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Cycle to Work Scheme</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/42075</link>
-      <guid isPermaLink="false">mpcheck-4107-wq-1958547</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, whether his Department has assessed the potential merits of introducing a maximum value for cycles and electric cycles eligible for the Cycle to Work salary sacrifice scheme. — Official answer: The Government keeps all tax reliefs under review to ensure they remain effective and provide value for money. The Chancellor makes decisions on tax policy at fiscal events, and does not routinely comment on proposals.</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Electric Vehicles: Tax Allowances</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/42074</link>
-      <guid isPermaLink="false">mpcheck-4107-wq-1958546</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, whether his Department has assessed the potential merits of introducing a maximum vehicle value for electric vehicles eligible for tax-advantaged salary sacrifice arrangements. — Official answer: The Government recognises that the tax treatment of electric vehicles provided through salary sacrifice, alongside the Company Car Tax regime, plays an important role in supporting the transition to electric vehicles and their entry into the second-hand m...</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Electric Vehicles: Tax Allowances</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/42073</link>
-      <guid isPermaLink="false">mpcheck-4107-wq-1958545</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, how many electric vehicles with a manufacturer&apos;s recommended retail price exceeding (a) £75,000, (b) £100,000 and (c) £200,000 were acquired through salary sacrifice arrangements in each of the last five financial y — Official answer: HMRC does not hold the information requested.</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Electric Vehicles: Tax Allowances</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/42071</link>
-      <guid isPermaLink="false">mpcheck-4107-wq-1958543</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, what estimate he has made of the cost to the Exchequer in foregone Income Tax and National Insurance contributions arising from salary sacrifice arrangements for electric vehicles in each of the last five financial — Official answer: The Government recognises that the tax treatment of electric vehicles provided through salary sacrifice, alongside the Company Car Tax regime, plays an important role in supporting the transition to electric vehicles and their entry into the second-hand m...</description>
     </item>
     <item>
       <title>Register of Interests (Visits outside the UK) — Dame Harriett Baldwin</title>

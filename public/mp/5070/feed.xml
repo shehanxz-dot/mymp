@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5070/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Lisa Smart (Liberal Democrat, Hazel Grove): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Road Works</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52414</link>
+      <guid isPermaLink="false">mpcheck-5070-wq-1972059</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what steps she is taking to help ensure that street and road works take place overnight or outside peak hours. — Official answer: The Government is committed to reducing disruption caused by street and road works. Lane rental schemes are a key part of our approach. They allow highway authorities to charge up to £2,500 per day for works on the busiest roads at the busiest times, ince...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
@@ -144,14 +152,6 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Education: To ask the Secretary of State for Education, pursuant to the Answer of 23 October 2025 to Question 78880 on Music and Dance Scheme: Finance, what progress her Department has made on the introduction of multi-year funding agreements for the Music and Dance — Official answer: The government has committed £37.8 million in the 2026/27 academic year for the Music and Dance Scheme.The department recognises the financial pressures facing some providers, and the £1.3 million increase for the 2026/27 academic year provides a real ter...</description>
-    </item>
-    <item>
-      <title>Written Question (Cabinet Office): Infected Blood Compensation Scheme</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/47132</link>
-      <guid isPermaLink="false">mpcheck-5070-wq-1964681</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, by what date the Infected Blood Compensation Authority expects to have (a) invited estates of deceased infected people to claim and (b) made offers on such claims; and whether IBCA will publish a timetable for e — Official answer: The Infected Blood Compensation Authority (IBCA) opened its service to the first claims made on behalf of deceased infected people in December 2025. As set out in its Community Update on 12 November 2026, IBCA expects, barring any significant increases in...</description>
     </item>
     <item>
       <title>Written Question (Cabinet Office): Infected Blood Compensation Scheme</title>

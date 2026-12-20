@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4076/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Valerie Vaz (Labour, Walsall and Bloxwich): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,22 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Bescot Stadium Station: Disability</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52772</link>
+      <guid isPermaLink="false">mpcheck-4076-wq-1971717</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what assessment she has made of the potential merits of providing funding for disabled access at Bescot Stadium station in Walsall. — Official answer: This Government is committed to improving accessibility across the railway. Bescot Stadium station was not nominated in the last round for the Access for All programme. Funding opportunities for future rounds of the Access for All programme will be consid...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Education): Schools: Repairs and Maintenance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52766</link>
+      <guid isPermaLink="false">mpcheck-4076-wq-1971711</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, what assessment she has made of the potential merits of providing funding to (a) Bluecoat Church of England Secondary Academy and (b) Joseph Leckie Academy through the Condition Improvement Fund. — Official answer: The Education Estates Strategy sets out a 10-year plan of renewal for schools and colleges in England, backed by unprecedented long-term funding.The department is investing almost £3 billion per year by in capital maintenance by 2034/35 to improve the con...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
@@ -152,22 +168,6 @@
       <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment she has made of the potential merits of making adrenaline auto injectors more widely available, such as in restaurants and other public places, in the context of the report from the — Official answer: I refer the Hon Member to the answer provided to the Hon Member for Nuneaton on 1 June 2026 to Question 3644.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Oak National Academy: Finance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-07-13/17983</link>
-      <guid isPermaLink="false">mpcheck-4076-wq-1926826</guid>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, with reference to UIN 109087 and the answer of 2 February 2026, what the funding is for Oak National Academy for 2026/2027 and 2027/2028; and when it will be published. — Official answer: The department has allocated a budget of £22.8 million to Oak National Academy (Oak) for the 2026/27 financial year. The level of funding for the 2027/28 financial year will be confirmed through the department’s business planning process. This funding is ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Science, Innovation and Technology): Astronomy and Nuclear Physics: Finance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-06-29/13791</link>
-      <guid isPermaLink="false">mpcheck-4076-wq-1921745</guid>
-      <pubDate>Mon, 29 Jun 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Science, Innovation and Technology: To ask the Secretary of State for Science, Innovation and Technology, what assessment she has made of the potential impact of the levels of planned higher education spending on particle physics, astronomy and nuclear physics science on that sector. — Official answer: UK Research and Innovation (UKRI) supports particle physics, astronomy, and nuclear physics (PPAN) via the Science and Technology Facilities Council’s (STFC) PPAN programme. STFC spending on the PPAN programme was £198 million in 2023/24 and £199 million ...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Valerie Vaz</title>

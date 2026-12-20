@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5345/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Peter Lamb (Labour, Crawley): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,6 +90,14 @@
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Women and Equalities): Equality and Human Rights Commission: Codes of Practice</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/902656</link>
+      <guid isPermaLink="false">mpcheck-5345-wq-1972830</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, what assessment she has made of the effectiveness of the Equality and Human Rights Commission&apos;s document entitled Equality Act 2010: Code of Practice for services, public functions and associations 2026, updat — Official answer: As an independent regulator, it is for EHRC to monitor and review the impact of their guidance. The EHRC is committed to doing so and ensuring that the Code provides the legal clarity needed. Where duty bearers have concerns about how to comply with the l...</description>
+    </item>
+    <item>
       <title>Written Question (Department for Business, Innovation, Science and Trade): Beer: Small Businesses</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49712</link>
       <guid isPermaLink="false">mpcheck-5345-wq-1968575</guid>
@@ -154,20 +162,12 @@
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what estimate her Department has made of the growth of the domestic wine industry over the next (a) five and (b) ten years; and what assessment her Department has made of the domestic — Official answer: The UK wine sector is a British success story, and we see potential for further growth in the rural economy, rural jobs, and growing exports. Defra officials meet regularly with WineGB and producers to understand future growth opportunities in the sector.</description>
     </item>
     <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Wines: Finance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49807</link>
-      <guid isPermaLink="false">mpcheck-5345-wq-1968496</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Work and Pensions): Age: Discrimination</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/49147</link>
+      <guid isPermaLink="false">mpcheck-5345-wq-1967191</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of the potential merits of introducing dedicated grant funding for the domestic wine industry to support (a) skills and workforce development, ( — Official answer: The Government is committed to supporting the development and growth of the industry. Through the Department’s Farming Equipment and Technology Fund, producers benefitted from grants to purchase specialised machinery. Defra officials regularly engage with...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Wines: Finance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49806</link>
-      <guid isPermaLink="false">mpcheck-5345-wq-1968495</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether her Department plans to review the eligibility criteria for future rounds of the Farming Equipment and Technology Fund to improve access to financial support for domestic wine — Official answer: Defra will confirm future grant rounds and eligibility in due course. Grants are targeted towards those who need them most and to where they can deliver the greatest benefits for food security and nature.</description>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what steps his Department is taking to tackle age discrimination in the workplace. — Official answer: The Government recognises the importance of recruitment based on merit, regardless of age. The Equality Act 2010 provides protection against direct and indirect age discrimination in employment, making it unlawful for employers to discriminate against emp...</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Peter Lamb</title>

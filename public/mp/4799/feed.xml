@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4799/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Charlotte Nichols (Labour, Warrington North): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Immigration</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53266</link>
+      <guid isPermaLink="false">mpcheck-4799-wq-1972368</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, if she will make it her policy to introduce a twelve month transitional clause allowing people who are already within 12 months of completing 10 years’ continuous lawful residence to apply under the e — Official answer: Successive governments have always retained the ability to change the Immigration Rules. The courts have recognised that, unless transitional provisions are made, applications are ordinarily considered under the Immigration Rules in force at the date of t...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
@@ -152,14 +160,6 @@
       <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Attorney General&apos;s Office: To ask the Attorney General, what assessment he has made of the potential impact of communication failures between police forces and the Crown Prosecution Service on delays in rape and serious sexual offence investigations; and what steps are being taken — Official answer: Decisions to administratively finalise a case are now recorded in the CPS Case Management System (CMS) as “Pending response – further investigation” (PRFI). These are not legal decisions and may not be the end of the case. The CPS takes a proactive approa...</description>
-    </item>
-    <item>
-      <title>Written Question (Attorney General&apos;s Office): Sexual Offences: Victims</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-20/36582</link>
-      <guid isPermaLink="false">mpcheck-4799-wq-1951185</guid>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Attorney General&apos;s Office: To ask the Attorney General, whether the Crown Prosecution Service is required to ensure that victims of rape and serious sexual offences are informed when cases referred by the police are administratively finalised without a charging decision. — Official answer: Decisions to administratively finalise a case are now recorded in the CPS Case Management System (CMS) as “Pending response – further investigation” (PRFI). These are not legal decisions and may not be the end of the case. The CPS takes a proactive approa...</description>
     </item>
     <item>
       <title>Written Question (Attorney General&apos;s Office): Sexual Offences: Evidence</title>

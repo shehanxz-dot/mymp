@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5316/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mike Reader (Labour, Northampton South): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -88,6 +88,22 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Education): Schools: Mobile Phones</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51961</link>
+      <guid isPermaLink="false">mpcheck-5316-wq-1971061</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, whether schools will be able to permit pupils to keep basic call-and-text-only phones switched off in their bags under the mobile phones in schools guidance. — Official answer: Schools have been expected to follow the statutory ‘mobile phones in schools’ guidance since 1 September 2026 and be mobile phone-free environments by default. This guidance can be found at: https://www.gov.uk/government/publications/mobile-phones-in-scho...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Education): Schools: Mobile Phones</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51960</link>
+      <guid isPermaLink="false">mpcheck-5316-wq-1971060</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, whether the mobile phones in schools guidance announced on 10 November 2026 will distinguish between smartphones and basic call-and-text-only phones. — Official answer: Schools have been expected to follow the statutory ‘mobile phones in schools’ guidance since 1 September 2026 and be mobile phone-free environments by default. This guidance can be found at: https://www.gov.uk/government/publications/mobile-phones-in-scho...</description>
     </item>
     <item>
       <title>Written Question (Department for Transport): Roads: Repairs and Maintenance</title>
@@ -184,22 +200,6 @@
       <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, whether his Department has carried out an equality impact assessment of the contribution condition for Bereavement Support Payment in respect of surviving partners of people with lifelong disabilities f — Official answer: The O&apos;Donnell judgment concerned Northern Ireland legislation administered by the Department for Communities, so responsibility for responding to that judgment rested with the Northern Ireland authorities. Following the judgment, certain surviving partner...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Work and Pensions): Bereavement Support Payment: Northern Ireland</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/33156</link>
-      <guid isPermaLink="false">mpcheck-5316-wq-1946992</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what steps his Department took in response to the judgment of the Court of Appeal in Northern Ireland in O&apos;Donnell v Department for Communities [2020] NICA 36; and whether surviving partners in Northern — Official answer: The O&apos;Donnell judgment concerned Northern Ireland legislation administered by the Department for Communities, so responsibility for responding to that judgment rested with the Northern Ireland authorities. Following the judgment, certain surviving partner...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Work and Pensions): Bereavement Support Payment</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/31119</link>
-      <guid isPermaLink="false">mpcheck-5316-wq-1944790</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what assessment his Department has made of the potential merits of amending the contribution condition in section 31 of the Pensions Act 2014 to provide for cases where the deceased was incapable of pai — Official answer: The O&apos;Donnell judgment concerned Northern Ireland legislation administered by the Department for Communities, so responsibility for responding to that judgment rested with the Northern Ireland authorities. Following the judgment, certain surviving partner...</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Mike Reader</title>

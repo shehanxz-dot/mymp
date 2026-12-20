@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5332/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Lincoln Jopp (Conservative, Spelthorne): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,7 +90,7 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Department for Digital, Culture, Media and Sport): Department for Digital, Culture, Media and Sport</title>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Football: Governing Bodies</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/902644</link>
       <guid isPermaLink="false">mpcheck-5332-wq-1973406</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>

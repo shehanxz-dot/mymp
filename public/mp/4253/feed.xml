@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4253/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Seema Malhotra (Labour (Co-op), Feltham and Heston): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,14 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Treasury): Mortgages: Government Assistance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53402</link>
+      <guid isPermaLink="false">mpcheck-4253-wq-1972257</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, what recent discussions he has had with the Financial Conduct Authority on support for mortgage prisoners. — Official answer: This Government understands the challenges faced by mortgage prisoners and works closely with the Financial Conduct Authority (FCA) and industry to ensure this issue is properly considered. As part of this, HM Treasury continues to engage with key stakeho...</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-4253-vote-2530</guid>
@@ -114,6 +122,14 @@
       <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what plans his Department has in relation to the UK&apos;s leadership of the G20 in 2027. — Official answer: The Government is preparing for the UK&apos;s G20 Presidency in 2027, working across departments to develop its programme and priorities. The Government will put economic prosperity at the heart of its Presidency, reinforcing the G20&apos;s focus on stable growth, ...</description>
     </item>
     <item>
+      <title>Written Question (Department for Education): Students: Loans</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51426</link>
+      <guid isPermaLink="false">mpcheck-4253-wq-1970041</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, what consideration she has given to extending maintenance loans for living costs for distance learners, where it is the condition of the dependents of the students that prevents them from attending higher educa — Official answer: Students on distance learning courses generally incur lower costs when studying compared to students who attend their university. To ensure that the higher education student finance system remains financially sustainable, support for living costs is targe...</description>
+    </item>
+    <item>
       <title>Written Question (Department for Work and Pensions): Child Maintenance Service: Reform</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51404</link>
       <guid isPermaLink="false">mpcheck-4253-wq-1970019</guid>
@@ -146,28 +162,12 @@
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what steps her Department is taking to prevent &apos;bottom trawling&apos; in Marine Protected Areas in UK waters. — Official answer: The Marine Management Organisation has been carefully considering the very large number of responses received to its 2025 consultation to restrict bottom trawling in a further 41 Marine Protected Areas. Decisions will be made in due course. Our Environmen...</description>
     </item>
     <item>
-      <title>Written Question (Department for Digital, Culture, Media and Sport): Internet: Parents</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47908</link>
-      <guid isPermaLink="false">mpcheck-4253-wq-1966076</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what steps she is taking with industry to help (a) support and (b) increase awareness for parents in exercising parental controls on technology. — Official answer: The Government recognises the vital role parents and carers play in supporting children’s online safety. The department regularly engages with industry on child online safety, including on how children and families can be better supported online.The Gover...</description>
-    </item>
-    <item>
       <title>Written Question (Church Commissioners): Clergy: Retirement</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/46226</link>
       <guid isPermaLink="false">mpcheck-4253-wq-1963495</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Church Commissioners: To ask the hon. Member for Battersea, representing the Church Commissioners, what the Church of England&apos;s policy is on the retirement age of clergy. — Official answer: The National Church Institutions (NCIs) are grateful to all those former clergy who offer to continue their ministry after they have retired. In many parts of the country, especially where there are multi-parish benefices, retired clergy are supporting th...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Digital, Culture, Media and Sport): Television: Feltham and Heston</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/46225</link>
-      <guid isPermaLink="false">mpcheck-4253-wq-1963494</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what number of households in Feltham and Heston used digital terrestrial television in the calendar year 2025. — Official answer: The department’s Green Paper, Watch this Space: A new strategic direction for UK media, recognises that in 2024 4 million households continued to rely on digital terrestrial television (DTT) or satellite as their only means of accessing television, with a...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Seema Malhotra</title>

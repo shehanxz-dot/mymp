@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5318/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Olly Glover (Liberal Democrat, Didcot and Wantage): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Great British Railways: Logos</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52526</link>
+      <guid isPermaLink="false">mpcheck-5318-wq-1971975</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what the cost to the public purse is of providing new GBR name badges across all DfTO train operators. — Official answer: The Department for Transport has indicated that it will not be possible to answer this question within the usual time period. An answer is being prepared and will be provided as soon as it is available.</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
@@ -152,14 +160,6 @@
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Justice: To ask the Secretary of State for Justice, when he plans to respond to the emails of 21st September and 22nd September regarding the early release of a child sex offender, case reference OG19002 and case reference OG19000 respectively, from the hon. Membe — Official answer: The Department recognises the importance of responding to correspondence from Honourable and Right Honourable Members in a timely manner. The hon. Member&apos;s emails of 21 September and 22 September have been received. Given the matters raised, officials are...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Members: Correspondence</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-03/40506</link>
-      <guid isPermaLink="false">mpcheck-5318-wq-1956181</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, when he plans to respond to the letter to the Prime Minister on changes to the Science and Technology Facilities Council budget from the hon. Member for Didcot and Wantage, dated 3 — Official answer: The Department for Business, Innovation, Science and Trade aims to respond to correspondence within 15 working days, although in some instances responses may take longer. The correspondence was accepted by the Department for Science, Innovation and Techno...</description>
     </item>
     <item>
       <title>Written Question (Department for Transport): Electric Bicycles: Safety</title>

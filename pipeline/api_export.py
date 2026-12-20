@@ -204,6 +204,7 @@ def _build_mp_detail(mp: dict[str, Any], mp_slug: str, site_url: str) -> dict[st
             "is_speaker_or_deputy": bool(edge.get("is_speaker_or_deputy")),
             "is_part_year": bool(edge.get("is_part_year")),
             "is_first_year": bool(edge.get("is_first_year")),
+            "is_2024_intake": bool(edge.get("is_2024_intake")),
             "in_office_primary_fy": edge.get("in_office_primary_fy", True),
             "days_in_primary_fy": edge.get("days_in_primary_fy"),
             "exclusion_reason": edge.get("exclusion_reason"),
@@ -223,6 +224,7 @@ def _build_mp_detail(mp: dict[str, Any], mp_slug: str, site_url: str) -> dict[st
                 "discretionary_gbp": psum.get("discretionary_gbp"),
                 "staffing_gbp": psum.get("staffing_gbp"),
                 "demand_led_gbp": psum.get("demand_led_gbp"),
+                "setup_spend_gbp": psum.get("setup_spend_gbp"),
                 "claim_count": psum.get("claim_count"),
             },
             "multi_year": [
@@ -233,6 +235,7 @@ def _build_mp_detail(mp: dict[str, Any], mp_slug: str, site_url: str) -> dict[st
                     "discretionary_gbp": y.get("discretionary_gbp"),
                     "staffing_gbp": y.get("staffing_gbp"),
                     "demand_led_gbp": y.get("demand_led_gbp"),
+                    "setup_spend_gbp": y.get("setup_spend_gbp"),
                     "claim_count": y.get("claim_count"),
                 }
                 for y in (exp.get("multi_year") or [])

@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5062/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Nick Timothy (Conservative, West Suffolk): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,22 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Home Office): Crime: Ethnic Groups</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52674</link>
+      <guid isPermaLink="false">mpcheck-5062-wq-1971819</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, with reference to Table 1.1 of Crime outcomes in England and Wales, year to March 2026, how many of the 19,516 offences assigned outcome 12 recorded on the Home Office Data Hub involved a suspect reco — Official answer: The Home Office collects information on the number of investigative outcomes for offences recorded by the police in England and Wales.The latest data to the year ending June 2026 are published here:https://www.gov.uk/government/statistical-data-sets/polic...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Work and Pensions): Universal Credit: Prisoners&apos; Release</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52743</link>
+      <guid isPermaLink="false">mpcheck-5062-wq-1971688</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, whether the Universal Credit system records that a claimant has been released from prison in a structured field that can be reported centrally. — Official answer: A claimant&apos;s release from prison can be recorded on their individual account on the Universal Credit system for agents to view. However, this information is not held in a dedicated separate field that enables central reporting.</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-5062-vote-2530</guid>
@@ -90,84 +106,68 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Justice): Prisoners Release: Victim Support Schemes</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52332</link>
-      <guid isPermaLink="false">mpcheck-5062-wq-1971258</guid>
+      <title>Written Question (Ministry of Justice): Prison Accommodation</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52335</link>
+      <guid isPermaLink="false">mpcheck-5062-wq-1971261</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, how many times the Victim Support: Offender Release Helpline was contacted between 1 and 31 October 2026. — Official answer: The Government is committed to ensuring that victims and others affected by offender release can access timely information, support and guidance when they need it. That is why the Ministry of Justice has commissioned Victim Support to deliver the Victim S...</description>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, pursuant to the Answer of 22 October 2026 to Question 35791, how many additional prison places had yet to be delivered on 31 October 2026, that had been scheduled for delivery by that date according to his Depart — Official answer: We will publish further details on prison capacity in the next Annual Statement in early 2027.</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Prisoners&apos; Release</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52328</link>
-      <guid isPermaLink="false">mpcheck-5062-wq-1971254</guid>
+      <title>Written Question (Ministry of Justice): HMP Exeter: Prison Accommodation</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52334</link>
+      <guid isPermaLink="false">mpcheck-5062-wq-1971260</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, pursuant to the Answer of 9 December 2026 to Question 48671 on Offenders: Deportation, how many people were discharged from each prison under the Early Removal Scheme in June 2026. — Official answer: The Home Office has worked closely with HM Prisons and Probation Service (HMPPS) and in the last year (ending July 2026) has delivered a record number of Early Removal Scheme (ERS) returns: 3,141. This is a 20% increase compared with the same period 12 mo...</description>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, with reference to the table in the Answer of 14 October 2026 to Question 30100, what specific issue has caused the 202 places at HMP Exeter to be recorded as out of use for maintenance from 10 August 2020. — Official answer: The places were taken out of use at HMP Exeter as part of a site-wide rolling programme of fire safety improvements and window replacement. This is one element of the national Fire Safety Improvement programme, to make prisons safe and secure for staff an...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Park Homes: Sales</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50780</link>
-      <guid isPermaLink="false">mpcheck-5062-wq-1969858</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Justice): HMP Coldingley: Prison Accommodation</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52333</link>
+      <guid isPermaLink="false">mpcheck-5062-wq-1971259</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, when she plans to publish a summary of responses to the call for evidence on park homes commission payments. — Official answer: I refer the hon. Member to the Written Ministerial Statement made on 16 December 2026 (HCWS603).</description>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, with reference to the table in the Answer of 14 October 2026 to Question 30100, what maintenance work remains to be completed before the 93 places at HMP Coldingley recorded as out of use since 13 September 2021 — Official answer: The 93 places at HMP Coldingley were taken out of use to enable implementation of a major programme of refurbishment, which includes site-wide fire safety improvements, and replacement of windows, cell call and night sanitation facilities, electrical wiri...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Justice): Prison Sentences</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/51036</link>
-      <guid isPermaLink="false">mpcheck-5062-wq-1969618</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Justice): HM Prison and Probation Service: Staff</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52329</link>
+      <guid isPermaLink="false">mpcheck-5062-wq-1971255</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, pursuant to the Answer of 6 November 2026 to Question 38974 on Prison Sentences and with reference to the Written Statement of 1 September 2026 Criminal justice reform, HCWS301, whether his Department has estimat — Official answer: As of 30 September 2026, 2,235 people were serving an Imprisonment for Public Protection (IPP) sentence in custody.The Government will bring forward legislation when parliamentary time allows to end IPP sentences for all those who continue to serve them. ...</description>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, pursuant to the Answer of 10 December 2026 to Question 49310 on HM Prison and Probation Service: Suspensions, what the total gross pay was between 1 October 2025 and 30 September 2026 of the 70 HM Prison and Prob — Official answer: Between October 2025 and September 2026, the 70 HM Prison and Probation Service staff who were suspended on full pay on 30 September 2026 and whose suspension began before 1 October 2025 were paid around £2.8 million.HMPPS uses suspension on full pay as a...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Justice): Reoffenders</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/51032</link>
-      <guid isPermaLink="false">mpcheck-5062-wq-1969614</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Justice): Administration of Justice</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51573</link>
+      <guid isPermaLink="false">mpcheck-5062-wq-1970471</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, further to the Answer of 13 October 2026 to Question 29616, how many offenders were convicted in the most recent year for which data is available of (a) theft from a shop, (b) a burglary offence and (c) a violenc — Official answer: The information requested is provided in the attached Excel table. The table includes data covering the 2025 period on:The number of offenders convicted of (a) theft from a shop, (b) a burglary offence, or (c) a violence against the person offence, split ...</description>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, whether his department has modelled the cost of establishing and annually operating a national legal service. — Official answer: The Ministry of Justice is exploring options to create a more coherent and accessible system of legal support and advice, helping people access the right support at the right time. Further work will assess the costs associated with different options.</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Justice): Prisoners: Personal Names</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/51028</link>
-      <guid isPermaLink="false">mpcheck-5062-wq-1969610</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Justice): Prisons: Ministers of Religion</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51566</link>
+      <guid isPermaLink="false">mpcheck-5062-wq-1970464</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, further to the Answer of 11 September 2026 to Question 27037, whether a change of name by a prisoner is recorded on Prison-NOMIS (a) in a structured field, (b) in a per-prisoner log of changes, or (c) only in fre — Official answer: When a prisoner&apos;s change of name is recognised in prison, the name field on Digital Prison Services is amended accordingly and their previous name is recorded as an alias alongside any others.</description>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, pursuant to the Answer of 24 May 2019 to Question 255249 on Prisons: Ministers of Religion, if he will provide updated figures for the table on prison chaplains. — Official answer: The information requested is provided in the following table.Number of chaplains employed(1) by H M Prison and Probation Service in public sector prisons(2) by religion(3), as of 30 September 2026Religion(3) HeadcountChristian251Muslim136Sikh11Pagan6Hindu...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Justice): Compulsorily Detained Psychiatric Patients</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/51023</link>
-      <guid isPermaLink="false">mpcheck-5062-wq-1969605</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Justice): Prison Officers: Protective Clothing</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49229</link>
+      <guid isPermaLink="false">mpcheck-5062-wq-1968175</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, further to the Answer of 26 October 2026 to Question 37212, how many restricted patients had been made subject to supervised discharge under the Mental Health Act 2025 by 31 October 2026. — Official answer: The number of restricted patients who had been made subject to supervised discharge under the Mental Health Act 2025 by 31 October 2026 is planned for publication in the Ministry of Justice&apos;s official restricted patient statistics in April 2027. To protec...</description>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, with reference to Question 45483, to publish a timeline of each stage of the necessary approval process, and how many of the 4,000 vests in production have reached each stage. — Official answer: It is not appropriate to provide continuous updates on a manufacturing process.</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Refugees: Sponsorship</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/51021</link>
-      <guid isPermaLink="false">mpcheck-5062-wq-1969603</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Cabinet Office): Lord Advocate</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/47048</link>
+      <guid isPermaLink="false">mpcheck-5062-wq-1964798</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, further to the Answers of 5 November 2026 to Questions 39622 and 39629, whether the suitability checks undertaken on organisations applying to be accredited as lead sponsors include checks for links t — Official answer: Details of the checks that will be undertaken on organisations applying for accreditation as lead sponsors were published in caseworker guidance on GOV.UK on 25 November.These checks include suitability checks covering areas such as extremism and conduct....</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Justice): Ministry of Justice: Working Hours</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/51015</link>
-      <guid isPermaLink="false">mpcheck-5062-wq-1969597</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, pursuant to the Answer of 13 October 2026 to Question 29974 on Ministry of Justice: Working Hours, whether agreed compressed-hours arrangements for members of the Senior Civil Service are recorded in a centrally — Official answer: The Ministry of Justice’s Flexible Working Policy recognises compressed hours as a form of flexible working, whereby employees work their contractual hours over fewer days.Agreed compressed-hours arrangements for members of the Senior Civil Service are no...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Psychiatric Patients</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/48073</link>
-      <guid isPermaLink="false">mpcheck-5062-wq-1965934</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, using the Mental Health Services Data Set, how many adults receiving NHS secondary mental health care in the community in England are recorded as having (a) a recorded psychotic disorder, or (b) a — Official answer: Information on the number of adults receiving National Health Service secondary mental health care in the community in England recorded as having a recorded psychotic disorder is available in the Mental Health Services Dataset, at the following link: http...</description>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, whether the Prime Minister will bring forward legislation to split the dual role of His Majesty&apos;s Lord Advocate; and what discussions he has had with the First Minister of Scotland on this issue. — Official answer: I refer the Rt. Hon Member to the response of 1 December 2026 to Question 47049.</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Nick Timothy</title>

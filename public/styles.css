@@ -2374,6 +2374,108 @@ dialog.civic-modal::backdrop {
   color: var(--text-muted);
 }
 
+.trend-header-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.45rem;
+}
+
+.trend-header-row h3 {
+  margin: 0;
+}
+
+.yoy-pill {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+}
+
+.trend-chart-wrap {
+  margin: 0.5rem 0 0.85rem;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface-muted);
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+.trend-svg {
+  display: block;
+  width: 100%;
+  max-width: 460px;
+  height: auto;
+}
+
+.trend-axis {
+  stroke: var(--border-strong);
+  stroke-width: 1;
+}
+
+.trend-bar-complete {
+  fill: var(--accent-primary);
+  opacity: 0.28;
+}
+
+.trend-bar-ytd {
+  fill: var(--text-muted);
+  fill-opacity: 0.14;
+  stroke: var(--text-muted);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 3;
+}
+
+.trend-line-complete {
+  stroke: var(--accent-primary);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.trend-dot-complete {
+  fill: var(--accent-primary);
+}
+
+.trend-dot-ytd {
+  fill: var(--text-muted);
+}
+
+.trend-val-label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  fill: var(--text-primary);
+}
+
+.trend-yr-label {
+  font-size: 10px;
+  font-weight: 600;
+  fill: var(--text-secondary);
+}
+
+.setup-context-box {
+  margin: 0 0 0.85rem;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--accent-primary);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface-muted);
+}
+
+.setup-context-title {
+  font-weight: 700;
+  font-size: 0.88rem;
+  margin-bottom: 0.35rem;
+}
+
+.setup-context-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.22rem;
+  font-size: 0.84rem;
+}
+
 @media (max-width: 960px) {
   .kpi-grid,
   .filter-grid,

@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5294/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Amanda Martin (Labour, Portsmouth North): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -88,6 +88,14 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Youth Services: Disadvantaged</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/902638</link>
+      <guid isPermaLink="false">mpcheck-5294-wq-1973408</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what steps her Department is taking to improve access to enrichment activities for children and young people in disadvantaged communities. — Official answer: We are investing £22.5m over 3 years to support 400 schools across the most disadvantaged areas in England to provide youth led, tailored enrichment offers.And we just announced another £106 million of dormant assets funding for Every Child Can, bringing ...</description>
     </item>
     <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Small Businesses: Business Rates</title>
@@ -200,14 +208,6 @@
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Treasury: To ask the Chancellor of the Exchequer, what information his Department holds on the number of matured Child Trust Fund accounts that are unclaimed by young people resident in (a) Portsmouth North constituency and (b) Portsmouth. — Official answer: As published in HMRC’s 2026 annual savings statistics, approximately 22% of matured accounts are unclaimed. This is down from 25% in April 2025, 29% in April 2024 and 35% in April 2023.HMRC provides a free GOV.UK tracing service and works with providers a...</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Child Trust Fund</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-03/40399</link>
-      <guid isPermaLink="false">mpcheck-5294-wq-1956074</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, what progress the Child Trust Fund Taskforce has made in tracking unclaimed savings for young adults; and what further steps it plans to take. — Official answer: As published in HMRC’s 2026 annual savings statistics, approximately 22% of matured accounts are unclaimed. This is down from 25% in April 2025, 29% in April 2024 and 35% in April 2023.HMRC provides a free GOV.UK tracing service and works with providers a...</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Amanda Martin</title>

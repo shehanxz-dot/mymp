@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4394/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Imran Hussain (Labour, Bradford East): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,6 +90,54 @@
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Department for Transport): Railway Stations: Bradford</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51847</link>
+      <guid isPermaLink="false">mpcheck-4394-wq-1971150</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, how her Department is coordinating delivery of the new Bradford station with the proposed West Yorkshire Mass Transit network and regeneration of Bradford’s Southern Gateway. — Official answer: The Department has worked closely with the West Yorkshire Combined Authority and Bradford Council to align plans for the new station at Bradford Interchange with the proposed West Yorkshire Mass Transit network and the wider regeneration of Bradford’s Sou...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Railways: Greater Manchester and West Yorkshire</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51845</link>
+      <guid isPermaLink="false">mpcheck-4394-wq-1971148</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what development work is being undertaken on a faster rail connection between Bradford and Manchester via Huddersfield; and when she expects to publish route options and an indicative delivery timetable. — Official answer: The Northern Growth Strategy sets out plans to improve rail connectivity between Bradford and Manchester via Huddersfield in Phase 3 of Northern Powerhouse Rail.The first phase of NPR will see enhancements between Bradford and Leeds in the 2030s including...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Railway Stations: Bradford</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51844</link>
+      <guid isPermaLink="false">mpcheck-4394-wq-1971147</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, when she expects to publish a detailed timetable for the design, approval, construction and opening of the new station at Bradford Interchange. — Official answer: As announced on 20 October, Network Rail is developing through and turnback options for the new station at Bradford Interchange. Once that work is complete, the Government will select a preferred design later this Parliament through the standard business ...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Railway Stations: Bradford</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51841</link>
+      <guid isPermaLink="false">mpcheck-4394-wq-1971144</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what assessment she has made of the potential economic and connectivity benefits of a through station at Bradford Interchange compared with a turnback station. — Official answer: The decision to locate the new station at Bradford Interchange drew on a Green Book and Transport Appraisal Guidance assessment of options, alongside wider evidence on the expected economic, connectivity and regeneration benefits of Northern Powerhouse Ra...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Railway Stations: Bradford</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51840</link>
+      <guid isPermaLink="false">mpcheck-4394-wq-1971143</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, when she expects to announce the preferred design for the new station at Bradford Interchange. — Official answer: As announced on 20 October, Network Rail is developing through and turnback options for the new station at Bradford Interchange. Once that work is complete, the Government will select a preferred design later this Parliament through the standard business ...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Railway Stations: Bradford</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51839</link>
+      <guid isPermaLink="false">mpcheck-4394-wq-1971142</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what criteria her Department will use to assess the through and turnback design options for the new station at Bradford Interchange. — Official answer: As announced on 20 October, Network Rail is developing through and turnback options for the new station at Bradford Interchange. Once that work is complete, the Government will select a preferred design later this Parliament through the standard business ...</description>
+    </item>
+    <item>
       <title>Written Question (Department of Health and Social Care): Bradford Teaching Hospitals NHS Foundation Trust: Waiting Lists</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50919</link>
       <guid isPermaLink="false">mpcheck-4394-wq-1969697</guid>
@@ -120,54 +168,6 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, how many patients at Bradford Royal Infirmary experienced a delayed discharge in each month since January 2024. — Official answer: No specific discussions or assessments of the kind suggested by the Hon. Member have taken place, but the NHS West Yorkshire Integrated Care Board (ICB) remains responsible for planning and commissioning local NHS services, and will consider urgent care n...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Bradford Royal Infirmary: Hospital Beds</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50913</link>
-      <guid isPermaLink="false">mpcheck-4394-wq-1969691</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what the average bed occupancy rate was at Bradford Royal Infirmary in each month since January 2024. — Official answer: No specific discussions or assessments of the kind suggested by the Hon. Member have taken place, but the NHS West Yorkshire Integrated Care Board (ICB) remains responsible for planning and commissioning local NHS services, and will consider urgent care n...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Bradford Royal Infirmary: Accident and Emergency Departments</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50911</link>
-      <guid isPermaLink="false">mpcheck-4394-wq-1969689</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, how many ambulance handovers at Bradford Royal Infirmary exceeded i) 30 minutes ii) 60 minutes in each month since January 2024. — Official answer: No specific discussions or assessments of the kind suggested by the Hon. Member have taken place, but the NHS West Yorkshire Integrated Care Board (ICB) remains responsible for planning and commissioning local NHS services, and will consider urgent care n...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Bradford Royal Infirmary: Accident and Emergency Departments</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50906</link>
-      <guid isPermaLink="false">mpcheck-4394-wq-1969684</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what the median waiting time was at Bradford Royal Infirmary’s Accident and Emergency department in each month since January 2024. — Official answer: No specific discussions or assessments of the kind suggested by the Hon. Member have taken place, but the NHS West Yorkshire Integrated Care Board (ICB) remains responsible for planning and commissioning local NHS services, and will consider urgent care n...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Bradford Royal Infirmary: Accident and Emergency Departments</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50905</link>
-      <guid isPermaLink="false">mpcheck-4394-wq-1969683</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, how many patients waited more than 12 hours for admission from Bradford Royal Infirmary’s Accident and Emergency department in each month since January 2024. — Official answer: No specific discussions or assessments of the kind suggested by the Hon. Member have taken place, but the NHS West Yorkshire Integrated Care Board (ICB) remains responsible for planning and commissioning local NHS services, and will consider urgent care n...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Bradford Royal Infirmary: Accident and Emergency Departments</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50901</link>
-      <guid isPermaLink="false">mpcheck-4394-wq-1969679</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, how many patients waited more than four hours in Bradford Royal Infirmary’s Accident and Emergency department in each month since January 2024. — Official answer: No specific discussions or assessments of the kind suggested by the Hon. Member have taken place, but the NHS West Yorkshire Integrated Care Board (ICB) remains responsible for planning and commissioning local NHS services, and will consider urgent care n...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Bradford Royal Infirmary: Accident and Emergency Departments</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49511</link>
-      <guid isPermaLink="false">mpcheck-4394-wq-1967910</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what information her Department holds on how many attendances there were at Bradford Royal Infirmary’s Accident and Emergency department in each month since January 2024. — Official answer: We recognise the challenges facing Bradford Royal Infirmary&apos;s Emergency Department. The trust has reported that demand significantly exceeds its original design capacity and that the age and layout of the facilities constrain patient care. While the trust...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Imran Hussain</title>

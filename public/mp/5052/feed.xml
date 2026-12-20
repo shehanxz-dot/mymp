@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5052/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Patrick Hurley (Labour, Southport): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,14 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Home Office): Licensed Premises</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52981</link>
+      <guid isPermaLink="false">mpcheck-5052-wq-1972712</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, whether she has considered amending the statutory guidance issued under section 182 of the Licensing Act 2003 to encourage licensing authorities to undertake cross-boundary checks on the enforcement h — Official answer: The Government recognises the importance of ensuring that licensing authorities have access to relevant information when considering applications for premises and personal licences under the Licensing Act 2003.The Act provides mechanisms for relevant info...</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-5052-vote-2530</guid>
@@ -88,6 +96,22 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Tax Allowances: Urban Areas</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51940</link>
+      <guid isPermaLink="false">mpcheck-5052-wq-1971040</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, what discussions he has had with Cabinet colleagues on the potential merits of establishing geographically targeted tax incentives to encourage private sector investment in the refurbishment of town centre propertie — Official answer: The Government is committed to supporting thriving high streets and town centres. The Hope on the High Strategy, published in October, sets out the Government’s plan to revive our high streets, and it is backed by £210 million of new funding to bring vaca...</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Retail Trade: Business Rates</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51939</link>
+      <guid isPermaLink="false">mpcheck-5052-wq-1971039</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, what assessment his Department has made of the potential impact of business rates on the level of capital expenditure by businesses operating in town centres. — Official answer: The Government is committed to supporting thriving high streets and town centres. The Hope on the High Strategy, published in October, sets out the Government’s plan to revive our high streets, and it is backed by £210 million of new funding to bring vaca...</description>
     </item>
     <item>
       <title>Written Question (Home Office): Asset Recovery Incentivisation Scheme</title>
@@ -122,22 +146,6 @@
       <description>To Home Office: To ask the Secretary of State for the Home Department, what assessment she has made of the potential merits of introducing additional sanctions against commercial landlords who knowingly permit their premises to be used for organised criminal activity. — Official answer: The Government recognises the potential of Clear, Hold, Build to tackle organised crime affecting high streets and town centres. The approach combines targeted enforcement, sustained neighbourhood policing and partnership working to disrupt criminal activ...</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Organised Crime: Urban Areas</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50147</link>
-      <guid isPermaLink="false">mpcheck-5052-wq-1968862</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what resources have been allocated to the High Street Organised Crime Unit; and what arrangements are in place for that unit to work with local police forces and trading standards authorities. — Official answer: The Government recognises the potential of Clear, Hold, Build to tackle organised crime affecting high streets and town centres. The approach combines targeted enforcement, sustained neighbourhood policing and partnership working to disrupt criminal activ...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Organised Crime: Urban Areas</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50146</link>
-      <guid isPermaLink="false">mpcheck-5052-wq-1968861</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what assessment she has made of the potential merits of extending the Clear, Hold, Build policing model to high streets affected by organised criminal activity. — Official answer: The Government recognises the potential of Clear, Hold, Build to tackle organised crime affecting high streets and town centres. The approach combines targeted enforcement, sustained neighbourhood policing and partnership working to disrupt criminal activ...</description>
-    </item>
-    <item>
       <title>Written Question (Treasury): Buildings: Repairs and Maintenance</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50145</link>
       <guid isPermaLink="false">mpcheck-5052-wq-1968860</guid>
@@ -160,14 +168,6 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what steps her Department is taking to improve access to youth services, sporting activities and cultural opportunities for young people living in coastal communities, in the context of — Official answer: The Government recognises the important contribution that youth services, sporting activities and cultural opportunities can make to young people&apos;s wellbeing, personal development, and social connections. The Advisory Council on the Misuse of Drugs has em...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Water: Southport</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49462</link>
-      <guid isPermaLink="false">mpcheck-5052-wq-1967961</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what steps her Department is taking to support bathing waters classified as sufficient to achieve good and excellent classification in (a) Southport constituency and (b) near Southport — Official answer: The Environment Agency supports bathing waters within and near Southport to achieve better classifications through monitoring, regulation and local partnership working. Activities include inspections of wastewater and private sewage infrastructure, pollut...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Patrick Hurley</title>

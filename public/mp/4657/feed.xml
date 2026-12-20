@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4657/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Anneliese Dodds (Labour (Co-op), Oxford East): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,6 +90,14 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Department for Transport): South Western Railway: Sign Language</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51870</link>
+      <guid isPermaLink="false">mpcheck-4657-wq-1971173</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, with reference to the answer of 4 November 20256 to Question 85288, what Deaf-community-inclusive assurance has taken place concerning the use of Signapse by publicly-owned South Western Railway. — Official answer: Signapse are working with Network Rail and Southwestern Railway to deliver real‑time British Sign Language (BSL) translations, via mobile devices, of train announcements such as departures, arrivals, delays, cancellations, and safety warnings. Southwester...</description>
+    </item>
+    <item>
       <title>Written Question (Department for Education): Young Carers: Education</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50234</link>
       <guid isPermaLink="false">mpcheck-4657-wq-1969267</guid>
@@ -144,14 +152,6 @@
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what consideration his Department has given to requiring delivery platforms to provide battery and fire safety training before riders begin work. — Official answer: Batteries must already meet our product safety laws before they are made available to consumers, including being supplied with all necessary information on safe use. The Office for Product Safety and Standards (OPSS) and UK fire and rescue services have p...</description>
-    </item>
-    <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Sudan: Armed Conflict</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/44866</link>
-      <guid isPermaLink="false">mpcheck-4657-wq-1962073</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what representations he is making to the parties to the conflict in Sudan about the timebound loosening of restrictions on the transport of food to protect this year’s harves — Official answer: UK officials consistently engage with the warring parties, including on humanitarian issues and the need to protect civilians, civilian infrastructure, including marketplaces, and humanitarian operations throughout the harvest season and more generally. T...</description>
     </item>
     <item>
       <title>Register of Interests (Visits outside the UK) — Anneliese Dodds</title>

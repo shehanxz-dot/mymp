@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5217/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Lloyd Hatton (Labour, South Dorset): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,6 +90,14 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Department for Work and Pensions): Support for Mortgage Interest</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51718</link>
+      <guid isPermaLink="false">mpcheck-5217-wq-1970867</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what assessment his department has made of how many SMI recipients are unable to obtain a new mortgage when their existing mortgage term ends because of age, affordability, low income or reliance on ben — Official answer: Whether or not a new mortgage can be obtained is a commercial decision for mortgage lenders. In the 2023 Mortgage Charter, lenders committed to supporting customers including by considering extending their mortgage term. This means there may be options av...</description>
+    </item>
+    <item>
       <title>Written Question (Foreign, Commonwealth and Development Office): Bermuda: Companies</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45740</link>
       <guid isPermaLink="false">mpcheck-5217-wq-1962868</guid>
@@ -144,14 +152,6 @@
       <pubDate>Thu, 09 Jul 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Cabinet Office: To ask the Minister for the Cabinet Office, in how many instances his Department has put mitigations for conflict of interest in place for (a) Ministers and (b) senior officials each year since 1 June 2024. — Official answer: There are established processes in place for the declaration and management of interests held by ministers and senior civil servants, which ensure that steps are taken to avoid a conflict of interest or manage the perception of a conflict.Information abou...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business and Trade): Small Businesses: Accountancy</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-07-09/17568</link>
-      <guid isPermaLink="false">mpcheck-5217-wq-1926052</guid>
-      <pubDate>Thu, 09 Jul 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business and Trade: To ask the Secretary of State for Business and Trade, how many meetings his Department held with the Federation of Small Businesses that related to the changes to accounts for small companies and micro-entities between January and June 2026. — Official answer: Between 1 January and 30 June 2026, officials from the Department for Business Trade (DBT) and/or Companies House met the Federation of Small Businesses (FSB) on three occasions to discuss the Companies House accounts reforms. One meeting took place with ...</description>
     </item>
     <item>
       <title>Written Question (Cabinet Office): Public Bodies: Conflict of Interests</title>

@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5086/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Josh Babarinde (Liberal Democrat, Eastbourne): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -74,6 +74,14 @@
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what discussions her Department has had with the Treasury on the impact of supporting small independent gyms on the physical and mental health of the public. — Official answer: As the Hon. Member suggests, any decisions around financial support for small, independent gyms, whether through public spending or the tax system, would be for HM Treasury to consider as part of the normal Budget process.</description>
     </item>
     <item>
+      <title>Written Question (Treasury): Business Rates: Gyms</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52378</link>
+      <guid isPermaLink="false">mpcheck-5086-wq-1972123</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, what steps he is taking to support small, independent gyms with business rates. — Official answer: The Government announced a package of measures at Budget 2026 for retail, hospitality and leisure (RHL) properties, including gyms, across England. From 1 April 2027, this includes a two-year real-terms freeze on business rates bills, protecting eligible ...</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-5086-vote-2530</guid>
@@ -120,14 +128,6 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what steps the Government will take to support NEETS with SEND through its upcoming welfare reforms. — Official answer: The Government is already acting across education, employment, health and communities to tackle the drivers of young people becoming not in education, employment or training, intervene earlier and strengthen routes into participation and work. We have all...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Poultry: Animal Welfare</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48646</link>
-      <guid isPermaLink="false">mpcheck-5086-wq-1966461</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, with reference to the Government&apos;s commitment in the Animal Welfare Strategy to support voluntary efforts to move away from the use of fast-growing meat chicken breeds, what indicators — Official answer: The Government uses industry evidence to track the percentage of meat chickens which are of slower growing vs fast growing strains and will continue to do so.</description>
     </item>
     <item>
       <title>Written Question (Ministry of Justice): Criminal Proceedings: Registered Intermediaries</title>

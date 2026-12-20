@@ -278,6 +278,7 @@ def evaluate_edge_cases(mp: dict[str, Any], cfg: dict[str, Any], ref_date: date)
     in_office_primary_fy = in_office_by_fy.get(primary_yr, effective_fy_days > 0)
 
     is_first_year = tenure_days is not None and tenure_days <= int(edge_cfg["first_year_max_tenure_days"])
+    is_2024_intake = bool(earliest_dt is not None and earliest_dt >= date(2024, 7, 4))
     min_fy_days = int(edge_cfg["part_year_min_days_in_primary_fy"])
     is_part_year = effective_fy_days < min_fy_days
 
@@ -304,6 +305,7 @@ def evaluate_edge_cases(mp: dict[str, Any], cfg: dict[str, Any], ref_date: date)
         "current_seat_start_date": current_seat_dt.isoformat() if current_seat_dt else mp.get("membership_start_date"),
         "tenure_note": tenure_note,
         "is_first_year": is_first_year,
+        "is_2024_intake": is_2024_intake,
         "is_part_year": is_part_year,
         "is_speaker_or_deputy": is_speaker_or_deputy,
         "is_non_sitting": is_non_sitting,

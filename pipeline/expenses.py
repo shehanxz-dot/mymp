@@ -146,6 +146,7 @@ def aggregate_mp_expenses(
             non_office_discretionary_gbp = 0.0
             staffing_gbp = 0.0
             demand_led_gbp = 0.0
+            setup_spend_gbp = 0.0
             claimed_gt_paid_count = 0
 
             for r in yrows:
@@ -153,6 +154,8 @@ def aggregate_mp_expenses(
                 claimed = float(r.get("amount_claimed") or 0.0)
                 if claimed > paid + 0.01:
                     claimed_gt_paid_count += 1
+                if any(k in (r.get("cost_type") or "").lower() for k in ("equipment - purchase", "maintenance, redecorations")):
+                    setup_spend_gbp += paid
                 cat = r.get("ipsa_category") or "Other"
                 budget_lines[cat] = round(budget_lines[cat] + paid, 2)
                 b = r["budget_bucket"]
@@ -184,6 +187,7 @@ def aggregate_mp_expenses(
                 "non_office_discretionary_gbp": round(non_office_discretionary_gbp, 2),
                 "staffing_gbp": round(staffing_gbp, 2),
                 "demand_led_gbp": round(demand_led_gbp, 2),
+                "setup_spend_gbp": round(setup_spend_gbp, 2),
                 "total_recorded_gbp": round(discretionary_gbp + staffing_gbp + demand_led_gbp, 2),
                 "claimed_exceeded_paid_count": claimed_gt_paid_count,
                 "budget_lines_gbp": dict(sorted(budget_lines.items())),
@@ -195,6 +199,9 @@ def aggregate_mp_expenses(
         curr_yr = yearly_breakdown.get(primary_year, {})
         prev_disc = float(prev_yr.get("discretionary_gbp") or 0.0)
         curr_disc = float(curr_yr.get("discretionary_gbp") or 0.0)
+        earliest_start_str = str(meta.get("earliest_commons_start_date") or meta.get("membership_start_date") or "")[:10]
+        is_2024_or_later_intake = bool(earliest_start_str and earliest_start_str >= "2024-07-04")
+        is_full_year_baseline = bool(prev_yr.get("claim_count", 0) > 0 and not is_2024_or_later_intake)
         yoy_change_gbp = round(curr_disc - prev_disc, 2) if prev_yr.get("claim_count", 0) > 0 else None
         yoy_change_pct = (
             round(((curr_disc - prev_disc) / prev_disc) * 100.0, 1)
@@ -209,7 +216,8 @@ def aggregate_mp_expenses(
         if curr_yr.get("budget_lines_gbp", {}).get("Winding-up (Demand-Led)", 0.0) > 0:
             one_off_drivers.append("Winding-up expenditure recorded in IPSA release")
         if (
-            yoy_change_gbp is not None
+            is_full_year_baseline
+            and yoy_change_gbp is not None
             and yoy_change_pct is not None
             and abs(yoy_change_pct) >= yoy_pct_thresh
             and abs(yoy_change_gbp) >= yoy_gbp_thresh
@@ -217,12 +225,8 @@ def aggregate_mp_expenses(
             one_off_drivers.append(
                 f"Year-over-year discretionary shift of £{yoy_change_gbp:+,.2f} ({yoy_change_pct:+.1f}%) between 2024-25 and {primary_year}"
             )
-        # Check equipment/setup spike in primary or 2024-25 year
-        setup_spend = sum(
-            float(r.get("amount_paid") or 0.0)
-            for r in member_claims[mid].get(primary_year, [])
-            if any(k in (r.get("cost_type") or "").lower() for k in ("equipment - purchase", "maintenance, redecorations"))
-        )
+        # Check equipment/setup spike in primary year
+        setup_spend = float(curr_yr.get("setup_spend_gbp") or 0.0)
         if setup_spend >= 3000.0:
             one_off_drivers.append(f"Office equipment purchase / refurbishment claims totalling £{setup_spend:,.2f} in {primary_year}")
 
@@ -238,6 +242,7 @@ def aggregate_mp_expenses(
             "yoy_trend_2024_25_to_2025_26": {
                 "change_gbp": yoy_change_gbp,
                 "change_pct": yoy_change_pct,
+                "is_full_year_baseline": is_full_year_baseline,
             },
             "one_off_drivers": one_off_drivers,
             "primary_year_claims": primary_claims,

@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5335/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Jess Brown-Fuller (Liberal Democrat, Chichester): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,22 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): Nursing and Midwifery Council</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52936</link>
+      <guid isPermaLink="false">mpcheck-5335-wq-1972667</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether she has considered the potential merits of reviewing the statutory framework governing the oversight and accountability of the Nursing and Midwifery Council. — Official answer: I refer the Hon Member to the answer provided on 8 September in response to Question 24258.</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): Nursing and Midwifery Council</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52935</link>
+      <guid isPermaLink="false">mpcheck-5335-wq-1972666</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment she has made of the adequacy of mechanisms for independent review of decisions made by the Nursing and Midwifery Council. — Official answer: I refer the Hon Member to the answer provided on 8 September in response to Question 24258.</description>
     </item>
     <item>
       <title>Written Question (Department of Health and Social Care): Nursing and Midwifery Council</title>
@@ -130,14 +146,6 @@
       <description>To Home Office: To ask the Secretary of State for the Home Department, whether her Department has asked police forces for data on how often each of them have transferred the jurisdiction for investigating alleged offences committed by US military personnel to the United — Official answer: The Home Office does not hold data concerning the transfer of jurisdiction for investigating alleged offences committed by US military personnel to US military authorities. However, the Department is engaged with police forces concerning this issue. Any ...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Justice): Prison Sentences</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50971</link>
-      <guid isPermaLink="false">mpcheck-5335-wq-1969649</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, if in the current review into prisoners on indeterminate sentence for public protection will include cases of those still subject to the &quot;wo strikes sentence under the Powers of Criminal Courts (Sentencing) Act 2 — Official answer: The Government’s commitment to end Imprisonment for Public Protection (IPP) and Detention for Public Protection (DPP) sentences applies only to those serving IPP or DPP sentences.The ‘two strike’ life sentence, now found within section 284 of the Sentenci...</description>
-    </item>
-    <item>
       <title>Written Question (Home Office): Domestic Abuse: Disclosure of Information</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50959</link>
       <guid isPermaLink="false">mpcheck-5335-wq-1969637</guid>
@@ -160,14 +168,6 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, if there will be a funded scheme to replace the fruit and vegetable aid scheme that closed in December 2025. — Official answer: The legacy EU Fruit and Vegetables Aid Scheme has closed in England and will not be replaced like-for-like. Restricted to Producer Organisations, it reached just over 20% of the sector, delivering poor value for money. Government continues supporting capi...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Schools: Emergencies</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49305</link>
-      <guid isPermaLink="false">mpcheck-5335-wq-1968105</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, with regards to National Preparedness, whether she is developing school-specific preparedness guidance. — Official answer: The department supports schools’ emergency preparedness through non-statutory guidance, which helps them to prepare for, respond to and recover from emergencies and disruptive incidents. The guidance is available at: https://www.gov.uk/government/publicat...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Jess Brown-Fuller</title>

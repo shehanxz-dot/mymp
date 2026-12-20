@@ -6,14 +6,14 @@
     <atom:link href="https://mpcheck.uk/feed.xml" rel="self" type="application/rss+xml" />
     <description>Global transparency feed covering monthly IPSA spending refreshes and recent Register of Members&apos; Financial Interests declarations across all 650 UK MPs.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
-      <title>MPCheckUK Monthly Dataset Sync (2026-12-15) — IPSA 2023–27</title>
+      <title>MPCheckUK Monthly Dataset Sync (2026-12-20) — IPSA 2023–27</title>
       <link>https://mpcheck.uk/</link>
-      <guid isPermaLink="false">mpcheck-global-sync-2026-12-15</guid>
-      <pubDate>Tue, 15 Dec 2026 14:34:33 +0000</pubDate>
+      <guid isPermaLink="false">mpcheck-global-sync-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 04:57:47 +0000</pubDate>
       <category>Dataset Sync</category>
       <description>Official dataset refresh for all 650 sitting UK MPs covering IPSA period 2023–27, 195,306 IPSA claim rows, and 3,857 Register of Members&apos; Financial Interests entries.</description>
     </item>

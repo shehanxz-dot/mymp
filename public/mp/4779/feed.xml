@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4779/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Taiwo Owatemi (Labour, Coventry North West): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,6 +90,14 @@
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Department for Education): Free School Meals</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51374</link>
+      <guid isPermaLink="false">mpcheck-4779-wq-1970084</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, if she will take steps to provide local authorities with lists of households potentially eligible for free school meals. — Official answer: The department wants to ensure that all families who wish to receive free school meals (FSM) are able to access their entitlement.We have supported schools and local authorities to sign children up for FSM by providing clear guidance and a digital checkin...</description>
+    </item>
+    <item>
       <title>Written Question (Home Office): Anti-social Behaviour</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51360</link>
       <guid isPermaLink="false">mpcheck-4779-wq-1970070</guid>
@@ -160,14 +168,6 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what outcome measures Integrated Care Boards will be required to report as part of the Steps to Safety programme. — Official answer: Integrated care boards (ICBs) in each phase of roll out will be expected to report on programme delivery, including the number of general practices participating, staff trained, referrals into specialist services, and the support provided.The Department i...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): UK Battery Industrialisation Centre: Employment and Training</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/49126</link>
-      <guid isPermaLink="false">mpcheck-4779-wq-1967170</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what information his Department holds on the proportion of employment and training opportunities supported by the UK Battery Industrialisation Centre that have been taken up by res — Official answer: As Minister for Industry, I am responding on behalf of the Department on matters relating to the UK Battery Industrialisation Centre (UKBIC) and Greenpower Park.The Department works closely with industry, investors and regional partners to develop the bat...</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Taiwo Owatemi</title>

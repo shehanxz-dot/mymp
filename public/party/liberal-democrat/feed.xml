@@ -4,11 +4,19 @@
     <title>Liberal Democrat MPs — MPCheckUK Updates</title>
     <link>https://mpcheck.uk/</link>
     <atom:link href="https://mpcheck.uk/party/liberal-democrat/feed.xml" rel="self" type="application/rss+xml" />
-    <description>Official UK Parliament &amp; IPSA transparency updates for sitting Liberal Democrat MPs (71 members).</description>
+    <description>Official UK Parliament &amp; IPSA transparency updates for sitting Liberal Democrat MPs (72 members).</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Liberal Democrat MPs — Dataset Sync (2026-12-20, IPSA 2023–27)</title>
+      <link>https://mpcheck.uk/?party=Liberal Democrat</link>
+      <guid isPermaLink="false">mpcheck-party-liberal-democrat-sync-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 04:57:47 +0000</pubDate>
+      <category>Dataset Sync</category>
+      <description>Covers 72 sitting Liberal Democrat MPs for IPSA period 2023–27.</description>
+    </item>
     <item>
       <title>Mr Angus MacDonald voted No Vote Recorded: Government Amendment to Opposition day debate on Defence spending</title>
       <link>https://votes.parliament.uk/votes/commons/division/2537</link>
@@ -24,6 +32,22 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Mr Angus MacDonald (Inverness, Skye and West Ross-shire) — Recorded position: No Vote Recorded.</description>
+    </item>
+    <item>
+      <title>Cameron Thomas voted No Vote Recorded: Government Amendment to Opposition day debate on Defence spending</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2537</link>
+      <guid isPermaLink="false">mpcheck-party-liberal-democrat-vote-5354-2537</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Cameron Thomas (Tewkesbury) — Recorded position: No Vote Recorded.</description>
+    </item>
+    <item>
+      <title>Cameron Thomas voted No Vote Recorded: Opposition day: Defence spending</title>
+      <link>https://votes.parliament.uk/votes/commons/division/2536</link>
+      <guid isPermaLink="false">mpcheck-party-liberal-democrat-vote-5354-2536</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Commons Divisions</category>
+      <description>Cameron Thomas (Tewkesbury) — Recorded position: No Vote Recorded.</description>
     </item>
     <item>
       <title>Dr Roz Savage voted No Vote Recorded: Government Amendment to Opposition day debate on Defence spending</title>
@@ -304,30 +328,6 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Freddie van Mierlo (Henley and Thame) — Recorded position: No Vote Recorded.</description>
-    </item>
-    <item>
-      <title>Freddie van Mierlo voted No Vote Recorded: Opposition day: Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2536</link>
-      <guid isPermaLink="false">mpcheck-party-liberal-democrat-vote-5296-2536</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Freddie van Mierlo (Henley and Thame) — Recorded position: No Vote Recorded.</description>
-    </item>
-    <item>
-      <title>Dr Al Pinkerton voted No Vote Recorded: Government Amendment to Opposition day debate on Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2537</link>
-      <guid isPermaLink="false">mpcheck-party-liberal-democrat-vote-5288-2537</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Dr Al Pinkerton (Surrey Heath) — Recorded position: No Vote Recorded.</description>
-    </item>
-    <item>
-      <title>Dr Al Pinkerton voted No Vote Recorded: Opposition day: Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2536</link>
-      <guid isPermaLink="false">mpcheck-party-liberal-democrat-vote-5288-2536</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Dr Al Pinkerton (Surrey Heath) — Recorded position: No Vote Recorded.</description>
     </item>
   </channel>
 </rss>

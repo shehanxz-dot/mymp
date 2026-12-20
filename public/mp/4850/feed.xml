@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4850/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Gareth Davies (Conservative, Grantham and Bourne): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: Aye. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Capital Allowances</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53213</link>
+      <guid isPermaLink="false">mpcheck-4850-wq-1972444</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, with reference to page 104, row 58 of the Treasury Red Book 2026 (HC 726), if he will publish a disaggregated breakdown of the impact on the Exchequer of the reduction in the main-rate writing-down allowance and inc — Official answer: The costing of these measures was certified by the Office for Budget Responsibility and published in the Budget scorecard and policy costings document.</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
@@ -216,14 +224,6 @@
       <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Treasury: To ask the Chancellor of the Exchequer, what assessment his Department has made of the potential impact of the recent increase in employer National Insurance contributions on bonded warehouses. — Official answer: A Tax Information and Impact Note (TIIN) was published alongside the introduction of the Bill containing the changes to employer NICs. The TIIN sets out the impact of the policy on the exchequer, the economic impacts of the policy, and the impacts on indi...</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Warehouses: Employers&apos; Contributions</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-20/36687</link>
-      <guid isPermaLink="false">mpcheck-4850-wq-1951290</guid>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, what assessment he has made of the potential impact of the rise in employer National Insurance Contributions on bonded warehouses. — Official answer: A Tax Information and Impact Note (TIIN) was published alongside the introduction of the Bill containing the changes to employer NICs. The TIIN sets out the impact of the policy on the exchequer, the economic impacts of the policy, and the impacts on indi...</description>
     </item>
     <item>
       <title>Register of Interests (Employment and earnings - Ad hoc payments) — Gareth Davies</title>

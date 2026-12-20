@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/146/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Barry Gardiner (Labour, Brent West): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,38 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Thames Water: Standards</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52556</link>
+      <guid isPermaLink="false">mpcheck-146-wq-1971901</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether she considers the Ofwat Enforcement Order issued to Thames Water in 2025 to constitute a serious breach of the company&apos;s statutory duties. — Official answer: Ofwat found Thames Water was in serious breach of its obligations under Section 94 of the Water Industry Act 1991 and the Urban Waste Water Treatment Regulations 1994. Ofwat is monitoring the delivery of the company&apos;s obligations under this Enforcement Or...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Air Pollution: Warnings</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52543</link>
+      <guid isPermaLink="false">mpcheck-146-wq-1971888</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the Answer of 10 December 2026 to UIN 50221, which post-holder had authority, including out of hours, to issue an air pollution warning to the public in England beyond subs — Official answer: Air pollution alerts are issued automatically to subscribers, if air pollutant concentrations are forecast or measured as &apos;high&apos; or above against the Daily Air Quality Index (DAQI). Pollution alerts are also automatically made publicly available on UK-AIR...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Education): Schools: Air Conditioning</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52751</link>
+      <guid isPermaLink="false">mpcheck-146-wq-1971696</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, when the results of the DfE-funded The Classroom Air Cleaning Technology (Class-ACT) study will be published. — Official answer: The Classroom Air Cleaning Technology study was funded by the Department of Health and Social Care and managed through the UK Health Security Agency. The department for Education did not provide funding, although officials participated in the study&apos;s work...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Education): Schools: Air Pollution</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52748</link>
+      <guid isPermaLink="false">mpcheck-146-wq-1971693</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, a) for what reason her department removed the statement “Clean air is a core asthma control measure” and the reference to HEPA filtration from its statutory school allergy guidance in its &apos;Allergy safety in sch — Official answer: This paragraph in the ’Allergy safety in schools’ statutory guidance was updated by the department to align with the department’s existing published guidance on ventilation and air quality in education and childcare settings, which can be found at: https:...</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-146-vote-2530</guid>
@@ -120,38 +152,6 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, whether she will consider setting a timetable for the commencement of section 156 of the Commonhold and Leasehold Reform Act 2002. — Official answer: I refer the hon. Member to the government response to questions 141-145 of the strengthening leaseholder protections over charges and services consultation: further service charge measures, which can be found on gov.uk here.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Air Pollution</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50223</link>
-      <guid isPermaLink="false">mpcheck-146-wq-1968838</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, for (a) the ozone and particle episode on 13 to 14 August 2026 and (b) the particulate pollution of 7 to 9 November 2026 in England, when her Department first received a forecast of hi — Official answer: (a) The daily forecasts reviewed did not identify High or Very High pollution. (b) The forecast that indicated possible High pollution during this period was received 9 November. It identified built-up areas, particularly in parts of central and southern ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Air Pollution: Warnings</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50221</link>
-      <guid isPermaLink="false">mpcheck-146-wq-1968836</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, during the August and November 2026 pollution episodes, what procedure required evidence of High pollution from Bureau Veritas, local councils or the Met Office to reach the official d — Official answer: The Check Air Quality service automatically sent alerts to subscribers when pollution was forecast or measured to reach High or above on the Daily Air Quality Index. These alerts did not require approval from an individual official.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Climate Change</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/49189</link>
-      <guid isPermaLink="false">mpcheck-146-wq-1967133</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, with reference to the 2021 to 2025 Greening Government Commitments report, what discussions she has had with Cabinet colleagues leading departments that did not (a) complete a climate — Official answer: This Government expects departments to take action to strengthen the resilience of their estates and operations to climate change. Officials engage across government regularly on these issues, including through the Taskforce on Environmental Resilience an...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Digital, Culture, Media and Sport): Department for Digital, Culture, Media and Sport: Carbon Emissions</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/49219</link>
-      <guid isPermaLink="false">mpcheck-146-wq-1967099</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, for what reason her Department excluded its associated galleries, museums, historic buildings and sporting facilities from inclusion in its 2021 to 2025 Greening Government Commitments. — Official answer: The majority of the Department’s associated galleries, museums, historic buildings and sporting facilities have been included in the aforementioned Greening Government Commitments returns.While there are a small number of organisations exempt due to their...</description>
     </item>
     <item>
       <title>Register of Interests (Employment and earnings - Ad hoc payments) — Barry Gardiner</title>

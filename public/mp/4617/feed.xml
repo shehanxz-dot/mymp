@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4617/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Matt Western (Labour, Warwick and Leamington): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,6 +90,30 @@
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Jodrell Bank Observatory: Finance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52004</link>
+      <guid isPermaLink="false">mpcheck-4617-wq-1971004</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, whether his department has made an assessment of the risks to the UK’s Very Long Baseline Interferometry (VLBI) geodesy capabilities posed by the plan to end funding for the e-MERL — Official answer: The Science and Technology Facilities Council&apos;s (STFC) decision not to continue funding e-MERLIN beyond March 2028 followed an evidence-led prioritisation exercise. This considered scientific excellence, long-term research impact, strategic importance, in...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Jodrell Bank Observatory: Finance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52003</link>
+      <guid isPermaLink="false">mpcheck-4617-wq-1971003</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment he has made of the national security and resilience implications of withdrawing funding for e-MERLIN, and if he will share the assessment with the Joint Committee o — Official answer: The Science and Technology Facilities Council&apos;s (STFC) decision not to continue funding e-MERLIN beyond March 2028 followed an evidence-led prioritisation exercise considering scientific excellence, long-term impact, strategic importance and the preservat...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Jodrell Bank Observatory: Finance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52002</link>
+      <guid isPermaLink="false">mpcheck-4617-wq-1971002</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, if his Department will take steps to support the University of Manchester to secure funding for the e-MERLIN programme beyond March 2028. — Official answer: The Government recognises the scientific importance of Jodrell Bank Observatory and the e-MERLIN programme. Funding from the Science and Technology Facilities Council (STFC) remains in place until March 2028.The University of Manchester is exploring alter...</description>
+    </item>
+    <item>
       <title>Written Question (Department for Business, Innovation, Science and Trade): Postal Services: Warwick and Leamington</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43556</link>
       <guid isPermaLink="false">mpcheck-4617-wq-1960426</guid>
@@ -130,14 +154,6 @@
       <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, under which main disabling condition category children with Down syndrome in receipt of Disability Living Allowance are recorded. — Official answer: Down’s Syndrome is classified under the “Learning Difficulties” main disabling condition, the full list of conditions that are in the “Learning Difficulties” main disabling condition category can be found here: Chapter 4: disability benefits - GOV.UK Alth...</description>
     </item>
     <item>
-      <title>Written Question (Department for Education): Languages: Higher Education</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41754</link>
-      <guid isPermaLink="false">mpcheck-4617-wq-1958192</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, how many higher education students are currently enrolled in the following language courses: Russian, Farsi, and Mandarin. — Official answer: The Higher Education Statistics Agency (HESA) is responsible for collecting and publishing data on the UK higher education (HE) sector. These data are shared with the department and include information about the subjects that students study via the HESA s...</description>
-    </item>
-    <item>
       <title>Written Question (Cabinet Office): List of Ministerial Responsibilities</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41538</link>
       <guid isPermaLink="false">mpcheck-4617-wq-1957920</guid>
@@ -152,22 +168,6 @@
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Cabinet Office: To ask the Minister for the Cabinet Office, on which dates each Cabinet Committee has met since 20 July 2026. — Official answer: It is a long-established precedent that information about the discussions that have taken place in Cabinet and its committees, and how often they have met, is not normally shared publicly.</description>
-    </item>
-    <item>
-      <title>Written Question (Cabinet Office): Government Departments: Cybersecurity</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-29/39478</link>
-      <guid isPermaLink="false">mpcheck-4617-wq-1954960</guid>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, if she will list the specific responsibilities for cyber strategy and policy of a) the Cabinet Office, b) the Department for Digital, Culture, Media and Sport, and c) other relevant Departments. — Official answer: All government departments are responsible for the cyber security of their own systems. Lead government departments for critical national infrastructure are also responsible for the cyber security and resilience policy for their sectors. Departments with ...</description>
-    </item>
-    <item>
-      <title>Written Question (Cabinet Office): Cybersecurity: Departmental Responsibilities</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-29/39476</link>
-      <guid isPermaLink="false">mpcheck-4617-wq-1954958</guid>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, which department has lead responsibility for UK cyber security policy. — Official answer: All government departments are responsible for the cyber security of their own systems. Lead government departments for critical national infrastructure are also responsible for the cyber security and resilience policy for their sectors. Departments with ...</description>
     </item>
     <item>
       <title>Register of Interests (Visits outside the UK) — Matt Western</title>

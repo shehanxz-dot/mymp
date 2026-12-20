@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5110/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Euan Stainbank (Labour, Falkirk): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,14 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Home Office): Immigration: Personal Income</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53053</link>
+      <guid isPermaLink="false">mpcheck-5110-wq-1972584</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, with reference to Chapter 2 of A Fairer Pathway to Settlement: Government Response to the Consultation (CP 1707), whether an applicant whose earnings were below the £50,271 threshold for the early yea — Official answer: Yes, applicants can qualify for the five-year pathway provided they meet the £50,271 earnings threshold in three of the five years immediately before applying for settlement.Under Earned Settlement, applicants will need to demonstrate a minimum level of e...</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-5110-vote-2530</guid>
@@ -88,6 +96,22 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Education): Students: Loans</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51451</link>
+      <guid isPermaLink="false">mpcheck-5110-wq-1970549</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, what assessment she has made of the potential merits of changes to student loan thresholds to help borrowers whose outstanding balances continue to rise despite regular repayments. — Official answer: Education is a devolved matter, and the response outlines the information for England only.A key protection of student loans is that repayments are based on a borrower’s income rather than their outstanding balance. Therefore, a balance can rise even when...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Education): Students: Loans</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51450</link>
+      <guid isPermaLink="false">mpcheck-5110-wq-1970548</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, what estimate she has made of the cost to the public pursue of linking the rise in the Plan 2 student loan repayment threshold to average earnings. — Official answer: Education is a devolved matter, and the response outlines the information for England only.The repayment of Plan 2 student loans is governed by the Education (Student Loans) (Repayment) Regulations 2009 (as amended). This includes when and how the Plan 2 ...</description>
     </item>
     <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Food Poverty</title>
@@ -130,22 +154,6 @@
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment she has made of the potential role of specialist vape retailers in supporting smokers who use local stop smoking services to switch to vaping. — Official answer: Full details of the planned consultation, including its contents and timing, will be set out in the usual way in due course.</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Electronic Cigarettes: Licensing</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48266</link>
-      <guid isPermaLink="false">mpcheck-5110-wq-1966781</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether she plans to create a distinct category of premises licence for specialist vape retailers under the retail licensing scheme under the Tobacco and Vapes Act 2026. — Official answer: Full details of the planned consultation, including its contents and timing, will be set out in the usual way in due course.</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Electronic Cigarettes: Licensing</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48265</link>
-      <guid isPermaLink="false">mpcheck-5110-wq-1966780</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, in which quarter of 2027 she plans to publish the consultation on the retail licensing scheme under the Tobacco and Vapes Act 2026. — Official answer: Full details of the planned consultation, including its contents and timing, will be set out in the usual way in due course.</description>
-    </item>
-    <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Electronic Cigarettes: Shops</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48260</link>
       <guid isPermaLink="false">mpcheck-5110-wq-1966775</guid>
@@ -160,14 +168,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, when she plans to publish the consultation on removing vape shops from Use Class E (Commercial, Business and Service uses). — Official answer: The consultation in question will be published in due course and will seek views on a proposed definition of a vape shop for the purpose of the Use Classes Order.</description>
-    </item>
-    <item>
-      <title>Written Question (Cabinet Office): Civil Servants: Workplace Pensions</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47847</link>
-      <guid isPermaLink="false">mpcheck-5110-wq-1966108</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, with reference to Civil Service Pension Scheme: McCloud Remedy Update on the 30th of November 2026, if she will instruct the Insourcing Unit to assess whether the realistic timetable to formally issue options co — Official answer: As set out in the written Ministerial Statement (WMS) of 30 November 2026, the Q2 2027 to August 2029 timetable for issuing Immediate Choice Remediable Service Statements reflects the complexity of the remaining c74,000 Immediate Choice and c24,000 deferr...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Euan Stainbank</title>

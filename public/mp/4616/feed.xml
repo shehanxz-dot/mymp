@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4616/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Rosie Duffield (Independent, Canterbury): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,6 +90,30 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Department of Health and Social Care): Meningitis: Vaccination</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51288</link>
+      <guid isPermaLink="false">mpcheck-4616-wq-1970200</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what plans she has to provide NHS-funded meningococcal group B vaccination to young people (a) leaving school and (b) entering higher education in the 2027-28 academic year. — Official answer: I refer the Hon. Member to the answer provided on 8 December in response to Question 47841. The Government is considering both the recommendation and the additional considerations outlined by the Joint Committee on Vaccination and Immunisation.Ministers a...</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): Meningitis: Vaccination</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51287</link>
+      <guid isPermaLink="false">mpcheck-4616-wq-1970199</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether her Department is taking steps to prepare for the implementation of a routine adolescent meningococcal group B vaccination programme from 2030; and whether she expects to publish an impleme — Official answer: I refer the Hon. Member to the answer provided on 8 December in response to Question 47841. The Government is considering both the recommendation and the additional considerations outlined by the Joint Committee on Vaccination and Immunisation.Ministers a...</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): Meningitis: Kent</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51290</link>
+      <guid isPermaLink="false">mpcheck-4616-wq-1970109</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, when Ministers in her Department plan to meet representatives of families affected by the meningococcal group B outbreak in Kent in March 2026 to discuss future vaccination provision for teenagers — Official answer: I refer the Hon. Member to the answer provided on 8 December in response to Question 47841. The Government is considering both the recommendation and the additional considerations outlined by the Joint Committee on Vaccination and Immunisation.Ministers a...</description>
+    </item>
+    <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Packaging: Recycling</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41553</link>
       <guid isPermaLink="false">mpcheck-4616-wq-1957935</guid>
@@ -106,14 +130,6 @@
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what discussions she has had with the Minister for Women and Equalities on the potential impact of the draft Conversion Practices Bill on the provision of NHS gender services. — Official answer: The Department is in regular contact with colleagues across Government on a range of issues, including the Conversion Practices Bill. The Parliamentary Under-Secretary of State (Minister for Women’s Health and Maternity) and I met with the former Parliame...</description>
     </item>
     <item>
-      <title>Written Question (Women and Equalities): Conversion Therapy: British Nationals Abroad</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-28/38969</link>
-      <guid isPermaLink="false">mpcheck-4616-wq-1954358</guid>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Women and Equalities: To ask the Minister for Women and Equalities, whether she has made an estimate of the number of UK nationals or residents taken abroad for the purposes of conversion practices in each of the last five years; and what the evidential basis is for that estim — Official answer: In response to the 2021-22 consultation on conversion practices, just under three-quarters (74%) of 820 respondents to the 2021-22 Conversion Practices consultation who had experienced conversion practices said their most recent experience of conversion p...</description>
-    </item>
-    <item>
       <title>Written Question (Women and Equalities): Conversion Therapy</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-28/38967</link>
       <guid isPermaLink="false">mpcheck-4616-wq-1954356</guid>
@@ -128,22 +144,6 @@
       <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Women and Equalities: To ask the Minister for Women and Equalities, whether she has issued guidance to local authority children’s services on its role when a Conversion Practice Protection Order is sought in respect of a child against their parent. — Official answer: As is regular practice, any guidance associated with new legislation is published and comes into effect once legislation has been passed.The draft Conversion Practices Bill has been published for pre-legislative scrutiny, and we welcome cross-party engage...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Justice): Administration of Justice: Conversion Therapy</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-22/37278</link>
-      <guid isPermaLink="false">mpcheck-4616-wq-1952142</guid>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, what discussions he has had with the Minister for Women and Equalities on the impact of the draft Conversion Practices Bill on the wider justice system. — Official answer: The Office for Equalities and Opportunities is working with the Ministry of Justice on the Justice Impact Test to estimate the economic impacts on the justice system. They will continue to update the Economic Impact Assessment after pre-legislative scruti...</description>
-    </item>
-    <item>
-      <title>Written Question (Women and Equalities): Family Proceedings: Conversion Therapy</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-22/37277</link>
-      <guid isPermaLink="false">mpcheck-4616-wq-1952141</guid>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Women and Equalities: To ask the Minister for Women and Equalities, what estimate she has made of the potential cost to the legal aid budget of family proceedings arising from the draft Conversion Practices Bill. — Official answer: The Conversion Practices Bill is a commitment in the Government&apos;s manifesto. The Government published its draft Conversion Practices Bill on 25 June for pre-legislative scrutiny. This followed regular engagement with the Ministry of Justice and other gove...</description>
     </item>
     <item>
       <title>Written Question (Women and Equalities): Children: Conversion Therapy</title>

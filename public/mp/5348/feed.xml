@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5348/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for David Taylor (Labour, Hemel Hempstead): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,6 +90,14 @@
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Department of Health and Social Care): Medical Treatments</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51981</link>
+      <guid isPermaLink="false">mpcheck-5348-wq-1970981</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what statutory powers she has to specify that a wider economic or societal perspective is to be considered by the National Institute for Health and Care Excellence when referring a health technolog — Official answer: The National Institute for Health and Care Excellence (NICE) is an independent body and is responsible for the methods and processes it uses in the development of its guidance.In July this year, the Government announced a series of pilot schemes to test w...</description>
+    </item>
+    <item>
       <title>Written Question (Treasury): Debts: Developing Countries</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50957</link>
       <guid isPermaLink="false">mpcheck-5348-wq-1969635</guid>
@@ -160,14 +168,6 @@
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Justice: To ask the Secretary of State for Justice, with reference to the Answer of 18 November 2026 to Question 41668 on Victim Contact Scheme, what arrangements are in place for (a) refresher training, (b) ongoing supervision and (c) assessment of Victim Liaison — Official answer: The Probation Service Victim Contact Scheme (VCS) is available to victims of offenders convicted of specified serious violent or sexual offences who have received a custodial sentence of 12 months or more. Victims who choose to engage with the Scheme are ...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Justice): Victim Support Schemes: Training</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41668</link>
-      <guid isPermaLink="false">mpcheck-5348-wq-1958050</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, what mandatory trauma-informed training modules are currently required for Victim Liaison Officers delivering the Victim Contact Scheme in England and Wales. — Official answer: The Probation Service Victim Contact Scheme (VCS) is available to victims of offenders convicted of specified serious violent or sexual offences who have received a custodial sentence of 12 months or more. Victims who choose to engage with the Scheme are ...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — David Taylor</title>

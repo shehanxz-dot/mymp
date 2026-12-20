@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4803/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Paul Holmes (Conservative, Hamble Valley): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,14 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Department for Transport): Mobility Scooters: Public Consultation</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52842</link>
+      <guid isPermaLink="false">mpcheck-4803-wq-1971590</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, when the Government plans to respond to the consultation on Reviewing the law for powered mobility devices which closed on the 22nd April 2026. — Official answer: The Department is analysing responses to the consultation, and the Government’s response will be published on gov.uk in due course.</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-4803-vote-2530</guid>
@@ -112,14 +120,6 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Church Commissioners: To ask the hon. Member for Battersea, representing the Church Commissioners, with reference to the answer of 20 March 2026, to Question 118770, on Church of England: Council Tax, whether the National Church Institutions of the Church of England have under — Official answer: The Church of England’s Pensions Board has assessed the impact of the changes to the High Value Council Tax Surcharge announced in the autumn budget 2026 on its portfolio of properties managed on behalf of retiring clergy. No retirement properties operate...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Eden Project: Morecambe</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49988</link>
-      <guid isPermaLink="false">mpcheck-4803-wq-1968277</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, pursuant to the answer of 4 September 2026, to Question 20093, on Eden Project: Morecambe, whether her Department conducted independent verification regarding the Eden Project ch — Official answer: The Department does not require independent verification of match funding for Local Regeneration Fund projects. The Department reviewed the project funding arrangements when considering deliverability as part of the approval of the business case submitted...</description>
     </item>
     <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Political Parties</title>

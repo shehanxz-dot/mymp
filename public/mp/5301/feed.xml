@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5301/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Rebecca Smith (Conservative, South West Devon): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -146,20 +146,12 @@
       <description>To Restoration and Renewal Client Board: To ask the hon. Member for Blaenau Gwent and Rhymney, representing the Restoration and Renewal Client Board, whether plans have been made for the location and staging of the State Opening of Parliament during the period when the Chambers and the Royal Gal — Official answer: The Restoration and Renewal R&amp;R Client Board (the two House Commissions meeting jointly) recognises the constitutional and public importance of the State Opening of Parliament.The Client Board has recommended two delivery options for the R&amp;R works...</description>
     </item>
     <item>
-      <title>Written Question (Restoration and Renewal Client Board): Chapel of St Mary Undercroft</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48823</link>
-      <guid isPermaLink="false">mpcheck-5301-wq-1967491</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Transport): A66: Construction</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48548</link>
+      <guid isPermaLink="false">mpcheck-5301-wq-1966565</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Restoration and Renewal Client Board: To ask the hon. Member for Blaenau Gwent and Rhymney, representing the Restoration and Renewal Client Board, whether the Board has had discussions with the Lord Great Chamberlain and Black Rod on arrangements for access to the Chapel of St Mary Undercroft — Official answer: There have been no discussions with Black Rod or the Lord Great Chamberlain specifically on arrangements for access to the Chapel of St Mary Undercroft during any decant of the Palace. Engagement with the relevant authorities will be undertaken as proposa...</description>
-    </item>
-    <item>
-      <title>Written Question (Restoration and Renewal Client Board): Chapel of St Mary Undercroft</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48820</link>
-      <guid isPermaLink="false">mpcheck-5301-wq-1967488</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Restoration and Renewal Client Board: To ask the hon. Member for Blaenau Gwent and Rhymney, representing the Restoration and Renewal Client Board, whether the Chapel of St Mary Undercroft will remain accessible for regular worship, baptisms, and marriages during the proposed Restoration and R — Official answer: There are currently no substantial works planned within the Chapel of St Mary Undercroft as part of the proposed scope of the Restoration and Renewal (R&amp;R) Programme. There may be some changes to improve accessibility and circulation to the entrance a...</description>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, with reference to the Answer of 27 November 2026 to Question 43927, when the expected opening date is for each section of the A66 Northern Trans-Pennine project. — Official answer: Main construction commenced in November 2026 between Penrith and Temple Sowerby, with these sections expected to open by 2031. Between Temple Sowerby and Carkin Moor, main construction is expected to commence in 2030, with this section opening during RIS4...</description>
     </item>
     <item>
       <title>Written Question (Department for Transport): Ports</title>
@@ -168,6 +160,14 @@
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Transport: To ask the Secretary of State for Transport, what discussions she has had with port operators and rail freight operators on measures to alleviate congestion at UK container ports. — Official answer: The Department and its Ministers engage regularly with port operators, rail freight operators and other industry partners on measures to improve the efficient movement of freight to and from the UK&apos;s ports.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Department for Transport: Consultants</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46632</link>
+      <guid isPermaLink="false">mpcheck-5301-wq-1964258</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what the annual value is of existing contracts for consultancy and professional services that are due to expire in each financial year from 2026-27 to 2030-31. — Official answer: Please find below the data requested for DfT central. FY26/27FY27/28FY28/29FY29/30FY30/31£117 million£56 million£13 million£3 million£0.4 million</description>
     </item>
     <item>
       <title>Register of Interests (Visits outside the UK) — Rebecca Smith</title>

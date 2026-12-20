@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5317/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Paul Davies (Labour, Colne Valley): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,14 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Department for Work and Pensions): Social Security Benefits: Uprating</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52503</link>
+      <guid isPermaLink="false">mpcheck-5317-wq-1971952</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, whether his Department plans to implement the Social Security Advisory Committee&apos;s recommendation that long-frozen benefits, including Bereavement Support Payment, are reviewed by the 2027 uprating stat — Official answer: The Secretary of State for Work and Pensions will respond to the Social Security Advisory Committee&apos;s report in the new year.</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-5317-vote-2530</guid>
@@ -120,14 +128,6 @@
       <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, if she will set out a timeline for establishing a regulatory regime for the heating oil market in line with recommendations by the Competition and Markets Authority. — Official answer: The Government is commitment to creating a fairer, more resilient and trusted heating oil market, which delivers stronger consumer protections while preserving competition and security of supply. In our formal response to the CMA heating oil report on, pu...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Fires</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-15/901656</link>
-      <guid isPermaLink="false">mpcheck-5317-wq-1952017</guid>
-      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what steps she is taking with Cabinet colleagues to improve wildfire mitigation. — Official answer: Wildfires are already more frequent and more severe because of climate change. The science is clear that wildfire risk will continue to increase, and that we need to act now to increase our resilience. Tomorrow, the Government will convene a wildfire summ...</description>
     </item>
     <item>
       <title>Written Question (Department of Health and Social Care): Brain Cancer: Clinical Trials</title>

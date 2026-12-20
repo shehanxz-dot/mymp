@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5046/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Andrew Ranger (Labour, Wrexham): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Loans: Advertising</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52398</link>
+      <guid isPermaLink="false">mpcheck-5046-wq-1972043</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what guidance his Department provides on the use of the phrase Government Backed in the promotion of financial products and lending schemes; whether his Department has made an asse — Official answer: Firms offering financial services must comply with the Financial Conduct Authority’s rules, including the requirement that financial promotions are fair, clear and not misleading. A reference to Government backing should accurately describe the support pr...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
@@ -160,14 +168,6 @@
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department of Health and Social Care: What steps her Department is taking to help tackle health inequalities. — Official answer: Tackling the stark inequalities that blight our nation’s health runs through our 10-Year Plan for the NHS in England. This includes our review of the Carr-Hill formula for GP funding and establishing Neighbourhood Health Centres starting in areas of great...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Fires</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-12/33861</link>
-      <guid isPermaLink="false">mpcheck-5046-wq-1947878</guid>
-      <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, whether her Department has considered promoting the installation of ember-resistant mesh over vents and other openings in homes near woodland and marshland at risk of wildfire du — Official answer: I refer the hon. Member to Approved Document J of the Building Regulations 2010, which can be found on gov.uk here, and policy CC3 of the new National Planning Policy Framework (NPPF) published on 17 August 2026. We intend to publish updated planning prac...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Andrew Ranger</title>

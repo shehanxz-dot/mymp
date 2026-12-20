@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5048/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Antonia Bance (Labour, Tipton and Wednesbury): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): British Industrial Competitiveness Scheme</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52863</link>
+      <guid isPermaLink="false">mpcheck-5048-wq-1971611</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, following the closure of the application window for the British Industrial Competitiveness Scheme, how many applications were received, broken down by (a) nation and region of the — Official answer: I refer the hon. Member to the answer I gave to UIN 47673 on 4 December (Written questions and answers - Written questions, answers and statements - UK Parliament).</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
@@ -168,14 +176,6 @@
       <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps her Department is taking to improve access to clinical trials for people with pancreatic cancer. — Official answer: I refer the Hon Member to the answer provided to the Hon Member for Stratford-on-Avon on 15 July 2026 in response to Question 16704.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Large Goods Vehicle Drivers: Driving Tests</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/22292</link>
-      <guid isPermaLink="false">mpcheck-5048-wq-1932791</guid>
-      <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, how frequently the Driver and Vehicle Standards Agency audits approved providers delivering Module 3A of the HGV driving test; and how many providers have been found not to meet the required standards in each y — Official answer: Module 3a providers are subject to Driver and Vehicle Standards Agency (DVSA) quality assurance audits. These are ordinarily conducted on an annual basis and include checks of organisational controls, records, processes and assessor standards. Where non-c...</description>
     </item>
     <item>
       <title>Written Question (Department for Transport): Large Goods Vehicle Drivers: Driving Licences</title>

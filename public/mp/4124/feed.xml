@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4124/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Dame Chi Onwurah (Labour, Newcastle upon Tyne Central and West): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,30 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Energy: Cybersecurity</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52825</link>
+      <guid isPermaLink="false">mpcheck-4124-wq-1971670</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what estimate he has made of the absolute number and proportion of Energy sector supply chain businesses who have taken up the cyber essentials package as set out in 3.1 of the Governments En — Official answer: The Government does not hold comprehensive data on the number or proportion of businesses in the energy sector supply chain that have obtained Cyber Essentials certification. The Energy Sector Cyber Security Strategy, published in May 2026, committed to e...</description>
+    </item>
+    <item>
+      <title>Written Question (Foreign, Commonwealth and Development Office): Syria: Curriculum</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52883</link>
+      <guid isPermaLink="false">mpcheck-4124-wq-1971631</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether he will publish the objectives, results framework and curriculum-related funding conditions for Syria Education Programme III, including the indicators used to assess — Official answer: The business case setting out the objectives of Syria Education Programme III will be published shortly, and we intend to publish the results framework once the programme is operational. We continue to engage with the Syrian Ministry of Education to suppo...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Technology: Regulation</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52882</link>
+      <guid isPermaLink="false">mpcheck-4124-wq-1971630</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, whether her Department plans to respond to Inside Track&apos;s report entitled Where is the Law, published on 25 November 2026. — Official answer: While we cannot comment on an anonymous letter, the Government takes the regulation of online spaces and the use of data very seriously. This month alone we have taken steps to restrict social media for under-16s, including announcing further regulations ...</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-4124-vote-2530</guid>
@@ -90,22 +114,6 @@
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Royal Mail: Surveillance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51894</link>
-      <guid isPermaLink="false">mpcheck-4124-wq-1971094</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, whether he has completed a Data Protection Impact Assessment for all Royal Mail workers using Postal Digital Assistants. — Official answer: The government is not involved in the operational decisions of Royal Mail as an independent business. However, we expect all employers to treat workers fairly and follow applicable data protection and employment laws.I recognise the important role postal ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Water Supply</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52063</link>
-      <guid isPermaLink="false">mpcheck-4124-wq-1970975</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether her Department has made an assessment of the proportion of water leakage that occurs on the customer-side of the meter point in England and Wales. — Official answer: The Government expects individual water companies to decide how best to tackle customer side leakage, in line with their PR24 plans. The Government is supporting reducing customer side leakage through the delivery of the smart meter rollout. 50% of househ...</description>
-    </item>
-    <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Water: Contamination</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52069</link>
       <guid isPermaLink="false">mpcheck-4124-wq-1970931</guid>
@@ -114,44 +122,44 @@
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, if the Government will consider introducing a legal responsibility requiring water companies to understand the integrity of all assets and equipment where defects or failures could all — Official answer: The safety of drinking water is confirmed through regular sampling programmes, and any breaches are investigated and enforcement action taken when necessary. Water companies adopt a water safety planning approach, in line with WHO advice. Risks are identi...</description>
     </item>
     <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Water: Contamination</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52066</link>
-      <guid isPermaLink="false">mpcheck-4124-wq-1970928</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether they consider the air valve guidance issued by the Drinking Water Inspectorate after the 2024 Brixham Cryptospiridium outbreak adequate to prevent another public safety inciden — Official answer: Following the outbreak, the Inspectorate conducted audits of all companies regarding air valve inspection and maintenance, serving Notices where deficiencies were identified. It will publish an updated guidance document shortly, clarifying minimum expecta...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Water Supply</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52064</link>
-      <guid isPermaLink="false">mpcheck-4124-wq-1970926</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether her Department has made an estimate of the change in the amount of water saved per year if responsibility for customer-side leakage was transferred from homeowners to water com — Official answer: The Government expects individual water companies to decide how best to tackle customer side leakage, in line with their PR24 plans. The Government is supporting reducing customer side leakage through the delivery of the smart meter rollout. 50% of househ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Kidney Diseases: Testing</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51611</link>
-      <guid isPermaLink="false">mpcheck-4124-wq-1970423</guid>
+      <title>Written Question (Department for Education): Free School Meals: Academic Year</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51618</link>
+      <guid isPermaLink="false">mpcheck-4124-wq-1970430</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether she has made an assessment of the potential merits of a national programme of at-home uACR testing for chronic kidney disease. — Official answer: I refer the Hon. Member to the answer provided in the House of Lords on 16 June in response to Question HL744.</description>
+      <description>To Department for Education: To ask the Secretary of State for Education, whether her Department plans to support families with children on free school meals by extending entitlement to support during school holidays. — Official answer: We are funding the holiday activities and food (HAF) programme with more than £600 million over the three financial years from 2026/27. This means that local authorities can continue to provide free holiday sessions, including nutritious food, to more tha...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Education): Overseas Students: Fees and Charges</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51617</link>
+      <guid isPermaLink="false">mpcheck-4124-wq-1970429</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, whether the Department has made an assessment of the potential impact of the International Student Levy on the number of PhD students. — Official answer: I refer my hon. Friend, the member for Newcastle upon Tyne Central and West to the answer of 24 November 2026 to Question 45121.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Data Centres: Fees and Charges</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51613</link>
+      <guid isPermaLink="false">mpcheck-4124-wq-1970425</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what discussions he has had with the Secretary of State for Business, Innovation, Science and Trade on the potential impact of the proposed Data Centre Commitment Fee on the delivery of AI Gr — Official answer: Significant investments in UK data centres, including projects of strategic national importance, continue to be delayed by the high volume of speculative data centre projects in the queue. Government strongly supports measures to manage speculation and ov...</description>
     </item>
     <item>
       <title>Written Question (Department for Work and Pensions): Department for Work and Pensions: Cybersecurity</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51595</link>
-      <guid isPermaLink="false">mpcheck-4124-wq-1970407</guid>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51596</link>
+      <guid isPermaLink="false">mpcheck-4124-wq-1970408</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, who is responsible for setting cyber security and data management standards within the Department. — Official answer: The Chief Security Officer sets the Department’s cyber security standards. The Chief Data Officer sets the Department&apos;s data management standards.</description>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, who is responsible for cyber security within the Department. — Official answer: In line with the Government Security Standard, our Permanent Secretary is ultimately accountable for ensuring appropriate security arrangements and risk management are in place. Our cyber security risk is owned and governed by the Chief Finance Officer wi...</description>
     </item>
     <item>
-      <title>Written Question (Department for Work and Pensions): Department for Work and Pensions: Cybersecurity</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51594</link>
-      <guid isPermaLink="false">mpcheck-4124-wq-1970406</guid>
+      <title>Written Question (Department for Work and Pensions): Fuel Poverty: Newcastle Upon Tyne Central and West</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51590</link>
+      <guid isPermaLink="false">mpcheck-4124-wq-1970402</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, which group is responsible for identifying the source of the cyberattack which affected his Department this month. — Official answer: Under the Government Cyber Incident Response Plan, NCSC, as the UK&apos;s National Technical Authority for cyber security, is responsible for identifying the threat actor, their motivations and capabilities. This work is undertaken in collaboration with the af...</description>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what assessment he has made of the potential implications for his policies of new Marie Curie research that has found that in 2025, 17.9% of the people who died in Newcastle upon Tyne Central and West d — Official answer: This Government is committed to providing a financial safety net for those who need it. Support is available through the Social Security system to those who are unable to work, are on a low income or have additional costs as a consequence of a long-term h...</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Dame Chi Onwurah</title>
@@ -168,14 +176,6 @@
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>International visit to Italy between 28 October 2026 and 31 October 2026 (To speak at Festival della Diplomazia)</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Digital, Culture, Media and Sport): Racial Hatred: Video Recordings</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44814</link>
-      <guid isPermaLink="false">mpcheck-4124-wq-1961887</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what actions she is taking to prevent hateful videos which incite racial tension from being proliferated online. — Official answer: The Government is clear that there is no place online for illegal hate that seeks to stir up racial hatred or incite violence. The Online Safety Act requires platforms to tackle illegal hate content and protect children from harmful content, including hat...</description>
     </item>
     <item>
       <title>Written Question (Treasury): Taxation: Electronic Government</title>

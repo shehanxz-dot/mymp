@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4932/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mr Louie French (Conservative, Old Bexley and Sidcup): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,14 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Tickets: Touting</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52918</link>
+      <guid isPermaLink="false">mpcheck-4932-wq-1972749</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment his Department has made of the effectiveness of the Competition and Markets Authority in enforcing the ban on ticket bots and its ability to enforce a resale price — Official answer: The government is committed to tackling industrial scale touting once and for all, improving transparency around pricing practices, and putting more money in fans’ pockets.The Breaching of Limits on Ticket Sales Regulations 2018 prohibit ticket purchasing...</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-4932-vote-2530</guid>
@@ -106,14 +114,6 @@
       <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, how much her Department spent on (a) consultancy, (b) professional services, (c) external legal advice and (d) other contracted services in each financial year since 2018-19. — Official answer: The Departmental spend on professional services, consultancy, legal services and other contracted services since 2018-19 can be seen in the DCMS Annual Accounts (up to July 2026), published on the gov.uk website, here, here, here, here, here, here, here a...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Ministry of Housing, Communities and Local Government: Hotels</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45367</link>
-      <guid isPermaLink="false">mpcheck-4932-wq-1963195</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, how much her department has spent on accommodation for staff of agencies and other public bodies sponsored by her department, broken down by (i) UK stays and (ii) overseas stays — Official answer: Each body is responsible for their own travel and accommodation arrangements, and will have their own mechanisms for booking travel. This information is not held centrally and could only be provided at a disproportionate cost.</description>
-    </item>
-    <item>
       <title>Written Question (Ministry of Defence): Ministry of Defence: Hotels</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45366</link>
       <guid isPermaLink="false">mpcheck-4932-wq-1963194</guid>
@@ -130,6 +130,14 @@
       <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, how much his department has spent on accommodation for staff of agencies and other public bodies sponsored by his department, broken down by (i) UK stays and (ii) overseas st — Official answer: For the 2024-25 financial year, £3,194.58 was spent on accommodation for staff of agencies and other public bodies sponsored by the Foreign, Commonwealth and Development Office. Of this, £78 was spent on UK stays and £3,116.58 on overseas stays. These spo...</description>
     </item>
     <item>
+      <title>Written Question (Cabinet Office): Cabinet Office: Hotels</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45360</link>
+      <guid isPermaLink="false">mpcheck-4932-wq-1963188</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, how much HM Government spent on accommodation for staff of non-ministerial departments, broken down by (i) UK stays and (ii) overseas stays in the 2024-25 financial year. — Official answer: Information on expenditure by non-ministerial departments is not held centrally by the Cabinet Office. Non-ministerial departments sponsored by the Cabinet Office do not use the Cabinet Office Central Travel Contract for their accommodation bookings.</description>
+    </item>
+    <item>
       <title>Written Question (Department for Digital, Culture, Media and Sport): Exercise and Sports: Disability</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45358</link>
       <guid isPermaLink="false">mpcheck-4932-wq-1963186</guid>
@@ -144,14 +152,6 @@
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, how much her Department has spent through the Uniformed Youth Fund in the financial years (a) 2024/25. and (b) 2025/26, and plans to spend in the financial years (i) 2026/27 and (II) 202 — Official answer: DCMS has invested around £7.3 million in 2024/25 and around £7.3 million in 2025/26 in the Uniformed Youth Fund. In 2026/27, £1.2 million was provided to the Uniformed Youth Organisations as transitional funding to ensure sustainability of the new provisi...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Work and Pensions): Department for Work and Pensions: Travel</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-12/42662</link>
-      <guid isPermaLink="false">mpcheck-4932-wq-1959342</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, how much his Department spent on travel for (a) staff and (b) Ministers broken down by (i) within the UK and (ii) overseas trips in the 2024-25 financial year. — Official answer: I refer the hon. Member to published data for Ministers overseas flights: DWP ministerial gifts, hospitality, travel and meetings - GOV.UK I refer the hon. Member to the answer I gave on 19 October 2026 on Question UIN 32126 for staff and Ministers hotels...</description>
     </item>
     <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Department for Environment, Food and Rural Affairs: Travel</title>

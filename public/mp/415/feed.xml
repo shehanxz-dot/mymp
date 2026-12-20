@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/415/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Fabian Hamilton (Labour, Leeds North East): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,6 +90,14 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Cabinet Office): Artificial Intelligence: Regulation</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52297</link>
+      <guid isPermaLink="false">mpcheck-415-wq-1971284</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, what plans she has to develop minimum security standards for the deployment of autonomous AI agents, including provisions for monitoring their activities, restricting their permissions and revoking their access — Official answer: The Government recognises the importance of ensuring that autonomous artificial intelligence (AI) systems are deployed securely, with appropriate safeguards to manage the risks associated with their operation.The National Cyber Security Centre (NCSC) has ...</description>
+    </item>
+    <item>
       <title>Written Question (Department for Education): Social Services: Children</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50603</link>
       <guid isPermaLink="false">mpcheck-415-wq-1969485</guid>
@@ -152,14 +160,6 @@
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Education: To ask the Secretary of State for Education, what assessment she has made of the potential impact of the proposed reforms on access to the SEND Tribunal for children who would not meet the threshold for an EHCP. — Official answer: Children and young people with special educational needs and disabilities (SEND) should receive the support they need, with effective routes to resolve concerns regardless of whether they have an education, health and care plan (EHCP). Our reforms aim to ...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Vetting: Pre-school Education</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44083</link>
-      <guid isPermaLink="false">mpcheck-415-wq-1961024</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, if she will work with the Department for Education and the National Police Chiefs’ Council to develop a national protocol for early years settings in England following the arrest of a current or forme — Official answer: This Government remains firmly committed to working to tackle all forms of child sexual abuse wherever it takes place, including in early years settings, and taking further preventative action to safeguard and protect children from this horrific crime. Ke...</description>
     </item>
     <item>
       <title>Written Question (Department for Education): Erasmus+ Programme</title>

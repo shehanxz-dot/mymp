@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5284/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for David Chadwick (Liberal Democrat, Brecon, Radnor and Cwm Tawe): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,22 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Financial Ombudsman Service: Jurisdiction</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53248</link>
+      <guid isPermaLink="false">mpcheck-5284-wq-1972393</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, what steps his Department has taken to address gaps in the Financial Ombudsman Service&apos;s jurisdiction affecting small businesses. — Official answer: The Government is committed to ensuring that small and medium-sized enterprises have appropriate access to redress. In 2019, the Financial Conduct Authority (FCA) significantly expanded the Financial Ombudsman Service&apos;s (the FOS) jurisdiction to include m...</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Credit: Regulation</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53241</link>
+      <guid isPermaLink="false">mpcheck-5284-wq-1972379</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, what assessment he has made of the adequacy of access to affordable independent dispute resolution for small limited companies entering into unregulated vehicle finance agreements; and whether he plans to extend the — Official answer: The Government is committed to ensuring that small and medium-sized enterprises have appropriate access to redress. In 2019, the Financial Conduct Authority (FCA) significantly expanded the Financial Ombudsman Service&apos;s (the FOS) jurisdiction to include m...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
@@ -147,27 +163,11 @@
     </item>
     <item>
       <title>Written Question (Department for Work and Pensions): Cold Weather Payments: South Wales</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-03/40382</link>
-      <guid isPermaLink="false">mpcheck-5284-wq-1956057</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, how many Cold Weather Payments have been triggered by observations from the Libanus weather station in each year since 2022. — Official answer: Estimates of Cold Weather Payments by weather station can be found at https://www.gov.uk/government/collections/social-fund-cold-weather-payments.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Work and Pensions): Cold Weather Payments: South Wales</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-03/40381</link>
       <guid isPermaLink="false">mpcheck-5284-wq-1956056</guid>
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, how many people in the LD3, SA8 and SA9 postcode areas are eligible to receive Cold Weather Payments. — Official answer: Cold Weather Payments eligibility figures are not available by postcode. Estimates of the eligible population for Cold Weather Payments by weather station at the start of the 2025/26 season can be found at https://www.gov.uk/government/statistics/cold-wea...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Work and Pensions): Cold Weather Payments: South Wales</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-03/40378</link>
-      <guid isPermaLink="false">mpcheck-5284-wq-1956053</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, how many Cold Weather Payments have been issued to recipients in the LD3, SA8 and SA9 postcode areas in each year since 2022. — Official answer: Cold Weather Payments statistics by postcode area are not available. Cold Weather Payments estimates by weather station are available at https://www.gov.uk/government/collections/social-fund-cold-weather-payments, along with a postcode-to-weather station ...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — David Chadwick</title>

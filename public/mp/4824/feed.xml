@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4824/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Kim Johnson (Labour, Liverpool Riverside): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,6 +90,14 @@
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Foreign, Commonwealth and Development Office): Colombia: Human Rights</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52079</link>
+      <guid isPermaLink="false">mpcheck-4824-wq-1971466</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what representations his Department has made to the Colombian authorities regarding recent threats and acts of aggression against human rights defender and Indigenous leader — Official answer: The UK remains concerned by threats and violence affecting human rights defenders and indigenous leaders in Colombia, including reports concerning Samuel Mojica and his family. UK Ministers and officials regularly raise human rights and security concerns ...</description>
+    </item>
+    <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Sleeping Rough: Women</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50608</link>
       <guid isPermaLink="false">mpcheck-4824-wq-1969490</guid>
@@ -112,14 +120,6 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, whether her Department has made an estimate of the cost of implementing and resourcing the Women&apos;s Rough Sleeping Census across all local authority areas in England. — Official answer: The government recognises that women sleeping rough can be less visible through traditional outreach practices or seen bedding down at night. We therefore encourage all local authorities to take part in the Women’s Rough Sleeping Census. To support local ...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Justice): Prisoners&apos; Transfers</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48801</link>
-      <guid isPermaLink="false">mpcheck-4824-wq-1967544</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, how many and what proportion of Parole Board recommendations on moving (a) prisoners serving an Imprisonment for Public Protection sentence and (b) other prisoners to open conditions were rejected by the Governme — Official answer: The suitability of prisoners for open conditions is a categorisation decision for the Secretary of State, taken on his behalf by relevant officials in His Majesty’s Prison and Probation Service. In the case of prisoners serving a life or imprisonment/dete...</description>
     </item>
     <item>
       <title>Written Question (Ministry of Justice): Prisoners&apos; Release</title>

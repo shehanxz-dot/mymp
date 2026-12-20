@@ -331,6 +331,9 @@ def build_methodology_html(
         <li><strong>Well above interquartile range:</strong> above the 90th percentile</li>
         <li><strong>Not enough data to compare:</strong> excluded due to part-year service or parliamentary role</li>
       </ul>
+      <p>
+        <strong>Multi-year trends &amp; 2024 intake setup context:</strong> Profiles display completed financial years alongside incomplete year-to-date (<code>YTD</code>) figures kept visually distinct. Year-over-year percentage changes (<code>2024-25 &rarr; 2025-26</code>) are shown only for MPs with a full-year <code>2024-25</code> baseline (<code>earliest_commons_start_date &lt; 2024-07-04</code>); MPs first elected in July 2024 or subsequent by-elections (<code>is_2024_intake</code>) show a neutral partial-baseline label instead of a calendar-skewed percentage spike. For 2024-intake MPs, IPSA <code>equipment - purchase</code> and <code>maintenance, redecorations</code> claims are also summarised separately as setup context without altering discretionary totals or peer percentiles.
+      </p>
     </section>
 
     <section id="budget-separation" class="profile-section" aria-labelledby="meth-budgets">

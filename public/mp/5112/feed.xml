@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5112/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Luke Akehurst (Labour, North Durham): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,14 +90,6 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Crime: Rural Areas</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51906</link>
-      <guid isPermaLink="false">mpcheck-5112-wq-1971106</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what data her Department holds on the number of police officers who have received specialist rural crime training in each of the last five years in (a) County Durham and (b) England and Wales. — Official answer: Rural communities deserve the same confidence in policing as everyone else. The Government remains committed to strengthening neighbourhood policing and ensuring that rural communities receive a responsive and effective policing service. Estimates from th...</description>
-    </item>
-    <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Livestock Worrying: DNA</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51901</link>
       <guid isPermaLink="false">mpcheck-5112-wq-1971101</guid>
@@ -106,28 +98,44 @@
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether her Department has assessed the potential implications for its policies of the findings of research by King&apos;s College London and the Royal Veterinary College on the use of cani — Official answer: Defra supports work on canine DNA collection kits and part-funded phase one of the canine DNA recovery projects led by Liverpool John Moores University. Defra continues to receive updates on the project’s progress. The Department will continue to work wit...</description>
     </item>
     <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Livestock Worrying: DNA</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51900</link>
-      <guid isPermaLink="false">mpcheck-5112-wq-1971100</guid>
+      <title>Written Question (Ministry of Defence): Eskdalemuir Seismological Array</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51892</link>
+      <guid isPermaLink="false">mpcheck-5112-wq-1971092</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of the effectiveness of pilot schemes using canine DNA collection kits to support investigations into livestock attacks and sheep worrying offen — Official answer: Defra supports work on canine DNA collection kits and part-funded phase one of the canine DNA recovery projects led by Liverpool John Moores University. Defra continues to receive updates on the project’s progress. The Department will continue to work wit...</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, whether he plans to publish the findings of the independent scientific review of mitigation proposals for the Eskdalemuir Seismic Array, the Atomic Weapons Establishment’s assessment and the data underpinning bot — Official answer: Whilst the independent scientific review has concluded, a final decision on publication has not yet been taken. The underpinning data, such as the Atomic Weapons Establishment’s (AWE) assessment was provided to Community Windpower Ltd (CWP) and there are ...</description>
     </item>
     <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Livestock Worrying: DNA</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51899</link>
-      <guid isPermaLink="false">mpcheck-5112-wq-1971099</guid>
+      <title>Written Question (Ministry of Defence): Eskdalemuir Seismological Array</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51890</link>
+      <guid isPermaLink="false">mpcheck-5112-wq-1971090</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what discussions her Department has had with police forces, veterinary bodies and academic institutions on the potential use of canine DNA databases in the investigation of livestock w — Official answer: Defra supports work on canine DNA collection kits and part-funded phase one of the canine DNA recovery projects led by Liverpool John Moores University. Defra continues to receive updates on the project’s progress. The Department will continue to work wit...</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, who is undertaking the independent scientific review of mitigation proposals for the Eskdalemuir Seismic Array; which elements of the assessment of alternative technological mitigation for the Eskdalemuir Seismic — Official answer: DESNZ and MOD Chief Scientific Advisers jointly commissioned an independent scientific review, whose review panel is made up of internationally renowned, impartial forensic seismologists associated with Comprehensive Nuclear Test-Ban Treaty Organisation (...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Gambling: Rehabilitation</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50255</link>
-      <guid isPermaLink="false">mpcheck-5112-wq-1969288</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Defence): Eskdalemuir Seismological Array</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51889</link>
+      <guid isPermaLink="false">mpcheck-5112-wq-1971089</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what lessons she learnt from the timing of funding decisions for gambling harm treatment services for the 2027–28 commissioning round. — Official answer: We keep all such matters under regular review.</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what the independent evidential basis was for the July 2026 decision to consult on retaining the overall seismic threshold unchanged at 0.336nm as part of an updated approach to managing possible onshore wind tur — Official answer: The 0.336nm threshold has remained in place since 2005 and has not been the subject of any consultation by the MOD. Its retention is supported by adopted Scottish Government policy: the 2022 Onshore Wind Policy Statement, at paragraph 7.2.11. The MOD has ...</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Defence): Eskdalemuir Seismological Array</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51888</link>
+      <guid isPermaLink="false">mpcheck-5112-wq-1971088</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what independent scientific review of mitigation proposals for the Eskdalemuir Seismic Array is being undertaken alongside the Atomic Weapons Establishment’s technical investigation, and which organisation is und — Official answer: DESNZ and MOD Chief Scientific Advisers jointly commissioned an independent scientific review of the borehole proposal, all associated data, the Atomic Weapons Establishment report, and existing literature on any other pertinent research. The review panel...</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Defence): Eskdalemuir Seismological Array</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51886</link>
+      <guid isPermaLink="false">mpcheck-5112-wq-1971086</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what assessment the Atomic Weapons Establishment has made of the feasibility of borehole seismic monitoring equipment as mitigation for wind turbine interference at the Eskdalemuir Seismic Array. — Official answer: In January 2026 the Atomic Weapons Establishment published a review of the evidence provided to MOD with regards to the borehole mitigation proposal submitted by Community Windpower Ltd&apos;s technical experts for the Scoop Hill wind farm proposal. The review...</description>
     </item>
     <item>
       <title>Written Question (Department for Digital, Culture, Media and Sport): Gambling: Taxation</title>
@@ -160,14 +168,6 @@
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, whether the first annual report on the statutory gambling levy will show allocations, spending and unspent funds by nation and funding strand. — Official answer: The Department’s report on the gambling levy will demonstrate how levy funds have been spent over 2025/26. We intend to publish the 2025/26 report in due course.</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Immigration: Hong Kong</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50035</link>
-      <guid isPermaLink="false">mpcheck-5112-wq-1968950</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what training her Department has provided on (a) ensuring applicants have a meaningful opportunity, where fairness requires, to address decisive adverse Hong Kong court material obtained by the Depart — Official answer: The guidance on “procedural fairness” that covers all relevant routes (including the Hong Kong (BNO) Route) is included in the following guidance:Part Suitability: Deception, false representations, false documents and non-disclosure of relevant facts (acc...</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Luke Akehurst</title>

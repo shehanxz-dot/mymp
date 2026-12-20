@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4088/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Ms Stella Creasy (Labour (Co-op), Walthamstow): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -71,7 +71,23 @@
       <guid isPermaLink="false">mpcheck-4088-wq-1972058</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, with reference to paragraphs 230 to 233 and Table 25 of the First Phase of the Earned Settlement Framework Impact Assessment, if he will publish the unrounded estimates of the number of additional child</description>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, with reference to paragraphs 230 to 233 and Table 25 of the First Phase of the Earned Settlement Framework Impact Assessment, if he will publish the unrounded estimates of the number of additional child — Official answer: Estimated poverty impacts are rounded to the nearest 50,000 individuals to reflect the uncertainties within the modelling. Unrounded figures or figures rounded to smaller increments are not considered sufficiently robust for assessing the poverty impacts ...</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Migrant Workers: Care Workers</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52412</link>
+      <guid isPermaLink="false">mpcheck-4088-wq-1972057</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, what estimate her Department has made of the number of care workers expected to leave the UK after introduction of the earned settlement reforms who have been victims of fraudulent or exploitative emp — Official answer: The Government has introduced a targeted, one-off transitional arrangement for care workers who entered, or switched into, the route before publication of the Immigration White Paper in May 2025. These care workers will retain the existing five-year quali...</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Immigration: Finance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52411</link>
+      <guid isPermaLink="false">mpcheck-4088-wq-1972056</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, with reference to the First Phase of the Earned Settlement Framework Impact Assessment, published on 10 December 2026, (a) what assessment she has made of the net fiscal impact of the reforms over fiv — Official answer: The Home Office&apos;s Impact Assessment considers the lifetime fiscal impacts of the first phase of the Earned Settlement reforms, including changes in tax revenues, welfare expenditure and other public expenditure. The assessment estimates a central net pres...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
@@ -160,22 +176,6 @@
       <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what estimate his Department has made of the average rent debt accrued against the estate of a deceased sole social housing tenant between the date of death and the formal ending — Official answer: The government does not collect data on rent debt accrued against the estate of a deceased sole tenant.When a sole tenant dies, where a tenancy is not legally ended immediately, rent continues to accrue until the tenancy is legally brought to an end. Any ...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Social Rented Housing: Death</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-05-18/1964</link>
-      <guid isPermaLink="false">mpcheck-4088-wq-1906444</guid>
-      <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what discretion is available to (a) local housing authorities and (b) registered providers of social housing to waive rent charges accrued between the death of a sole tenant and — Official answer: The government does not collect data on rent debt accrued against the estate of a deceased sole tenant.When a sole tenant dies, where a tenancy is not legally ended immediately, rent continues to accrue until the tenancy is legally brought to an end. Any ...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Social Rented Housing: Death</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-05-18/1963</link>
-      <guid isPermaLink="false">mpcheck-4088-wq-1906443</guid>
-      <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what guidance his Department has issued to (a) local housing authorities and registered providers of social housing on the handling of tenancies following the death of a sole ten — Official answer: The government does not collect data on rent debt accrued against the estate of a deceased sole tenant.When a sole tenant dies, where a tenancy is not legally ended immediately, rent continues to accrue until the tenancy is legally brought to an end. Any ...</description>
     </item>
     <item>
       <title>Register of Interests (Employment and earnings - Ad hoc payments) — Ms Stella Creasy</title>

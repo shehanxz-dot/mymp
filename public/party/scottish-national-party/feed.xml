@@ -6,9 +6,17 @@
     <atom:link href="https://mpcheck.uk/party/scottish-national-party/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK Parliament &amp; IPSA transparency updates for sitting Scottish National Party MPs (8 members).</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Scottish National Party MPs — Dataset Sync (2026-12-20, IPSA 2023–27)</title>
+      <link>https://mpcheck.uk/?party=Scottish National Party</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-sync-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 04:57:47 +0000</pubDate>
+      <category>Dataset Sync</category>
+      <description>Covers 8 sitting Scottish National Party MPs for IPSA period 2023–27.</description>
+    </item>
     <item>
       <title>Lara Bird voted No Vote Recorded: Government Amendment to Opposition day debate on Defence spending</title>
       <link>https://votes.parliament.uk/votes/commons/division/2537</link>
@@ -136,14 +144,6 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Pete Wishart (Perth and Kinross-shire) — Recorded position: No Vote Recorded.</description>
-    </item>
-    <item>
-      <title>Scottish National Party MPs — Dataset Sync (2026-12-15, IPSA 2023–27)</title>
-      <link>https://mpcheck.uk/?party=Scottish National Party</link>
-      <guid isPermaLink="false">mpcheck-party-scottish-national-party-sync-2026-12-15</guid>
-      <pubDate>Tue, 15 Dec 2026 14:34:33 +0000</pubDate>
-      <category>Dataset Sync</category>
-      <description>Covers 8 sitting Scottish National Party MPs for IPSA period 2023–27.</description>
     </item>
     <item>
       <title>Lara Bird (Arbroath and Broughty Ferry): Visits outside the UK</title>

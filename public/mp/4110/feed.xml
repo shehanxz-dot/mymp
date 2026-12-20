@@ -6,9 +6,17 @@
     <atom:link href="https://mpcheck.uk/mp/4110/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Dame Karen Bradley (Conservative, Staffordshire Moorlands): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Department for Energy Security and Net Zero</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-17/53963</link>
+      <guid isPermaLink="false">mpcheck-4110-wq-1973925</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what assessment she has made of the potential impact of the decision to withdraw funding from new carbon capture projects on the viability of the Peak Cluster project.</description>
+    </item>
     <item>
       <title>Commons Division: Government Amendment to Opposition day debate on Defence spending (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2537</link>

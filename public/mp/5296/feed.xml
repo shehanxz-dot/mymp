@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5296/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Freddie van Mierlo (Liberal Democrat, Henley and Thame): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,14 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Water: Standards</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52396</link>
+      <guid isPermaLink="false">mpcheck-5296-wq-1972041</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what her Department&apos;s planned timetable is for for expanding the definition of bather for designated bathing water sites. — Official answer: We continue to consider future reforms to the bathing water regime, including the scope for expanding the definition of a bather. We cannot provide a timetable at this stage, as work is ongoing to develop evidence to inform future policy decisions, includ...</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-5296-vote-2530</guid>
@@ -90,28 +98,20 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Department for Energy Security and Net Zero): Housing: Air Conditioning</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51848</link>
-      <guid isPermaLink="false">mpcheck-5296-wq-1971151</guid>
+      <title>Written Question (Department of Health and Social Care): Tirzepatide</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51974</link>
+      <guid isPermaLink="false">mpcheck-5296-wq-1971074</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what steps she is taking with Cabinet colleagues to improve home cooling measures to prepare for potential hot weather in 2027. — Official answer: The Government recognises that overheating is a growing risk for UK homes and is taking action to improve their resilience to hotter weather. Through the Warm Homes Plan, we intend to introduce appropriate, cost-effective passive cooling measures into sch...</description>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what is the current status of the NICE evaluation of evidence during the initial guidance implementation period of 3 years for the NICE Technology Appraisal for Mounjaro (Tirzepatide). — Official answer: The National Institute for Health and Care Excellence (NICE) will conduct a review of its recommendations on tirzepatide (Mounjaro) for managing overweight and obesity which is expected to conclude within three years of the publication of its guidance pub...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Infant Foods</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52001</link>
-      <guid isPermaLink="false">mpcheck-5296-wq-1971001</guid>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): River Thames: Sewage</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51998</link>
+      <guid isPermaLink="false">mpcheck-5296-wq-1970998</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what progress his Department has made in implementing the recommendations of the Competition and Markets Authority&apos;s February 2025 market study into infant formula and follow-on formula. — Official answer: I refer the Hon Member to the answer provided on 17 July in response to Question 17229.</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Infant Foods</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52000</link>
-      <guid isPermaLink="false">mpcheck-5296-wq-1971000</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether her Department plans to review regulations on the (a) nutritional composition and (b) marketing of toddler and growing-up milks. — Official answer: I refer the Hon Member to the answer provided on 17 July in response to Question 17229.</description>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment she has made of the contribution of sewage discharges upstream of London to E. coli levels in the River Thames; and what steps her Department is taking to reduce pollut — Official answer: E. coli is monitored by the Environment Agency at designated bathing waters on the River Thames and tributaries upstream of London. Sewage discharges are recognised as a contributor. The Government is strengthening regulation and enforcement and requiring...</description>
     </item>
     <item>
       <title>Written Question (Department of Health and Social Care): General Practitioners: Oxfordshire</title>
@@ -122,44 +122,52 @@
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether her department plans to increase support for GP practices in rural South Oxfordshire. — Official answer: I refer the Hon. Member to the answer provided on 3 December in response to Question 47820.</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): ADHD: Oxfordshire</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51995</link>
-      <guid isPermaLink="false">mpcheck-5296-wq-1970995</guid>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Post Offices: Oxfordshire</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51996</link>
+      <guid isPermaLink="false">mpcheck-5296-wq-1970996</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps she is taking to reduce waiting times for ADHD diagnosis for adults in Oxfordshire, and what support is available for people waiting. — Official answer: I refer the Hon. Member to the answer provided on 12 November in response to Question 41868.</description>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what discussions he has had with Post Office Limited on improving post office services in rural South Oxfordshire. — Official answer: The Government recognises the importance of Post Office services to rural communities, including those in South Oxfordshire.Ministers and officials engage regularly with Post Office Ltd on the accessibility and sustainability of its national network. The ...</description>
     </item>
     <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Sewage: Oxfordshire</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51993</link>
-      <guid isPermaLink="false">mpcheck-5296-wq-1970993</guid>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Telecommunications Cables: Oxfordshire</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51990</link>
+      <guid isPermaLink="false">mpcheck-5296-wq-1970990</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment she has made of the adequacy of sewage treatment capacity in South Oxfordshire; and whether she has made an assessment of its adequacy in supporting current and planned — Official answer: Having a robust drainage and wastewater system for current and future demand is critically important. Water and sewerage companies must now produce statutory Drainage and Wastewater Management Plans requiring companies to assess network capacity and set o...</description>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, how many premises in Oxfordshire remain connected to the public switched telephone network via copper telephone lines and have not been upgraded as part of the Digital Voice and analogue — Official answer: The Public Switched Telephone Network (PSTN) upgrade to digital landlines is an industry-led programme. The Government do not request data on the number of lines remaining by area. More than 96% of landlines have been migrated, and there are less than 1.2...</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Domestic Abuse: Disclosure of Information</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51991</link>
-      <guid isPermaLink="false">mpcheck-5296-wq-1970991</guid>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Performing Arts: Fees and Charges</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51988</link>
+      <guid isPermaLink="false">mpcheck-5296-wq-1970988</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what steps the Government is taking to improve the application of the Domestic Violence Disclosure Scheme (DVDS) across police forces and improve access to relevant animal abuse intelligence. — Official answer: The Domestic Violence Disclosure Scheme (DVDS), also known as &apos;Clare&apos;s Law&apos;, enables the police to disclose information to a victim or potential victim of domestic abuse about their partner&apos;s or ex-partner&apos;s previous abusive or violent offending. However,...</description>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, if he will consider bringing forward legislative changes to prevent casting platforms, including Spotlight, from charging performers upfront fees to access employment opportunities — Official answer: I refer the member for Henley and Thame to the answer I gave to UIN 49977 on 14 December.</description>
     </item>
     <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Thames Water: Pay</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51983</link>
-      <guid isPermaLink="false">mpcheck-5296-wq-1970983</guid>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Thames Water: Nationalisation</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51982</link>
+      <guid isPermaLink="false">mpcheck-5296-wq-1970982</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether she has made an assessment of the effectiveness of Thames Water making executive retention payments funded through creditor-backed new money facilities while the company remain — Official answer: Over £10 million of potential bonuses have been blocked to date because of rules introduced in the Water (Special Measures) Act. Ofwat has warned that retention payments risk undermining the spirit of the bonus ban. A wide-ranging review was launched on 1...</description>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether public control of Thames Water remains a policy option; and what criteria would trigger consideration of a Special Administration Regime. — Official answer: No decision has been taken on the public control of any specific company; all options remain available. Special administration may be considered if a company is or is likely to become insolvent, or if a company is in or likely to be in, serious breach of ...</description>
     </item>
     <item>
-      <title>Written Question (Department for Education): Schools: Transport</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50233</link>
-      <guid isPermaLink="false">mpcheck-5296-wq-1969266</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department of Health and Social Care): Daraxonrasib: Pancreatic Cancer</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51980</link>
+      <guid isPermaLink="false">mpcheck-5296-wq-1970980</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, whether she has made an assessment of the suitability of the eligibility criterion of attending one of the three nearest qualifying secondary schools located between two and six miles from a pupil&apos;s home for fr — Official answer: I refer the hon. Member for Henley and Thame to the answer of 2 December 2026 to Question 46048.</description>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps his Department is taking to facilitate access to daraxonrasib (Rasonque) for eligible patients with advanced pancreatic cancer before the completion of the UK regulatory and health techn — Official answer: I refer the Hon. Member to the answer provided on 30 November in response to Question HL5645.</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): Daraxonrasib</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51979</link>
+      <guid isPermaLink="false">mpcheck-5296-wq-1970979</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether Revolution Medicines has submitted an application to the Medicines and Healthcare products Regulatory Agency for a marketing authorisation for daraxonrasib (Rasonque); and if she will make — Official answer: I refer the Hon. Member to the answer provided on 30 November in response to Question HL5645.</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Freddie van Mierlo</title>
@@ -176,14 +184,6 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £2,500.00 — Anthony Robertson - £2,500.00</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Railways: Bus Services</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/46051</link>
-      <guid isPermaLink="false">mpcheck-5296-wq-1963620</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, what assessment she has made of the potential impact of the removal of PSVAR exemptions on the frequency and reliability of Rail Replacement Bus Services. — Official answer: The Department carefully considered the potential impacts on rail replacement services before deciding not to extend the exemption from the Public Service Vehicles Accessibility Regulations 2000 (PSVAR) for coaches providing such services. The rail sector...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Freddie van Mierlo</title>

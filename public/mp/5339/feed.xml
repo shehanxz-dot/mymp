@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5339/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Danny Beales (Labour, Uxbridge and South Ruislip): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,30 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Driving Tests</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52616</link>
+      <guid isPermaLink="false">mpcheck-5339-wq-1971863</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, how many (a) automated bot accounts and (b) third-party user profiles the Driver and Vehicle Standards Agency has suspended or blocked for unauthorized scraping or reselling of practical driving test bookings i — Official answer: The Government is committed to preventing the exploitation of learner drivers by those seeking to profit from the resale of driving test appointments.The Driver and Vehicle Standards Agency (DVSA) uses advanced bot protection and monitors suspicious booki...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Driving Tests</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52615</link>
+      <guid isPermaLink="false">mpcheck-5339-wq-1971862</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what enforcement action her Department and the Driver and Vehicle Standards Agency have taken against commercial third-party platforms and automated services reselling driving test bookings in the last 12 month — Official answer: The Government is committed to preventing the exploitation of learner drivers by those seeking to profit from the resale of driving test appointments.The Driver and Vehicle Standards Agency (DVSA) uses advanced bot protection and monitors suspicious booki...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Driving Tests</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52613</link>
+      <guid isPermaLink="false">mpcheck-5339-wq-1971860</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what steps she is taking to increase monitoring and ensure compliance regarding the unauthorized scraping and secondary reselling of driving test appointments. — Official answer: The Government is committed to preventing the exploitation of learner drivers by those seeking to profit from the resale of driving test appointments.The Driver and Vehicle Standards Agency (DVSA) uses advanced bot protection and monitors suspicious booki...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
@@ -144,30 +168,6 @@
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps her Department is taking in coordination with the NHS Central North West London Integrated Care Board to ensure adequate staffing capacity for mental health hubs serving residents in Hil — Official answer: We have made £343 million of capital funding available to transform how people access mental health support across England, including rolling out 100 new community-based mental health centres, helping people get support earlier, closer to home, and in the...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Mental Health Services: Hillingdon</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45095</link>
-      <guid isPermaLink="false">mpcheck-5339-wq-1962302</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what progress has been made on the rollout and funding of community mental health hubs in the London Borough of Hillingdon. — Official answer: We have made £343 million of capital funding available to transform how people access mental health support across England, including rolling out 100 new community-based mental health centres, helping people get support earlier, closer to home, and in the...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Elizabeth Line: Standards</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45094</link>
-      <guid isPermaLink="false">mpcheck-5339-wq-1962301</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, what measures her Department is taking to ensure that performance improvements are delivered for residents relying on Elizabeth line services in a) outer London and b) Hillingdon . — Official answer: Transport for London (TfL) has overall responsibility for the management of the Elizabeth line. The Government has provided £220.5 million of capital funding for ten additional Elizabeth line trains, increasing capacity and supporting service improvements...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Elizabeth Line: Finance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45093</link>
-      <guid isPermaLink="false">mpcheck-5339-wq-1962300</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, what recent progress has her Department made on the allocation and delivery of agreed funding for the Elizabeth line. — Official answer: At Spending Review 2025, the Government confirmed £2.167 billion of capital funding for Transport for London covering the four years from 2026/27 to 2029/30. This funding supports the completion of committed projects, including investment in new Elizabeth...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Danny Beales</title>

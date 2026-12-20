@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5081/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Joe Morris (Labour, Hexham): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Work and Pensions): Motability Scheme: Rural Areas</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53179</link>
+      <guid isPermaLink="false">mpcheck-5081-wq-1972468</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what assessment has been made of the potential impact of changes to mileage allowances under the Motability Scheme on disabled people living in rural and remote communities; whether an equality impact a — Official answer: Responsibility for the terms and administration of the Scheme sits with Motability Foundation and its Board of Governors. Department officials and Motability meet regularly to review the Scheme and how it operates to ensure it meets the needs of disabled ...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
@@ -160,14 +168,6 @@
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what progress her Department has made on implementation of the Women&apos;s Health Strategy. — Official answer: We will provide regular updates to Parliament and through other appropriate channels as implementation of the Renewed Women’s Health Strategy progresses, including at the one-year mark since publication next April.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Digital, Culture, Media and Sport): Social Media: Children</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41954</link>
-      <guid isPermaLink="false">mpcheck-5081-wq-1958426</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, whether she expects social media platforms to continue complying with all duties contained in Ofcom&apos;s Children&apos;s Codes in relation to children who access their services in contravention — Official answer: We are monitoring evidence from Australia closely. Services will be required to employ highly effective age assurance to underpin the social media restrictions, going further than Australia in this respect. We recognise that some children may seek to circ...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Joe Morris</title>

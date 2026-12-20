@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5310/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mr Lee Dillon (Liberal Democrat, Newbury): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,38 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Delivery Services: Standards</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52532</link>
+      <guid isPermaLink="false">mpcheck-5310-wq-1971981</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, whether he has made an assessment of the potential merits of requiring all parcel delivery operators to participate in an approved independent redress scheme for unresolved consume — Official answer: The Government expects all delivery companies to provide consistently high standards of service, including respecting customers’ delivery preferences. Where markets are not delivering for consumers or businesses, we expect regulators to use their powers t...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Delivery Services: Standards</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52513</link>
+      <guid isPermaLink="false">mpcheck-5310-wq-1971962</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment he has made of the potential implications for his Department&apos;s policies of Citizens Advice research published on 18 November 2026 on the number of people experienci — Official answer: Improving the consumer experience in the postal services sector when things go wrong, particularly for vulnerable consumers and those with disabilities, is a priority for this government as set out in the Statement of Strategic Priorities to Ofcom publish...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Delivery Services: Standards</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52512</link>
+      <guid isPermaLink="false">mpcheck-5310-wq-1971961</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what discussions his Department has had with Ofcom about extending requirements for secure delivery and proof of delivery to all parcel delivery operators. — Official answer: The Government expects all delivery companies to provide consistently high standards of service, including respecting customers’ delivery preferences. Where markets are not delivering for consumers or businesses, we expect regulators to use their powers t...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Delivery Services: Standards</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52508</link>
+      <guid isPermaLink="false">mpcheck-5310-wq-1971957</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, with reference to Ofcom&apos;s review into additional consumer protections for parcel deliveries, what recent representations his Department has made to Ofcom on introducing enforceable — Official answer: The Government expects all delivery companies to provide consistently high standards of service, including respecting customers’ delivery preferences. Where markets are not delivering for consumers or businesses, we expect regulators to use their powers t...</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-5310-vote-2530</guid>
@@ -90,84 +122,52 @@
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Respiratory Diseases: Newbury</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51162</link>
-      <guid isPermaLink="false">mpcheck-5310-wq-1970274</guid>
+      <title>Written Question (Department for Energy Security and Net Zero): Fuels: Prices</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51133</link>
+      <guid isPermaLink="false">mpcheck-5310-wq-1970345</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps her Department is taking to protect people from (a) respiratory illnesses and (b) associated health complications in Newbury constituency in winter 2026-2027. — Official answer: I refer the Hon. Member to the answer given on 17 November in response to Question 41865.</description>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what assessment her Department has made using Fuel Finder data of trends in the level of variations in retail petrol and diesel prices between neighbouring towns in Newbury constituency. — Official answer: The Department has not undertaken specific trend analysis of fuel prices in the Newbury constituency using Fuel Finder data. However, the Competition and Markets Authority&apos;s (CMA) 2026 Road Fuel Monitoring Annual Report highlights significant local price ...</description>
     </item>
     <item>
-      <title>Written Question (Department for Transport): Level Crossings</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50868</link>
-      <guid isPermaLink="false">mpcheck-5310-wq-1969746</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Treasury): Electricity: VAT</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51172</link>
+      <guid isPermaLink="false">mpcheck-5310-wq-1970284</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, what consideration her Department gives to the economic and community impact of level crossings, including to road users and local businesses and communities, when assessing potential infrastructure improvement — Official answer: Network Rail is responsible for managing Britain&apos;s level crossings and considers a range of factors when assessing potential improvements, including safety, operational performance and the impacts on road users, local businesses and communities. The Gover...</description>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, what steps he is taking to ensure that the temporary rate of VAT on qualifying domestic electricity supplies is passed on to park home residents who purchase electricity from site owners. — Official answer: To support households with the cost of living, the Government has temporarily removed VAT from domestic electricity until 30 June 2027.Where park home residents purchase electricity from site owners, Ofgem&apos;s Maximum Resale Price provisions prevent site ow...</description>
     </item>
     <item>
-      <title>Written Question (Department for Transport): Level Crossings: West Berkshire</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50867</link>
-      <guid isPermaLink="false">mpcheck-5310-wq-1969745</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Energy Security and Net Zero): Fuels: Prices</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51152</link>
+      <guid isPermaLink="false">mpcheck-5310-wq-1970264</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, what feasibility studies, assessments, option appraisals or proposals her Department holds relating to potential infrastructure solutions for the level crossing at Thatcham in West Berkshire. — Official answer: It is for Network Rail, as the infrastructure manager, to make decisions regarding its level crossing estate, such as at Thatcham. Network Rail has reviewed options to improve this Level Crossing and introduced signalling changes to reduce barrier waitin...</description>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, with reference to the Competition and Markets Authority&apos;s August 2026 Enhanced Road Fuel Monitoring Report, what recent discussions her Department has had with the CMA on variations in road f — Official answer: The Department has engaged with the Competition and Markets Authority (CMA) on the contents of its December 2026 Road Fuel Annual Monitoring Report, including its updated assessment of local competition, and note its conclusion that local variation reflec...</description>
     </item>
     <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Fruit and Vegetables: Trade Competitiveness</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49895</link>
-      <guid isPermaLink="false">mpcheck-5310-wq-1968384</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Energy Security and Net Zero): Fuels: Prices</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51147</link>
+      <guid isPermaLink="false">mpcheck-5310-wq-1970259</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of the impact of the withdrawal of matched horticultural funding on the international competitiveness of English fruit and vegetable growers com — Official answer: The legacy EU Fruit and Vegetables Aid Scheme has closed in England and will not be reopened. Available only to Producer Organisations, it reached just over 20% of the sector, excluding the vast majority of growers. It therefore failed to reflect wider se...</description>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, whether her Department has made a comparative estimate of the speed with which reduction in wholesale prices and diesel prices are passed on to motorists between local fuel retailers. — Official answer: The Department recognises the Competition and Markets Authority’s (CMA) 2026 Road Fuel Annual Monitoring Report, which found evidence that retailers were slower to pass on reductions in wholesale diesel prices during periods of significant market volatili...</description>
     </item>
     <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Agriculture: Subsidies</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49893</link>
-      <guid isPermaLink="false">mpcheck-5310-wq-1968382</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Energy Security and Net Zero): Electricity: Park Homes</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51237</link>
+      <guid isPermaLink="false">mpcheck-5310-wq-1970249</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether her Department has made an assessment of the impact of the closure of the Fruit and Vegetable Aid Scheme on the number of fruit and vegetable growing businesses that have cease — Official answer: The legacy EU Fruit and Vegetables Aid Scheme has closed in England and will not be reopened. Available only to Producer Organisations, it reached just over 20% of the sector, excluding the vast majority of growers. It therefore failed to reflect wider se...</description>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, with reference to Ofgem&apos;s review of maximum resale price arrangements, what measures she is considering to improve the ability of permanent residential park home residents to challenge electr — Official answer: The Maximum Resale Price (MRP) rules set by the independent industry regulator, Ofgem, are designed to protect consumers, such as park home residents, who buy electricity from their site owner or intermediary. They are there to prevent energy being sold o...</description>
     </item>
     <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Fruit and Vegetables: Production</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49888</link>
-      <guid isPermaLink="false">mpcheck-5310-wq-1968377</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Sewage: Repairs and Maintenance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51414</link>
+      <guid isPermaLink="false">mpcheck-5310-wq-1970029</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of the impact of reduced levels of support for English fruit and vegetable growers on the UK&apos;s domestic fruit and vegetable production capacity — Official answer: The legacy EU Fruit and Vegetables Aid Scheme has closed in England and will not be reopened. Available only to Producer Organisations, it reached just over 20% of the sector, excluding the vast majority of growers. It therefore failed to reflect wider se...</description>
-    </item>
-    <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Cuba</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49886</link>
-      <guid isPermaLink="false">mpcheck-5310-wq-1968375</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what steps his Department plans to take to (a) facilitate (i) aid delivery, (ii) access to fuel, (iii) shipping and (iv) banking services to Cuba and (b) to address obstacles — Official answer: The UK remains concerned about the serious humanitarian situation in Cuba, particularly shortages of fuel, food and essential medicines. In response, the Foreign, Commonwealth &amp; Development Office (FCDO) has agreed £1.5 million in humanitarian funding...</description>
-    </item>
-    <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Cuba: Humanitarian Aid</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49879</link>
-      <guid isPermaLink="false">mpcheck-5310-wq-1968368</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what humanitarian assistance the UK plans to provide to Cuba, including through the World Food Programme and other UN agencies; and when any such assistance will be made avai — Official answer: The UK remains concerned about the serious humanitarian situation in Cuba, particularly shortages of fuel, food and essential medicines. In response, the Foreign, Commonwealth &amp; Development Office (FCDO) has agreed £1.5 million in humanitarian funding...</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Artificial Intelligence: Taxation</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49931</link>
-      <guid isPermaLink="false">mpcheck-5310-wq-1968320</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, whether his Department has made an assessment of the potential merits of introducing new taxation on companies deriving significant profits from artificial intelligence technologies, in order to offset potential red — Official answer: The Chancellor makes decisions on tax policy at fiscal events, and does not routinely comment on proposals.</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Artificial Intelligence: Taxation</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49930</link>
-      <guid isPermaLink="false">mpcheck-5310-wq-1968319</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, what assessment he has made of the potential impact of artificial intelligence-driven displacement of workers on future receipts from income tax and National Insurance contributions. — Official answer: The Office for Budget Responsibility (OBR) is required to prepare an analysis of the sustainability of the public finances annually, known as a Fiscal Risks and Sustainability Report (FRS), as set out in the Budget Responsibility and National Audit Act (B...</description>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of the adequacy of a) monitoring, b) maintenance and c) replacement programmes for ageing wastewater rising mains; and what steps she is taking — Official answer: Pollution incidents are unacceptable, and the environmental regulators in England and Wales investigate and enforce against incidents. Water companies must ensure their infrastructure is well-maintained and renewed when necessary, both to prevent pollutio...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Mr Lee Dillon</title>

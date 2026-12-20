@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5203/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Alison Griffiths (Conservative, Bognor Regis and Littlehampton): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,30 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Department for Transport): Railways: Repairs and Maintenance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52879</link>
+      <guid isPermaLink="false">mpcheck-5203-wq-1971627</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what steps Network Rail has taken to identify and address track at risk of heat-related defects across the network since 19 August 2026. — Official answer: Since August 2026, Network Rail has completed a nationwide review of track vulnerable to extreme heat, identifying additional locations requiring assessment and appropriate risk controls.The findings are informing improvements to engineering standards, in...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Railways: Finance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52878</link>
+      <guid isPermaLink="false">mpcheck-5203-wq-1971626</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what her planned timetable is for publishing the funding and output specifications for the next railway control period (FP1). — Official answer: The funding and output specifications for the Funding Period 1 will be published in due course.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Railways: Repairs and Maintenance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52877</link>
+      <guid isPermaLink="false">mpcheck-5203-wq-1971625</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, how much Network Rail has spent on (a) maintenance and (b) renewals in England and Wales in each year of Control Period 7, in real terms; and how that compares with its Control Period 7 delivery plan. — Official answer: The Department for Transport has indicated that it will not be possible to answer this question within the usual time period. An answer is being prepared and will be provided as soon as it is available.</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-5203-vote-2530</guid>
@@ -90,38 +114,6 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Department for Transport): Containers: Wrecks</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50525</link>
-      <guid isPermaLink="false">mpcheck-5203-wq-1969048</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, pursuant to the Answer of 12 January 2026 to Question 103049 on Merchant Shipping: Polluter Pays Principle, what steps the Maritime and Coastguard Agency has provided to West Sussex County Council to recover th — Official answer: The Maritime and Coastguard Agency (MCA) did not provide direct or detailed advice to West Sussex County Council. Where advice on cost recovery was sought, the MCA directed local authorities to the relevant sections of the National Contingency Plan coveri...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Containers: Wrecks</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50524</link>
-      <guid isPermaLink="false">mpcheck-5203-wq-1969047</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, pursuant to the Answer of 12 January 2026 to Question 103048 on Wrecks: Merchant Shipping, if she will set out (a) what the surveys commissioned by the Baltic Klipper’s insurers found, (b) whether any of the th — Official answer: a) A survey was undertaken within an agreed search area identified in consultation with relevant maritime stakeholders to locate the remaining three containers. Whilst a number of seabed anomalies were identified, no objects consistent with the missing co...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Containers: Wrecks</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50522</link>
-      <guid isPermaLink="false">mpcheck-5203-wq-1969045</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, with reference to safety recommendation 2026/169 in Marine Accident Investigation Branch report 23/2026 on the Baltic Klipper, (a) whether a deadline has been set for Seatrade Groningen B.V. to respond and (b) — Official answer: Below is the regulation text from the recommendation letter, the date the notice was served to Seatrade Groningen B.V. was 2 December 2026.Regulation 21(4) of the Merchant Shipping (Accident Reporting and Investigation) Regulations 2026, requires recipie...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Containers: Wrecks</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50521</link>
-      <guid isPermaLink="false">mpcheck-5203-wq-1969044</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, pursuant to the Answer of 12 January 2026 to Question 103591, what action the Maritime and Coastguard Agency has taken in response to the finding in Marine Accident Investigation Branch report 23/2026 that carg — Official answer: The MCA is not taking any further action following the issuance of the MAIB report regarding the incident of 6 December 2025. Surveyors inspected the vessel on the 9 December 2025 where 7 defects were raised related to the incident and damage sustained. A...</description>
-    </item>
-    <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Coastal Areas: West Sussex</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50527</link>
       <guid isPermaLink="false">mpcheck-5203-wq-1968992</guid>
@@ -130,28 +122,12 @@
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the Answer of 13 January 2026 to Question 103050 on Marine Environment: Pollution Control, what information her Department holds from environmental monitoring on the affect — Official answer: According to the process set out in the National Contingency Plan, the local authority with Environment Agency support completed the operational response to the Baltic Klipper incident. Partners will implement lessons learned following publication of the ...</description>
     </item>
     <item>
-      <title>Written Question (Department for Transport): Containers: Wrecks</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50526</link>
-      <guid isPermaLink="false">mpcheck-5203-wq-1968991</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, what advice the Maritime and Coastguard Agency has given West Sussex County Council on whether documented out-of-pocket expenses incurred by community and voluntary groups supporting the Baltic Klipper shorelin — Official answer: The Maritime and Coastguard Agency (MCA) has not provided direct or detailed advice to West Sussex County Council. Where advice on cost recovery was sought, the MCA directed local authorities to the relevant sections of the National Contingency Plan cover...</description>
-    </item>
-    <item>
       <title>Written Question (Department for Transport): Bus Services: Licensing</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49689</link>
       <guid isPermaLink="false">mpcheck-5203-wq-1968590</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Transport: To ask the Secretary of State for Transport, pursuant to the Answer of 30 November 2026 to Question 42926 on Bus Services: Licensing, how many vehicles operated by Northern Ireland-licensed operators have been impounded in Great Britain for failing to mee — Official answer: Two vehicles operated by Northern Ireland-licensed operators have been impounded in the last five years in Great Britain. These two vehicles were impounded on 7 July and 16 September this year. Both vehicles have since been released and collected without ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Railways: Regulation</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49688</link>
-      <guid isPermaLink="false">mpcheck-5203-wq-1968589</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, what steps her Department is taking to ensure that Great British Railways and railway operators remaining outside Great British Railways are subject to equivalent regulatory obligations where they undertake com — Official answer: The Government is working closely with the Office of Rail and Road (ORR) to ensure a coherent and consistent licensing framework across the reformed railway. The Department is currently consulting on the proposed Great British Railways (GBR) licence and t...</description>
     </item>
     <item>
       <title>Written Question (Department for Transport): Railways: Standards</title>
@@ -168,6 +144,30 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Transport: To ask the Secretary of State for Transport, under which income classifications and accounting headings buy-out payments received under the (a) Renewable Transport Fuel Obligation and (b) Sustainable Aviation Fuel Mandate are recorded in her Department&apos;s — Official answer: Buy-out income from the RTFO and the associated payment to the Consolidated Fund is disclosed in Note SOPS 4.2 of the department’s Annual Report &amp; Accounts (ARA) https://www.gov.uk/government/publications/dft-annual-report-and-accounts-2025-to-2026. R...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Driving Under Influence: Drugs</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47565</link>
+      <guid isPermaLink="false">mpcheck-5203-wq-1965807</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what estimate her Department has made of the number of people killed and seriously injured in road collisions involving a driver impaired by drugs in the year ending June 2026. — Official answer: The latest available data covers 2025 and are published on gov.uk in table RAS0701 split: Road safety statistics: data tables - GOV.UKData on the number of people killed or seriously injured in reported road collisions where a driver or rider was assigned...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Driving Under Influence: Drugs</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-27/47510</link>
+      <guid isPermaLink="false">mpcheck-5203-wq-1965348</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what assessment her Department has made of the reasons for the divergence between trends in self-reported drug-driving in the Crime Survey for England and Wales and trends in drug-driving convictions since 2016 — Official answer: The Department has not made a formal causal assessment of the divergence. The two data sources measure different aspects of drug-driving and are not directly comparable. The Crime Survey for England and Wales measures self-reported driving where the respo...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): A46: Newark</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-27/47509</link>
+      <guid isPermaLink="false">mpcheck-5203-wq-1965347</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what estimate her Department has made of the savings arising from the cancellation of the A46 Newark Bypass scheme, net of expenditure incurred and contractual liabilities. — Official answer: The estimated works cost was around £700 million excluding VAT.</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Alison Griffiths</title>

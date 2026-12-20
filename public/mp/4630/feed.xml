@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4630/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Ben Lake (Plaid Cymru, Ceredigion Preseli): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -98,12 +98,44 @@
       <description>To Treasury: To ask the Chancellor of the Exchequer, whether the fund for lidos announced on 12 November will result in additional funding to the Welsh Government through the Barnett Formula. — Official answer: Funding for Lidos is from the Department for Culture, Media and Sport&apos;s Spending Review 2025 settlement. The Barnett formula applied in the usual way to changes in the Department for Culture, Media and Sport&apos;s DEL budget as set out in the Statement of Fun...</description>
     </item>
     <item>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Telecommunications: Infrastructure</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51755</link>
+      <guid isPermaLink="false">mpcheck-4630-wq-1970805</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, if she will set out the reasons for the time taken to commence section 70 of the Product Security and Telecommunications Infrastructure Act 2022. — Official answer: Following Royal Assent for the Product Security and Telecommunications Infrastructure Act 2022 (“the Act) the Department adopted an incremental approach to implementation. We initially focused on measures with the greatest impact that could be commenced q...</description>
+    </item>
+    <item>
       <title>Written Question (Department for Digital, Culture, Media and Sport): Mobile Phones: Infrastructure</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51753</link>
       <guid isPermaLink="false">mpcheck-4630-wq-1970803</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment she has made of the potential merits of establishing a publicly available register of mobile network sites. — Official answer: The Government wants operators to work collaboratively with site providers to reach agreements for siting mobile infrastructure. Masts may be removed or relocated for a range of reasons, and this is a commercial matter for the parties involved. The Depart...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Telecommunications: Infrastructure</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51752</link>
+      <guid isPermaLink="false">mpcheck-4630-wq-1970802</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, whether she plans to review the effectiveness of the changes made to the Electronic Communications Code by the Digital Economy Act 2017, including their impact on mobile coverage in rura — Official answer: There are currently no plans to review the effectiveness of the changes made to the Electronic Communications Code by the Digital Economy Act 2017.The Electronic Communications Code was substantially reformed in 2017 following extensive consultation, and ...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Telecommunications: Infrastructure</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51751</link>
+      <guid isPermaLink="false">mpcheck-4630-wq-1970801</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment she has made of the impact of the valuation provisions in paragraph 24 of the Electronic Communications Code on (a) the income of farmers and rural landowners in Wales wh — Official answer: No specific assessment has been made of the impact of the valuation provisions in the Electronic Communications Code (‘the Code”) on the income of farmers and rural landowners in Wales who host mobile network infrastructure, or on the willingness of those...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Telecommunications: Infrastructure</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51750</link>
+      <guid isPermaLink="false">mpcheck-4630-wq-1970799</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what steps her Department is taking to help reduce the number of disputes between telecommunications operators and site providers under the Electronic Communications Code. — Official answer: The government expects operators and landowners to work collaboratively to reach agreements for hosting telecommunications infrastructure. Where disputes arise, we expect parties to attempt to reach a mutually acceptable outcome without turning to the cou...</description>
     </item>
     <item>
       <title>Written Question (Department for Digital, Culture, Media and Sport): Telecommunications: Infrastructure</title>
@@ -114,60 +146,28 @@
       <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what information her Department holds on the number of notices to quit served by site providers under paragraph 31 of the Electronic Communications Code in each of the last five years. — Official answer: The Government wants operators to work collaboratively with site providers to reach agreements for siting mobile infrastructure. Masts may be removed or relocated for a range of reasons, and this is a commercial matter for the parties involved. The Depart...</description>
     </item>
     <item>
+      <title>Written Question (Foreign, Commonwealth and Development Office): Democratic Republic of the Congo: Gold</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51818</link>
+      <guid isPermaLink="false">mpcheck-4630-wq-1970768</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what discussions he has had with the London Bullion Market Association on preventing gold from areas controlled by armed groups in the eastern Democratic Republic of the Cong — Official answer: The UK Government engages with the London Bullion Market Association (LBMA), the World Gold Council and the Organisation for Economic Co-operation and Development (OECD) to promote responsible gold sourcing and strengthen supply-chain due diligence.The UK...</description>
+    </item>
+    <item>
+      <title>Written Question (Foreign, Commonwealth and Development Office): Democratic Republic of the Congo: Armed Conflict</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51817</link>
+      <guid isPermaLink="false">mpcheck-4630-wq-1970767</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what his Department’s strategy is for preventing and responding to conflict-related sexual violence in the eastern Democratic Republic of the Congo; what measurable outcomes — Official answer: The UK remains committed to preventing and responding to conflict-related sexual violence in eastern Democratic Republic of the Congo (DRC), including through support for survivors and efforts to strengthen accountability.I refer the Hon. Member to its re...</description>
+    </item>
+    <item>
       <title>Written Question (Foreign, Commonwealth and Development Office): Western Sahara: Sovereignty</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50622</link>
       <guid isPermaLink="false">mpcheck-4630-wq-1969504</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether the Government recognises Moroccan sovereignty over any part of Western Sahara. — Official answer: I refer the Honourable Member to the answer given on 11 June 2026 to Question 7570.</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Homes for Ukraine Scheme</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/46155</link>
-      <guid isPermaLink="false">mpcheck-4630-wq-1963524</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, whether payments to hosts under the Homes for Ukraine Scheme will continue for the duration of the Scheme’s operation. — Official answer: Eligible sponsors and hosts currently receive thank you payments of £350 per household each month. From 1 January 2027, payments will continue at £100 for all eligible existing and new sponsors and hosts, in recognition of their generosity in opening thei...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Homes for Ukraine Scheme</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/46154</link>
-      <guid isPermaLink="false">mpcheck-4630-wq-1963523</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, whether the Homes for Ukraine Scheme will continue for as long as there is war in Ukraine. — Official answer: The UK remains steadfast in its support for Ukraine and continues to provide sanctuary to those fleeing Putin’s full-scale invasion. The Homes for Ukraine Scheme remains an ongoing part of that support. The Ukraine Permission Extension scheme also allows ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Driving Licences: Health</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41456</link>
-      <guid isPermaLink="false">mpcheck-4630-wq-1957838</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, what steps her Department is taking to ensure that people who have applied for a driving license and who disclose information of medical conditions receive a timely decision. — Official answer: The Driver and Vehicle Licensing Agency (DVLA)’s target for 2026/27 is to make a licensing decision in medical cases within an average of 45 working days by March 2027. There has been sustained growth in the volume and complexity of medical driving licenc...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Driving Licences: Health</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41455</link>
-      <guid isPermaLink="false">mpcheck-4630-wq-1957837</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, whether the DVLA has a target time to process driving license applications for individuals who have included information of medical conditions within their applications. — Official answer: The Driver and Vehicle Licensing Agency (DVLA)’s target for 2026/27 is to make a licensing decision in medical cases within an average of 45 working days by March 2027. There has been sustained growth in the volume and complexity of medical driving licenc...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Poultry: Animal Housing</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-30/39565</link>
-      <guid isPermaLink="false">mpcheck-4630-wq-1955113</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, when she plans to publish the summary of responses and government response to the consultation titled Cage reform: proposed ban on keeping laying hens, pullets and breeder layers in ca — Official answer: I refer the hon. Member to the answer given on 22 October 2026 to the Hon. Member for Hayes and Harlington.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Digital, Culture, Media and Sport): Social Media: Young People</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-19/35918</link>
-      <guid isPermaLink="false">mpcheck-4630-wq-1950447</guid>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment her Department has made of the potential merits of introducing measures to prevent older teenagers aged 16 and 17 from viewing content on social media that is suitable fo — Official answer: The Online Safety Act requires services to protect all users from illegal content and children from content that is harmful to them. Following the ‘Growing Up in the Online World’ consultation, the Government announced additional measures for 16- and 17-y...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Ben Lake</title>

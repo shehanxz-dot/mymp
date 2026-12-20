@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5089/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Ben Obese-Jecty (Conservative, Huntingdon): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,14 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Home Office): Border Force: Unmanned Marine Systems</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52422</link>
+      <guid isPermaLink="false">mpcheck-5089-wq-1972067</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, pursuant to the answer of 11 December 2026, to question 49391 on Border Force: Patrol Craft, whether the scope of autonomous systems includes uncrewed surface vessels. — Official answer: Any autonomous systems, including uncrewed surface vessels, to be deployed by the future Border Security Command fleet remain subject to confirmation, reflecting factors such as the ongoing evolution of such systems and future operational demands.</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-5089-vote-2530</guid>
@@ -90,84 +98,76 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Attorney General&apos;s Office): Election Offences: Prosecutions</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51671</link>
-      <guid isPermaLink="false">mpcheck-5089-wq-1970921</guid>
+      <title>Written Question (Ministry of Defence): Guided Weapons</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51911</link>
+      <guid isPermaLink="false">mpcheck-5089-wq-1971111</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Attorney General&apos;s Office: To ask the Attorney General, pursuant to the answer of 9 December 2026 to question 48951 on Election Offences: Prosecutions. if she will review decisions not to prosecute potential breaches of electoral law cases in Huntingdonshire where Cambridgeshire co — Official answer: The Crown Prosecution Service prosecutes criminal cases investigated by the police and other bodies in England and Wales and makes its decisions independently of the police and government. All decisions are taken in accordance with the Code for Crown Pros...</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what assessment he has made of the potential merits of adopting hyper-velocity projectiles for missile and drone interception as part of the ground-based air defence programme. — Official answer: The Ministry of Defence continues to assess a range of technologies to strengthen the UK&apos;s Ground Based Air Defence (GBAD) capabilities in response to evolving air and missile threats, including those posed by uncrewed aerial systems. Hyper-velocity proje...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Armed Forces: Artificial Intelligence</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50940</link>
-      <guid isPermaLink="false">mpcheck-5089-wq-1969718</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Foreign, Commonwealth and Development Office): British Virgin Islands: Companies</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51669</link>
+      <guid isPermaLink="false">mpcheck-5089-wq-1970919</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, whether he plans to take steps to extend the Cobalt Platform beyond the Royal Navy, Commando Force and 16 Air Assault Brigade. — Official answer: The Ministry of Defence keeps capability requirements and procurement options under review to ensure they remain appropriate and proportionate for Defence. Decisions regarding the wider adoption of capabilities are taken using the most suitable commercial...</description>
+      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what discussions he has had with the British Virgin Islands on allowing the UK the automatic right to view financial records of beneficial ownership without requesting access — Official answer: At last month’s Joint Ministerial Council, the UK and Overseas Territories agreed on the importance of mitigating the national security risks arising from illicit finance, and committed to further technical discussions between us, including the British Vi...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Ajax Vehicles: Reviews</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50938</link>
-      <guid isPermaLink="false">mpcheck-5089-wq-1969716</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Defence): GCAP International Government Organisation: Expenditure</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51687</link>
+      <guid isPermaLink="false">mpcheck-5089-wq-1970836</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, with reference to the The Second Armoured Cavalry Programme Lessons Learnt Review, published on 30 November 2026, what assessment he has made of the implications for his policies of the finding that Initial Opera — Official answer: The Government accepts the findings of the Simcock Review, including its conclusion that Initial Operating Capability was declared too early. We are committed to learning the lessons identified and ensuring that decisions on operational capability are inf...</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, pursuant to the answer of 9 December 2026 to question 48160 on GCAP International Government Organisation: Expenditure, what the breakdown was of the costs across all three countries last agreed by the trilateral — Official answer: The GCAP International Government Organisation (GIGO) Steering Committee formally approved the GCAP Agency’s financial statements for the period 10 December 2024 to 31 March 2026. The three Nations have contributed c.£81 million to the GIGO over this peri...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Challenger Tanks</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50988</link>
-      <guid isPermaLink="false">mpcheck-5089-wq-1969666</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Defence): Norway: Boeing P-8</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51684</link>
+      <guid isPermaLink="false">mpcheck-5089-wq-1970833</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what changes have been made to the construction of the turret of Challenger 3, compared to Challenger 2, given the decision to fabricate rather than cast it. — Official answer: As I am sure the hon. Member will appreciate, it would not be appropriate to release this information as doing so may prejudice the operational capability of the platform and the Department’s commercial interests.</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, with reference to the policy paper entitled Lunna House first anniversary - joint ministerial statement, published on 3 December 2026, what the extent is of the collaboration with Norway regarding the P-8A Poseid — Official answer: The UK and Norway collaborate closely on P-8A Poseidon training, operations and maintenance, including joint aircrew training, shared resources and reciprocal maintenance arrangements.</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Unmanned Air Systems: Procurement</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50986</link>
-      <guid isPermaLink="false">mpcheck-5089-wq-1969664</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Defence): Army: Firearms</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51821</link>
+      <guid isPermaLink="false">mpcheck-5089-wq-1970771</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what assessment he has made of the potential benefits of the procurement of the Schiebel S-300 to the Royal Navy. — Official answer: The Royal Navy currently operates the Schiebel S-100 uncrewed air system under Project PEREGRINE, providing maritime surveillance and intelligence-gathering capabilities. The Royal Navy continues to assess emerging uncrewed air systems, including the larg...</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what phase Project TROUBLER is now at. — Official answer: I refer the hon. Member to the answer I provided on 26 October 2026 to question 36489, in which I referred the hon. Member to the answer I provided on 12 February 2026 to Question 110962. Owing to reasons of operational security, I cannot provide any furt...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Wildcat Helicopters</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50983</link>
-      <guid isPermaLink="false">mpcheck-5089-wq-1969661</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Defence): USA: Armed Forces</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51581</link>
+      <guid isPermaLink="false">mpcheck-5089-wq-1970479</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, whether he plans to convert any of the British Army Wildcat AH1 helicopter to HMA2 specification for service with the Fleet Air Arm. — Official answer: There are currently no plans to convert Wildcat AH1 helicopters to HMA2 specification for service with the Fleet Air Arm.</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, pursuant to the answer of 21 September 2026, to question 22816 on USA: Armed Forces, what discussions has he had with Cabinet colleagues over the past three months on the application and operation of jurisdiction — Official answer: The Ministry of Defence continues to engage regularly across Government and with policing partners to ensure the Visiting Forces Act 1952 is applied consistently. This includes work on robust national guidance to police authorities, informed by lessons id...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Defence: Capital Investment</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50946</link>
-      <guid isPermaLink="false">mpcheck-5089-wq-1969624</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Defence): Tomahawk Missiles</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51572</link>
+      <guid isPermaLink="false">mpcheck-5089-wq-1970470</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, with reference to The Defence Finance and Investment Strategy, what is the full scope of the Trusted Capital Framework. — Official answer: The Defence Finance and Investment Strategy sets out the MOD’s commitment to developing a Trusted Capital Framework to support international investment into the UK defence sector. The Framework will facilitate secure international investment into the UK d...</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, whether the Royal Navy still hold any Tomahawk Land Attack Missiles (TLAM) at Block III standard. — Official answer: The Royal Navy continues to maintain its Tomahawk Land Attack Missile capability, with an ongoing programme to upgrade its missile inventory to the Block V standard. As I suspect the Hon Member will already appreciate, for reasons of operational security,...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Ajax Vehicles: Procurement</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50637</link>
-      <guid isPermaLink="false">mpcheck-5089-wq-1969519</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Defence): Estonia: Landmines</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51544</link>
+      <guid isPermaLink="false">mpcheck-5089-wq-1970442</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, pursuant to the answer of 7 December 2026, to question 48065 on Ajax Vehicles: Procurement, if the remaining £930 million allocated to the Ajax programme to fulfil our contractual obligations regarding delivery o — Official answer: No. The remaining £930 million is part of the original contract for delivery of the Ajax fleet and is not included within the £2.2 billion of additional expenditure announced on 30 November 2026.</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what assessment has he made of the scale of use of landmines by the Estonian armed forces in defence of their territory in conjunction with British forces. — Official answer: The UK is committed to the Anti-Personnel Mine Ban Convention (Ottawa Convention) and its obligations under the Landmines Act 1998. As a practice, the UK does not comment on the military activities of other nations.</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Unmanned Air Systems: Procurement</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50721</link>
-      <guid isPermaLink="false">mpcheck-5089-wq-1969402</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Defence): RAF Lakenheath: Unmanned Air Systems</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51104</link>
+      <guid isPermaLink="false">mpcheck-5089-wq-1970316</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what assessment has he made of the potential merits of procuring an infantry loitering munition since the US Army’s selection of the Teledyne FLIR Defense Rogue 1 for its Low Altitude Stalking and Strike Ordnance — Official answer: The Ministry of Defence has included a requirement for infantry loitering munitions within the funding announced for Land Lethality in the Defence Investment Plan. This will support the delivery of a range of loitering munitions to meet different operatio...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Unmanned Air Systems: Procurement</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50715</link>
-      <guid isPermaLink="false">mpcheck-5089-wq-1969396</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what were the outcomes of the National Armaments Industry Engagement Day on the development of Collaborative Combat Aircraft; and if he will set out the next steps. — Official answer: At the Engagement Day on 3 December Defence officials briefed industry representatives on the broad operational context of, and key technology enablers for, Collaborative Combat Aircraft (CCA). Industry representatives in turn shared insights which will i...</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, pursuant to the answer of 8 December 2026, to question 48083 on RAF Lakenheath: Unmanned Air Systems, what was the origin of the drone incursion and for what reason were the drones not tracked, recovered, or dest — Official answer: We do not comment on security operations or arrangements, and it would not be appropriate to provide information that could prejudice ongoing investigations. Defence takes reports of suspicious activity seriously and encourages anyone with information abo...</description>
     </item>
     <item>
       <title>Register of Interests (Employment and earnings - Ad hoc payments) — Ben Obese-Jecty</title>

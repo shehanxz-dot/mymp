@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5484/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Sagal Abdi-Wali (Labour, Holborn and St Pancras): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,12 +90,12 @@
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Women and Equalities): Women and Equalities</title>
+      <title>Written Question (Women and Equalities): Community Relations</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/902654</link>
       <guid isPermaLink="false">mpcheck-5484-wq-1972831</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Women and Equalities: To ask the Minister for Women and Equalities, what steps she is taking with Cabinet colleagues to improve social cohesion.</description>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, what steps she is taking with Cabinet colleagues to improve social cohesion. — Official answer: This Government is committed to bringing people together, protecting and promoting our shared values. We know we are stronger and prosperous as a country when we build more confident, cohesive and resistant communities.In ‘Protecting What Matters’, the Go...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Sagal Abdi-Wali</title>

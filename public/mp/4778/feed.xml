@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4778/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Greg Smith (Conservative, Mid Buckinghamshire): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -127,7 +127,7 @@
       <guid isPermaLink="false">mpcheck-4778-wq-1967598</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, pursuant to the Answer of 30 November 2026 to Question 46629 on Department for Transport: Executive Agencies, what estimate her Department has made of the potential additional annual Resource DEL savings from f — Official answer: The Department for Transport has indicated that it will not be possible to answer this question within the usual time period. An answer is being prepared and will be provided as soon as it is available.</description>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, pursuant to the Answer of 30 November 2026 to Question 46629 on Department for Transport: Executive Agencies, what estimate her Department has made of the potential additional annual Resource DEL savings from f — Official answer: Managing Public Money states that fees charged should be set to recover the cost of delivering that service. Any further fee increases beyond this would be consulted in the usual way.</description>
     </item>
     <item>
       <title>Written Question (Department for Transport): Railways: Standards</title>
@@ -138,14 +138,6 @@
       <description>To Department for Transport: To ask the Secretary of State for Transport, what assessment her Department has made of the potential impact of the December 2026 rail timetable changes on punctuality, cancellations and short formations. — Official answer: We expect the timetable changes to support improved performance, although the impact will vary across the network alongside wider operational factors that affect delivery. Examples of changes to the timetable to support improving performance: Retimed Avan...</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Equipment Theft (Prevention) Act 2023</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/902441</link>
-      <guid isPermaLink="false">mpcheck-4778-wq-1968678</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what her planned timetable is for the implementation of the Equipment Theft (Prevention) Act 2023. — Official answer: Let me assure the honourable member that we remain committed to this important legislation.That includes its provisions on forensic marking and registration for new all-terrain vehicles and removable agricultural GPS units, thereby making stolen equipment...</description>
-    </item>
-    <item>
       <title>Written Question (Department for Transport): Renewable Transport Fuel Obligation</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47629</link>
       <guid isPermaLink="false">mpcheck-4778-wq-1965771</guid>
@@ -154,20 +146,28 @@
       <description>To Department for Transport: To ask the Secretary of State for Transport, what estimate her Department has made of the additional cost per litre of petrol and diesel attributable to the Renewable Transport Fuel Obligation in each year from 2026 to 2035. — Official answer: The Department publishes an estimate of the overall historic cost of the scheme in the RTFO annual report. This is available here: (https://assets.publishing.service.gov.uk/media/6a16f49665bc5f798327f3d1/renewable-transport-fuel-obligation-annual-report-2...</description>
     </item>
     <item>
+      <title>Written Question (Department for Transport): A46: Newark</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-27/47327</link>
+      <guid isPermaLink="false">mpcheck-4778-wq-1965466</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what assessment her Department has made of the economic impact of cancelling the A46 Newark Bypass scheme. — Official answer: The Secretary of State has had to make difficult decisions on road spending to prioritise crucial investment to our national defence, including cancelling the A46 Newark Bypass scheme. The Department carefully considered an assessment of the economic impa...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Railways: Finance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-27/47325</link>
+      <guid isPermaLink="false">mpcheck-4778-wq-1965464</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, how much government funding for new railway infrastructure was allocated to each major railway infrastructure project in each of the last three financial years. — Official answer: The 2025 Spending Review provided £10.2 billion for rail enhancements over four years, improving connectivity and unlocking growth in key areas of the UK. Further information is available in the 2025 Spending Review document.</description>
+    </item>
+    <item>
       <title>Written Question (Department for Transport): Ports: Southampton</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/47189</link>
       <guid isPermaLink="false">mpcheck-4778-wq-1964650</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Transport: To ask the Secretary of State for Transport, what assessment she has made of the potential impact of recent disruption to (a) port and (b) rail freight operations at (i) London Gateway and (ii) Southampton on supply chains. — Official answer: The derailment of a freight train at Barking caused significant disruption to rail services and port operations, bringing a reduction in the amount of freight moved by rail during the period that the repair work was carried out. Network Rail remained proa...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Railways: Repairs and Maintenance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-11/42515</link>
-      <guid isPermaLink="false">mpcheck-4778-wq-1959037</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, how many passenger train services are expected to be cancelled or replaced by buses as a result of planned engineering works between 24 December 2026 and 2 January 2027. — Official answer: Passengers should refer to train operating companies&apos; websites or on National Rail Enquiries (https://www.nationalrail.co.uk/), for what services will be running over the Christmas and New Year period, as well as updates on planned engineering works.</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Greg Smith</title>

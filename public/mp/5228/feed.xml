@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5228/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Maya Ellis (Labour, Ribble Valley): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Collective Investment Schemes: Regulation</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53343</link>
+      <guid isPermaLink="false">mpcheck-5228-wq-1972274</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, what assessment he has made of the potential impact of prolonged authorised investment fund wind-ups on pension schemes, trusts and estates that retain residual holdings of negligible value. — Official answer: It is important for the protection of investors that the wind-up of any authorised investment funds are well-managed. Existing legislation, including the Open-ended Investment Company Regulations 2001, and the Financial Conduct Authority’s (FCA) rules aim...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
@@ -160,14 +168,6 @@
       <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Treasury: To ask the Chancellor of the Exchequer, what assessment he has made of the impact of the Autumn Budget on the cost of living for working households; and whether he plans to bring forward further measures to help families with fuel and energy costs. — Official answer: Distributional analysis published at Budget 2026 shows the impacts of government tax, welfare and public service spending decisions at Budget 2026 are progressive and on average, benefit households in the lowest income deciles the most. All but the top 20...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Human Tissue: Storage</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-11/42416</link>
-      <guid isPermaLink="false">mpcheck-5228-wq-1958938</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps she is taking to ensure adequate access to brain tumour tissue preservation facilities across England; and if she will provide funding for NHS freezer capacity so that patients have acce — Official answer: NHS England has completed a gap analysis of the need for additional brain tumour tissue freezing capacity and is considering how best to support an equitable expansion of capacity. The Department and NHS England are also working with professional bodies t...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Maya Ellis</title>

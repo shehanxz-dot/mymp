@@ -111,6 +111,7 @@
     if (edge.is_speaker_or_deputy) badges.push("Speaker / Deputy Speaker");
     if (edge.is_non_sitting) badges.push("Non-sitting MP");
     if (edge.is_first_year) badges.push("First year in post");
+    if (edge.is_2024_intake) badges.push("2024 intake (first term)");
     if (edge.is_part_year) badges.push("Part-year service in 2025-26");
     if ((mp.committee_memberships || []).some((c) => c.is_current)) {
       badges.push("Select Committee Member");
@@ -701,6 +702,107 @@
           : "Not in office"
       : formatGBP(primarySum.demand_led_gbp);
 
+    const yoy = exp.yoy_trend_2024_25_to_2025_26 || {};
+    const earliestStr = String(mp.earliest_commons_start_date || mp.membership_start_date || "").slice(0, 10);
+    const is2024Intake = Boolean(edge.is_2024_intake || (earliestStr && earliestStr >= "2024-07-04"));
+    const isFullYearBaseline = Boolean(yoy.is_full_year_baseline && !is2024Intake);
+
+    let yoyPillHtml = "";
+    if (!nonSittingNoClaims && !headlineNoClaimsYet) {
+      if (is2024Intake) {
+        const isJul2024 = earliestStr === "2024-07-04";
+        yoyPillHtml = `<span class="role-chip yoy-pill">${isJul2024 ? "Partial baseline year (elected Jul 2024)" : "Partial baseline year (elected after Jul 2024)"}</span>`;
+      } else if (isFullYearBaseline && yoy.change_pct != null && yoy.change_gbp != null) {
+        const sign = yoy.change_pct >= 0 ? "+" : "";
+        const gbpSign = yoy.change_gbp >= 0 ? "+" : "-";
+        const absGbp = formatGBP(Math.abs(yoy.change_gbp));
+        yoyPillHtml = `<span class="role-chip yoy-pill">2024-25 → 2025-26: ${sign}${Number(yoy.change_pct).toFixed(1)}% (${gbpSign}${absGbp})</span>`;
+      }
+    }
+
+    const chartYears = [...inOfficeYears].reverse().filter((y) => y && (y.is_complete_year || Number(y.claim_count || 0) > 0));
+    const chartMax = Math.max(...chartYears.map((y) => Math.max(0, Number(y.discretionary_gbp || 0))), 1);
+    const renderTrendChartHtml = () => {
+      if (chartYears.length < 2) return "";
+      const w = 440;
+      const h = 116;
+      const padX = 48;
+      const topPad = 24;
+      const baseLineY = 86;
+      const plotH = baseLineY - topPad;
+      const step = chartYears.length > 1 ? (w - padX * 2) / (chartYears.length - 1) : 0;
+      const barW = 34;
+
+      const pts = chartYears.map((y, idx) => {
+        const val = Math.max(0, Number(y.discretionary_gbp || 0));
+        const x = chartYears.length === 1 ? w / 2 : padX + idx * step;
+        const barH = val > 0 ? Math.max(4, Math.round((val / chartMax) * plotH)) : 2;
+        const topY = baseLineY - barH;
+        const isYtd = y.is_complete_year === false;
+        const shortLabel = val >= 1000 ? `£${(val / 1000).toFixed(1)}k` : `£${Math.round(val)}`;
+        return { y, val, x, barH, topY, isYtd, shortLabel };
+      });
+
+      const completePts = pts.filter((p) => !p.isYtd);
+      const polyStr = completePts.length >= 2 ? completePts.map((p) => `${p.x.toFixed(1)},${p.topY.toFixed(1)}`).join(" ") : "";
+
+      return `
+        <div class="trend-chart-wrap">
+          <svg class="trend-svg" viewBox="0 0 ${w} ${h}" role="img" aria-label="Multi-year discretionary expense trajectory for ${escapeHtml(mp.name)}">
+            <line x1="${padX - 24}" y1="${baseLineY}" x2="${w - padX + 24}" y2="${baseLineY}" class="trend-axis" />
+            ${pts
+              .map((p) =>
+                p.isYtd
+                  ? `<rect x="${(p.x - barW / 2).toFixed(1)}" y="${p.topY.toFixed(1)}" width="${barW}" height="${p.barH}" rx="4" class="trend-bar-ytd" />`
+                  : `<rect x="${(p.x - barW / 2).toFixed(1)}" y="${p.topY.toFixed(1)}" width="${barW}" height="${p.barH}" rx="4" class="trend-bar-complete" />`
+              )
+              .join("")}
+            ${polyStr ? `<polyline points="${polyStr}" fill="none" class="trend-line-complete" />` : ""}
+            ${pts
+              .map(
+                (p) => `
+              <circle cx="${p.x.toFixed(1)}" cy="${p.topY.toFixed(1)}" r="${p.isYtd ? 3 : 3.8}" class="${p.isYtd ? "trend-dot-ytd" : "trend-dot-complete"}" />
+              <text x="${p.x.toFixed(1)}" y="${Math.max(12, p.topY - 7).toFixed(1)}" text-anchor="middle" class="trend-val-label">${escapeHtml(p.shortLabel)}</text>
+              <text x="${p.x.toFixed(1)}" y="${baseLineY + 14}" text-anchor="middle" class="trend-yr-label">${escapeHtml(p.y.financial_year)}${p.isYtd ? " YTD" : ""}</text>
+            `
+              )
+              .join("")}
+          </svg>
+        </div>
+      `;
+    };
+
+    const setupYears = inOfficeYears.filter((y) => y.financial_year === "2024-25" || y.financial_year === "2025-26");
+    const hasSetupData = setupYears.some((y) => y.setup_spend_gbp != null);
+    const totalSetup2426 = setupYears.reduce((acc, y) => acc + Number(y.setup_spend_gbp || 0), 0);
+    const setupContextHtml =
+      (is2024Intake || totalSetup2426 >= 3000) && hasSetupData && setupYears.length > 0
+        ? `
+          <div class="setup-context-box">
+            <div class="setup-context-title">${is2024Intake ? "2024 Intake Setup vs. Ongoing Operational Spend" : "Office Equipment &amp; Refurbishment (Setup) Context"}</div>
+            <div class="setup-context-grid">
+              ${setupYears
+                .map((y) => {
+                  const disc = Number(y.discretionary_gbp || 0);
+                  const setup = Number(y.setup_spend_gbp || 0);
+                  const ongoing = Math.round((disc - setup) * 100) / 100;
+                  return `
+                    <div class="setup-context-item">
+                      <strong>${escapeHtml(y.financial_year)}</strong>:
+                      Setup (equipment &amp; refurbishment) <strong>${formatGBP(setup)}</strong> ·
+                      Ongoing operational <strong>${formatGBP(ongoing)}</strong>
+                    </div>
+                  `;
+                })
+                .join("")}
+            </div>
+            <div class="kpi-sub" style="margin-top: 0.3rem;">
+              Sums IPSA <code>equipment - purchase</code> and <code>maintenance, redecorations</code> claims for context; setup costs remain included in discretionary totals and peer percentiles.
+            </div>
+          </div>
+        `
+        : "";
+
     const maxYearDisc = Math.max(...inOfficeYears.map((y) => Number(y.discretionary_gbp || 0)), 1);
     const multiYearRowsHtml = inOfficeYears
       .map((y) => {
@@ -983,8 +1085,13 @@
           </div>`
           }
 
-          <h3>Multi-Year Expense Trend</h3>
+          <div class="trend-header-row">
+            <h3>Multi-Year Expense Trend</h3>
+            ${yoyPillHtml}
+          </div>
           ${preOfficeRangeStr ? `<p class="pre-office-note">Not in the House of Commons during <strong>${escapeHtml(preOfficeRangeStr)}</strong>.</p>` : ""}
+          ${renderTrendChartHtml()}
+          ${setupContextHtml}
           <div class="table-wrap">
             <table class="data-table">
               <thead>

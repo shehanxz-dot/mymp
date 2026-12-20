@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5168/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Adam Jogee (Labour, Newcastle-under-Lyme): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,6 +90,14 @@
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Department for Transport): Roads: Staffordshire</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52093</link>
+      <guid isPermaLink="false">mpcheck-5168-wq-1971480</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, how much funding has been allocated to Staffordshire County Council’s highways department since July 2024. — Official answer: In 2024/25, Staffordshire received £28,255,000 in highways maintenance block and pothole funding from DfT.In 2025/26, Staffordshire received £39,401,790 in highways maintenance block funding from DfT.Between 2026/27 to 2029/30, Staffordshire is eligible t...</description>
+    </item>
+    <item>
       <title>Written Question (Foreign, Commonwealth and Development Office): Malaysia: Religious Freedom</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47832</link>
       <guid isPermaLink="false">mpcheck-5168-wq-1966192</guid>
@@ -160,14 +168,6 @@
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, if she will discuss the potential merits of enabling access to BBC iPlayer for people a) living b) working and c) learning in d) St Helena, e) the Falkland Islands and f) Gibraltar with — Official answer: The BBC contributes to UK soft power, being required in its Charter to project the UK, our culture and values to the world, including through the World Service. The BBC is operationally and editorially independent of the Government, and decisions on the i...</description>
-    </item>
-    <item>
-      <title>Written Question (Cabinet Office): Devolution</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/23795</link>
-      <guid isPermaLink="false">mpcheck-5168-wq-1934301</guid>
-      <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, what steps she is taking to strengthen cooperation between His Majesty&apos;s Government and the devolved governments in a) Northern Ireland, b) Wales and c) Scotland. — Official answer: People in Scotland, Wales, and Northern Ireland rightly want to see their governments working together to deliver for them and that is what this government is committed to doing. As part of this, on the 30th October, the Prime Minister met with the First ...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Adam Jogee</title>

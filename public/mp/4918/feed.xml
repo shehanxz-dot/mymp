@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4918/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Sarah Green (Liberal Democrat, Chesham and Amersham): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,14 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Home Office): Visas: Australia</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52438</link>
+      <guid isPermaLink="false">mpcheck-4918-wq-1971983</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, whether she intends to make further representations to the Australian Government to expedite outstanding Working Holiday Visa applications from British nationals. — Official answer: Home Office officials are continuing to engage with Australian Government counterparts to discuss how our bilateral youth mobility arrangement is operating and the future of that arrangement, particularly in the context of the ambitions of the Australian ...</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-4918-vote-2530</guid>
@@ -104,6 +112,14 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment he has made of the Science and Technology Facilities Council (STFC)’s projected £162 million funding shortfall on the national Synchrotron facility at Diamond Light — Official answer: Science and Technology Facilities Council (STFC) has faced significant increases in forecast operating costs, including energy and staffing costs. STFC undertook a prioritisation exercise to ensure its resources remain focused on its highest priorities an...</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Sports: VAT</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51586</link>
+      <guid isPermaLink="false">mpcheck-4918-wq-1970484</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, whether he has made an assessment of the potential merits of extending VAT exemptions to Pilates and other fitness classes. — Official answer: Sport or physical education services delivered by eligible non-profit making bodies are exempt from VAT.The Chancellor makes decisions on tax policy at fiscal events, and does not routinely comment on proposals. Tax breaks reduce the revenue available for...</description>
     </item>
     <item>
       <title>Written Question (Department of Health and Social Care): NHS 111: Standards</title>
@@ -152,22 +168,6 @@
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether she is taking steps to ensure that the costs of remediating pollution in waterways served by Thames Water are not passed on to customers through higher water bills. — Official answer: Water company environmental performance is not good enough and pollution remains at unacceptable levels. The cost burden for water company fines is borne by their shareholders, it cannot be passed on to customers.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Inland Waterways: Per- and Polyfluorinated Alkyl Substances</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50128</link>
-      <guid isPermaLink="false">mpcheck-4918-wq-1968843</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment she has made of the prevalence of per- and polyfluoroalkyl substances (PFAS) in waterways served by Thames Water. — Official answer: The Environment Agency’s updated assessment found PFAS remain widespread in English watercourses. Since 2021, freshwater monitoring has expanded to over 60 PFAS. Actions under the government’s PFAS Plan will improve our understanding.</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Electoral Register: Domestic Abuse</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49720</link>
-      <guid isPermaLink="false">mpcheck-4918-wq-1968509</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, if she will reassess the evidentiary requirements for anonymous registration to make them more suitable and accessible for survivors of domestic abuse. — Official answer: The Government recognises the importance of ensuring that survivors of domestic abuse can register to vote safely, without placing unnecessary barriers in their way. The current requirements allow applicants to provide evidence from a prescribed list of c...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Sarah Green</title>

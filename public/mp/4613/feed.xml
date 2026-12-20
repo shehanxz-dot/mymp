@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4613/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Alex Burghart (Conservative, Brentwood and Ongar): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,22 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Ministry of Justice): CAFCASS</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52370</link>
+      <guid isPermaLink="false">mpcheck-4613-wq-1972115</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, when (a) he and (b) Ministers in his Department last met the Chair and Chief Executive of CAFCASS; and if he will publish minutes of those meetings. — Official answer: In line with the practice of successive administrations, details of internal discussions are not normally disclosed.</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Justice): CAFCASS</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52369</link>
+      <guid isPermaLink="false">mpcheck-4613-wq-1972114</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, on what dates discussions have taken place between officials and Ministers in his Department and the senior management team and acting Chair of CAFCASS about the recruitment of the new Chair. — Official answer: In line with the practice of successive administrations, details of internal discussions are not normally disclosed.</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-4613-vote-2530</guid>
@@ -114,28 +130,20 @@
       <description>To Ministry of Justice: To ask the Secretary of State for Justice, when the original recruitment process for a new chair of CAFCASS started and what is the chronology of the subsequent stages. — Official answer: The Cafcass Chair role became vacant on 14 May 2026. Since then, Professor Eileen Munro - the Cafcass Deputy Chair - has covered the Chair’s duties until Ministers appointed her as Chair on an interim basis on 19 November. This was to allow the recruitmen...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Justice): CAFCASS</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51714</link>
-      <guid isPermaLink="false">mpcheck-4613-wq-1970863</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, for what reason the post of Chair of CAFCASS has been vacant for the last 6 months. — Official answer: The Cafcass Chair role became vacant on 14 May 2026. Since then, Professor Eileen Munro - the Cafcass Deputy Chair - has covered the Chair’s duties until Ministers appointed her as Chair on an interim basis on 19 November. This was to allow the recruitmen...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): UK Trade with EU: Impact Assessments</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50121</link>
-      <guid isPermaLink="false">mpcheck-4613-wq-1968936</guid>
+      <title>Written Question (Department for Education): Erasmus+ Programme</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50117</link>
+      <guid isPermaLink="false">mpcheck-4613-wq-1968932</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what advice has the Regulatory Policy Committee given to HM Government, and his Department to other Government Departments, on when Regulatory Impact Assessments should be produced — Official answer: The Department for Business, Innovation, Science, and Trade has published the Better Regulation Framework which sets out requirements for producing regulatory impact assessments in scope, including when they should be prepared and published by Government ...</description>
+      <description>To Department for Education: To ask the Secretary of State for Education, what recent estimate she has made of the cost to the public purse of Erasmus+ affiliation. — Official answer: I refer the hon. Member for Brentwood and Ongar to the answer of 4 December 2026 to Question 48467.</description>
     </item>
     <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Digital Technology: UK Relations with EU</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50119</link>
-      <guid isPermaLink="false">mpcheck-4613-wq-1968934</guid>
+      <title>Written Question (Department for Education): Erasmus+ Programme</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50116</link>
+      <guid isPermaLink="false">mpcheck-4613-wq-1968931</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, pursuant to the answer of 2 December 2026 to Question 46247 on Digital Technology: UK relations with the EU, if he will place in the Library a copy of the text of the framework agr — Official answer: The intention to launch an EU-UK Digital Partnership was announced at the UK-EU Summit on 20 November 2026. HM Government is working with the European Commission to finalise the text and arrangements. The aim is to launch and publish the Partnership in ea...</description>
+      <description>To Department for Education: To ask the Secretary of State for Education, pursuant to the answer of 8 April 2026, to Question 121753, on Erasmus+ Programme, whether there will be a vote in Parliament on (a) joining Erasmus, or (b) paying the EU for Erasmus affiliation. — Official answer: Any participation in Erasmus+ into the next Multiannual Financial Framework will need to be agreed in the future and be based on a fair and balanced contribution. The legal process for association will likely mirror that of our association for 1 January 2...</description>
     </item>
     <item>
       <title>Written Question (Foreign, Commonwealth and Development Office): International Assistance: UK Relations with EU</title>
@@ -146,20 +154,12 @@
       <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, pursuant to the answer of 2 December to Question 46249 on International Assistance, if he will make it his policy to publish full texts of EU/UK Administrative Arrangements m — Official answer: Such administrative arrangements are non-legally binding instruments (NLBIs), not treaty-level agreements that fall within the statutory treaty scrutiny requirements under Part 2 of the Constitutional Reform and Governance Act 2010. Where an NLBI makes si...</description>
     </item>
     <item>
-      <title>Written Question (Treasury): Electricity: VAT</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50107</link>
-      <guid isPermaLink="false">mpcheck-4613-wq-1968922</guid>
+      <title>Written Question (Department for Education): Erasmus+ Programme</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50114</link>
+      <guid isPermaLink="false">mpcheck-4613-wq-1968929</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, pursuant to the answer of 27 November 2026 to Question 46063 on Electricity: VAT, whether the Government has made a formal request to the EU on reducing VAT on household bills in Northern Ireland; and what the timet — Official answer: The government expects that this VAT relief will apply in Northern Ireland from 1 April 2027. The Windsor Framework provides the relevant legal basis and mechanism for changes to VAT on goods in Northern Ireland, and we are actively progressing this with ...</description>
-    </item>
-    <item>
-      <title>Written Question (Cabinet Office): Smoke Flavours: EU Law</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50103</link>
-      <guid isPermaLink="false">mpcheck-4613-wq-1968918</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, if she will amend her Department&apos;s document entitled UK-EU Summit package - factsheet and mythbuster, updated on 25 November 2026, to state that some manufacturers may need to change the smoke flavourings they u — Official answer: The Cabinet Office has already updated the “UK - EU Summit package - factsheet and mythbuster” GOV.UK page in response to additional inaccurate claims. The page&apos;s content will be kept under review, as required.</description>
+      <description>To Department for Education: To ask the Secretary of State for Education, what proportion of the UK contribution to the EU for Erasmus+ will be used to support third-country projects outside the European Union and UK that are not an associated programme country, according to informat — Official answer: As part of Erasmus+, grant holders in the higher education, Vocational Education and Training and youth sectors can allocate up to 20% of institutional funding to support international mobilities to countries that are not associated to the programme.The o...</description>
     </item>
     <item>
       <title>Written Question (Cabinet Office): Emergencies: UK Relations with EU</title>

@@ -1294,3 +1294,62 @@ test("v2.9 Interest category breakdown sums to total_declared_gbp and £0.00 car
   }
   assert.ok(checkedNonZero && checkedZero);
 });
+
+test("v2.10 Trajectory SVG, partial-year YoY suppression for 2024 intake, and setup context", () => {
+  const baseMeta = {
+    generated_at: "2026-12-20T04:00:00Z",
+    financial_years: ["2023-24", "2024-25", "2025-26", "2026-27"],
+  };
+  const intakeMp = {
+    member_id: 9901,
+    name: "Jane Doe",
+    party: "Labour",
+    constituency: "Test North",
+    distance_from_westminster_miles: 120,
+    earliest_commons_start_date: "2024-07-04",
+    constituency_changed_2024: false,
+    edge_cases: { is_2024_intake: true, in_office_primary_fy: true },
+    salary: { salary_year: "2025-26", base_salary_gbp: 93904, additional_salary_gbp: 0 },
+    expenses: {
+      primary_year: "2025-26",
+      primary_year_summary: { financial_year: "2025-26", is_complete_year: true, discretionary_gbp: 48000, staffing_gbp: 150000, demand_led_gbp: 0, setup_spend_gbp: 4200, claim_count: 50, in_office: true },
+      multi_year: [
+        { financial_year: "2026-27", is_complete_year: false, discretionary_gbp: 12000, staffing_gbp: 40000, demand_led_gbp: 0, setup_spend_gbp: 0, claim_count: 10, in_office: true },
+        { financial_year: "2025-26", is_complete_year: true, discretionary_gbp: 48000, staffing_gbp: 150000, demand_led_gbp: 0, setup_spend_gbp: 4200, claim_count: 50, in_office: true },
+        { financial_year: "2024-25", is_complete_year: true, discretionary_gbp: 32000, staffing_gbp: 100000, demand_led_gbp: 0, setup_spend_gbp: 6500, claim_count: 35, in_office: true },
+        { financial_year: "2023-24", is_complete_year: true, discretionary_gbp: 0, staffing_gbp: 0, demand_led_gbp: 0, setup_spend_gbp: 0, claim_count: 0, in_office: false },
+      ],
+      yoy_trend_2024_25_to_2025_26: { change_gbp: 16000, change_pct: 50.0, is_full_year_baseline: false },
+      one_off_drivers: [],
+    },
+    comparison: { comparison_category: "Within interquartile range", assigned_band_label: "100–250 Miles", percentile_rank: 52 },
+    interests: { total_declared_gbp: 0, entry_count_counted: 0, items: [], register_period: "2024-26" },
+    emissions: { total_tonnes_co2e: 0, flight_count: 0, methodology_label: "DEFRA" },
+    contact: {},
+    source_links: {},
+  };
+  const intakeHtml = tpl.renderProfileBodyHtml(intakeMp, baseMeta, { isStaticPrerender: true }).html;
+  assert.ok(intakeHtml.includes("trend-svg"));
+  assert.ok(intakeHtml.includes("trend-bar-ytd"));
+  assert.ok(intakeHtml.includes("2026-27 YTD"));
+  assert.ok(intakeHtml.includes("Partial baseline year (elected Jul 2024)"));
+  assert.ok(intakeHtml.includes("2024 Intake Setup vs. Ongoing Operational Spend"));
+  assert.ok(intakeHtml.includes("2024 intake (first term)"));
+  assert.equal(intakeHtml.includes("2024-25 → 2025-26:"), false);
+
+  const returningMp = {
+    ...intakeMp,
+    member_id: 9902,
+    earliest_commons_start_date: "2019-12-12",
+    constituency_changed_2024: true,
+    edge_cases: { is_2024_intake: false, in_office_primary_fy: true },
+    expenses: {
+      ...intakeMp.expenses,
+      yoy_trend_2024_25_to_2025_26: { change_gbp: 4000, change_pct: 10.0, is_full_year_baseline: true },
+    },
+  };
+  const retHtml = tpl.renderProfileBodyHtml(returningMp, baseMeta, { isStaticPrerender: true }).html;
+  assert.ok(retHtml.includes("2024-25 → 2025-26: +10.0% (+£4,000.00)"));
+  assert.ok(retHtml.includes("2024 constituency change"));
+  assert.equal(retHtml.includes("Partial baseline year"), false);
+});

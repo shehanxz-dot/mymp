@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5210/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Tom Hayes (Labour, Bournemouth East): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,46 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Satellites: EU Countries</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52832</link>
+      <guid isPermaLink="false">mpcheck-5210-wq-1971677</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment his Department has made of the potential merits of developing sovereign European satellite capabilities for reducing strategic dependence on the United States. — Official answer: The UK has adopted a hybrid approach that will combine sovereign, commercial and allied capabilities and avoid reliance on any single element. Cooperation with allies and international partners remains central to this, enabling access to allied networks, ...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Satellites: UK Relations with EU</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52829</link>
+      <guid isPermaLink="false">mpcheck-5210-wq-1971674</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, whether his Department has held discussions with the European Commission on potential UK participation in the Infrastructure for Resilience, Interconnectivity and Security by Satel — Official answer: Infrastructure for Resilience, Interconnectivity and Security by Satellite (IRIS2) was referenced among a broad range of space matters when representatives of the UK Government and European Commission met at the European Space Agency Council of Ministers ...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Space Technology: Iceland and Norway</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52847</link>
+      <guid isPermaLink="false">mpcheck-5210-wq-1971595</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, whether his Department considered the European Commission&apos;s proposals of 17 November 2025 concerning the participation of Norway and Iceland in the IRIS² programme when preparing t — Official answer: The respective terms of Norway and Iceland&apos;s participation in the IRIS2 initiative are confidential matters between those governments and the European Commission. The UK Government has insufficient information for a detailed assessment.With regard to reco...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Space Technology: Iceland and Norway</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52839</link>
+      <guid isPermaLink="false">mpcheck-5210-wq-1971587</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, whether his Department has made an assessment of the terms under which Norway and Iceland participate in the IRIS² programme and their applicability to potential UK participation. — Official answer: The respective terms of Norway and Iceland&apos;s participation in the IRIS2 initiative are confidential matters between those governments and the European Commission. The UK Government has insufficient information for a detailed assessment.With regard to reco...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Space Technology</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52838</link>
+      <guid isPermaLink="false">mpcheck-5210-wq-1971586</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment his Department has made of the potential economic impact of UK participation in the IRIS² programme on the British space and satellite industry. — Official answer: The Government recognises IRIS² as an important European initiative for improving European secure communications and resilience capability. The EU’s current framework for third-country participation provides limited scope for non-EU involvement, but the G...</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-5210-vote-2530</guid>
@@ -90,28 +130,12 @@
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Park Homes</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/33483</link>
-      <guid isPermaLink="false">mpcheck-5210-wq-1947193</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Youth Centres</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/902645</link>
+      <guid isPermaLink="false">mpcheck-5210-wq-1973405</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, whether she plans to introduce a temporary management regime for residential park home sites including powers for (a) local authorities and (b) appointed managers to recover the — Official answer: Existing site licensing legislation, namely the Caravan Sites and Control of Development Act 1960, the Mobile Homes Act 2013, and the Mobile Homes (Requirement for Manager of Site to be Fit and Proper Person) (England) Regulations 2020, give local authori...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Park Homes: Licensing</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/33482</link>
-      <guid isPermaLink="false">mpcheck-5210-wq-1947192</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, whether she plans to introduce an automatic escalation mechanism where park home site owners repeatedly fail to comply with site licence conditions. — Official answer: Existing site licensing legislation, namely the Caravan Sites and Control of Development Act 1960, the Mobile Homes Act 2013, and the Mobile Homes (Requirement for Manager of Site to be Fit and Proper Person) (England) Regulations 2020, give local authori...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Park Homes: Older People</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/33090</link>
-      <guid isPermaLink="false">mpcheck-5210-wq-1946792</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what steps she is taking to ensure that the vulnerabilities of older residents living in residential park homes are taken into account in the regulation of sites located in areas — Official answer: Existing site licensing legislation, namely the Caravan Sites and Control of Development Act 1960, the Mobile Homes Act 2013, and the Mobile Homes (Requirement for Manager of Site to be Fit and Proper Person) (England) Regulations 2020, give local authori...</description>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what steps her Department is taking to help increase access to youth centres. — Official answer: This Government is delivering more places to go and things to do for young people, backed by over £500m.That’s £450m to support youth activities and facilities in underserved communities alongside 50 Young Futures Hubs to improve mental health, reduce cri...</description>
     </item>
     <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Private Rented Housing: Bournemouth, Christchurch and Poole</title>
@@ -122,28 +146,12 @@
       <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what support her Department provides to Bournemouth, Christchurch and Poole Council to ensure effective enforcement of the Renters’ Rights Act 2025. — Official answer: My Department has made grants to Bournemouth, Christchurch and Poole Council of £167,060 for 2025/26 and £360,234 for 2026/27 to fund new burdens associated with the enforcement of the Renters’ Rights Act. My Department has provided a suite of guidance fo...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Private Rented Housing: Enforcement</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/32666</link>
-      <guid isPermaLink="false">mpcheck-5210-wq-1946395</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what support her Department provides to local authorities to ensure effective enforcement of the Renters’ Rights Act 2025. — Official answer: My Department has made grants to Bournemouth, Christchurch and Poole Council of £167,060 for 2025/26 and £360,234 for 2026/27 to fund new burdens associated with the enforcement of the Renters’ Rights Act. My Department has provided a suite of guidance fo...</description>
-    </item>
-    <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Planning Permission</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/32259</link>
       <guid isPermaLink="false">mpcheck-5210-wq-1945996</guid>
       <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what assessment she has made of the potential impact of the Planning and Infrastructure Act 2025 on the time taken to determine planning applications. — Official answer: The Impact Assessment for the Planning and Infrastructure Act 2025 can be found on gov.uk here.</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Private Rented Housing</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/31474</link>
-      <guid isPermaLink="false">mpcheck-5210-wq-1945196</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what assessment her Department has made of the effectiveness of measures in the Renters’ Rights Act 2025 in improving standards in the private rented sector. — Official answer: My Department is closely monitoring the impact of the Renters’ Rights Act through a comprehensive evaluation programme. We have committed to publish findings two years after implementation in May 2028, and again five years after implementation in May 2031...</description>
     </item>
     <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Private Rented Housing</title>
@@ -160,14 +168,6 @@
       <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what assessment she has made of the potential impact of the Planning and Infrastructure Act 2025 on the delivery of infrastructure required to support new housing. — Official answer: The Impact Assessment for the Planning and Infrastructure Act 2025 can be found on gov.uk here.</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Private Rented Housing</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/30651</link>
-      <guid isPermaLink="false">mpcheck-5210-wq-1944395</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what assessment her Department has made of the impact of the Renters’ Rights Act 2025 on levels of housing security for private renters. — Official answer: My Department is closely monitoring the impact of the Renters’ Rights Act through a comprehensive evaluation programme. We have committed to publish findings two years after implementation in May 2028, and again five years after implementation in May 2031...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Tom Hayes</title>

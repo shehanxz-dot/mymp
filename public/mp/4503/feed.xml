@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4503/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Chris Philp (Conservative, Croydon South): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,30 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: Aye. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Home Office: Written Questions</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52580</link>
+      <guid isPermaLink="false">mpcheck-4503-wq-1971925</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, pursuant to Question 50369, tabled on 7 December 2026, when she plans to provide an answer. — Official answer: The Rt Hon. Member received a response to the question on 14 December.</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Immigration Controls</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52573</link>
+      <guid isPermaLink="false">mpcheck-4503-wq-1971918</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, how many UK Visas and Immigration decision-makers are expected to be trained in applying the revised indefinite leave to remain rules before their proposed commencement date. — Official answer: The Home Office are assessing the internal impacts of the Earned Settlement reforms and reviewing training and resourcing requirements to ensure readiness for go-live.</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Immigration Controls</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52572</link>
+      <guid isPermaLink="false">mpcheck-4503-wq-1971917</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, what assessment she has made of the effectiveness of UK Visas and Immigration decision-makers to implement the proposed changes to the Immigration Rules relating to indefinite leave to remain. — Official answer: The Home Office are assessing the internal impacts of the Earned Settlement reforms and reviewing training and resourcing requirements to ensure readiness for go-live.</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
@@ -144,30 +168,6 @@
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what plans she has to consult the public on the application by the Home Office for full planning permission seeking the continued use of Crowborough Training Camp as a non-detain — Official answer: There will be no public representation period for this Urgent Crown Development application. As it is an expedited planning process, there is no legal requirement for the Secretary of State to carry out public consultation for Urgent Crown Development app...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Offenders: Deportation</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-30/39555</link>
-      <guid isPermaLink="false">mpcheck-4503-wq-1955103</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what are the main barriers for deportation for the 21,294 foreign national offenders subject to enforcement action living in the community, broken down by barrier type. — Official answer: The information you have requested is not available from published statistics. We make every effort to ensure that a foreign national offender’s (FNO) removal by deportation coincides, as far as possible, with their release from prison on completion of se...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Justice): Prisoners&apos; Release: Electronic Tagging</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-27/38396</link>
-      <guid isPermaLink="false">mpcheck-4503-wq-1953686</guid>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, what proportion of prisoners who were released early from 1 October and 15 October have not been tagged. — Official answer: The Ministry of Justice routinely publishes Official Statistics on electronic monitoring and on prisoner releases, as part of the Electronic Monitoring Statistics Quarterly and Offender Management Statistics Quarterly publications. The requested informati...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Visas</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/33276</link>
-      <guid isPermaLink="false">mpcheck-4503-wq-1947021</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, how many people were not recorded as having left the UK before the expiry of their visa in the year ending March 2024. — Official answer: Data on the number of visa holders who have or have not departed the country following the end of their granted leave, as derived from the Home Office’s Initial Status Analysis (ISA) system, was previously published in the “Reports on statistics relating ...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Chris Philp</title>

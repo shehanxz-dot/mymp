@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4822/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Feryal Clark (Labour, Enfield North): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,20 +90,20 @@
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Ministry of Justice): Coroners: Perinatal Mortality</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51692</link>
+      <guid isPermaLink="false">mpcheck-4822-wq-1970841</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, whether all the proposals for coronial investigations of stillbirths set out in the 2019 consultation remain his policy. — Official answer: I would like to extend my deepest sympathies to all parents bereaved by baby loss. Bereavement is never easy, but the loss of a child is unimaginable, and we recognise the profound and lifelong impact this has on parents and families.In 2019, the Governme...</description>
+    </item>
+    <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Multiple Occupation: Enfield</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/46035</link>
       <guid isPermaLink="false">mpcheck-4822-wq-1963667</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, whether she will consider commissioning an independent review of the London Borough of Enfield&apos;s planning, licensing and enforcement arrangements for houses in multiple occupatio — Official answer: The government has no plans to commission such an independent review.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Greggs: Redundancy</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44413</link>
-      <guid isPermaLink="false">mpcheck-4822-wq-1961486</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what discussions his Department has had with Greggs and the Bakers, Food and Allied Workers Union on the consultation on proposed manufacturing site closures; and what assessment h — Official answer: This will be a concerning time for workers at Greggs’ factories, their families and communities across the UK. We recognise the impact this may have as the company begins consultation on its proposals.While decisions about site closures and redundancies a...</description>
     </item>
     <item>
       <title>Written Question (Department for Business, Innovation, Science and Trade): Greggs: Redundancy</title>

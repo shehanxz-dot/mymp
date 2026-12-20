@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4523/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Catherine West (Labour, Hornsey and Friern Barnet): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,14 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Paternity Leave</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52759</link>
+      <guid isPermaLink="false">mpcheck-4523-wq-1971704</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment he has made of the potential impact of extending paternity leave to six weeks on (a) gender equality in the workplace, and (b) economic growth and productivity. — Official answer: The ongoing Parental Leave and Pay Review is considering how the system supports economic growth and productivity, including its impact on workplace gender equality and the motherhood penalty.All existing parental leave and pay entitlements are within sco...</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-4523-vote-2530</guid>
@@ -96,6 +104,14 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what progress has been made in helping to support women who were prescribed Diethylstilbestrol. — Official answer: I refer the Hon Member to the answer provided on 29 June in response to Question 13120.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Work and Pensions): Children: Maintenance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51541</link>
+      <guid isPermaLink="false">mpcheck-4523-wq-1970439</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what steps his Department is taking to prevent parents from fraudulently evading financial obligations under the Child Maintenance Service. — Official answer: The Government is committed to ensuring children receive the financial support they are entitled through the Child Maintenance Service (CMS). CMS uses income information provided by His Majesty&apos;s Revenue and Customs (HMRC) to calculate child maintenance l...</description>
     </item>
     <item>
       <title>Written Question (Treasury): Tax Havens</title>
@@ -146,28 +162,12 @@
       <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what steps he is taking to improve the reliability of Companies House data. — Official answer: The Government is improving the reliability of Companies House data through the implementation of the Economic Crime and Corporate Transparency Act 2023, which provides stronger powers to prevent, detect and address misuse of the register. Companies House...</description>
     </item>
     <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Foreign, Commonwealth and Development Office: China</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-11/42566</link>
-      <guid isPermaLink="false">mpcheck-4523-wq-1959088</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what assessment he has made of (a) the level of China expertise within his Department and (b) the number of officials employed by his Department who are proficient in Mandari — Official answer: The Government&apos;s China Audit in 2025 identified building expertise and capability as a key priority. We have acted on this, growing a China cadre across Whitehall with experience of working on China to over 800 people, to develop this knowledge and build ...</description>
-    </item>
-    <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Shared Ownership Schemes</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-11/42500</link>
       <guid isPermaLink="false">mpcheck-4523-wq-1959022</guid>
       <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, if she will commit to regularly updating the Shared Ownership household income caps in line with inflation. — Official answer: My Department has no plans to adjust Shared Ownership household income eligibility caps on a regular basis. We will continue to keep the caps under review.</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Shared Ownership Schemes</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-11/42499</link>
-      <guid isPermaLink="false">mpcheck-4523-wq-1959021</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, in reference to the recent announced rise in Shared Ownership household income caps, whether the Government intends to review the cap on a regular basis. — Official answer: My Department has no plans to adjust Shared Ownership household income eligibility caps on a regular basis. We will continue to keep the caps under review.</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Catherine West</title>

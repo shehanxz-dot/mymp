@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5121/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Henry Tufnell (Labour, Mid and South Pembrokeshire): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,6 +90,22 @@
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Mobile Phones: Infrastructure</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52252</link>
+      <guid isPermaLink="false">mpcheck-5121-wq-1971325</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment she has made of the potential impact of the impact of the Electronic Communications Code 2017 on a) the rents landowners receive for hosting mobile network masts and b) m — Official answer: No assessments have been made of the potential merits of establishing a national register of mobile network sites, or of the impact of the valuation provisions in the Electronic Communications Code (‘the Code”) on the rents landowners receive for hosting ...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Mobile Phones: Aerials</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52250</link>
+      <guid isPermaLink="false">mpcheck-5121-wq-1971323</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment she has made of the potential merits of establishing a national register for mobile mast sites. — Official answer: No assessments have been made of the potential merits of establishing a national register of mobile network sites, or of the impact of the valuation provisions in the Electronic Communications Code (‘the Code”) on the rents landowners receive for hosting ...</description>
+    </item>
+    <item>
       <title>Written Question (Department for Work and Pensions): Pensions: Regulation</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48308</link>
       <guid isPermaLink="false">mpcheck-5121-wq-1966720</guid>
@@ -152,22 +168,6 @@
       <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment he has made of the potential merits of making manufacturers operating under SIC codes 2599 and 2790 eligible for support under the British Industrial Competitivenes — Official answer: The Government can confirm that manufacturers operating under SIC codes 2599 and 2790 are within the scope of the British Industrial Competitiveness Scheme. Businesses must meet all of the scheme&apos;s eligibility criteria to be eligible and are encouraged to...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): British Industrial Competitiveness Scheme</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-09-15/901518</link>
-      <guid isPermaLink="false">mpcheck-5121-wq-1949370</guid>
-      <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, whether he has made an assessment of the potential merits of expanding the scope of the British Industrial Competitiveness Scheme to include oil refineries. — Official answer: The British Industrial Competitiveness Scheme is a targeted scheme designed to support a defined group of businesses within the Industrial Strategy sectors, where it can have the biggest impact on growth. Final eligibility was determined after a multi-sta...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Meat: Smuggling</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-09-15/30241</link>
-      <guid isPermaLink="false">mpcheck-5121-wq-1943429</guid>
-      <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what recent discussions she has had with Border Force, the Animal and Plant Health agency and Port Health Authorities on strengthening control against illegal meat imports. — Official answer: Defra officials have been engaging regularly with Border Force, the Food Standards Agency, Port Health Authorities, other Government departments and the Devolved Governments over the past year to strengthen controls against illegal imports of animal produ...</description>
     </item>
     <item>
       <title>Register of Interests (Land and property (within or outside the UK)) — Henry Tufnell</title>

@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4753/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mary Kelly Foy (Labour, City of Durham): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Railways: Hygiene</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52390</link>
+      <guid isPermaLink="false">mpcheck-4753-wq-1972035</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what assessment she has made of the adequacy of progress by train and freight operating companies in implementing the recommendations arising from the ASLEF Dignity for Drivers report. — Official answer: The Government strongly supports improving welfare provision for railway workers and recognises the concerns raised in ASLEF’s Dignity for Drivers report. All railway workers should have access to safe, suitable and dignified welfare facilities, and emplo...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
@@ -144,14 +152,6 @@
       <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what steps she is taking to ensure social media companies promptly remove false allegations of criminal offending that remain online after an individual has been cleared by the police. — Official answer: The UK GDPR requires organisations processing personal data to ensure that it is accurate and, where necessary, kept up to date. Individuals also have the right, in certain circumstances, to request the erasure of their personal data, sometimes referred t...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Energy Security and Net Zero): Warm Homes Plan</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-13/34413</link>
-      <guid isPermaLink="false">mpcheck-4753-wq-1948518</guid>
-      <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, how many households have received completed energy efficiency upgrades under the Warm Homes: Local Grant scheme in the 2026–27 financial year, broken down by local authority area. — Official answer: The number of household upgrades reported by grant recipients from April 2025 to the end of July 2026 in each English region are available in Table 3 of the August 2026 Warm Homes: Local Grant Statistics Release. Statistics for local authority districts w...</description>
     </item>
     <item>
       <title>Written Question (Department for Work and Pensions): Universal Credit: Work Capability Assessment</title>

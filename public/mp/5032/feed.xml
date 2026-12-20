@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5032/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Tom Gordon (Liberal Democrat, Harrogate and Knaresborough): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -98,6 +98,30 @@
       <description>To Ministry of Justice: To ask the Secretary of State for Justice, what assessment he has made of the potential impact of the Mental Health Act 2025 on victim safety. — Official answer: Protecting victims is an absolute priority of this Government. The 2025 Act includes important provisions to increase oversight and effectively manage risk, introducing additional requirements for responsible clinicians ahead of discharging a patient from...</description>
     </item>
     <item>
+      <title>Written Question (Cabinet Office): Visas: EU Countries</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51387</link>
+      <guid isPermaLink="false">mpcheck-5032-wq-1970097</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, whether achieving parity between UK citizens accessing Schengen visas and EU citizens accessing UK visas is an ambition of the Government. — Official answer: UK nationals do not require a Schengen-visa to enter the Schengen area. The UK and the EU allow for visa-free, short-term travel in line with their respective arrangements for third country nationals. The UK allows EU citizens visa-free travel for up to s...</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): Inflammatory bowel disease</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51399</link>
+      <guid isPermaLink="false">mpcheck-5032-wq-1970014</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment the Department has made of access to intestinal ultrasound for monitoring inflammatory bowel disease in England, including the workforce training and equipment required to support i — Official answer: The Government is committed to improving care for people with inflammatory bowel disease (IBD), including access to effective treatment and monitoring.The National Institute for Health and Care Excellence provides evidence-based guidance on the management...</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): Inflammatory bowel disease</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51398</link>
+      <guid isPermaLink="false">mpcheck-5032-wq-1970013</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps her Department is taking to support best practice IBD care across the NHS, including implementation of recommendations on treatment targets, times to target achievement and monitoring, i — Official answer: The Government is committed to improving care for people with inflammatory bowel disease (IBD), including access to effective treatment and monitoring.The National Institute for Health and Care Excellence provides evidence-based guidance on the management...</description>
+    </item>
+    <item>
       <title>Written Question (Department of Health and Social Care): Gastrointestinal System: Diseases</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51396</link>
       <guid isPermaLink="false">mpcheck-5032-wq-1970011</guid>
@@ -144,30 +168,6 @@
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Justice: To ask the Secretary of State for Justice, what the average time was between conditional offer and start date for HMPPS staff, including security vetting, in each of the last three years. — Official answer: The median number of calendar days between a provisional offer being sent and the employment start date for HMPPS recruitment, by employment start year, can be found in the following table:YearMedian calendar days from provisional offer sent to employment...</description>
-    </item>
-    <item>
-      <title>Written Question (Cabinet Office): Civil Servants: Migrant Workers</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50513</link>
-      <guid isPermaLink="false">mpcheck-5032-wq-1969036</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, whether she plans to assess the recruitment, vetting and training costs of employees who leave the Civil Service when their Graduate route permission expires, in the context of the reduction of that route to 18 — Official answer: The Cabinet Office is committed to recruiting the best candidates into the Civil Service through fair and open competition, selected strictly on merit, provided they meet the Civil Service Nationality rules and right to work requirements.There are current...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Diabetes: Research</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49974</link>
-      <guid isPermaLink="false">mpcheck-5032-wq-1968263</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, how much funding the Medical Research Council has allocated to research into a cure for Type 1 diabetes in each of the last five financial years. — Official answer: The UK government supports research, clinical trial infrastructure, and treatments that slow Type 1 diabetes (T1D). In the last five years, UK Research and Innovation’s Medical Research Council has committed £13.5 million to research into T1D.The breakdow...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Students: Loans</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48612</link>
-      <guid isPermaLink="false">mpcheck-5032-wq-1966427</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, if she will publish, by parliamentary constituency in England and Wales, (a) the number of borrowers with outstanding postgraduate student loans and (b) the total value of outstanding postgraduate student loan — Official answer: The number of borrowers with outstanding postgraduate student loans and the total value of those loans, broken down by parliamentary constituency in England as of 30 April 2026 is attached.These totals include borrowers whose loans are not yet liable for ...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Tom Gordon</title>

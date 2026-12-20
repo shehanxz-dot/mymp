@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4384/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mike Wood (Conservative, Kingswinford and South Staffordshire): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,14 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Cabinet Office): Census: Sex</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52655</link>
+      <guid isPermaLink="false">mpcheck-4384-wq-1971800</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, what assessment the ONS has made of the potential impact of (a) Professor Alice Sullivan&apos;s Independent review of data, statistics and research on sex and gender, March 2025, and (b) the Supreme Court judgement o — Official answer: The information requested falls under the remit of the UK Statistics Authority.A response to the Hon Gentleman’s Parliamentary Question of 14th December is attached.</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-4384-vote-2530</guid>
@@ -90,84 +98,76 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Department for Education): Erasmus+ Programme: Overseas Students</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52203</link>
-      <guid isPermaLink="false">mpcheck-4384-wq-1971390</guid>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Agriculture: UK Trade with EU</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52210</link>
+      <guid isPermaLink="false">mpcheck-4384-wq-1971397</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what estimate she has made of the number of EU students who will study in the UK in the first year of the Erasmus+ programme. — Official answer: I refer the hon. Member for Kingswinford and South Staffordshire to the answer of 17 June 2026 to Question 8061.</description>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the answer of 4 December 2026 to Question 48064 on EU Budget: Contributions, whether the UK Government’s contributions under the SPS agreement will be to (a) the EU budget, — Official answer: There is nothing in the UK-EU SPS Agreement that will require the UK Government to make contributions to the EU budget. As set out in Article 43 and Annex 3 of the SPS Agreement, both the UK and EU will pay proportionate contributions for the running cost...</description>
     </item>
     <item>
-      <title>Written Question (Treasury): Sanctions: Legal Costs</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52200</link>
-      <guid isPermaLink="false">mpcheck-4384-wq-1971387</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, with reference to the blog entitled Office of Financial Sanctions Implementation, Reasonableness in licensing – updated approach, 13 March 2026, how many independent Costs Draftsperson’s Reports have been submitted — Official answer: In the last 12 months, the Office of Financial Sanctions Implementation have received 15 licence applications that included a costs draftsperson’s report as part of its evidence of reasonableness.</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Treasury: Secondment</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51929</link>
-      <guid isPermaLink="false">mpcheck-4384-wq-1971029</guid>
+      <title>Written Question (Cabinet Office): UK Relations with EU</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51938</link>
+      <guid isPermaLink="false">mpcheck-4384-wq-1971038</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, whether he has seconded or transferred any staff from (a) the Ministry of Defence and (b) the Armed Forces to his private office. — Official answer: The Chancellor has not transferred or seconded any staff from MoD or the Armed Forces to his private office. However, since being appointed, the Chancellor sought to take immediate steps to recruit a military assistant into his Private Office.</description>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, whether the UK will be required to contribute, under EU Cohesion payment arrangements, to the same EU member states as (a) Norway or (b) Switzerland. — Official answer: No contribution has yet been agreed or made. The details of any UK Cohesion payments would be subject to negotiation.</description>
     </item>
     <item>
-      <title>Written Question (Treasury): Youth Mobility Scheme: National Income</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51245</link>
-      <guid isPermaLink="false">mpcheck-4384-wq-1970157</guid>
+      <title>Written Question (Foreign, Commonwealth and Development Office): USA: Public Relations</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51808</link>
+      <guid isPermaLink="false">mpcheck-4384-wq-1970758</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, pursuant to the answer of 25 November 2026, to Question 45219, on USA: Public Relations, if he will name each of the firms and contractors that have been commissioned to prov — Official answer: The Foreign, Commonwealth and Development Office works with a range of external organisations in the United States to support UK objectives, as set out in the answer to Question 45219 on 25 November 2026.These arrangements can involve commercially sensiti...</description>
+    </item>
+    <item>
+      <title>Written Question (Cabinet Office): Prime Minister: Facilities Agreements</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51807</link>
+      <guid isPermaLink="false">mpcheck-4384-wq-1970757</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, pursuant to the answer of 23 November 2026, to Question 43162, on Prime Minister: Facilities Agreements, how many line managers are in the business unit of 10 Downing Street, as defined by line managers who have — Official answer: We don&apos;t routinely publish staffing structures broken down by business unit. The OPMC organogram is published online, available here: Organogram of Staff Roles &amp; Salaries - National Data Library.</description>
+    </item>
+    <item>
+      <title>Written Question (Foreign, Commonwealth and Development Office): Libya: Diplomatic Relations</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51254</link>
+      <guid isPermaLink="false">mpcheck-4384-wq-1970166</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, with reference to the Methodology Note: Assessing the Economic Impact of the UK–EU Youth Experience Scheme, published 20 November 2026, what the impact on GDP per capita is to three decimal places. — Official answer: I have nothing to add to the answer I gave the Honourable Gentleman on 3 December in relation to question 46940.</description>
+      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, pursuant to the answer of 25 November 2026, to Question 45222, on Libya: Diplomatic Relations, whether consultancies, interlocutors or advisory firms have been commissioned t — Official answer: The UK continues to support the UN&apos;s efforts to broker a Libyan-owned and led political settlement, including by engaging with administrations in the east and west in support of that aim. The Government has not commissioned consultancies, interlocutors or...</description>
     </item>
     <item>
-      <title>Written Question (Department for Education): Erasmus+ Programme: Publicity</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50805</link>
-      <guid isPermaLink="false">mpcheck-4384-wq-1969783</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Foreign, Commonwealth and Development Office): Sanctuary Counsel: Contracts</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51251</link>
+      <guid isPermaLink="false">mpcheck-4384-wq-1970163</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, pursuant to the Answer of 30 November 2026 to Question 46543, on Erasmus+ Programme: Marketing, what PR, creative agencies and other firms have been commissioned by the British Council to undertake the publicit — Official answer: I refer the hon. Member for Kingswinford and South Staffordshire to the answer of 30 November 2026 to Question 46543.</description>
+      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, pursuant to the answer of 25 November 2026, to Question 44115, on Sanctuary Counsel, what is the value of the contract signed with Sanctuary Council on 12 February 2026. — Official answer: The value of the contract is £112,800 including VAT. More information can be found on Find-a-Tender-Service: https://www.find-tender.service.gov.uk/Notice/119242-2026</description>
     </item>
     <item>
-      <title>Written Question (Department for Energy Security and Net Zero): EU Emissions Trading Scheme</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50804</link>
-      <guid isPermaLink="false">mpcheck-4384-wq-1969782</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Cabinet Office): Chequers</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51242</link>
+      <guid isPermaLink="false">mpcheck-4384-wq-1970154</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, pursuant to the Answer of 3 December 2026 and to Question 46428, on EU Emissions Trading Scheme, what is the evidential basis for the forecast that the standalone UK carbon price would have r — Official answer: Several pieces of independent market analysis, including ICIS’s “UK ETS Forecast Update” published in May 2026 and Energy Aspects&apos; “What EU-UK ETS linkage means for carbon prices” article, published in June 2026, have forecast that the UK carbon price wil...</description>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, whether the Prime Minister has made use of Chequers since his appointment. — Official answer: Yes.</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Justice): Ministry of Justice: Marketing</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49747</link>
-      <guid isPermaLink="false">mpcheck-4384-wq-1968536</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Foreign, Commonwealth and Development Office): Lord Mandelson</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51294</link>
+      <guid isPermaLink="false">mpcheck-4384-wq-1970113</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, pursuant to the answer of 2 December 2026 to Question 46298 and of 8 September 2026 to Question 24158 on Ministry of Justice: Marketing, for what reason the expenditure on branded reusable water bottles was opera — Official answer: The bottles were considered necessary because of the extreme heat (a rare Met Office red weather warning was issued) and the nature of our GFSL colleagues&apos; work means that they do not always have immediate access to water. The bottles were branded largely...</description>
+      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, with reference to Volume III of the Government response to the Humble Address on Lord Mandelson, HC2-IV, November 2026, page 5, if he will publish the document shared with Lo — Official answer: The documents shared with Lord Mandelson on conflict of interests are documents 5A and 5B on pages 34-48 of Volume I of the Government Response to the Humble Address on Lord Mandelson, published on 11 March 2026. The associated public lines are document t...</description>
     </item>
     <item>
-      <title>Written Question (Cabinet Office): Ministers: Email</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/48059</link>
-      <guid isPermaLink="false">mpcheck-4384-wq-1965920</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Foreign, Commonwealth and Development Office): Contracts: Electronic Government</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51397</link>
+      <guid isPermaLink="false">mpcheck-4384-wq-1970012</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, further to her Department&apos;s document entitled List of Ministerial Responsibilities, updated on 22 October 2026, for what reason most of the contact detail email addresses have been removed and replaced with depa — Official answer: A version of the List of Ministerial Responsibilities developed specifically for Parliamentarians, containing departmental email addresses for their use, can be obtained through the Government Whips&apos; Office.</description>
-    </item>
-    <item>
-      <title>Written Question (Cabinet Office): National School of Government and Public Services: Consultants</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/46960</link>
-      <guid isPermaLink="false">mpcheck-4384-wq-1964810</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, pursuant to the answer of 11 November 2026 to Question 37357 on National School of Government and Public Services: Consultants, for what reason Accenture Song was commissioned to develop the brand proposition, v — Official answer: The National School of Government and Public Services logo uses the Royal Coat of Arms, in line with the Government Identity System, so that it is recognised as part of government. The Government Communication Service call-off contract using Accenture Son...</description>
-    </item>
-    <item>
-      <title>Written Question (Cabinet Office): Olly Robbins</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-13/43165</link>
-      <guid isPermaLink="false">mpcheck-4384-wq-1959900</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, further to the judicial review brought by Oliver Robbins and the First Division Association against HM Government relating to his dismissal, if she will make a statement on the settlement agreed, whether this ha — Official answer: The Government has reached a settlement with Sir Oliver Robbins following his dismissal. The amount of the settlement will be reported in the usual way through the Departmental Annual Report and Accounts. We will not be commenting further on HR matters.</description>
+      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what changes his Department has made to thresholds in relation to publishing a contract on (a) ContractFinder, (b) Find a Tender and (c) gov.uk Transparency data since July 2 — Official answer: As a result of the introduction of the Procurement Act (PA23) in February 2025 the Foreign, Commonwealth Development Office have two different thresholds for the publication of a contract. 1) For new contracts established under PA23 the threshold for publ...</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Mike Wood</title>

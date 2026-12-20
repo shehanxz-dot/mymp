@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5141/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Alex Mayer (Labour, Dunstable and Leighton Buzzard): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,22 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Department for Transport): Unadopted Roads: Housing</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52965</link>
+      <guid isPermaLink="false">mpcheck-5141-wq-1972696</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what steps her Department is taking to encourage local highway authorities to ensure that roads on new housing developments are adopted in a timely manner; and what information her Department holds on the time — Official answer: The Department for Transport has commissioned research into declining road adoption rates in England to better understand the barriers to adoption and identify potential improvements to the process.The Department does not hold centrally collected data on ...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Unadopted Roads: Central Bedfordshire</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52964</link>
+      <guid isPermaLink="false">mpcheck-5141-wq-1972695</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what information her Department holds on the number of roads on housing developments in Central Bedfordshire that have remained unadopted for more than (a) two, (b) five and (c) ten years. — Official answer: The Department for Transport does not maintain a record of unadopted roads on housing developments.</description>
+    </item>
+    <item>
       <title>Written Question (Department of Health and Social Care): Loneliness: Older People</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52959</link>
       <guid isPermaLink="false">mpcheck-5141-wq-1972690</guid>
@@ -106,6 +122,14 @@
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Department for Transport): Blue Badge Scheme: Eligibility</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52089</link>
+      <guid isPermaLink="false">mpcheck-5141-wq-1971476</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, when was the national Blue Badge eligibility criteria last updated. — Official answer: The Blue Badge eligibility criteria in England were extended on 30 August 2019, to include more people with non-visible disabilities or conditions.</description>
+    </item>
+    <item>
       <title>Written Question (Department for Digital, Culture, Media and Sport): BBC and Netflix: Broadcasting Programmes</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51771</link>
       <guid isPermaLink="false">mpcheck-5141-wq-1970821</guid>
@@ -122,36 +146,12 @@
       <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, whether she has made an estimate of how much BBC content is British compared to Netflix. — Official answer: The BBC remains the UK&apos;s largest single investor in original UK content. Last year it spent £1.5 billion on original British TV content, and £400 million on original British radio. The BBC has stated that less than 5% of its content budget is spent on int...</description>
     </item>
     <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Tree Planting</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51211</link>
-      <guid isPermaLink="false">mpcheck-5141-wq-1970223</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Transport): Shipping: Crew</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49728</link>
+      <guid isPermaLink="false">mpcheck-5141-wq-1968517</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, with reference to action 2.4 of the Trees Action Plan for England, what criteria her Department will use to identify appropriate species for future tree planting; and what timeframe he — Official answer: Appropriate future productive species for England are being identified through a multi-criteria approach including climatic suitability, tree health, biodiversity, silvicultural and wood properties, environmental impacts, supply and tree improvement poten...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Tree Planting</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51210</link>
-      <guid isPermaLink="false">mpcheck-5141-wq-1970222</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, with reference to action 1.11 of the Trees Action Plan for England, what steps her Department is taking to help support adequate aftercare of trees to ensure high establishment rates; — Official answer: The England Woodland Creation Offer provides annual maintenance payments for 15 years. The £53 million Community Trees Fund, expected to launch in early 2027, is being designed to provide four years of establishment payments to support tree survival. The ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Tree Planting: Finance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51208</link>
-      <guid isPermaLink="false">mpcheck-5141-wq-1970220</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, with reference to action 1.7 of the Trees Action Plan for England, what specific support will be available for areas of higher deprivation and lower tree cover to establish trees outsi — Official answer: Defra will work with partners to proactively offer application support to key target areas. The Community Trees Fund will offer additional support to help grantees deliver their projects and share good planting and establishment practices. The fund will u...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Tree Planting</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51207</link>
-      <guid isPermaLink="false">mpcheck-5141-wq-1970219</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, with reference to action 2.8 of the Trees Action Plan for England, how supply and demand data will be gathered and shared; and what steps are being taken to achieve this. — Official answer: The Tree Supply Report is a key mechanism for gathering and sharing data on the supply of tree planting material. It is published annually and provides an overview of sapling production, helping to improve market understanding, strengthen links between nu...</description>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, how many exemptions from Safe Manning Document crew requirements the Maritime and Coastguard Agency granted because of unforeseen crew shortages in the last 12 months; and what the shortest and median times wer — Official answer: No exemptions from Safe Manning Document crew requirements have been granted due to unforeseen crew shortages during the last 12 months.As no such exemptions have been granted during this period, it is not possible to provide the shortest or median proces...</description>
     </item>
     <item>
       <title>Written Question (Department for Business, Innovation, Science and Trade): Small Businesses: Artificial Intelligence</title>

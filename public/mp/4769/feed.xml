@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4769/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Daisy Cooper (Liberal Democrat, St Albans): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,6 +90,14 @@
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Illegal Gambling Taskforce</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51264</link>
+      <guid isPermaLink="false">mpcheck-4769-wq-1970176</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, pursuant to the Answer of 8 December to Question 48866 on Illegal Gambling Taskforce, if the (a) ministerial taskforce or (b) three subgroups focused on (i) advertising of illegal gambli — Official answer: An update on progress will be published shortly. Taskforce achievements include the reduction of “Not on Gamstop” adverts and improving the process for reporting illegal payments to the Gambling Commission.</description>
+    </item>
+    <item>
       <title>Written Question (Department of Health and Social Care): Lead: Health Hazards</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50681</link>
       <guid isPermaLink="false">mpcheck-4769-wq-1969462</guid>
@@ -152,14 +160,6 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps she is taking to help secure a supply of femseven Conti transdermal patches for patients who have severe reactions to alternative prescribed products. — Official answer: I refer the Hon. Member to the answer provided on 24 November in response to Question 43378.The Department has worked intensively with the manufacturer of FemSeven Conti and resupply is expected during the week commencing 7 December 2026, however, it may ...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Flats: Fire Prevention</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47573</link>
-      <guid isPermaLink="false">mpcheck-4769-wq-1965815</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what information her Department holds on the options available to a leaseholder of residential property under 11 metres to remortgage, where there is (a) no FRAEW, (b) the EWS1 h — Official answer: Mortgage lenders are free to set their own lending criteria and conditions. The Government firmly believes that mortgage lenders should not request an EWS1 form as a requirement to lend on buildings under 11 metres, but whether they do so remains their co...</description>
     </item>
     <item>
       <title>Written Question (Home Office): Passports: Children</title>

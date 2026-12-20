@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5320/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Adrian Ramsay (Green Party, Waveney Valley): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -106,6 +106,14 @@
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment she has made of the standard of animal welfare on chicken farms since the investigation conducted by The Humane League UK. — Official answer: The Animal and Plant Health Agency (APHA) inspects poultry farms in England to check compliance with animal welfare legislation, including in response to complaints. APHA does not know which specific chicken farms are referenced by Humane League in their ...</description>
     </item>
     <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Data Centres: Environment Protection</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51386</link>
+      <guid isPermaLink="false">mpcheck-5320-wq-1970096</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, whether she has made an assessment of whether electricity generated from burning wood pellets imported on diesel powered freighters is consistent with the test in the Data Centre Covenant tha — Official answer: The Government has strict sustainability criteria for biomass electricity generation. This includes limits on greenhouse gas emissions across the supply chain, including shipping pellets from the mill to the power station. These sustainability standards w...</description>
+    </item>
+    <item>
       <title>Written Question (Cabinet Office): Data Centres: Departmental Coordination</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49760</link>
       <guid isPermaLink="false">mpcheck-5320-wq-1968549</guid>
@@ -160,14 +168,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether the list and limits on lead in food will be extended to match the most recent EU regulations (Commission Regulation (EU) 2023/915 of 25 April 2023). — Official answer: The United Kingdom and European Union have agreed to align on sanitary and phytosanitary (SPS) rules, from 1 March 2028, subject to UK and EU procedures. On the SPS agreement’s application date, Great Britain will align with the revised EU maximum levels ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Birds of Prey: Conservation</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47881</link>
-      <guid isPermaLink="false">mpcheck-5320-wq-1966142</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what progress has been made on increasing the enforcement of the law against the killing of raptors on grouse moors and other areas managed for game bird shooting. — Official answer: The illegal killing of raptors on land managed for gamebird shooting is unacceptable. Bird of prey persecution is a national wildlife crime priority, and Defra is a principal funder of the National Wildlife Crime Unit (NWCU) which helps prevent and detect...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Adrian Ramsay</title>

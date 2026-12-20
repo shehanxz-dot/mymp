@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4638/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mr Tanmanjeet Singh Dhesi (Labour, Slough): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,38 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Department for Transport): Driving Tests: South East</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53278</link>
+      <guid isPermaLink="false">mpcheck-4638-wq-1972392</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what recent steps she has taken to reduce waiting times for practical driving tests in (a) Slough and (b) the South East. — Official answer: The Driver and Vehicle Standards Agency (DVSA) continues to take action to reduce practical driving test waiting times, including in Slough and across the South East, through examiner recruitment and additional testing. DVSA publishes monthly statistics o...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Driving Tests: Slough</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53272</link>
+      <guid isPermaLink="false">mpcheck-4638-wq-1972380</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what recent steps she has taken to prevent block booking by bots for driving tests in Slough. — Official answer: The Driver and Vehicle Standards Agency (DVSA) continues to take action to reduce practical driving test waiting times, including in Slough and across the South East, through examiner recruitment and additional testing. DVSA publishes monthly statistics o...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Driving Tests: Slough</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53271</link>
+      <guid isPermaLink="false">mpcheck-4638-wq-1972378</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what recent assessment she has made of the adequacy of the availability of driving tests in Slough constituency. — Official answer: The Driver and Vehicle Standards Agency (DVSA) continues to take action to reduce practical driving test waiting times, including in Slough and across the South East, through examiner recruitment and additional testing. DVSA publishes monthly statistics o...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Driving Tests: Slough</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53269</link>
+      <guid isPermaLink="false">mpcheck-4638-wq-1972374</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, how many driving tests (a) took place, (b) were cancelled and (c) went unused at the Slough Driving Test Centre in each month in the latest 12 period for which data is available. — Official answer: The Driver and Vehicle Standards Agency (DVSA) continues to take action to reduce practical driving test waiting times, including in Slough and across the South East, through examiner recruitment and additional testing. DVSA publishes monthly statistics o...</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-4638-vote-2530</guid>
@@ -90,84 +122,52 @@
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Department for Transport): Aviation: Abuse</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51971</link>
-      <guid isPermaLink="false">mpcheck-4638-wq-1971071</guid>
+      <title>Written Question (Department for Education): Schools: Slough</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51973</link>
+      <guid isPermaLink="false">mpcheck-4638-wq-1971073</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, what assessment she has made of the potential merits of establishing a national information-sharing system between UK airlines to identify passengers who have (a) verbally and (b) physically abused aviation wor — Official answer: This government is clear that abusive and disruptive passenger behaviour is unacceptable and has no place in the aviation sector.On 2 October 2026, the Department announced that it is working with airlines and trade unions to support the development of an...</description>
+      <description>To Department for Education: To ask the Secretary of State for Education, what recent assessment has been made of the adequacy of pay for (a) school staff and (b) teachers in Slough. — Official answer: The majority of school support staff are currently employed on National Joint Council for local government services pay and conditions and, historically, the department has not been involved in setting these pay and conditions.The government values the pr...</description>
     </item>
     <item>
-      <title>Written Question (Department for Transport): Great Western Railway</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51967</link>
-      <guid isPermaLink="false">mpcheck-4638-wq-1971067</guid>
+      <title>Written Question (Department for Education): Schools: Berkshire</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51972</link>
+      <guid isPermaLink="false">mpcheck-4638-wq-1971072</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, what recent discussions she has had with Great Western Railway. — Official answer: Ministers and officials regularly meet with operators, including Great Western Railway, on a range of matters. GWR&apos;s services entered into public ownership on Sunday 13 December 2026. Ahead of this, the Secretary of State met with GWR’s Managing Director ...</description>
+      <description>To Department for Education: To ask the Secretary of State for Education, what recent steps have been taken to improve (a) teacher and (b) school staff retention in (i) Slough and (ii) Berkshire. — Official answer: The department commits to recruit an additional 6,500 teachers by the end of this Parliament, and strong progress has been made towards this target. There are 5,955 (91%) more teachers in secondary and special schools and further education colleges in 202...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Endometriosis: Slough</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51966</link>
-      <guid isPermaLink="false">mpcheck-4638-wq-1971066</guid>
+      <title>Written Question (Department for Energy Security and Net Zero): Energy: Museums and Galleries</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51962</link>
+      <guid isPermaLink="false">mpcheck-4638-wq-1971062</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what recent steps have been taken to improve timelines for the diagnosis of endometriosis in Slough. — Official answer: I refer the Hon. Member to the answer provided on 8 September in response to Question 24917.</description>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what recent discussions she has had with energy suppliers regarding the support they can provide to museums that are registered charities. — Official answer: Details of Ministers&apos; and Permanent Secretaries&apos; meetings with external individuals and organisations are published quarterly in arrears on GOV.UK.</description>
     </item>
     <item>
-      <title>Written Question (Department for Digital, Culture, Media and Sport): Museums and Galleries: Energy</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51958</link>
-      <guid isPermaLink="false">mpcheck-4638-wq-1971058</guid>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Postal Services: Slough</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52074</link>
+      <guid isPermaLink="false">mpcheck-4638-wq-1970936</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what recent discussions she has had with museums that are charities regarding their energy costs. — Official answer: The Secretary of State has not held recent discussions with museums on the subject of energy costs.However, DCMS officials regularly discuss the pressures museums are facing, including from rising energy costs, with museums and sector bodies, helping to i...</description>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what recent assessment he has made of the adequacy of Royal Mail delivery times in the Slough constituency. — Official answer: I have been frank with Royal Mail’s leadership and in recent debates that Royal Mail’s service has been unacceptable for too long, and that the pace of improvement must increase. I will continue to raise service performance issues directly with Royal Mail...</description>
     </item>
     <item>
-      <title>Written Question (Department for Work and Pensions): Pensioners: Mortgages and Rents</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52071</link>
-      <guid isPermaLink="false">mpcheck-4638-wq-1970933</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what recent financial support has been provided to pensioners who are experiencing financial difficulties in meeting their (a) rent or (b) mortgage payments. — Official answer: Housing Benefit continues to support pensioners who rent, while pensioner homeowners on income-related benefits, including Pension Credit, may receive Support for Mortgage Interest to help with interest on eligible secured loans such as a mortgage. People...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Endometriosis: Slough</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51554</link>
-      <guid isPermaLink="false">mpcheck-4638-wq-1970452</guid>
+      <title>Written Question (Department of Health and Social Care): Medical Records: Data Protection</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51434</link>
+      <guid isPermaLink="false">mpcheck-4638-wq-1970049</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what estimate she has made of the average waiting time for (a) appointments and (b) surgery for people with endometriosis in Slough. — Official answer: The requested data is not held in the format requested, but on the wider issue of improving endometriosis diagnosis and treatment, I refer the Hon. Member to the answer provided on 8 September in response to Question 24917.</description>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what recent assessment her Department has made of the potential risks of patient data breaches arising from the sharing of patient information with third-party organisations. — Official answer: All use of personal data in the United Kingdom, including by third-party organisations, is subject to the UK General Data Protection Regulation (UK GDPR) which establishes the basis for sharing personal data and the Data Protection Act 2018 which puts tho...</description>
     </item>
     <item>
-      <title>Written Question (Department for Transport): Motor Vehicles: Carbon Emissions</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51388</link>
-      <guid isPermaLink="false">mpcheck-4638-wq-1970098</guid>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Electronic Government: Cybersecurity</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51427</link>
+      <guid isPermaLink="false">mpcheck-4638-wq-1970042</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, whether she has plans to introduce additional financial incentives for customers, to increase the proportion of zero-emission vehicle ownership. — Official answer: The Government has committed £7.6 billion to support the transition to zero emission vehicles. This includes a range of vehicle grants to lower upfront costs of zero emission vehicles, such as the £2 billion Electric Car Grant which has helped over 230,00...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Electric Vehicles: Sales</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51385</link>
-      <guid isPermaLink="false">mpcheck-4638-wq-1970095</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, what recent assessment she has made of trends in the sale of electric vehicles. — Official answer: The UK electric vehicle market is growing fast. According to industry figures, in 2025 the UK had the largest electric vehicle market share of any major European economy, with 23.4% of new cars being zero emission. In November 2026, battery electric vehic...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Driving Licences: CPR</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51403</link>
-      <guid isPermaLink="false">mpcheck-4638-wq-1970018</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, what discussions she has held with the Secretary of State for Health and Social Care regarding the potential merits of adding practical CPR training to the process of obtaining a driving licence. — Official answer: The Secretary of State for Transport has not held discussions with the Secretary of State for Health and Social Care specifically about introducing practical cardiopulmonary resuscitation (CPR) training as part of the process of obtaining a driving licenc...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Data Centres: Slough</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-12/43029</link>
-      <guid isPermaLink="false">mpcheck-4638-wq-1959709</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what recent discussions he has had with Slough Borough Council regarding data centres. — Official answer: MHCLG leads on planning and the relationship with local councils whilst BIST leads on the overall relation relationship with the data centre sector. The Secretary of State for Business, Innovation, Science and Technology and his officials have not met Slo...</description>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, whether recent steps have been taken to (a) assess and (b) strengthen GOV.UK One Login&apos;s cyber security resilience. — Official answer: It is longstanding government best practice not to comment on operational security matters. To do so would risk incentivising our adversaries and provide them with intelligence to target government systems and civil servants. The programme follows the hig...</description>
     </item>
     <item>
       <title>Register of Interests (Visits outside the UK) — Mr Tanmanjeet Singh Dhesi</title>

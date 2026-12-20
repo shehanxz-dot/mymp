@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4474/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Kevin Hollinrake (Conservative, Thirsk and Malton): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,78 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Treasury): Dobbs Review</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53174</link>
+      <guid isPermaLink="false">mpcheck-4474-wq-1972513</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, whether the victims of the HBOS Reading fraud will be able to challenge the findings of the Dobbs Review. — Official answer: The Government has deep sympathy for those affected by the HBOS Reading fraud and recognises the frustration caused by the time taken to conclude the Dobbs Review. The Dobbs Review is an independent legal review commissioned by Lloyds Banking Group (LBG)....</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Dobbs Review</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53173</link>
+      <guid isPermaLink="false">mpcheck-4474-wq-1972512</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, what assessment he has made of the impact on the victims of the HBOS Reading fraud of the time taken to publish the Dobbs Review. — Official answer: The Government has deep sympathy for those affected by the HBOS Reading fraud and recognises the frustration caused by the time taken to conclude the Dobbs Review. The Dobbs Review is an independent legal review commissioned by Lloyds Banking Group (LBG)....</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Treasury: Freedom of Information</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53169</link>
+      <guid isPermaLink="false">mpcheck-4474-wq-1972508</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, how many Freedom of Information internal reviews took longer than 40 working days in each of the last three years. — Official answer: HM Treasury’s internal review timeliness is published annually by the Cabinet Office alongside other Freedom of Information statistics. The statistics for 2026 will be published in the new year. https://www.gov.uk/government/collections/freedom-of-informa...</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Lloyds Banking Group</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53168</link>
+      <guid isPermaLink="false">mpcheck-4474-wq-1972507</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, how many working days his Department took to complete the internal review of the Freedom of Information request made on 1 May 2024 relating to the Lloyds Banking Group Forward Plan; and what steps he is taking to en — Official answer: The government acquired a shareholding in Lloyds Banking Group as part of a number of interventions made as a result of the global financial crisis. The government exited the shareholding in 2017. Information relating to the shareholding is in the public ...</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Lloyds Banking Group</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53167</link>
+      <guid isPermaLink="false">mpcheck-4474-wq-1972506</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, whether his Department (a) proposed and (b) agreed any of the redactions to the European Commission decision of 18 November 2009 on the restructuring of Lloyds Banking Group, including paragraph 72. — Official answer: The government acquired a shareholding in Lloyds Banking Group as part of a number of interventions made as a result of the global financial crisis. The government exited the shareholding in 2017. Information relating to the shareholding is in the public ...</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Lloyds Banking Group</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53166</link>
+      <guid isPermaLink="false">mpcheck-4474-wq-1972505</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, if he will release the redacted passages of the Lloyds Banking Group Forward Plan of 15 July 2009 in the context of the end of the Government&apos;s shareholding in Lloyds Banking Group. — Official answer: The government acquired a shareholding in Lloyds Banking Group as part of a number of interventions made as a result of the global financial crisis. The government exited the shareholding in 2017. Information relating to the shareholding is in the public ...</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Lloyds Banking Group</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53165</link>
+      <guid isPermaLink="false">mpcheck-4474-wq-1972504</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, what information his Department holds on the exemptions under the Freedom of Information Act 2000 used to redact the document entitled LBG Forward Plan Including the offer of a £150bn Asset Reduction, dated 15 July — Official answer: The government acquired a shareholding in Lloyds Banking Group as part of a number of interventions made as a result of the global financial crisis. The government exited the shareholding in 2017. Information relating to the shareholding is in the public ...</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Banks: Small Businesses</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53177</link>
+      <guid isPermaLink="false">mpcheck-4474-wq-1972466</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, what discussions he has had with the Financial Conduct Authority on the treatment of small business customers by Lloyds Banking Group and Royal Bank of Scotland following the 2008 financial crisis. — Official answer: HM Treasury maintains a constructive working relationship with the Financial Conduct Authority on relevant financial policy matters.The treatment of small business customers by Lloyds Banking Group and Royal Bank of Scotland following the financial crisis...</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Banks: Small Businesses</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53176</link>
+      <guid isPermaLink="false">mpcheck-4474-wq-1972465</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, what steps he is taking to ensure that his Department is open about decisions taken during the 2008 to 2009 banking crisis that affected small business customers of banks that received taxpayer support. — Official answer: The government acquired a shareholding in Lloyds Banking Group as part of a number of interventions made as a result of the global financial crisis. The government exited the shareholding in 2017. Information relating to the shareholding is in the public ...</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-4474-vote-2530</guid>
@@ -90,52 +162,12 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): CJD: Research</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51481</link>
-      <guid isPermaLink="false">mpcheck-4474-wq-1970579</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment her Department has made of the potential impact of the closure of the MRC Prion Unit on (a) the NHS National Prion Clinic and (b) the development of treatments for Creutzfeldt-Jakob — Official answer: We recognise the crucial and pioneering work that the Medical Research Council’s Prion Unit at University College London and the National Creutzfeldt-Jakob Disease (CJD) Research and Surveillance Unit in Edinburgh have done for many years to research the ...</description>
-    </item>
-    <item>
       <title>Written Question (Department for Business, Innovation, Science and Trade): CJD: Research</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51479</link>
-      <guid isPermaLink="false">mpcheck-4474-wq-1970577</guid>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51480</link>
+      <guid isPermaLink="false">mpcheck-4474-wq-1970578</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, if he or the Minister for Science, Innovation and Investment will meet The Cure CJD Campaign and the Director of the MRC Prion Unit to discuss the Unit&apos;s future funding. — Official answer: In 2022, under the previous Conservative Government, the Medical Research Council (MRC), part of UK Research and Innovation (UKRI), announced that it was changing the way it funds long-term investments, moving from Units to Centres of Research Excellence ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): CJD: Research</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51478</link>
-      <guid isPermaLink="false">mpcheck-4474-wq-1970576</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, whether his Department has received letters from The Cure CJD Campaign dated 2 October 2026 and 6 November 2026 on the future of the MRC Prion Unit; and when he plans to respond. — Official answer: In 2022, under the previous Conservative Government, the Medical Research Council (MRC), part of UK Research and Innovation (UKRI), announced that it was changing the way it funds long-term investments, moving from Units to Centres of Research Excellence ...</description>
-    </item>
-    <item>
-      <title>Written Question (Cabinet Office): UK Relations with EU</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50972</link>
-      <guid isPermaLink="false">mpcheck-4474-wq-1969650</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, whether policies on not joining the EU Customs Union, Single Market or Freedom of Movement (a) can be renegotiated but not changed and (b) cannot be renegotiated nor changed during this Parliament. — Official answer: The red lines for this Parliament remain in place. The Prime Minister has agreed that informal brainstorming will take place with the EU Commission on the future of the UK-EU relationship. The public will lead the way on our relationship with the EU.</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Public Health and Social Services: Finance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50965</link>
-      <guid isPermaLink="false">mpcheck-4474-wq-1969643</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, pursuant to the Answer of 16 September 2026 to Question 28983 on Council Tax: City of Westminster and Wandsworth, whether her Department has made an assessment of the potential impact of changes to — Official answer: The six local authorities mentioned receive a Public Health Grant to support the delivery of their public health functions. From 2024/25 to 2026/27, total Public Health Grant funding for local government has increased by 1.5% in real terms. The Government...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Local Government Finance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50964</link>
-      <guid isPermaLink="false">mpcheck-4474-wq-1969642</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, pursuant to the Answer of 16 September 2026 to Question 28983 on Council Tax: City of Westminster and Wandsworth, whether a Government assessment has been made of the impact on l — Official answer: This government inherited an outdated, unfair local government funding system. Cuts under the previous system impacted the most deprived communities hardest. Through the Fair Funding Review 2.0 last year, this government updated the relative needs formula...</description>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment his Department has made of the potential impact of the closure of the MRC Prion Unit on the UK&apos;s capacity to (a) handle and analyse human and animal prions and (b) — Official answer: Under the previous Conservative Government, the Medical Research Council (MRC) introduced a new approach to funding long-term research through Centres of Research Excellence (MRC CoRE). This followed a review of MRC Units and Centres, which identified opp...</description>
     </item>
     <item>
       <title>Register of Interests (Visits outside the UK) — Kevin Hollinrake</title>
@@ -146,44 +178,12 @@
       <description>International visit to Israel between 09 November 2026 and 13 November 2026 (Fact finding political delegation)</description>
     </item>
     <item>
-      <title>Written Question (Cabinet Office): Ministers: Official Residences</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48346</link>
-      <guid isPermaLink="false">mpcheck-4474-wq-1966758</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, with reference to the answer of 17 December 2025, to Question 95176, on Official Residences: Council Tax, if the Prime Minister will make it his policy to amend the Ministerial Code to require Ministers occupyin — Official answer: I refer the Hon. Member to the response of 17 December 2025 Question 95176. The High Value Council Tax Surcharge will be levied on property owners, not residents, and Ministers do not personally own the official residences they reside in.</description>
-    </item>
-    <item>
-      <title>Written Question (Church Commissioners): Church of England: Council Tax</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45726</link>
-      <guid isPermaLink="false">mpcheck-4474-wq-1962854</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Church Commissioners: To ask the hon. Member for Battersea, representing the Church Commissioners, what assessment the Church of England has made of the potential impact of the council tax surcharge on the financial viability of church vicarages and parsonages for Church clerg — Official answer: Following the announcement of the changes to the High Value Council Tax Surcharge policy by the Government in the Autumn Budget 2026 and publication of the supporting documentation, the National Church Institutions are in discussion with the Treasury to u...</description>
-    </item>
-    <item>
       <title>Register of Interests (Shareholdings) — Kevin Hollinrake</title>
       <link>https://members.parliament.uk/member/4474/registeredinterests</link>
       <guid isPermaLink="false">mpcheck-4474-interest-17141</guid>
       <pubDate>Mon, 05 Oct 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Shares in Myshot Ltd</description>
-    </item>
-    <item>
-      <title>Written Question (Cabinet Office): Angela Rayner</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-09-01/26066</link>
-      <guid isPermaLink="false">mpcheck-4474-wq-1936568</guid>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, with reference to the Answer of 29 April 2026 to Question 129180, on Angela Rayner, whether his Department plans to publish a tax return for the Secretary of State on gov.uk for the 2024-25 tax year. — Official answer: I refer the Hon Member to the response of 1 September 2026 to Question HL2136.</description>
-    </item>
-    <item>
-      <title>Written Question (Cabinet Office): Cabinet: Official Residences</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-09-01/26063</link>
-      <guid isPermaLink="false">mpcheck-4474-wq-1936559</guid>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, whether she has been allocated a Ministerial residence. — Official answer: I refer the Hon Member to the response of 11 December to Question 23146.</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Kevin Hollinrake</title>

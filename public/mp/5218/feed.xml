@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5218/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for David Smith (Labour, North Northumberland): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -98,6 +98,14 @@
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps her Department is taking to support people diagnosed with foetal alcohol syndrome as they move into adulthood in the North East. — Official answer: In the North East and all across England, we look to support people of all ages diagnosed with foetal alcohol syndrome, as set out in the answer provided on 28 October in response to Question 31103.</description>
     </item>
     <item>
+      <title>Written Question (Home Office): Immigration: Personal Income</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51528</link>
+      <guid isPermaLink="false">mpcheck-5218-wq-1970526</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, what assessment she has made of the potential merits of weighting the required salary for earned settlement depending on relative income and costs in different parts of the country. — Official answer: The Government believes settlement should recognise sustained contribution to the UK. Those seeking settlement will need to demonstrate a minimum level of economic contribution, while those making a greater contribution may qualify sooner.The Government r...</description>
+    </item>
+    <item>
       <title>Written Question (Department for Work and Pensions): Personal Independence Payment: Medical Examinations</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48956</link>
       <guid isPermaLink="false">mpcheck-5218-wq-1967400</guid>
@@ -144,14 +152,6 @@
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Education: To ask the Secretary of State for Education, what steps her Department is taking to review the impact of Plan 2 student loans on graduates who commenced undergraduate study between 2012 and 2023, particularly in relation to accruing interest, repayment th — Official answer: The department has long acknowledged that the student loan system we inherited is broken and unfair, and we are taking decisive action to improve it, including capping Plan 2 and 3 interest rates at 6% this academic year, increasing maximum maintenance lo...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Armed Forces</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43391</link>
-      <guid isPermaLink="false">mpcheck-5218-wq-1960261</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what steps he is taking to ensure that the armed forces are prepared for any attack on a NATO country. — Official answer: The UK’s commitment to NATO is unwavering. NATO is a defensive Alliance: we do not seek conflict, but we are clear that we will defend every inch of Allied territory. Our NATO-first approach puts the Alliance at the heart of how we organise, equip and tra...</description>
     </item>
     <item>
       <title>Written Question (Treasury): Defence: Finance</title>

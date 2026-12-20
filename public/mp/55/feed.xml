@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/55/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Sir Desmond Swayne (Conservative, New Forest West): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: Aye. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Foreign, Commonwealth and Development Office): South Sudan: Religious Freedom</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52638</link>
+      <guid isPermaLink="false">mpcheck-55-wq-1971783</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether he has made representations to the Government of South Sudan following reports that an Episcopal pastor in Yambio was sentenced to eight months’ imprisonment in Novem — Official answer: We are aware of the reported incident. The UK is committed to promoting and protecting freedom of religion or belief for all, including in South Sudan. We recognise the important role that faith communities play in promoting peace, reconciliation, social ...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
@@ -160,14 +168,6 @@
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what assessment he has made of the potential implications for his policies of the Open Doors World Watch List report on restrictions and societal pressure affecting Christian — Official answer: We have noted Open Doors&apos; World Watch List&apos;s concerns. The UK continues to champion Freedom of Religion or Belief (FoRB) for all. Last July, the UK&apos;s Special Envoy for Freedom of Religion or Belief, David Smith MP, set out the Government&apos;s new strategy on...</description>
-    </item>
-    <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Algeria: Religious Freedom</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-26/38036</link>
-      <guid isPermaLink="false">mpcheck-55-wq-1953248</guid>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, if he will make representations to the Government of Algeria regarding restrictions on Protestant churches, including barriers to registration and access to religious materia — Official answer: The British Embassy in Algiers routinely raises Freedom of Religion or Belief (FoRB) with the Algerian authorities and remains in regular contact with minority religious groups. It is our firm opinion that no one should live in fear because of what they d...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Sir Desmond Swayne</title>

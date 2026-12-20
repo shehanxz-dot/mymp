@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4787/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for James Wild (Conservative, North West Norfolk): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: Aye. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Visitor Levy: Economic Analysis</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53131</link>
+      <guid isPermaLink="false">mpcheck-4787-wq-1972562</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, with reference to HM Treasury&apos;s response on 12 November 2026 to Freedom of Information request FOI2026/20495, if she will publish the economic modelling and analysis held by her Department on the proposed overnight — Official answer: The Visitor Levy Bill will give local leaders a discretionary power to introduce a levy where they determine that it is right for their area. The impact will depend on decisions taken locally, including whether a levy is introduced, the rate, thresholds a...</description>
     </item>
     <item>
       <title>Written Question (Home Office): Abduction: Children</title>
@@ -136,14 +144,6 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what assessment he has made of the potential impact of the proscription of the Houthis under the Terrorism Act 2000 on the provision of humanitarian assistance in Yemen. — Official answer: We condemn Houthi attacks and escalation within Yemen and against the Kingdom of Saudi Arabia (KSA).I remain in close consultation with Gulf partners the Government of Yemen and the KSA on the response to Houthi attacks against international shipping and ...</description>
-    </item>
-    <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Houthis: Arms Trade</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47901</link>
-      <guid isPermaLink="false">mpcheck-4787-wq-1966069</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what steps he is taking to disrupt financial support for the Houthis and the networks through which the group obtains drone and missile components. — Official answer: We condemn Houthi attacks and escalation within Yemen and against the Kingdom of Saudi Arabia (KSA).I remain in close consultation with Gulf partners the Government of Yemen and the KSA on the response to Houthi attacks against international shipping and ...</description>
     </item>
     <item>
       <title>Written Question (Department for Digital, Culture, Media and Sport): Social Media: Children</title>

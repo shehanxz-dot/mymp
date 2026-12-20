@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4716/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Ruth Jones (Labour, Newport West and Islwyn): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,14 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Home Office): Cats: Theft</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52627</link>
+      <guid isPermaLink="false">mpcheck-4716-wq-1971874</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, with reference to The Pet Theft and Abduction Report 2026 published by Keele University in October 2026, what discussions her Department has had with a) the Department for Environment, Food and Rural — Official answer: The Pet Abduction Act 2024 came into force on 24 August 2024, introducing specific criminal offences for the abduction of cats and dogs in England and Northern Ireland. These offences recognise the impact of pet abduction on both animals and their owners....</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-4716-vote-2530</guid>
@@ -90,6 +98,22 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Livestock: Animal Welfare</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51828</link>
+      <guid isPermaLink="false">mpcheck-4716-wq-1971131</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what steps is she taking to strengthen the enforcement of farmed animal welfare legislation. — Official answer: The Government is strengthening farmed animal welfare enforcement by working with local authorities and enforcement agencies to improve the consistent and effective use of existing powers, reviewing enforcement tools and improving guidance. We are also co...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Pets: Imports</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52024</link>
+      <guid isPermaLink="false">mpcheck-4716-wq-1971024</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, following the announcement of the EU SPS Agreement and planned exemptions to the Import of Dogs, Cats and Ferrets Act, what steps her Department are taking to a) identify and b) tackle — Official answer: Defra will carefully monitor use of these exemptions and continue work with stakeholders as we develop the relevant secondary legislation to deliver these measures. As part of this, the department will work closely with enforcement bodies to develop guida...</description>
+    </item>
+    <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Pets: Smuggling</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52022</link>
       <guid isPermaLink="false">mpcheck-4716-wq-1971022</guid>
@@ -98,12 +122,36 @@
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether her a) department and b) relevant parties have considered how exemptions under the Import of Dogs, Cats and Ferrets Act 2025 may potentially impact on illegal a) puppy and b) p — Official answer: Defra remains committed to implementing measures to end puppy smuggling. Alignment with EU rules means that we will tighten our pet travel rules and close loopholes that can be exploited by unscrupulous traders similar to the measures planned under the Ac...</description>
     </item>
     <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Pets: Imports</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52020</link>
+      <guid isPermaLink="false">mpcheck-4716-wq-1971020</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, with reference to the announcement of the EU SPS Agreement and planned exemptions to the Import of Dogs, Cats and Ferrets Act 2025 for genuine pet owners, (a) what constitutes the defi — Official answer: Defra will carefully monitor use of these exemptions and continue work with stakeholders as we develop the relevant secondary legislation to deliver these measures. As part of this, the department will work closely with enforcement bodies to develop guida...</description>
+    </item>
+    <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Pets: Smuggling</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52019</link>
       <guid isPermaLink="false">mpcheck-4716-wq-1971019</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what discussions her department has had on the potential impact of planned exemptions under the Import of Dogs, Cats and Ferrets Act 2025 on the effectiveness of puppy and pet smugglin — Official answer: Defra remains committed to implementing measures to end puppy smuggling. Alignment with EU rules means that we will tighten our pet travel rules and close loopholes that can be exploited by unscrupulous traders similar to the measures planned under the Ac...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Animal Welfare (Import of Dogs, Cats and Ferrets) Act 2025</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52018</link>
+      <guid isPermaLink="false">mpcheck-4716-wq-1971018</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, which organisations and stakeholders her department consulted on the impacts of exemptions under the Import of Dogs, Cats and Ferrets Act 2025. — Official answer: Defra has always been clear that measures delivered under powers in the Animal Welfare (Import of Dogs, Cats and Ferrets) Act 2025 may be subject to appropriate exemptions. The previous Government formally consulted on the proposed bans and appropriate ex...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Animal Welfare (Import of Dogs, Cats and Ferrets) Act 2025</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52017</link>
+      <guid isPermaLink="false">mpcheck-4716-wq-1971017</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, following the announcement of the EU SPS Agreement, what evidence her Department has considered on allowing exemptions under the Import of Dogs, Cats and Ferrets Act 2025. — Official answer: Defra has always been clear that measures delivered under powers in the Animal Welfare (Import of Dogs, Cats and Ferrets) Act 2025 may be subject to appropriate exemptions. The previous Government formally consulted on the proposed bans and appropriate ex...</description>
     </item>
     <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Dogs: Smuggling</title>
@@ -120,54 +168,6 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, following the announcement of the EU SPS Agreement, what assessment her Department has made of the potential risks of allowing exemptions to future regulations introduced under the Imp — Official answer: Defra remains committed to implementing measures to end puppy smuggling. Alignment with EU rules means that we will tighten our pet travel rules and close loopholes that can be exploited by unscrupulous traders similar to the measures planned under the Ac...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Poultry Meat: Labelling</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50201</link>
-      <guid isPermaLink="false">mpcheck-4716-wq-1968816</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment she has made of the potential (a) merits of mandatory method of production labelling for chicken products and (b) impact of that labelling on transparency regarding ani — Official answer: I refer the hon. Member to the reply given to the hon. Member for Dunstable and Leighton Buzzard, Alex Mayer, on 22 October 2026, PQ UIN 35802.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Work and Pensions): Universal Credit: Wales</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48952</link>
-      <guid isPermaLink="false">mpcheck-4716-wq-1967396</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, pursuant to the Answer of 1 Dec 2026 to Question 46033, if he will provide a timeline for the competition of the referenced discussions with the Welsh Government on the Cynnal pilot. — Official answer: This Government is committed to reducing child poverty and improving the life chances of children across the United Kingdom. One year on from publication of the Child Poverty Strategy, we have already made significant progress. Statistics published last m...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Cats: Animal Breeding</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48992</link>
-      <guid isPermaLink="false">mpcheck-4716-wq-1967355</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the Answer of 1 December 2026 to Question HL5219, when her Department intends to consult on further measures to regulate cat breeding, beyond those already agreed to under — Official answer: Defra is planning to publish the consultation on dog and cat breeding and sales in early 2027. It will seek views on how the new requirements will work in practice, including areas where we propose to go further than EU requirements to meet our animal wel...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Pets: Advertising</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/49000</link>
-      <guid isPermaLink="false">mpcheck-4716-wq-1967321</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, if she will engage with the Pet Advertising Advisory Group on the concerns and recommendations set out in its State of Pet Advertising in the UK Report. — Official answer: This Government thanks the Pet Advertising Advisory Group for their report. Pet sales are currently regulated under the Animal Welfare (Licensing of Activities Involving Animals) (England) Regulations 2018. Government guidance encourages prospective owner...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Pets: Sales</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48997</link>
-      <guid isPermaLink="false">mpcheck-4716-wq-1967315</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, if she will take steps with the Pet Advertising Advisory Group (PAAG) to make compliance with the PAAG&apos;s Advertising Standards a legal requirement. — Official answer: Pet sales are currently regulated under the Animal Welfare (Licensing of Activities Involving Animals) (England) Regulations 2018. Defra endorses the Pet Advertising Advisory Group (PAAG), which has been engaging with online marketplaces in the UK to help...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Semiconductors</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48317</link>
-      <guid isPermaLink="false">mpcheck-4716-wq-1966729</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment his Department has made of potential barriers facing scale-ups in the semiconductor industry, especially when developing new products at a pre-profit stage; and how — Official answer: The Government engages regularly with semiconductor companies, investors and industry bodies to understand scale-up barriers, including access to finance, skills and prototyping facilities. International competitors are investing heavily; we are helping U...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Ruth Jones</title>

@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5350/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Ben Maguire (Liberal Democrat, North Cornwall): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,6 +90,62 @@
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Department for Work and Pensions): Work Capability Assessment: Neurological Diseases</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52325</link>
+      <guid isPermaLink="false">mpcheck-5350-wq-1971312</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, how many claimants whose primary condition is recorded as a disease of the nervous system have been waiting (a) more than six months and (b) more than 12 months for a Work Capability Assessment outcome. — Official answer: The information requested is not held in the format required. Information on claimants&apos; primary health conditions is not recorded in the Universal Credit Health data. It is therefore not possible to provide the requested breakdown by health condition and ...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Work and Pensions): Work Capability Assessment: Neurological Diseases</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52324</link>
+      <guid isPermaLink="false">mpcheck-5350-wq-1971311</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what the average time taken was from referral for a Work Capability Assessment to the assessment outcome for claimants whose primary condition is recorded as a disease of the nervous system, in the late — Official answer: The information requested is not held in the format required. Information on claimants&apos; primary health conditions is not recorded in the Universal Credit Health data. It is therefore not possible to provide the requested breakdown by health condition and ...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Work and Pensions): Work Capability Assessment: Neurological Diseases</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52323</link>
+      <guid isPermaLink="false">mpcheck-5350-wq-1971310</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, how many healthcare professionals carrying out Work Capability Assessments have received specialist training in neurological conditions. — Official answer: All health professionals (HPs) undertaking Work Capability Assessments (WCA) are registered HPs who receive comprehensive training in disability analysis. Their focus is on understanding the functional impact of a claimant’s condition, rather than its cli...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Work and Pensions): Work Capability Assessment: Neurological Diseases</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52326</link>
+      <guid isPermaLink="false">mpcheck-5350-wq-1971252</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, if his Department will make an assessment of the adequacy of the Work Capability Assessment process for claimants with neurological conditions. — Official answer: The Department for Work and Pensions (DWP) is committed to ensuring that the Work Capability Assessment (WCA) process is fair, accessible and supportive for all claimants, including those with neurological conditions.All health professionals (HPs) underta...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Energy Bills Rebate</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51138</link>
+      <guid isPermaLink="false">mpcheck-5350-wq-1970350</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what estimate she has made of the number of households in (a) Cornwall and (b) England who are supplied with electricity through a landlord&apos;s account and are unable to qualify for certain ene — Official answer: Estimates from previous schemes were that around 1% of GB households were tenants who paid for energy through their landlord&apos;s supply. Supplier-led support, including the Warm Home Discount, may not reach residents without their own domestic electricity a...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Energy Bills Rebate</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51137</link>
+      <guid isPermaLink="false">mpcheck-5350-wq-1970349</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what assessment she has made of the adequacy of support available to tenants whose electricity is supplied through a landlord&apos;s electricity account rather than a direct domestic electricity c — Official answer: Estimates from previous schemes were that around 1% of GB households were tenants who paid for energy through their landlord&apos;s supply. Supplier-led support, including the Warm Home Discount, may not reach residents without their own domestic electricity a...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Warm Home Discount Scheme</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51136</link>
+      <guid isPermaLink="false">mpcheck-5350-wq-1970348</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, whether she plans to review the Warm Home Discount scheme to ensure that disabled adults in receipt of Universal Credit and Personal Independence Payment who live with relatives and are not t — Official answer: The Warm Home Discount (WHD) helps meet the Government&apos;s statutory duties to address fuel poverty. The WHD relies primarily on means-tested benefits as the most consistent indicator of fuel poverty risk. The requirement to establish a connection between t...</description>
+    </item>
+    <item>
       <title>Written Question (Department for Work and Pensions): Access to Work Programme</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50693</link>
       <guid isPermaLink="false">mpcheck-5350-wq-1969475</guid>
@@ -112,62 +168,6 @@
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what steps her Department is taking to ensure that households supplied by metered LPG receive the same protections on standing charges as households on mains gas. — Official answer: Liquefied petroleum gas (LPG) is supplied through a separate off-grid market and is not regulated by Ofgem in the same way as domestic mains gas and electricity. Charges associated with LPG supply, including tank rental or maintenance charges, are distinc...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Dental Services: Cornwall</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41655</link>
-      <guid isPermaLink="false">mpcheck-5350-wq-1958037</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, if she will take steps to ensure that regionally allocated NHS dental funding not spent through NHS contracts is retained in Cornwall and used to improve dental access, for example through social e — Official answer: There is no national dental waiting list. Patients in England are not registered with a National Health Service dental practice, although many NHS dental practices do tend to see patients regularly. There is no geographical restriction on which practice a...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Dental Services: Cornwall</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41654</link>
-      <guid isPermaLink="false">mpcheck-5350-wq-1958036</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps her Department is taking to inform patients in Cornwall that the NHS dental waiting list is no longer regularly reviewed. — Official answer: There is no national dental waiting list. Patients in England are not registered with a National Health Service dental practice, although many NHS dental practices do tend to see patients regularly. There is no geographical restriction on which practice a...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Work and Pensions): Employment Schemes: Graduates</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41587</link>
-      <guid isPermaLink="false">mpcheck-5350-wq-1957969</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what support is available to help unemployed graduates gain relevant workplace experience where employers require previous professional experience for entry-level positions. — Official answer: DWP supports unemployed graduates through a range of employment and skills programmes, including work experience opportunities, Sector-based Work Academy Programmes (SWAPs), tailored job search support and employer engagement activity delivered through Jo...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Work and Pensions): Employment Schemes: Graduates</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41586</link>
-      <guid isPermaLink="false">mpcheck-5350-wq-1957968</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what employment support is available to unemployed graduates who have been seeking work for more than 12 months. — Official answer: The Government welcomed the Milburn Review and agreed with its central diagnosis that the current system is not delivering for the young person. The Government will now consider the report and its recommendations carefully, alongside Timm’s review, and wi...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Graduates: Employment</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41585</link>
-      <guid isPermaLink="false">mpcheck-5350-wq-1957967</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what assessment she has made of the impact of graduate employment opportunities in rural and coastal communities on the ability of those areas to retain skilled young people. — Official answer: The department does not hold data on graduate employment opportunities in rural and coastal communities or on how this links to the retention of graduates in these areas. However, data on graduate movement more generally is available under ’explore and do...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Environment Protection: Employment</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41584</link>
-      <guid isPermaLink="false">mpcheck-5350-wq-1957966</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what steps the Government is taking to improve access to entry-level employment opportunities in marine conservation, fisheries and environmental management. — Official answer: On fisheries careers, Defra has published the UK Seafood Careers Project, co-designed with industry, which outlines the steps industry can take to develop a sustainable and resilient workforce that is attractive to new entrants. The Department is also con...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Great Western Railway: WiFi</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-30/39648</link>
-      <guid isPermaLink="false">mpcheck-5350-wq-1955196</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, whether funding has been secured for a rollout of Train Wi-Fi across the Great Western Railway intercity fleet. — Official answer: The Government is grateful to Peninsula Transport for supporting the successful trial of high-speed Wi-Fi on a Great Western Railway train. Building on this work, we plan to improve on-train Wi-Fi across mainline services, including Great Western Railway....</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Ben Maguire</title>

@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4923/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Kim Leadbeater (Labour, Spen Valley): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,6 +90,22 @@
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Department for Transport): Cycling: Training</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52197</link>
+      <guid isPermaLink="false">mpcheck-4923-wq-1971384</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, pursuant to the Answer of 5 November 2026 to Question 38890, what steps her Department is taking to ensure that funding for accredited cycle training for children and adults is protected as local transport fund — Official answer: The Government recognises the importance of cycle training in achieving targets set out in the third Cycling and Walking Investment Strategy, and the role it plays in both unlocking trips by cycle and improving road safety. Active Travel England has award...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Cycling: Training</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52196</link>
+      <guid isPermaLink="false">mpcheck-4923-wq-1971383</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, pursuant to the Answer of 3 November 2026 to Question 38889, if her Department will include the number of children completing cycle training among the Safety Performance Indicators used to monitor progress towa — Official answer: The Department gave careful consideration to the safety performance indicators (SPIs) which were included in the Road Safety Strategy. This included a thorough review of available data and its robustness, together with input from a panel of experts, both ...</description>
+    </item>
+    <item>
       <title>Written Question (Department for Work and Pensions): Bereavement Support Payment</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44132</link>
       <guid isPermaLink="false">mpcheck-4923-wq-1961073</guid>
@@ -154,28 +170,12 @@
       <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what steps his Department has taken to advance the mutual recognition of veterinary licenses with the EU. — Official answer: The Government remains committed to improving recognition of professional qualifications with the EU, including for vets. The UK’s veterinary regulator, the Royal College of Veterinary Surgeons (RCVS), is responsible for recognising overseas qualification...</description>
     </item>
     <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Agriculture: UK Trade with EU</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-19/35953</link>
-      <guid isPermaLink="false">mpcheck-4923-wq-1950482</guid>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what recent progress her Department has made on a sanitary and phytosanitary agreement with the European Union. — Official answer: Negotiations with the European Union on a sanitary and phytosanitary agreement are at an advanced stage. This Government remains committed to concluding the agreement ahead of the next UK-EU Summit on 20 November.</description>
-    </item>
-    <item>
       <title>Written Question (Department of Health and Social Care): Mental Health Services: Consent to Medical Treatment</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-19/35766</link>
       <guid isPermaLink="false">mpcheck-4923-wq-1950295</guid>
       <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps her Department are taking to improve safeguarding surrounding people with complex mental health conditions who refuse treatment. — Official answer: Later this year, the Government will publish its new Mental Health Strategy, setting out our plans to transform mental health care into a system that responds earlier, reduces waiting times for support, intervenes earlier, and supports people to stay acti...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Mental Health Services: Reform</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-19/35765</link>
-      <guid isPermaLink="false">mpcheck-4923-wq-1950294</guid>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps her Department is taking to reform the delivery of mental health care. — Official answer: Later this year, the Government will publish its new Mental Health Strategy, setting out our plans to transform mental health care into a system that responds earlier, reduces waiting times for support, intervenes earlier, and supports people to stay acti...</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Kim Leadbeater</title>

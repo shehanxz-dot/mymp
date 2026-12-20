@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4776/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Munira Wilson (Liberal Democrat, Twickenham): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,20 +90,36 @@
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Department for Education): Students: Housing</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51445</link>
+      <guid isPermaLink="false">mpcheck-4776-wq-1970543</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, what information her Department holds the number of student accommodation providers in the UK. — Official answer: There are three main types of student accommodation in England: university owned halls of residence, purpose-built student accommodation and private rentals.The university sector is autonomous but the department expects providers to consider the supply an...</description>
+    </item>
+    <item>
+      <title>Written Question (Foreign, Commonwealth and Development Office): Gaza: Humanitarian Aid</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51498</link>
+      <guid isPermaLink="false">mpcheck-4776-wq-1970496</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether he has made an assessment of the actions of the current and former heads of the Coordinator of Government Activities in the Territories against the designation criter — Official answer: I refer the Honorable Member to the answer provided to the question 47765 on 8 December.</description>
+    </item>
+    <item>
+      <title>Written Question (Foreign, Commonwealth and Development Office): Gaza: Humanitarian Aid</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51494</link>
+      <guid isPermaLink="false">mpcheck-4776-wq-1970492</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what recent discussions he has had with (a) the Coordination of Government Activities in the Territories (COGAT) and (b) United Nations Relief and Works Agency for Palestine — Official answer: The UK regularly raises humanitarian access and the need for winter preparedness with the Israeli authorities at all levels, including Coordination of Government Activities in the Territories (COGAT). On 30 November, the Foreign Secretary met United Natio...</description>
+    </item>
+    <item>
       <title>Written Question (Foreign, Commonwealth and Development Office): Afghanistan: Women</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50839</link>
       <guid isPermaLink="false">mpcheck-4776-wq-1969817</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what diplomatic and humanitarian steps he is taking to protect Afghan women&apos;s access to safe healthcare and counter systemic erasure. — Official answer: The UK condemns the Taliban&apos;s systematic restrictions on Afghan women&apos;s rights, including the ban on female medical education and training. We continue to press the Taliban to reverse these restrictions and protect women&apos;s access to healthcare.We are comm...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Brain: Tumours</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50893</link>
-      <guid isPermaLink="false">mpcheck-4776-wq-1969771</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether the NIHR Brain Tumour Research Consortium has made an assessment of the potential merits of making sonodynamic therapy a priority for brain cancer research. — Official answer: The National Institute for Health and Care Research (NIHR) Brain Tumour Research Consortium has been developed to deliver pioneering new clinical trials to test medicines and novel radiotherapy approaches, immunotherapies, and novel gene therapies. More i...</description>
     </item>
     <item>
       <title>Written Question (Attorney General&apos;s Office): Sexual Offences: Mental Health Services</title>
@@ -152,22 +168,6 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, if his Department will support the formal recognition of gender apartheid as a crime under international law. — Official answer: The UK Government acknowledges calls for gender apartheid to be formally recognised as a crime under international law, including through the proposed Crimes Against Humanity Convention. We are engaging with civil society and international partners to und...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Brain: Tumours</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50895</link>
-      <guid isPermaLink="false">mpcheck-4776-wq-1969673</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether the National Institute for Health and Care Research is funding research into sensitising agents for sonodynamic therapy in lower-grade gliomas. — Official answer: The National Institute for Health and Care Research (NIHR) Brain Tumour Research Consortium has been developed to deliver pioneering new clinical trials to test medicines and novel radiotherapy approaches, immunotherapies, and novel gene therapies. More i...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Glioblastoma: Clinical Trials</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50894</link>
-      <guid isPermaLink="false">mpcheck-4776-wq-1969672</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether (a) her Department and (b) the National Institute for Health and Care Research has held discussions with sponsors of international randomised clinical trials of sonodynamic therapy for glio — Official answer: The National Institute for Health and Care Research (NIHR) Brain Tumour Research Consortium has been developed to deliver pioneering new clinical trials to test medicines and novel radiotherapy approaches, immunotherapies, and novel gene therapies. More i...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Munira Wilson</title>

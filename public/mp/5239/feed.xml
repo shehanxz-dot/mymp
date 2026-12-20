@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5239/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Sarah Gibson (Liberal Democrat, Chippenham): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:34:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:57:47 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,6 +90,14 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Research: Closures</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51488</link>
+      <guid isPermaLink="false">mpcheck-5239-wq-1970586</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, to what extent has the Government assessed the potential impact of the closure of the National Prion Unit at UCL or related MRC Units on British public health. — Official answer: The Medical Research Council (MRC) announced in 2022 that it would move from funding long-term research through Units to a new model of Centres of Research Excellence (MRC CoRE). The Prion Unit’s current funding will end in March 2028, as a result of thes...</description>
+    </item>
+    <item>
       <title>Written Question (Department of Health and Social Care): CJD: Research</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51487</link>
       <guid isPermaLink="false">mpcheck-5239-wq-1970585</guid>
@@ -122,52 +130,44 @@
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what discussions her Department has had with UK Research and Innovation on the future of the MRC Prion Unit at UCL. — Official answer: We recognise the crucial and pioneering work that the Medical Research Council’s Prion Unit at University College London and the National Creutzfeldt-Jakob Disease (CJD) Research and Surveillance Unit in Edinburgh have done for many years to research the ...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): CJD: Research</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51483</link>
-      <guid isPermaLink="false">mpcheck-5239-wq-1970581</guid>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Research: Finance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51496</link>
+      <guid isPermaLink="false">mpcheck-5239-wq-1970494</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment she has made of the UK’s prion research capabilities. — Official answer: We recognise the crucial and pioneering work that the Medical Research Council’s Prion Unit at University College London and the National Creutzfeldt-Jakob Disease (CJD) Research and Surveillance Unit in Edinburgh have done for many years to research the ...</description>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what the criteria are that MRC Units must meet to be considered “special cases” or ones of significance to “global resilience”. — Official answer: Under the previous Conservative Government, the Medical Research Council (MRC) introduced a new approach to funding long-term research through Centres of Research Excellence (MRC CoRE). This followed a review of MRC Units and Centres, which identified opp...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): CJD: Research</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51482</link>
-      <guid isPermaLink="false">mpcheck-5239-wq-1970580</guid>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): University College London: Research</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51495</link>
+      <guid isPermaLink="false">mpcheck-5239-wq-1970493</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether her Department has made an assessment of levels of funding for the National Prion Clinic on its ability to provide services. — Official answer: We recognise the crucial and pioneering work that the Medical Research Council’s Prion Unit at University College London and the National Creutzfeldt-Jakob Disease (CJD) Research and Surveillance Unit in Edinburgh have done for many years to research the ...</description>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, whether an analysis has been made of the cost to the public purse of keeping the MRC Prion Unit open. — Official answer: The Medical Research Council (MRC) announced in 2022 that it would move from funding long-term research through Units to a new model of Centres of Research Excellence (MRC CoRE). The Prion Unit’s current funding will end in March 2028, as a result of thes...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Dental Services</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45733</link>
-      <guid isPermaLink="false">mpcheck-5239-wq-1962861</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): University College London: Research</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51493</link>
+      <guid isPermaLink="false">mpcheck-5239-wq-1970491</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what her planned timetable is for the (a) publication of consultation proposals, (b) commencement of consultation and (c) implementation of any resulting reforms for the proposed consultation on NH — Official answer: I refer the Hon. Member to the answers given on (a) 23 November in response to Question 44517 for information related to dental contract reform, (b) 24 November in response to Question 43501 for information related to dental access in rural areas, and (c)...</description>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment has been made of the potential impact of the closure of the MRC Prion Unit on the UK&apos;s prion disease surveillance capability. — Official answer: Under the previous Conservative Government, the Medical Research Council (MRC) introduced a new approach to funding long-term research through Centres of Research Excellence (MRC CoRE). This followed a review of MRC Units and Centres, which identified opp...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Dental Health: Preventive Medicine</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45729</link>
-      <guid isPermaLink="false">mpcheck-5239-wq-1962857</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Research: Finance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51492</link>
+      <guid isPermaLink="false">mpcheck-5239-wq-1970490</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether her Department has made an assessment of the potential merits of including preventative oral health measures as a contractual performance indicator within a reformed NHS dental contract. — Official answer: I refer the Hon. Member to the answers given on (a) 23 November in response to Question 44517 for information related to dental contract reform, (b) 24 November in response to Question 43501 for information related to dental access in rural areas, and (c)...</description>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what consideration his Department has given to the potential merits of treating nationally unique research infrastructure, such as the MRC Prion Unit, as a protected case outside s — Official answer: Under the previous Conservative Government, the Medical Research Council (MRC) introduced a new approach to funding long-term research through Centres of Research Excellence (MRC CoRE). This followed a review of MRC Units and Centres, which identified opp...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Dental Services</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45728</link>
-      <guid isPermaLink="false">mpcheck-5239-wq-1962856</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): University College London: Research</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51490</link>
+      <guid isPermaLink="false">mpcheck-5239-wq-1970488</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether her Department has made an assessment of the potential merits of specific contractual measures to improve NHS dental access in (a) Wiltshire and (b) other areas with low levels of NHS denta — Official answer: I refer the Hon. Member to the answers given on (a) 23 November in response to Question 44517 for information related to dental contract reform, (b) 24 November in response to Question 43501 for information related to dental access in rural areas, and (c)...</description>
-    </item>
-    <item>
-      <title>Written Question (Attorney General&apos;s Office): Knives: Crime</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-11/42489</link>
-      <guid isPermaLink="false">mpcheck-5239-wq-1959011</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Attorney General&apos;s Office: To ask the Attorney General, whether the Crown Prosecution Service records information on occasions where evidence exists to support a charge of possession of a bladed article but no such charge is brought alongside a prosecution for a more serious offenc — Official answer: The CPS records information about offences which are charged and reach a hearing. However, its case management data does not identify other charges which may have been supported by the evidence but were not selected.Prosecutors are required to consider al...</description>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment his Department has made of the adequacy of the future funding of the MRC Prion Unit at UCL. — Official answer: The Medical Research Council (MRC) announced in 2022 that it would move from funding long-term research through Units to a new model of Centres of Research Excellence (MRC CoRE). The Prion Unit’s current funding will end in March 2028, as a result of thes...</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Sarah Gibson</title>

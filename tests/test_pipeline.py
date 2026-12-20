@@ -760,6 +760,36 @@ class PrerenderMethodologyAndSitemapV25Tests(unittest.TestCase):
         mp_4597_html = (self.public_dir / "mp" / "4597" / "index.html").read_text(encoding="utf-8")
         self.assertIn("Net paid after recorded repayments &amp; amendments in IPSA CSVs", mp_4597_html)
 
+    def test_v210_yoy_baseline_and_setup_spend_context(self) -> None:
+        mps = json.loads((self.public_dir / "data" / "mps.json").read_text(encoding="utf-8"))["mps"]
+        by_id = {int(m["member_id"]): m for m in mps}
+
+        # 2024 intake MP (#5142) vs returning incumbent (#4597)
+        m5142 = by_id[5142]
+        self.assertTrue(m5142["edge_cases"]["is_2024_intake"])
+        self.assertFalse(m5142["expenses"]["yoy_trend_2024_25_to_2025_26"]["is_full_year_baseline"])
+
+        m4597 = by_id[4597]
+        self.assertFalse(m4597["edge_cases"]["is_2024_intake"])
+        self.assertTrue(m4597["expenses"]["yoy_trend_2024_25_to_2025_26"]["is_full_year_baseline"])
+
+        for m in mps:
+            for y in m["expenses"]["multi_year"]:
+                self.assertIn("setup_spend_gbp", y)
+
+        mp_5142_html = (self.public_dir / "mp" / "5142" / "index.html").read_text(encoding="utf-8")
+        self.assertIn("trend-svg", mp_5142_html)
+        self.assertIn("Partial baseline year (elected Jul 2024)", mp_5142_html)
+        self.assertIn("2024 Intake Setup vs. Ongoing Operational Spend", mp_5142_html)
+        self.assertIn("2024 intake (first term)", mp_5142_html)
+        self.assertNotIn("2024-25 → 2025-26:", mp_5142_html)
+
+        mp_4597_html = (self.public_dir / "mp" / "4597" / "index.html").read_text(encoding="utf-8")
+        self.assertIn("trend-svg", mp_4597_html)
+        self.assertIn("2024-25 → 2025-26:", mp_4597_html)
+
+        self.assertIn("Multi-year trends &amp; 2024 intake setup context", self.methodology_html)
+
     def test_methodology_reconciliation_matches_json(self) -> None:
         meth_doc = json.loads((self.public_dir / "data" / "methodology.json").read_text(encoding="utf-8"))
         by_year = (meth_doc.get("reconciliation_against_ipsa_total_spend") or {}).get("by_year") or {}

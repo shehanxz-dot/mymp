@@ -1,7 +1,7 @@
 {
-  "last_checked_at": "2026-12-20T09:49:44.981987+00:00",
-  "last_changed_at": "2026-12-20T09:49:44.981987+00:00",
-  "overall_hash": "149eeeec6c8024a0214ea5f35970391398959c7990b0d11a9cf7c8b2ef4c3e64",
+  "last_checked_at": "2026-12-21T11:22:49.259328+00:00",
+  "last_changed_at": "2026-12-21T11:22:49.259328+00:00",
+  "overall_hash": "853355fb617ff15c09d13ef3eb6d9096d6b9ce1162d0cd1ba098da635c9fb9a0",
   "markers": {
     "ipsa": {
       "2023-24:individual": {
@@ -64,9 +64,9 @@
     },
     "written_questions": {
       "total_results": 61449,
-      "top_id": 1973407,
-      "top_date_tabled": "2026-12-10",
-      "top_date_answered": "2026-12-20"
+      "top_id": 1971594,
+      "top_date_tabled": "2026-12-14",
+      "top_date_answered": "2026-12-21"
     },
     "committees": {
       "total_results": 156,
@@ -77,6 +77,6 @@
       "top_id": 172,
       "top_membership_start": "1987-06-11"
     },
-    "weekly_contact_bucket": ""
+    "weekly_contact_bucket": "2026-W52"
   }
 }

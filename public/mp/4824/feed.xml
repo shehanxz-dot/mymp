@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4824/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Kim Johnson (Labour, Liverpool Riverside): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,22 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Women and Equalities): Women: Ethnic Groups</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53369</link>
+      <guid isPermaLink="false">mpcheck-4824-wq-1972300</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, whether she has considered the potential merits of establishing a national commission on the experiences and outcomes of Black women and girls in the UK. — Official answer: The government utilises the best data and evidence available to understand the experiences of the public, ensuring a focus on matters directly impacting communities. However, we recognise that statistics offer only partial insight, making it essential to ...</description>
+    </item>
+    <item>
+      <title>Written Question (Women and Equalities): Women: Ethnic Groups</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53367</link>
+      <guid isPermaLink="false">mpcheck-4824-wq-1972298</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, what assessment she has made of the adequacy of official data on the experiences of Black women and girls that is broken down by both ethnicity and sex; and what steps she is taking to improve the collection o — Official answer: The government utilises the best data and evidence available to understand the experiences of the public, ensuring a focus on matters directly impacting communities. However, we recognise that statistics offer only partial insight, making it essential to ...</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-4824-vote-2530</guid>
@@ -122,44 +138,12 @@
       <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, whether her Department has made an estimate of the cost of implementing and resourcing the Women&apos;s Rough Sleeping Census across all local authority areas in England. — Official answer: The government recognises that women sleeping rough can be less visible through traditional outreach practices or seen bedding down at night. We therefore encourage all local authorities to take part in the Women’s Rough Sleeping Census. To support local ...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Justice): Prisoners&apos; Release</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48800</link>
-      <guid isPermaLink="false">mpcheck-4824-wq-1967543</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Women and Equalities): Women: Ethnic Groups</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47680</link>
+      <guid isPermaLink="false">mpcheck-4824-wq-1965697</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, how many and what proportion of Parole Board recommendations on releasing (a) prisoners serving an Imprisonment for Public Protection sentence and (b) other prisoners were rejected by the Government in each of th — Official answer: The Secretary of State may not lawfully reject a decision by the independent Parole Board to release a prisoner serving a sentence of imprisonment for public protection (IPP) or other parole-eligible sentence. However, in accordance with the Parole Board ...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Justice): Prisons: Fires</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48361</link>
-      <guid isPermaLink="false">mpcheck-4824-wq-1966676</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, whether the national prison fire reporting system records the type and manufacturer of vaping devices involved in fires; and whether it distinguishes between fires caused by deliberate misuse, battery failure and — Official answer: There were seven fires involving lithium-ion batteries across the public and private prison estate in 2023-24, four in 2024-25 and none in 2025-26. No lithium-ion battery fires involved vaping devices in any of those years. The safety features of the Safe...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Justice): Prisons: Electronic Cigarettes</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48360</link>
-      <guid isPermaLink="false">mpcheck-4824-wq-1966675</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, whether his Department has shared findings from the Safer Vape Pen Initiative with the Department of Health and Social Care. — Official answer: There were seven fires involving lithium-ion batteries across the public and private prison estate in 2023-24, four in 2024-25 and none in 2025-26. No lithium-ion battery fires involved vaping devices in any of those years. The safety features of the Safe...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Justice): Prisons: Fire Prevention</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48359</link>
-      <guid isPermaLink="false">mpcheck-4824-wq-1966674</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, whether he has made an assessment of the contribution of the design and safety features of the Safer Vape Pen on the level of vape-related fires in prisons; and whether those features are intended to help reduce — Official answer: There were seven fires involving lithium-ion batteries across the public and private prison estate in 2023-24, four in 2024-25 and none in 2025-26. No lithium-ion battery fires involved vaping devices in any of those years. The safety features of the Safe...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Justice): Prisons: Fires</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48358</link>
-      <guid isPermaLink="false">mpcheck-4824-wq-1966673</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, how many fires in prisons were recorded as involving lithium-ion batteries in each of the last three financial years; and how many of those fires involved vaping devices. — Official answer: There were seven fires involving lithium-ion batteries across the public and private prison estate in 2023-24, four in 2024-25 and none in 2025-26. No lithium-ion battery fires involved vaping devices in any of those years. The safety features of the Safe...</description>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, if she will meet community organisations carrying out research into the lives of Black women and girls, including the National Survey of Black Women and Girls in the UK. — Official answer: The government utilises the best data and evidence available to understand the experiences of the public, ensuring a focus on matters directly impacting communities. However, we recognise that statistics offer only partial insight, making it essential to ...</description>
     </item>
     <item>
       <title>Written Question (Women and Equalities): Equal Pay: Ethnic Groups</title>
@@ -168,6 +152,22 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Women and Equalities: To ask the Minister for Women and Equalities, what steps she is taking to ensure that planned ethnicity pay gap reporting will show outcomes for Black women specifically, as well as for ethnic groups and sexes separately. — Official answer: The government is committed to breaking down barriers to opportunity and improving outcomes for everyone. We are committed to introducing mandatory ethnicity and disability pay gap reporting for large employers and published the government response to the...</description>
+    </item>
+    <item>
+      <title>Written Question (Women and Equalities): Women: Ethnic Groups</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47678</link>
+      <guid isPermaLink="false">mpcheck-4824-wq-1965693</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, whether she has considered establishing a national commission on the experiences and outcomes of Black women and girls. — Official answer: The government utilises the best data and evidence available to understand the experiences of the public, ensuring a focus on matters directly impacting communities. However, we recognise that statistics offer only partial insight, making it essential to ...</description>
+    </item>
+    <item>
+      <title>Written Question (Women and Equalities): Women: Ethnic Groups</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47677</link>
+      <guid isPermaLink="false">mpcheck-4824-wq-1965691</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, what assessment she has made of the adequacy of official data on the experiences of Black women and girls by ethnicity and sex; and what steps she is taking to improve the collection of such data. — Official answer: The government utilises the best data and evidence available to understand the experiences of the public, ensuring a focus on matters directly impacting communities. However, we recognise that statistics offer only partial insight, making it essential to ...</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Kim Johnson</title>

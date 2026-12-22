@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4803/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Paul Holmes (Conservative, Hamble Valley): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -122,20 +122,12 @@
       <description>To Church Commissioners: To ask the hon. Member for Battersea, representing the Church Commissioners, with reference to the answer of 20 March 2026, to Question 118770, on Church of England: Council Tax, whether the National Church Institutions of the Church of England have under — Official answer: The Church of England’s Pensions Board has assessed the impact of the changes to the High Value Council Tax Surcharge announced in the autumn budget 2026 on its portfolio of properties managed on behalf of retiring clergy. No retirement properties operate...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Political Parties</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49986</link>
-      <guid isPermaLink="false">mpcheck-4803-wq-1968275</guid>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Local Government: Reorganisation</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49987</link>
+      <guid isPermaLink="false">mpcheck-4803-wq-1968276</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, pursuant to the answer of 8 September 2026, to Question 20240, on Representation of the People Bill, what steps are being taken to help ensure that local political parties have t — Official answer: The Government is committed to ensuring that the reforms in the Representation of the People Bill are implemented effectively and proportionately. We will continue to engage with the Westminster Parliamentary Parties Panel and the Electoral Commission to ...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Fire and Rescue Services: Zero Hours Contracts</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49985</link>
-      <guid isPermaLink="false">mpcheck-4803-wq-1968274</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what assessment has been made of the impact of the zero hours ban on part-time and retained firefighters. — Official answer: Many Fire and Rescue Services have a retained duty system of on-call firefighters, contracted to provide a pre-determined number of available hours per week, during which they may be called out to respond to emergency incidents. MHCLG is working with the ...</description>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, whether any of the new unitary councils will require the splitting or amendment of existing ward or divisions and their internal boundaries; and what is her policy on requests fr — Official answer: I have now announced my provisional decisions on local government reorganisation in seven areas. Of these seven areas, three provisional decisions would result in district councils being split to form the new unitary councils, with the external boundary o...</description>
     </item>
     <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Building Safety Levy</title>
@@ -160,6 +152,14 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Treasury: To ask the Chancellor of the Exchequer, whether the council tax (i) surcharge and (i) surcharge premium will be payable on empty homes which are empty (a) due to the death of the probate and exempt from ordinary council tax due to the ordinary council tax — Official answer: The High Value Council Tax Surcharge is a charge on owners of high-value residential property, and its exemptions and discounts will not necessarily replicate those available under Council Tax, which is levied on occupiers.The government has taken powers ...</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Migrants: Sleeping Rough</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-27/47433</link>
+      <guid isPermaLink="false">mpcheck-4803-wq-1965371</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, what is the Government’s policy on the refusal or cancellation of permission to stay of (a) EEA and (b) non-EEA foreign nationals engaged in rough sleeping. — Official answer: The Immigration Rules provide for the refusal or cancellation of permission where a person has been rough sleeping, repeatedly refused offers of suitable support and engaged in persistent anti-social behaviour. This is not intended to criminalise rough sl...</description>
     </item>
     <item>
       <title>Written Question (Treasury): Council Tax: Surcharges</title>

@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/39/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Sir John Whittingdale (Conservative, Maldon): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Register of Interests (Visits outside the UK) — Sir John Whittingdale</title>
+      <link>https://members.parliament.uk/member/39/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-39-interest-17844</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Qatar between 04 December 2026 and 07 December 2026 (To participate in the Doha Forum 2026 on diplomacy and dialogue including meetings with Qatari Ministers, and Ministers and Parliamentarians of other participating countries, in my capacity as a member of the Foreign Affairs Committee.)</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
@@ -232,14 +240,6 @@
       <pubDate>Sat, 29 Nov 2025 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>A Member of the Executive Committee of the British Group of the Inter Parliamentary Union. This is an unpaid position.</description>
-    </item>
-    <item>
-      <title>Register of Interests (Family members engaged in third-party lobbying) — Sir John Whittingdale</title>
-      <link>https://members.parliament.uk/member/39/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-39-interest-1205</guid>
-      <pubDate>Mon, 07 Aug 2023 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Alice Whittingdale employed as Lobbyist (Senior Consultant)</description>
     </item>
     <item>
       <title>Register of Interests (Land and property (within or outside the UK)) — Sir John Whittingdale</title>

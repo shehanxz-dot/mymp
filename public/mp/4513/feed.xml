@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4513/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mims Davies (Conservative, East Grinstead and Uckfield): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -74,14 +74,6 @@
       <description>To Ministry of Defence: To ask the Secretary of State for Defence, how many and what proportion of Service personnel from Sussex who were medically discharged with an identified mental-health need had a confirmed referral to an (a) appropriate NHS and (b) specialist veterans’ se — Official answer: All Personnel, including those from Sussex, who are medically discharged from the Armed Forces for mental health reasons or are under the care of a Defence Community Mental Health (DCMH) at point of discharge, are offered an assessment by a Defence Mental...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Mental Health Services: Veterans</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53262</link>
-      <guid isPermaLink="false">mpcheck-4513-wq-1972412</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment her Department has made of trends in the level of demand for specialist veterans’ mental-health services during winter in Sussex; and what steps she is taking to ensure that those s — Official answer: The Department does not hold the constituency level data in the form requested by the Hon. Member, but on the wider issue raised, I refer her to the answer provided on 8 December in response to Question 47983.</description>
-    </item>
-    <item>
       <title>Written Question (Ministry of Defence): Veterans: Sussex</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53275</link>
       <guid isPermaLink="false">mpcheck-4513-wq-1972386</guid>
@@ -130,44 +122,52 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Cabinet Office): Civil Servants: Political Impartiality</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52021</link>
-      <guid isPermaLink="false">mpcheck-4513-wq-1971021</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, what data the Cabinet Office collects to assess compliance with the political-impartiality requirements of the Civil Service Code; and how many alleged breaches of political impartiality have been investigated a — Official answer: The Declaration and Management of Outside Interests guidance requires civil servants to declare any political or outside interests that could give rise to an actual, potential, or perceived conflict of interest with their official duties. In Cabinet Offic...</description>
-    </item>
-    <item>
-      <title>Written Question (Cabinet Office): Senior Civil Servants: Political Activities</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52015</link>
-      <guid isPermaLink="false">mpcheck-4513-wq-1971015</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, how many Senior Civil Servants have declared membership of organisations formally affiliated to political parties as a political interest since July 2024, broken down by department, without identifying individua — Official answer: Individual government departments are responsible for managing and recording declarations of relevant outside interests for their Senior Civil Servants. These registers are not held centrally by the Cabinet Office.</description>
-    </item>
-    <item>
-      <title>Written Question (Cabinet Office): Fabian Society</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52010</link>
-      <guid isPermaLink="false">mpcheck-4513-wq-1971010</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, how many meetings Ministers, special advisers and Senior Civil Servants have held with representatives of the Fabian Society since 5 July 2024, broken down by department, date, attendees and subject discussed. — Official answer: Details of ministerial and senior official meetings with external organisations are published on GOV.UK as part of the government’s transparency agenda.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Retail Trade: Recruitment</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50875</link>
-      <guid isPermaLink="false">mpcheck-4513-wq-1969753</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment his Department has made of the potential impact of proposals on guaranteed hours as part of the Employment Rights Act on the ability of retailers to offer flexible, — Official answer: The government has published a comprehensive assessment of the potential impacts of the zero hours and similar contract measures in the Employment Rights Act 2025, including impacts by sector and age group.These reforms do not ban zero hours and similar c...</description>
-    </item>
-    <item>
       <title>Written Question (Department of Health and Social Care): Postpartum Haemorrhage: East Grinstead and Uckfield</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50991</link>
       <guid isPermaLink="false">mpcheck-4513-wq-1969669</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps she is taking to improve outcomes for women in East Grinstead and Uckfield constituency who experience postpartum haemorrhage, including ensuring they have access to appropriate and inno — Official answer: I refer the Hon. Member to the answers provided on 3 September in response to Question 14372 and on 19 November in response to Question HL5300.Building on this, in phase one of the Maternal Neonatal Action Plan, published on 10 December, we announced new ...</description>
+    </item>
+    <item>
+      <title>Written Question (Women and Equalities): Women and Equalities: Members</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-07-09/17359</link>
+      <guid isPermaLink="false">mpcheck-4513-wq-1926146</guid>
+      <pubDate>Thu, 09 Jul 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, how many MP surgeries she has had with MPs (a) in the period July 2024 to January 2025 and (b) since January 2025. — Official answer: Ministers engage regularly with Members of Parliament through a wide range of channels, including bilateral meetings, parliamentary debates, correspondence and other formal and informal engagements. The Minister for Women and Equalities will continue to e...</description>
+    </item>
+    <item>
+      <title>Written Question (Women and Equalities): Unemployment: South East</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-06-01/5367</link>
+      <guid isPermaLink="false">mpcheck-4513-wq-1910376</guid>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, whether she has had discussions with the Secretary of State for Business and Trade on gender disparities in the unemployment rate in the South East of England. — Official answer: Ministers across government regularly discuss measures to boost women&apos;s employment, close the gender pay gap and tackle disparities across the UK.While headline unemployment rates for men and women across London, Sussex and the South East of England are o...</description>
+    </item>
+    <item>
+      <title>Written Question (Women and Equalities): Unemployment: Sussex</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-06-01/5366</link>
+      <guid isPermaLink="false">mpcheck-4513-wq-1910375</guid>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, whether she has had discussions with the Secretary of State for Business and Trade on the causes of gender disparities in the unemployment rate in Sussex. — Official answer: Ministers across government regularly discuss measures to boost women&apos;s employment, close the gender pay gap and tackle disparities across the UK.While headline unemployment rates for men and women across London, Sussex and the South East of England are o...</description>
+    </item>
+    <item>
+      <title>Written Question (Women and Equalities): Unemployment: Greater London</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-06-01/5365</link>
+      <guid isPermaLink="false">mpcheck-4513-wq-1910374</guid>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, whether she has had discussions with the Secretary of State for Business and Trade on the causes of gender disparities in the unemployment rate in London. — Official answer: Ministers across government regularly discuss measures to boost women&apos;s employment, close the gender pay gap and tackle disparities across the UK.While headline unemployment rates for men and women across London, Sussex and the South East of England are o...</description>
+    </item>
+    <item>
+      <title>Written Question (Women and Equalities): Unemployment: Greater London</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-06-01/5364</link>
+      <guid isPermaLink="false">mpcheck-4513-wq-1910373</guid>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, whether she has had discussions with the Mayor of London on the causes of gender disparities in the unemployment rate in London. — Official answer: Ministers across government regularly discuss measures to boost women&apos;s employment, close the gender pay gap and tackle disparities across the UK.While headline unemployment rates for men and women across London, Sussex and the South East of England are o...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Mims Davies</title>

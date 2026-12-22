@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5193/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Callum Anderson (Labour, Buckingham and Bletchley): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,12 +66,36 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Heat Pumps: Buckingham and Bletchley</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52455</link>
+      <guid isPermaLink="false">mpcheck-5193-wq-1972000</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what assessment her Department has made of the affordability of heat pumps for households living in rural properties located in the Buckingham and Bletchley constituency using heating oil. — Official answer: The Government recognises the particular challenges faced by rural, off-gas-grid households transitioning to cleaner heating. Evidence from the Electrification of Heat Demonstration Project shows that heat pumps are widely suitable across different housin...</description>
+    </item>
+    <item>
       <title>Written Question (Treasury): Heating: Renewable Fuels</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52454</link>
       <guid isPermaLink="false">mpcheck-5193-wq-1971999</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Treasury: To ask the Chancellor of the Exchequer, whether he plans to amend the Hydrocarbon Oil Duties Act to extend the existing duty exemption for kerosene to renewable liquid fuels used for domestic heating. — Official answer: The Chancellor makes decisions on tax policy at fiscal events, and does not routinely comment on proposals.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Heating: Renewable Fuels</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52453</link>
+      <guid isPermaLink="false">mpcheck-5193-wq-1971998</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, when she expects to implement the Renewable Liquid Heating Fuel Obligation provided for the Energy Act 2023. — Official answer: Parliament provided powers for the potential introduction of a Renewable Liquid Heating Fuel Obligation through the Energy Act 2023. Renewable liquid fuels could potentially play a role in decarbonising heat in some off-gas-grid properties. However, evide...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Fuel Oil: Distribution</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52451</link>
+      <guid isPermaLink="false">mpcheck-5193-wq-1971996</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what assessment her Department has made of the adequacy of heating oil distribution capacity during periods of increased winter demand. — Official answer: The UK has a diverse and resilient heating oil supply chain, supported by domestic refinery production and imports from a range of international suppliers. As part of the Department&apos;s usual winter preparedness, the Department is monitoring the heating oil...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
@@ -98,6 +122,14 @@
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Callum Anderson</title>
+      <link>https://members.parliament.uk/member/5193/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5193-interest-17823</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £2,022.00 — YFM Equity Partners - £2,022.00 (printing costs of the Bletchley Investment Prospectus and the cost of catering at the venue where the prospectus was launched on 4 December 2026)</description>
+    </item>
+    <item>
       <title>Written Question (Department for Education): Special Educational Needs: Inspections</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51522</link>
       <guid isPermaLink="false">mpcheck-5193-wq-1970520</guid>
@@ -115,51 +147,11 @@
     </item>
     <item>
       <title>Written Question (Department for Digital, Culture, Media and Sport): Social Media: Children</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51519</link>
-      <guid isPermaLink="false">mpcheck-5193-wq-1970517</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment she has made of the potential impact of the proposed social media age restrictions on children who rely on online platforms to access educational resources and support ne — Official answer: Raising the minimum age for social media accounts is designed to protect children from harmful content and addictive features without cutting them off from the benefits of being online. Educational, health and a wide range of other online services will re...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Digital, Culture, Media and Sport): Social Media: Children</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51518</link>
       <guid isPermaLink="false">mpcheck-5193-wq-1970516</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment she has made of the potential impact of the introduction of the proposed restrictions on online platforms on the level of use of less regulated platforms by under-16s. — Official answer: The Government is committed to addressing online harm to children wherever it materialises. Social media services of all sizes will be in scope of the proposed restrictions. The Online Safety Act requires all regulated services to protect children from ha...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Digital, Culture, Media and Sport): Artificial Intelligence: Safety</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51514</link>
-      <guid isPermaLink="false">mpcheck-5193-wq-1970512</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what steps she is taking to ensure that AI chatbot providers retain sufficient records to support investigations by Ofcom into potential breaches of the Online Safety Act. — Official answer: The government is committed to protecting people from illegal content online and ensuring the regulatory framework remains effective as AI technology develops.While many AI chatbots are already regulated under the Online Safety Act, the government has bee...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Digital, Culture, Media and Sport): Intimate Image Abuse: Artificial Intelligence</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51513</link>
-      <guid isPermaLink="false">mpcheck-5193-wq-1970511</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what steps she is taking to ensure that AI chatbot providers identify and mitigate risks arising from the generation of non-consensual intimate imagery. — Official answer: The government is committed to tackling non-consensual intimate imagery, including AI-generated sexual deepfakes.AI chatbots that enable users to share content or search the internet are already regulated under the Online Safety Act (OSA) and must assess ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Digital, Culture, Media and Sport): Artificial Intelligence: Safety</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51512</link>
-      <guid isPermaLink="false">mpcheck-5193-wq-1970510</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what steps she is taking to prevent responsibility for compliance with the Online Safety Act being avoided through contractual arrangements between AI model developers and third-party ch — Official answer: The government is committed to protecting people from illegal content online and ensuring the regulatory framework remains effective as AI technology develops.While many AI chatbots are already regulated under the Online Safety Act, the government has bee...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Digital, Culture, Media and Sport): Artificial Intelligence: Safety</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51511</link>
-      <guid isPermaLink="false">mpcheck-5193-wq-1970509</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what steps she plans to take to review the effectiveness of the AI chatbot regulatory framework as the capabilities of generative and agentic AI systems develop. — Official answer: The government is committed to protecting people from illegal content online and ensuring the regulatory framework remains effective as AI technology develops.While many AI chatbots are already regulated under the Online Safety Act, the government has bee...</description>
     </item>
     <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Fire Prevention</title>
@@ -168,6 +160,22 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether she has considered developing a National Wildfire Strategy covering wildfire prevention, preparedness and emergency response. — Official answer: The Government agrees with the objective of a more coordinated, long-term approach to wildfire resilience. The forthcoming England Wildfire Action Plan will bring together immediate delivery and longer-term priorities to strengthen wildfire anticipation, ...</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Fire and Rescue Services: Water Supply</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51622</link>
+      <guid isPermaLink="false">mpcheck-5193-wq-1970434</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, whether she plans to establish a national database of (i) agricultural water bowsers and (ii) static water tanks available for use by fire and rescue services. — Official answer: The government does not plan to establish a national database of available agricultural water bowsers and static water tanks. This is an operational matter that is best considered and recorded locally by each fire and rescue service.Individual fire and re...</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Fire and Rescue Services: Rural Areas</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51621</link>
+      <guid isPermaLink="false">mpcheck-5193-wq-1970433</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what assessment she has made of the adequacy of funding for rural fire and rescue services. — Official answer: The Government recognises the particular challenges facing rural fire and rescue services. The 2026/27 Local Government Finance Settlement made available almost £1.95 billion in core spending power for standalone fire and rescue authorities in England, an...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Callum Anderson</title>

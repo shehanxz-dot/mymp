@@ -6,14 +6,14 @@
     <atom:link href="https://mpcheck.uk/party/sinn-fein/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK Parliament &amp; IPSA transparency updates for sitting Sinn Féin MPs (7 members).</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
-      <title>Sinn Féin MPs — Dataset Sync (2026-12-20, IPSA 2023–27)</title>
+      <title>Sinn Féin MPs — Dataset Sync (2026-12-22, IPSA 2023–27)</title>
       <link>https://mpcheck.uk/?party=Sinn Féin</link>
-      <guid isPermaLink="false">mpcheck-party-sinn-fein-sync-2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 05:31:43 +0000</pubDate>
+      <guid isPermaLink="false">mpcheck-party-sinn-fein-sync-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 10:55:48 +0000</pubDate>
       <category>Dataset Sync</category>
       <description>Covers 7 sitting Sinn Féin MPs for IPSA period 2023–27.</description>
     </item>
@@ -128,6 +128,22 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Paul Maskey (Belfast West) — Recorded position: No Vote Recorded.</description>
+    </item>
+    <item>
+      <title>John Finucane (Belfast North): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/4823#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-sinn-fein-interest-4823-17827</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to United States between 17 November 2026 and 23 November 2026 (To speak at events in Albany and New York City on 20 and 22 November respectively, to provide an update on the public inquiry into the murder of my father, Pat Finucane.)</description>
+    </item>
+    <item>
+      <title>Paul Maskey (Belfast West): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/4245#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-sinn-fein-interest-4245-17691</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to United States between 16 November 2026 and 21 November 2026 (The visit to engage with tourism partners, trade unions, cultural organisations, diaspora networks and key stakeholders, highlighting the unique experiences, rich history and authentic stories that West Belfast has to offer. Engagement also included promoting the work and significance of the James Connolly Visitor Centre.)</description>
     </item>
     <item>
       <title>Paul Maskey (Belfast West): Visits outside the UK</title>

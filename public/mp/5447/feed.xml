@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5447/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Hannah Spencer (Green Party, Gorton and Denton): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Fisheries: Marine Protected Areas</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52403</link>
+      <guid isPermaLink="false">mpcheck-5447-wq-1972048</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what recent discussions she has had with the Foreign Secretary regarding the presence of industrial fishing in protected areas, and whether she plans to introduce a comprehensive ban o — Official answer: The Foreign and Environment Secretaries are in regular contact on a range of issues. The Government is committed to protecting marine life at home and abroad to meet the global commitment to effectively protect at least 30% of the world’s ocean by 2030. T...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
@@ -160,14 +168,6 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Education: To ask the Secretary of State for Education, what steps her Department is taking to prioritise early years support. — Official answer: The department is targeting support where it is needed most, including investing over £900 million for Best Start Family Hubs and Healthy Babies between 2026 and 2029, which includes funding for a family-facing practitioner in every hub. We are also inves...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Work and Pensions): Department for Work and Pensions: Artificial Intelligence</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/49156</link>
-      <guid isPermaLink="false">mpcheck-5447-wq-1967200</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, whether measures are in place within the Department to disclose where AI has been used in drafting internal communications, creating training modules, or responding to internal feedback. — Official answer: DWP staff have access to approved generative AI tools which they may use to support their work, including in drafting internal responses to staff feedback. Colleagues are required to check AI generated outputs and apply human judgement before relying on o...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Hannah Spencer</title>

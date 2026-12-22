@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5158/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Rupert Lowe (Restore Britain, Great Yarmouth): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,14 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): BBC: Disinformation</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52931</link>
+      <guid isPermaLink="false">mpcheck-5158-wq-1972762</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, pursuant to the Answer of 14 December 2026 to Question 50618, what assessment she has made of the potential impact of the BBC&apos;s decision to reduce its spending on BBC News on the BBC&apos;s r — Official answer: The Government recognises that in an era of rising misinformation, disinformation, and AI-generated content, the BBC’s role as a trusted, impartial source of news is more important than ever.The BBC is having to make difficult decisions to deliver signifi...</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-5158-vote-2530</guid>
@@ -90,84 +98,76 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Drugs and Medical Devices: Delivery Services</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52144</link>
-      <guid isPermaLink="false">mpcheck-5158-wq-1971431</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what steps he is taking to ensure that parcel delivery companies handle deliveries of medication and medical equipment securely. — Official answer: The government expects all parcel delivery companies to provide a reliable and secure service, particularly when delivering essential items such as medication and medical equipment. However, delivery companies are independent businesses, and the governmen...</description>
-    </item>
-    <item>
       <title>Written Question (Foreign, Commonwealth and Development Office): BBC Media Action: Finance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52136</link>
-      <guid isPermaLink="false">mpcheck-5158-wq-1971423</guid>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52137</link>
+      <guid isPermaLink="false">mpcheck-5158-wq-1971424</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, how much funding his Department has provided to BBC Media Action in each of the last five financial years; and for which programmes. — Official answer: Between 1 April 2022 and 30 November 2026, the Foreign, Commonwealth &amp; Development Office provided BBC Media Action with £21,392,482 funding (see table below). Financial YearTotal funding (FCDO) 2022-23£3,085,476 2023-24£4,233,405 2024-25£5,533,476 20...</description>
+      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what information his Department holds on whether any funding provided by his Department to BBC Media Action has been used to pay taxes, fees or other charges to the Taliban a — Official answer: The Foreign, Commonwealth &amp; Development Office (FCDO) does not routinely comment on the tax obligations of individual organisations. However, FCDO funded partners are expected to comply with applicable local taxation requirements alongside relevant UK...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Justice): Ministry of Justice: Disclosure of Information</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51120</link>
-      <guid isPermaLink="false">mpcheck-5158-wq-1970332</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): BBC Media Action: Finance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52135</link>
+      <guid isPermaLink="false">mpcheck-5158-wq-1971422</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, how many non-disclosure agreements his Department has entered into in each of the last five financial years. — Official answer: The Ministry of Justice does not use Non-Disclosure Agreements (NDA). The term NDA is more commonly used to refer to Confidentiality Clauses within Settlement Agreements. As no central record is held of Settlement Agreements, the information requested cou...</description>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, whether any licence fee income is used to fund or support BBC Media Action, including through shared staff, premises or services. — Official answer: BBC Media Action is an independent, international charity in the BBC family, governed by a board of trustees and registered with the UK Charity Commission, and funded primarily by institutional donors, foundations, philanthropies, corporate organisations,...</description>
     </item>
     <item>
-      <title>Written Question (Department for Energy Security and Net Zero): Department for Energy Security and Net Zero: Disclosure of Information</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51119</link>
-      <guid isPermaLink="false">mpcheck-5158-wq-1970331</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Cabinet Office): New Media Unit</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52289</link>
+      <guid isPermaLink="false">mpcheck-5158-wq-1971276</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, how many non-disclosure agreements her Department has entered into in each of the last five financial years. — Official answer: Since the Department for Energy Security &amp; Net Zero was created in February 2023, there have been no Non-Disclosure Agreements (NDAs) in the Department. The Government is clear that a confidentiality clause should only be used when necessary and not b...</description>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, to whom the head of the New Media Unit reports; and which Ministers receive regular reports on its activities. — Official answer: The New Media Unit reports to the Director General of Government Communications. While there is no formal routine reporting schedule, updates to Ministers are provided as required.</description>
     </item>
     <item>
-      <title>Written Question (Treasury): Treasury: Disclosure of Information</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51116</link>
-      <guid isPermaLink="false">mpcheck-5158-wq-1970328</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Women and Equalities): Women and Equalities: Written Questions</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50829</link>
+      <guid isPermaLink="false">mpcheck-5158-wq-1969807</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, how many non-disclosure agreements his Department has entered into in each of the last five financial years. — Official answer: According to our records, HM Treasury has not entered into any non-disclosure agreements with employees in each of the last five financial years, as set out below:Financial yearNumber of non-disclosure agreements2021–2202022–2302023–2402024–2502025–260</description>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, when she plans to answer Question 41467, tabled on 6 November 2026. — Official answer: These questions have now been answered.</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Undocumented Migrants: Norfolk</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51332</link>
-      <guid isPermaLink="false">mpcheck-5158-wq-1970151</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Women and Equalities): Office for Equality and Opportunity: Written Questions</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50828</link>
+      <guid isPermaLink="false">mpcheck-5158-wq-1969806</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, how many people with a last known address in Norfolk are recorded as having absconded from immigration reporting requirements. — Official answer: The Home Office has not made an estimate of the number of people living in Norfolk or the East of England without leave to remain, although we do utilise software that provides us with relevant data to inform our operational activities and priorities.The ...</description>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, when she plans to answer Question 41466, tabled on 6 November 2026. — Official answer: These questions have now been answered.</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Asylum: Norfolk</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51331</link>
-      <guid isPermaLink="false">mpcheck-5158-wq-1970150</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Women and Equalities): Office for Equality and Opportunity: Written Questions</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41467</link>
+      <guid isPermaLink="false">mpcheck-5158-wq-1957849</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, how many people whose last known address was in Norfolk (a) have had an asylum claim refused and exhausted their appeal rights and (b) have not been recorded as leaving the UK. — Official answer: The Home Office has not made an estimate of the number of people living in Norfolk or the East of England without leave to remain, although we do utilise software that provides us with relevant data to inform our operational activities and priorities.The ...</description>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, when she plans to respond substantively to Question 34253 on mandatory ethnicity and disability pay gap reporting, tabled by the hon. Member for Great Yarmouth on 13 October 2026. — Official answer: These questions have now been answered.</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Undocumented Migrants: East of England</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51329</link>
-      <guid isPermaLink="false">mpcheck-5158-wq-1970148</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Women and Equalities): Office for Equality and Opportunity: Written Questions</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41466</link>
+      <guid isPermaLink="false">mpcheck-5158-wq-1957848</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, whether her Department has made an estimate of the number of people living in (a) Norfolk and (b) the East of England without leave to remain. — Official answer: The Home Office has not made an estimate of the number of people living in Norfolk or the East of England without leave to remain, although we do utilise software that provides us with relevant data to inform our operational activities and priorities.The ...</description>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, when she plans to respond substantively to Question 34252 on mandatory ethnicity and disability pay gap reporting, tabled by the hon. Member for Great Yarmouth on 13 October 2026. — Official answer: These questions have now been answered.</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Asylum: Norfolk</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51334</link>
-      <guid isPermaLink="false">mpcheck-5158-wq-1970103</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Women and Equalities): Equal Pay: Public Consultation</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-13/34253</link>
+      <guid isPermaLink="false">mpcheck-5158-wq-1948358</guid>
+      <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, how many asylum accommodation bed spaces (a) are currently in use and (b) are planned in each local authority area in Norfolk. — Official answer: The Home Office does not give a live commentary on the number of asylum seekers accommodated at accommodation sites.The Home Office publishes statistics on the number of supported asylum seekers accommodated in each local authority area, including those i...</description>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, how participants were invited or recruited to respond to the Citizen Space consultation on mandatory ethnicity and disability pay gap reporting; and whether any weighting or adjustment of responses was underta — Official answer: The consultation on mandatory ethnicity and disability pay gap reporting was open to all members of the public and stakeholder organisations rather than a sample. A broad range of impacted organisations and individuals made their voices heard on the impac...</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Undocumented Migrants: Norfolk</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51333</link>
-      <guid isPermaLink="false">mpcheck-5158-wq-1970102</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Women and Equalities): Equal Pay: Public Consultation</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-13/34252</link>
+      <guid isPermaLink="false">mpcheck-5158-wq-1948357</guid>
+      <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, how many people with a last known address in Norfolk are recorded as having stayed in the UK after their visa expired. — Official answer: The Home Office has not made an estimate of the number of people living in Norfolk or the East of England without leave to remain, although we do utilise software that provides us with relevant data to inform our operational activities and priorities.The ...</description>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, whether respondents to the consultation on mandatory ethnicity and disability pay gap reporting were selected through a representative sampling methodology; and what assessment he has made of the potential eff — Official answer: The consultation on mandatory ethnicity and disability pay gap reporting was open to all members of the public and stakeholder organisations rather than a sample. A broad range of impacted organisations and individuals made their voices heard on the impac...</description>
     </item>
     <item>
       <title>Register of Interests (Employment and earnings - Ad hoc payments) — Rupert Lowe</title>

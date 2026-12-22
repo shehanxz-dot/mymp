@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5040/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Liz Jarvis (Liberal Democrat, Eastleigh): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Games of Chance: Advertising</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52591</link>
+      <guid isPermaLink="false">mpcheck-5040-wq-1971838</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment she has made of the potential impact of prize draw advertising, including on social media and through influencers, on children and adults under the age of 25; and whether — Official answer: All online prize draw advertising is subject to Advertising Standards Authority (ASA) advertising codes. In addition, the Voluntary Code of Good Practice for Prize Draw Operators came into force in May 2026 and was the result of extensive consultation and...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
@@ -160,14 +168,6 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, if the Parental Leave and Pay Review will assess the potential merits of providing 12 weeks of Statutory Maternity Pay at 90 per cent of earnings, followed by a weekly rate equivalent to the National Li — Official answer: I refer the hon. Member to the answer given on 26 October 2026 to Question UIN 35651.</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Hospices: Finance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49525</link>
-      <guid isPermaLink="false">mpcheck-5040-wq-1967924</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what plans her Department has to help tackle the gap between the nationally determined employment costs of independent hospices and the funding available to meet them; and whether she plans to intr — Official answer: I refer the Hon. Member to the answer provided on 9 June in response to Question 6254 and the answer provided on 13 July in response to Question 16187.</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Liz Jarvis</title>

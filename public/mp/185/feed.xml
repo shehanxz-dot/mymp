@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/185/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Jeremy Corbyn (Your Party, Islington North): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -88,6 +88,14 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Register of Interests (Visits outside the UK) — Jeremy Corbyn</title>
+      <link>https://members.parliament.uk/member/185/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-185-interest-17831</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Germany between 28 November 2026 and 29 November 2026 (To speak at a public human rights event. I was accompanied by staff member.)</description>
     </item>
     <item>
       <title>Written Question (Department for Education): Goldsmiths&apos; College: Arts and Humanities</title>
@@ -240,14 +248,6 @@
       <pubDate>Mon, 08 Jun 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>International visit to Sweden between 14 May 2026 and 16 May 2026 (To attend and speak at a conference of European left-wing groups.)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Visits outside the UK) — Jeremy Corbyn</title>
-      <link>https://members.parliament.uk/member/185/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-185-interest-15114</guid>
-      <pubDate>Mon, 27 Apr 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>International visit to Belgium on 22 April 2026 (Guest speaker at the Global Sumud Parliamentary Congress)</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Jeremy Corbyn</title>

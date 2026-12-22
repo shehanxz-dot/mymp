@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5111/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Martin Wrigley (Liberal Democrat, Newton Abbot): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -154,12 +154,12 @@
       <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, with reference to Homelessness management information - Ukrainian nationals: England, if she will make an assessment of the potential impact of the proposed reduction in thank yo — Official answer: The Government considered the available evidence on homelessness risks, sponsorship sustainability, local authority impacts and affordability when deciding the future funding arrangements for Homes for Ukraine.Given changes will not come into effect until...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Refugees: Ukraine</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/50023</link>
-      <guid isPermaLink="false">mpcheck-5111-wq-1968249</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what steps she is taking to increase the number of Local Authorities reporting their homelessness rates for Ukrainians as part of the next dataset update for Homelessness managem — Official answer: The Department works closely with local authorities to support and encourage participation in the homelessness management information collection for Ukrainian households, through regular and continued communication with the local government sector. The De...</description>
+      <title>Register of Interests (Miscellaneous) — Martin Wrigley</title>
+      <link>https://members.parliament.uk/member/5111/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5111-interest-17735</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>I have a shareholding in a Community Interest Company that owns a pub in my constituency that is below the threshold for registration under Category 7.</description>
     </item>
     <item>
       <title>Register of Interests (Miscellaneous) — Martin Wrigley</title>
@@ -170,12 +170,20 @@
       <description>I have a shareholding in a Community Interest Company that owns a pub in my constituency that is below the threshold for registration under Category 7.</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Refugees</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-11/42574</link>
-      <guid isPermaLink="false">mpcheck-5111-wq-1959096</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Education): Special Educational Needs: Devon</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43628</link>
+      <guid isPermaLink="false">mpcheck-5111-wq-1960498</guid>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what estimate her Department has made of the number of refugees granted five years&apos; permission following an asylum claim made before 2 March 2026 who could become subject to a qualifying period for se — Official answer: On 2 November 2026, the Home Secretary announced the Government&apos;s final approach to earned settlement, following a 12-week public consultation which received more than 200,000 responses. This included a breakdown of the over 500,000 people who will now be...</description>
+      <description>To Department for Education: To ask the Secretary of State for Education, what assessment it has made of the relationship between tribunal outcomes and the effectiveness of SEND decision-making in Devon. — Official answer: The department assesses local special educational needs and disabilities (SEND) performance using a range of quantitative and qualitative evidence, including SEND Tribunal data.This is considered alongside wider evidence and local context to form an overa...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Education): Special Educational Needs: Tribunals</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43627</link>
+      <guid isPermaLink="false">mpcheck-5111-wq-1960497</guid>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, how her Department uses SEND tribunal appeal outcomes to inform its assessment of local authority performance. — Official answer: The department assesses local special educational needs and disabilities (SEND) performance using a range of quantitative and qualitative evidence, including SEND Tribunal data.This is considered alongside wider evidence and local context to form an overa...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Martin Wrigley</title>

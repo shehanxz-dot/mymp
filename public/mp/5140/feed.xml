@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5140/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Claire Young (Liberal Democrat, Thornbury and Yate): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,30 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Energy Supply: Consumers</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52823</link>
+      <guid isPermaLink="false">mpcheck-5140-wq-1971668</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what progress her Department has made in implementing consumer-led demand flexibility schemes for UK households. — Official answer: There are now millions of households choosing to participate in schemes that reward them for flexibility. In October 2026 there were 1.7 million households on smart time of use tariffs (a threefold increase over two years) and 2.3 million domestic consume...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Electricity: Prices</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52822</link>
+      <guid isPermaLink="false">mpcheck-5140-wq-1971667</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, when she plans to bring forward legislation to remove final consumption levies on electricity used for demand turn up. — Official answer: Where the network is constraining the supply of renewable power, the government wants to see more of it used, not wasted. In December we launched a trial to support this, which rebates final consumption levies on demand turn up to participating flexibilit...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Energy Supply: Consumers</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52821</link>
+      <guid isPermaLink="false">mpcheck-5140-wq-1971666</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what steps her Department is taking to ensure that households without (a) smart meters, (b) electric vehicles and (c) heat pumps can access consumer-led flexibility schemes, including the Dem — Official answer: A smart meter is generally required to participate in consumer-led flexibility schemes, as it records when electricity is used so that any change in use can be verified. Households can ask their energy supplier to install a smart meter, at no upfront cost...</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye (Teller))</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-5140-vote-2530</guid>
@@ -122,22 +146,6 @@
       <description>To Home Office: To ask the Secretary of State for the Home Department, whether her Department has considered the potential merits of making hare coursing a notifiable offence. — Official answer: The Government recognises the significant impact that hare coursing can have on rural communities and is committed to tackling this criminal activity. The Police, Crime, Sentencing and Courts Act 2022 strengthened measures to tackle hare coursing through ...</description>
     </item>
     <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Conditions of Employment</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/47123</link>
-      <guid isPermaLink="false">mpcheck-5140-wq-1964672</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment he has made of the potential merits of extending the right to a written statement of reasons for dismissal to employees dismissed within their first six months of e — Official answer: The Government&apos;s published analysis for the Employment Rights Act 2025 found that extending the right to a written statement of reasons for dismissal to more employees is expected to increase transparency and employee confidence.Following tripartite colla...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Conditions of Employment</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/47121</link>
-      <guid isPermaLink="false">mpcheck-5140-wq-1964670</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what protections will be available to employees dismissed for capability or performance reasons within the first six months of employment after the qualifying period for unfair dis — Official answer: The government’s strengthening of protection from unfair dismissal, including reduction in the qualifying period for ordinary unfair dismissal claims, does not affect the protections that employees already have within the first six months in a job. These ...</description>
-    </item>
-    <item>
       <title>Written Question (Attorney General&apos;s Office): Criminal Proceedings: Contempt of Court</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/47120</link>
       <guid isPermaLink="false">mpcheck-5140-wq-1964669</guid>
@@ -168,14 +176,6 @@
       <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £2,500.00 — Camulod Ltd - £2,500.00</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Playgrounds</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-09-08/28278</link>
-      <guid isPermaLink="false">mpcheck-5140-wq-1939526</guid>
-      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, whether she has made an assessment of the potential merits of requiring housing developers to include accessible playgrounds in new residential developments. — Official answer: My Department has made no such specific assessment.</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Claire Young</title>

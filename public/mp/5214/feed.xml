@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5214/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Brian Mathew (Liberal Democrat, Melksham and Devizes): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): Respiratory Diseases: Health Services</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52932</link>
+      <guid isPermaLink="false">mpcheck-5214-wq-1972763</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what plans she has to introduce a respiratory modern service framework. — Official answer: I refer the Hon. Member to the answer provided on 17 July in response to Question 17694.</description>
     </item>
     <item>
       <title>Written Question (Ministry of Defence): Veterans: Disability Aids</title>
@@ -160,14 +168,6 @@
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Defence: To ask the Secretary of State for Defence, what assessment he has made of the potential impact of ceasing to fund the Veterans’ Mobility Fund after 2026/27 on eligible veterans. — Official answer: The Veterans’ Mobility Fund is designed to support veterans with physical disabilities resulting from illness or injury sustained during service by providing grants or equipment not usually available on the NHS. The £2.52 million fund administered by the ...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Veterans: Disability Aids</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44213</link>
-      <guid isPermaLink="false">mpcheck-5214-wq-1961154</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, whether his Department plans to provide funding for the Veterans’ Mobility Fund from April 2027. — Official answer: The Veterans’ Mobility Fund is designed to support veterans with physical disabilities resulting from illness or injury sustained during service by providing grants or equipment not usually available on the NHS. The £2.52 million fund administered by the ...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Brian Mathew</title>

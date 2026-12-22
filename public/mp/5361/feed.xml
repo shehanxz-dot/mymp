@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5361/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for James McMurdock (Independent, South Basildon and East Thurrock): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,54 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Department for Work and Pensions): Youth Guarantee: Essex</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52482</link>
+      <guid isPermaLink="false">mpcheck-5361-wq-1972027</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, with reference to the press release entitled Care leavers to be fast-tracked into work through guaranteed jobs scheme, published on 30 November 2026, what lessons his Department has identified from the — Official answer: The Jobs Guarantee is now live across all areas of Great Britain. The scheme will support more than 90,000 young people across Great Britain into employment by March 2029. The Jobs Guarantee provides paid employment alongside tailored support to young peo...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Work and Pensions): Youth Guarantee: Essex</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52481</link>
+      <guid isPermaLink="false">mpcheck-5361-wq-1972026</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, with reference to the press release entitled Care leavers to be fast-tracked into work through guaranteed jobs scheme, published on 30 November 2026, what arrangements will be made to ensure that eligib — Official answer: The Jobs Guarantee is now live across all areas of Great Britain. The scheme will support more than 90,000 young people across Great Britain into employment by March 2029. The Jobs Guarantee provides paid employment alongside tailored support to young peo...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Work and Pensions): Youth Guarantee: Essex</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52480</link>
+      <guid isPermaLink="false">mpcheck-5361-wq-1972025</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, with reference to the press release entitled Care leavers to be fast-tracked into work through guaranteed jobs scheme, published on 30 November 2026, what estimate his Department has made of the number — Official answer: The Jobs Guarantee is now live across all areas of Great Britain. The scheme will support more than 90,000 young people across Great Britain into employment by March 2029. The Jobs Guarantee provides paid employment alongside tailored support to young peo...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Work and Pensions): Universal Credit: Essex</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52479</link>
+      <guid isPermaLink="false">mpcheck-5361-wq-1972024</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, with reference to the press release entitled Care leavers to be fast-tracked into work through guaranteed jobs scheme, published on 30 November 2026, how many care leavers aged 18 to 24 in (a) the Essex — Official answer: The Jobs Guarantee is now live across all areas of Great Britain. The scheme will support more than 90,000 young people across Great Britain into employment by March 2029. The Jobs Guarantee provides paid employment alongside tailored support to young peo...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Work and Pensions): Youth Guarantee: Essex</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52478</link>
+      <guid isPermaLink="false">mpcheck-5361-wq-1972023</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, with reference to the press release entitled Care leavers to be fast-tracked into work through guaranteed jobs scheme, published on 30 November 2026, how many care leavers aged 18 to 24 in (a) the Essex — Official answer: The Jobs Guarantee is now live across all areas of Great Britain. The scheme will support more than 90,000 young people across Great Britain into employment by March 2029. The Jobs Guarantee provides paid employment alongside tailored support to young peo...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Exports: Turkmenistan</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52488</link>
+      <guid isPermaLink="false">mpcheck-5361-wq-1971934</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, with reference to the press release entitled Deputy Trade Commissioner visit strengthens UK-Turkmenistan ties, published on 2 December 2026, what targets his Department has set for — Official answer: The Department&apos;s approach to strengthening trade with Turkmenistan focuses on developing commercially viable opportunities for UK businesses rather than setting country-specific numerical targets for exporter participation. Working with the British Embass...</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-5361-vote-2530</guid>
@@ -90,84 +138,36 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Department for Energy Security and Net Zero): Electricity: Storage</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52049</link>
-      <guid isPermaLink="false">mpcheck-5361-wq-1970961</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Foreign, Commonwealth and Development Office): Gaza: Floods</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52233</link>
+      <guid isPermaLink="false">mpcheck-5361-wq-1971356</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, with reference to the press release entitled Britain backs super batteries and first pumped hydro in 40 years, published on 4 December 2026, what the expected construction start and operation — Official answer: Ofgem administers the long duration electricity storage cap and floor scheme and made the decisions on the selected window 1 projects. Information relevant to all these questions can be found on Ofgem’s website, specifically within its Window 1 LDES Final...</description>
+      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, with reference to his Department&apos;s press release entitled UK commits new support for Palestinian refugees as winter floods hit Gaza, published on 30 November 2026, what discu — Official answer: The UK regularly raises humanitarian access and the need for winter preparedness with Israeli authorities, including with the Coordination of Government Activities in the Territories (COGAT). This financial year, the UK is providing £28.3 million to the U...</description>
     </item>
     <item>
-      <title>Written Question (Department for Energy Security and Net Zero): Electricity: Storage</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52048</link>
-      <guid isPermaLink="false">mpcheck-5361-wq-1970960</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Foreign, Commonwealth and Development Office): Gaza: Floods</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52232</link>
+      <guid isPermaLink="false">mpcheck-5361-wq-1971355</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, with reference to the press release entitled Britain backs super batteries and first pumped hydro in 40 years, published on 4 December 2026, what estimate his Department has made of the impac — Official answer: Ofgem administers the long duration electricity storage cap and floor scheme and made the decisions on the selected window 1 projects. Information relevant to all these questions can be found on Ofgem’s website, specifically within its Window 1 LDES Final...</description>
+      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, with reference to his Department&apos;s press release entitled UK commits new support for Palestinian refugees as winter floods hit Gaza, published on 30 November 2026, what discu — Official answer: The UK regularly raises humanitarian access and the need for winter preparedness with Israeli authorities, including with the Coordination of Government Activities in the Territories (COGAT). This financial year, the UK is providing £28.3 million to the U...</description>
     </item>
     <item>
-      <title>Written Question (Department for Energy Security and Net Zero): Electricity: Storage</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52047</link>
-      <guid isPermaLink="false">mpcheck-5361-wq-1970959</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Foreign, Commonwealth and Development Office): Gaza: Floods</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52231</link>
+      <guid isPermaLink="false">mpcheck-5361-wq-1971354</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, with reference to the press release entitled Britain backs super batteries and first pumped hydro in 40 years, published on 4 December 2026, what assumptions underpin the independent analysis — Official answer: Ofgem administers the long duration electricity storage cap and floor scheme and made the decisions on the selected window 1 projects. Information relevant to all these questions can be found on Ofgem’s website, specifically within its Window 1 LDES Final...</description>
+      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, with reference to his Department&apos;s press release entitled UK commits new support for Palestinian refugees as winter floods hit Gaza, published on 30 November 2026, what discu — Official answer: The UK regularly raises humanitarian access and the need for winter preparedness with Israeli authorities, including with the Coordination of Government Activities in the Territories (COGAT). This financial year, the UK is providing £28.3 million to the U...</description>
     </item>
     <item>
-      <title>Written Question (Department for Energy Security and Net Zero): Electricity: Storage</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52046</link>
-      <guid isPermaLink="false">mpcheck-5361-wq-1970958</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Foreign, Commonwealth and Development Office): Gaza: Floods</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52229</link>
+      <guid isPermaLink="false">mpcheck-5361-wq-1971352</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, with reference to the press release entitled Britain backs super batteries and first pumped hydro in 40 years, published on 4 December 2026, what estimate his Department has made of the propo — Official answer: Ofgem administers the long duration electricity storage cap and floor scheme and made the decisions on the selected window 1 projects. Information relevant to all these questions can be found on Ofgem’s website, specifically within its Window 1 LDES Final...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Energy Security and Net Zero): Electricity: Storage</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52045</link>
-      <guid isPermaLink="false">mpcheck-5361-wq-1970957</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, with reference to the press release entitled Britain backs super batteries and first pumped hydro in 40 years, published on 4 December 2026, how much financial support has been allocated to e — Official answer: Ofgem administers the long duration electricity storage cap and floor scheme and made the decisions on the selected window 1 projects. Information relevant to all these questions can be found on Ofgem’s website, specifically within its Window 1 LDES Final...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Energy Security and Net Zero): Electricity: Storage</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52044</link>
-      <guid isPermaLink="false">mpcheck-5361-wq-1970956</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, with reference to the press release entitled Britain backs super batteries and first pumped hydro in 40 years, published on 4 December 2026, what estimate his Department has made of the poten — Official answer: Ofgem administers the long duration electricity storage cap and floor scheme and made the decisions on the selected window 1 projects. Information relevant to all these questions can be found on Ofgem’s website, specifically within its Window 1 LDES Final...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Curriculum: Reform</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51460</link>
-      <guid isPermaLink="false">mpcheck-5361-wq-1970558</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, with reference to the press release entitled New curriculum will make school unmissable, published on 30 November 2026, what safeguards will be put in place to ensure that pupils from wealthier backgrounds are — Official answer: Pupils’ GCSE choices should reflect their interests and ambitions, not their background. The new GCSEs in vocational subjects are designed to widen choice at key stage 4 so that pupils can combine academic and vocational subjects and keep their options op...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Curriculum: Reform</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51459</link>
-      <guid isPermaLink="false">mpcheck-5361-wq-1970557</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, with reference to the press release entitled New curriculum will make school unmissable, published on 30 November 2026, what safeguards will be put in place to ensure that pupils from disadvantaged backgrounds — Official answer: Pupils’ GCSE choices should reflect their interests and ambitions, not their background. The new GCSEs in vocational subjects are designed to widen choice at key stage 4 so that pupils can combine academic and vocational subjects and keep their options op...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Domestic Abuse Protection Notices</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49789</link>
-      <guid isPermaLink="false">mpcheck-5361-wq-1968478</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what steps her Department has taken to help ensure that police officers are effectively trained on applying the new domestic abuse protection notices to protect victims. — Official answer: Ahead of the rollout of Domestic Abuse Protection Notices (DAPNs) and Orders (DAPOs) across England and Wales, the Home Office has worked closely with policing to make sure police officers have the guidance and training they need to use these new powers.W...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Domestic Abuse Protection Notices and Domestic Abuse Protection Orders</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49788</link>
-      <guid isPermaLink="false">mpcheck-5361-wq-1968477</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what steps her Department (a) has taken and (b) plans to take to raise awareness among victims of domestic abuse of domestic abuse protection notices and domestic abuse protection orders. — Official answer: Domestic Abuse Protection Notices (DAPNs) and Orders (DAPOs) are a joint policy initiative between the Home Office and the Ministry of Justice, which were rolled out across England and Wales on 25 November 2026.We have shared guidance and information abou...</description>
+      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, with reference to his Department&apos;s press release entitled UK commits new support for Palestinian refugees as winter floods hit Gaza, published on 30 November 2026, what asses — Official answer: The UK regularly raises humanitarian access and the need for winter preparedness with Israeli authorities, including with the Coordination of Government Activities in the Territories (COGAT). This financial year, the UK is providing £28.3 million to the U...</description>
     </item>
     <item>
       <title>Register of Interests (Visits outside the UK) — James McMurdock</title>

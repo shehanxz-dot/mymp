@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5078/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Pippa Heylings (Liberal Democrat, South Cambridgeshire): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,14 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Department of Health and Social Care): NHS: Buildings</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53075</link>
+      <guid isPermaLink="false">mpcheck-5078-wq-1972606</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what estimate her Department has made of the capital cost of adapting the NHS estate to (a) extreme heat and (b) flooding under a scenario of 2°C of global warming by 2050. — Official answer: I refer the Hon. Member to the answer provided on 16 July in response to Question 17199.</description>
+    </item>
+    <item>
       <title>Written Question (Ministry of Justice): Prison Accommodation</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53072</link>
       <guid isPermaLink="false">mpcheck-5078-wq-1972603</guid>
@@ -122,20 +130,12 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Foreign, Commonwealth and Development Office: Climate Change</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49601</link>
-      <guid isPermaLink="false">mpcheck-5078-wq-1967800</guid>
+      <title>Written Question (Department for Transport): Department for Transport: Climate Change</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49596</link>
+      <guid isPermaLink="false">mpcheck-5078-wq-1967795</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what steps his Department has taken to plan for the changing climate, including forecasting for any increased costs. — Official answer: Climate change and nature loss represent an urgent national security challenge. The UK is working internationally to strengthen resilience and manage the risks to global security and prosperity.International Climate Finance (ICF) is at the core of our app...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Home Office: Climate Change</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49595</link>
-      <guid isPermaLink="false">mpcheck-5078-wq-1967794</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what steps her Department has taken to plan for the changing climate, including forecasting for any increased costs. — Official answer: In 2024, the department commissioned climate change risk assessments (CCRA) for its property assets. The assessments identified potential impacts from climate change over the period 2020–2099. The findings will inform the development of the department’s C...</description>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what steps her Department has taken to plan for the changing climate, including forecasting for any increased costs. — Official answer: The Department recognises that climate change is already affecting the transport network including through flooding, extreme heat and storms, increasing the risk of infrastructure damage, disruption and associated costs.In December 2025, the Department pu...</description>
     </item>
     <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Department for Environment, Food and Rural Affairs: Climate Change</title>

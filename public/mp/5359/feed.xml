@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5359/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Neil Duncan-Jordan (Labour, Poole): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Work and Pensions): Apprentices</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52667</link>
+      <guid isPermaLink="false">mpcheck-5359-wq-1971812</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what plans he has to publish a roadmap for the development and introduction of apprenticeship units and short courses by March 2027. — Official answer: To give businesses greater flexibility, in April 2026 we launched the first apprenticeship units focusing on priority sectors including artificial intelligence (AI), digital, construction and engineering. In addition, four defence industry apprenticeship ...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
@@ -138,20 +146,12 @@
       <description>To Department for Transport: To ask the Secretary of State for Transport, what steps she is taking to ensure that people with fluctuating and non-visible conditions are assessed fairly and consistently for Blue Badges. — Official answer: The Government is committed to ensuring that Blue Badge applications are assessed fairly and consistently, including for people with enduring and non-visible disabilities. The Department for Transport provides non-statutory guidance to local authorities t...</description>
     </item>
     <item>
-      <title>Written Question (Department for Education): Students: Loans</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50910</link>
-      <guid isPermaLink="false">mpcheck-5359-wq-1969688</guid>
+      <title>Written Question (Department for Work and Pensions): Personal Independence Payment</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50955</link>
+      <guid isPermaLink="false">mpcheck-5359-wq-1969633</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, when her Department plans to publish the equality impact assessment, including the effect on lifetime repayments, for the Plan 2 repayment and interest threshold freeze. — Official answer: The equality impact assessment for the freeze on the Plan 2 student loan repayment threshold and interest rate was published in November 2026 and is available at: https://www.legislation.gov.uk/uksi/2026/1175/pdfs/uksiod_20261175_en_001.pdf.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Students: Loans</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50908</link>
-      <guid isPermaLink="false">mpcheck-5359-wq-1969686</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, how many Plan 2 borrowers have annual earnings above £50,270; and what the average annual repayment was for that group in 2025-26. — Official answer: The department does not yet have complete earnings data for the 2025/26 tax year. The data currently available cover only borrowers who repay through Pay As You Earn (PAYE). The Student Loans Company has not yet received all the relevant earnings informat...</description>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, whether his Department has considered how changes to PIP may impact entitlement to other benefits, such as Carer&apos;s Allowance. — Official answer: The government will consider the recommendations of the Timms and Milburn reviews in full, including the impacts on passporting, and will set out the next steps on welfare reform in a white paper next year.</description>
     </item>
     <item>
       <title>Written Question (Department for Education): Holiday Activities and Food Programme: Finance</title>

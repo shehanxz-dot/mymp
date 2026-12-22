@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4603/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Preet Kaur Gill (Labour (Co-op), Birmingham Edgbaston): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -188,50 +188,10 @@
     <item>
       <title>Register of Interests (Miscellaneous) — Preet Kaur Gill</title>
       <link>https://members.parliament.uk/member/4603/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4603-interest-2026</guid>
-      <pubDate>Tue, 09 Jun 2020 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>An ambassador for the Greater Birmingham Chambers of Commerce. This is an unpaid role.</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Preet Kaur Gill</title>
-      <link>https://members.parliament.uk/member/4603/registeredinterests</link>
       <guid isPermaLink="false">mpcheck-4603-interest-2634</guid>
       <pubDate>Tue, 25 Feb 2020 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Member of the Co-operative Party National Executive Committee. This is an unpaid role.</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Preet Kaur Gill</title>
-      <link>https://members.parliament.uk/member/4603/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4603-interest-2023</guid>
-      <pubDate>Fri, 12 Apr 2019 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Vice-President of West Midlands Labour Finance and Industry Group (WM LFIG), which exists to facilitate constructive dialogue between the Government and prominent persons from industry, finance and the professions within the West Midlands.</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Preet Kaur Gill</title>
-      <link>https://members.parliament.uk/member/4603/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4603-interest-2021</guid>
-      <pubDate>Tue, 11 Dec 2018 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>An ambassador for the West Bromwich Albion Foundation, which is the charity of West Bromwich Albion Football Club, designed to connect with and support local communities.</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Preet Kaur Gill</title>
-      <link>https://members.parliament.uk/member/4603/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4603-interest-2019</guid>
-      <pubDate>Tue, 28 Aug 2018 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Unpaid Vice President of the Local Government Association (LGA), which works with councils to support, promote and improve local government.</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Preet Kaur Gill</title>
-      <link>https://members.parliament.uk/member/4603/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4603-interest-2014</guid>
-      <pubDate>Wed, 05 Jul 2017 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>An ambassador for Spring Housing Association.</description>
     </item>
   </channel>
 </rss>

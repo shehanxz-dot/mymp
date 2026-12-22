@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4527/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Helen Whately (Conservative, Faversham and Mid Kent): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,14 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Helen Whately</title>
+      <link>https://members.parliament.uk/member/4527/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4527-interest-17849</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £5,000.00 — Rory Bateman - £5,000.00 (Financial support towards the cost of a researcher to assist the work of the Shadow Secretary of State.)</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-4527-vote-2530</guid>
@@ -90,12 +98,28 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Helen Whately</title>
+      <link>https://members.parliament.uk/member/4527/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4527-interest-17819</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £10,000.00 — Charles Evans-Lombe - £10,000.00 (Financial support towards the cost of a researcher to assist the work of the Shadow Secretary of State.)</description>
+    </item>
+    <item>
       <title>Written Question (Department for Work and Pensions): Department for Work and Pensions: Software</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50230</link>
       <guid isPermaLink="false">mpcheck-4527-wq-1969263</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, when he expects benefits statistics tools, particularly Statxplore, to be restored following the cyber attack; and what steps his Department is taking to restore public access to these specific tools. — Official answer: Access to Stat-Xplore was restored on Thursday 10th December. We thank the hon. Members for their patience while this work was taking place.</description>
+    </item>
+    <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Helen Whately</title>
+      <link>https://members.parliament.uk/member/4527/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4527-interest-17761</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £10,000.00 — Ben Johnson - £10,000.00 (Financial support towards the cost of a member of staff to assist my work as a Shadow Secretary of State.)</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Helen Whately</title>
@@ -232,30 +256,6 @@
       <pubDate>Tue, 24 Feb 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £10,000.00 — Edward Sells - £10,000.00 (Financial support towards the cost of salary for a member of staff to assist my work as a Shadow Secretary of State.)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Helen Whately</title>
-      <link>https://members.parliament.uk/member/4527/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4527-interest-14367</guid>
-      <pubDate>Wed, 21 Jan 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £5,000.00 — Edward Garton Woods - £5,000.00 (Financial support towards the cost of salary for a member of staff to assist my work as  a Shadow Secretary of State.)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Helen Whately</title>
-      <link>https://members.parliament.uk/member/4527/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4527-interest-14331</guid>
-      <pubDate>Wed, 14 Jan 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £5,000.00 — Lord (Stanley) Fink - £5,000.00 (Financial support towards the cost of salary for a member of staff to assist the work of the Shadow Secretary of State.)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Helen Whately</title>
-      <link>https://members.parliament.uk/member/4527/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4527-interest-14251</guid>
-      <pubDate>Mon, 05 Jan 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £7,500.00 — Richard Oldfield - £7,500.00 (Financial support towards the cost of salary for a member of staff to assist the work of the Shadow Secretary of State.)</description>
     </item>
   </channel>
 </rss>

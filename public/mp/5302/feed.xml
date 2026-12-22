@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5302/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Noah Law (Labour, St Austell and Newquay): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -138,6 +138,14 @@
       <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what assessment her Department made of the potential merits of including geothermal energy in Pot 5 of the Government&apos;s Allocation Round 8. — Official answer: The Government recognises the longer-term potential of geothermal energy, including its potential to provide firm, renewable power. In considering Allocation Round 8, the Government considered a range of factors, including strike prices, the strategic ben...</description>
     </item>
     <item>
+      <title>Written Question (Department for Education): Pupil Numbers: Rural Areas</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45790</link>
+      <guid isPermaLink="false">mpcheck-5302-wq-1962818</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, what assessment she has made of the potential impact of falling pupil rolls on school budgets in rural areas. — Official answer: The department recognises the pressures caused by demographic changes in some areas, especially in rural communities. The lagged funding system, where schools are funded on the basis of their pupil numbers in the previous October census, helps to give sch...</description>
+    </item>
+    <item>
       <title>Written Question (Ministry of Defence): Armed Forces: Recruitment</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43401</link>
       <guid isPermaLink="false">mpcheck-5302-wq-1960271</guid>
@@ -152,14 +160,6 @@
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what steps her Department is taking to support the restoration and preservation of historic buildings. — Official answer: I refer my Hon Member to my answer to his question during DCMS Topical Questions on 12th November.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Arts: Vocational Education</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-29/39259</link>
-      <guid isPermaLink="false">mpcheck-5302-wq-1954741</guid>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what steps her Department is taking to ensure that schools are incentivised to offer vocational and technical qualifications in creative subjects in Cornwall. — Official answer: Creative subjects are important elements of a rounded and enriching education. We are transforming technical and vocational education from age 14, putting technical education on an equal footing with academic study.We are developing new vocational GCSEs, ...</description>
     </item>
     <item>
       <title>Written Question (Treasury): Pay</title>

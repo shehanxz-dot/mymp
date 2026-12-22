@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5352/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Dr Roz Savage (Liberal Democrat, South Cotswolds): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,30 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Transport: Education and Training</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53288</link>
+      <guid isPermaLink="false">mpcheck-5352-wq-1972319</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what steps her Department is taking to ensure that students and young people crossing authority boundaries to access education and training are not disadvantaged by differing transport policies. — Official answer: The Government recognises the importance of affordable and reliable transport in enabling young people to access education, apprenticeships and employment opportunities, including where journeys cross local authority boundaries. The Department for Transpo...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Transport: Education and Employment</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53287</link>
+      <guid isPermaLink="false">mpcheck-5352-wq-1972318</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what guidance her Department provides to strategic authorities on assessing the potential impact of transport decisions on access to education, apprenticeships and workforce development. — Official answer: The Government recognises the importance of affordable and reliable transport in enabling young people to access education, apprenticeships and employment opportunities, including where journeys cross local authority boundaries. The Department for Transpo...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Transport: Apprentices</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53286</link>
+      <guid isPermaLink="false">mpcheck-5352-wq-1972317</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, whether her Department plans to issue guidance to local transport authorities on travel to apprenticeships and work-based training. — Official answer: The Government recognises the importance of affordable and reliable transport in enabling young people to access education, apprenticeships and employment opportunities, including where journeys cross local authority boundaries. The Department for Transpo...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
@@ -130,14 +154,6 @@
       <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, how much Aerospace Technology Institute funding will be available for zero-emission propulsion technologies over the next five years, and what proportion is expected to support hyd — Official answer: The Government is committed to strengthening UK aerospace competitiveness while supporting cleaner aviation.Through the Aerospace Technology Institute (ATI) Programme, Government has committed up to £2.3 billion in research and development funding to 2035...</description>
     </item>
     <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Aviation: Fuel Cells</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51432</link>
-      <guid isPermaLink="false">mpcheck-5352-wq-1970047</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what steps the Government is taking to strengthen UK research, development and manufacturing capability in aviation-grade hydrogen fuel-cell systems. — Official answer: The Government is committed to strengthening UK aerospace competitiveness while supporting cleaner aviation.Through the Aerospace Technology Institute (ATI) Programme, Government has committed up to £2.3 billion in research and development funding to 2035...</description>
-    </item>
-    <item>
       <title>Written Question (Ministry of Defence): Unmanned Air Systems: Fuel Cells</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51439</link>
       <guid isPermaLink="false">mpcheck-5352-wq-1970007</guid>
@@ -152,22 +168,6 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Defence: To ask the Secretary of State for Defence, what assessment his Department has made of the potential impact of hydrogen fuel-cell power systems on the (a) endurance, (b) onboard electrical power and (c) operational capability of uncrewed aircraft. — Official answer: Over the past two years the MOD has explored the use of hydrogen fuel cells on uncrewed aerial systems and other systems via a number of experimental and demonstration programmes. Hydrogen fuel cells were identified as potentially beneficial for small and...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Literacy: Special Educational Needs</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50653</link>
-      <guid isPermaLink="false">mpcheck-5352-wq-1969443</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what assessment her Department has made of the potential implications for its policies of international approaches to literacy instruction for children with complex special educational needs, including in New Z — Official answer: The department is committed to ensuring that every child has the opportunity to develop their literacy skills.We are delivering a new curriculum that raises standards and embeds inclusion for all pupils. Special schools will continue to make curriculum de...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Literacy: Special Educational Needs</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50652</link>
-      <guid isPermaLink="false">mpcheck-5352-wq-1969441</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what steps her Department is taking to ensure that pupils in specialist educational settings in England have access to progressive, text-based literacy instruction adapted to individual needs, irrespective of d — Official answer: The department is committed to ensuring that every child has the opportunity to develop their literacy skills.We are delivering a new curriculum that raises standards and embeds inclusion for all pupils. Special schools will continue to make curriculum de...</description>
     </item>
     <item>
       <title>Register of Interests (Employment and earnings - Ad hoc payments) — Dr Roz Savage</title>

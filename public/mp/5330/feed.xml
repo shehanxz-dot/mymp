@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5330/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mr Peter Bedford (Conservative, Mid Leicestershire): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: Aye. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Household Energy Payment</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52886</link>
+      <guid isPermaLink="false">mpcheck-5330-wq-1972717</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what is the total amount allocated to local authorities to administer the Household Energy Payment. — Official answer: I refer the Hon. Member to my answer provided on 1 December to UIN 46616. Allocations for the initial deliver grant were published alongside the government’s guidance. This is available here - Household Energy Payment 2027: guidance for billing authoritie...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
@@ -152,14 +160,6 @@
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, pursuant to Answer of 23 November 2026 to Question 43907 on Pension Funds: Regulation, what legal advice his Department has received on whether trustees who decline to act on environmental, social or go — Official answer: The draft guidance has been informed by engagement with, and expertise from, across the pensions sector, including legal and investment expertise. It is intended to provide greater clarity on how trustees may approach existing duties in practice and does ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Work and Pensions): Workplace Pensions: Investment</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/46287</link>
-      <guid isPermaLink="false">mpcheck-5330-wq-1963452</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, pursuant to Answer of 23 November 2026 to Question 43906 on Workplace Pensions: Investment, whether his Department has modelled the potential impact of the systemic risk provision in the draft trustee g — Official answer: The draft guidance has been informed by engagement with, and expertise from, across the pensions sector, including legal and investment expertise. It is intended to provide greater clarity on how trustees may approach existing duties in practice and does ...</description>
     </item>
     <item>
       <title>Written Question (Department for Work and Pensions): Workplace Pensions: Cost Effectiveness</title>

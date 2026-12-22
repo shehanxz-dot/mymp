@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5213/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Dr Zubir Ahmed (Labour, Glasgow South West): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,12 +66,28 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Internet: Children</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52803</link>
+      <guid isPermaLink="false">mpcheck-5213-wq-1971648</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what baseline data on children&apos;s mental health and wellbeing the Department will collect before the Online Safety (Restriction on Access to Services by Children Under 16) Regulations 202 — Official answer: The government, working with Ofcom, will monitor and evaluate the impact of the Online Safety Regulations 2027. Existing data sources the department is using to baseline children&apos;s mental health and wellbeing include Ofcom&apos;s Children&apos;s Online Safety Track...</description>
+    </item>
+    <item>
       <title>Written Question (Home Office): Slavery: Age</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52801</link>
       <guid isPermaLink="false">mpcheck-5213-wq-1971646</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Home Office: To ask the Secretary of State for the Home Department, whether her Department plans to publish a response to the recommendations of the Independent Anti-Slavery Commissioner&apos;s report entitled Challenging Assumptions: Is there an age limit on exploitation. — Official answer: The Government welcomes the Independent Anti-Slavery Commissioner’s report “Challenging Assumptions: Is there an age limit on exploitation” and recommendations around how best to identify and support exploited older people in the UK.This Government is com...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Energy: Cybersecurity</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52848</link>
+      <guid isPermaLink="false">mpcheck-5213-wq-1971596</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, whether energy network and generation operators have been briefed on the methods used in cyberattacks on the energy sector. — Official answer: Yes. The Department works closely with the National Cyber Security Centre (NCSC), Ofgem and the National Energy System Operator to ensure energy network and generation operators understand the cyber threats they face and the measures needed to protect the...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
@@ -112,6 +128,22 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>International visit to Jordan between 05 November 2026 and 10 November 2026 (To visit military, private and public hospitals in Amman serving injured and unwell children from Gaza. To better understand on behalf of my constituents, the challenges in treating Gazan children.  And to foster better collaboration between the UK and Jordan so there can be more timely access to aid and expertise to Gaza.)</description>
+    </item>
+    <item>
+      <title>Register of Interests (Visits outside the UK) — Dr Zubir Ahmed</title>
+      <link>https://members.parliament.uk/member/5213/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5213-interest-17737</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Jordan between 05 November 2026 and 10 November 2026 (To visit military, private and public hospitals in Amman serving injured and unwell children from Gaza. To better understand on behalf of my constituents, the challenges in treating Gazan children.  And to foster better collaboration between the UK and Jordan so there can be more timely access to aid and expertise to Gaza.)</description>
+    </item>
+    <item>
+      <title>Register of Interests (Visits outside the UK) — Dr Zubir Ahmed</title>
+      <link>https://members.parliament.uk/member/5213/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5213-interest-17736</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Iraq between 02 November 2026 and 04 November 2026 (Meetings with Iraqi government ministers, head of state parliamentarians and civil society leaders to discuss UK-Iraq political, trade and defence cooperation. There was also engagement with business leaders and cultural institutions.)</description>
     </item>
     <item>
       <title>Register of Interests (Visits outside the UK) — Dr Zubir Ahmed</title>
@@ -160,22 +192,6 @@
       <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what steps he is taking to ensure Royal Mail meets its service obligations in Glasgow. — Official answer: I have been frank in my conversations with Royal Mail’s leadership and with my statements to the House in recent debates that Royal Mail’s service has been unacceptable for too long, and that the pace of improvement must increase. I will continue to raise...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Defence: Employment Schemes</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-23/37570</link>
-      <guid isPermaLink="false">mpcheck-5213-wq-1952642</guid>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what programmes are in place to support young people not in education, employment or training into careers in defence manufacturing and engineering. — Official answer: The Ministry of Defence is working alongside other Government departments and defence industry partners to ensure the sector has the skilled workforce it requires across the UK, including opportunities for those not in education, employment or training (N...</description>
-    </item>
-    <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Gaza: Humanitarian Aid</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-23/37568</link>
-      <guid isPermaLink="false">mpcheck-5213-wq-1952640</guid>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what steps he is taking to ensure that life-saving medical equipment and supplies sent by the UK to Gaza are not subject to dual-use restrictions by Israeli authorities. — Official answer: In September, alongside Jordan and Qatar, the UK co-hosted a meeting of senior government ministers at the UN General Assembly focused on improving humanitarian access and healthcare in Gaza. Following the meeting, the UK and international partners issued...</description>
     </item>
     <item>
       <title>Written Question (Foreign, Commonwealth and Development Office): Russia: Disinformation</title>

@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4457/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Ms Marie Rimmer (Labour, St Helens South and Whiston): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Hunting</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52690</link>
+      <guid isPermaLink="false">mpcheck-4457-wq-1971735</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, what comparative estimate she has made of the (a) maximum number of beagles authorised under severe-classified protocols between January and September 2026 and (b) number authorised under equivalent p — Official answer: The overall number of procedures involving dogs remains among the lowest levels recorded, reflecting a downward trend over the past decade.Between 1 January and 30 September 2026, the Home Office granted one project licence under the Animals (Scientific P...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
@@ -160,14 +168,6 @@
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what diplomatic steps he is taking to secure the release of Joshua Wong. — Official answer: I refer the Honourable Member to the answer given to question 41010 on 10 November.</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): ME/CFS: Diagnosis</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41563</link>
-      <guid isPermaLink="false">mpcheck-4457-wq-1957945</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps she is taking to investigate and address variations in access to diagnosis for ME/CFS, particularly in deprived areas. — Official answer: I refer the Hon Member to the answers provided on 9 September 2025 in response to Question 72044 and on 26 October 2026 in response to Question 35764.</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Ms Marie Rimmer</title>

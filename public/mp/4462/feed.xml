@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4462/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Tom Tugendhat (Conservative, Tonbridge): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -88,6 +88,22 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Register of Interests (Visits outside the UK) — Tom Tugendhat</title>
+      <link>https://members.parliament.uk/member/4462/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4462-interest-17832</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Japan between 16 November 2026 and 19 November 2026 (Visit for the purpose of political meetings.)</description>
+    </item>
+    <item>
+      <title>Register of Interests (Visits outside the UK) — Tom Tugendhat</title>
+      <link>https://members.parliament.uk/member/4462/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4462-interest-17740</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Austria on 05 November 2026 (Speaking at the Global Peter Drucker Forum)</description>
     </item>
     <item>
       <title>Register of Interests (Visits outside the UK) — Tom Tugendhat</title>
@@ -226,24 +242,6 @@
       <description>Declared value £25,110.60 — Agreement starting 18 October 2026 - £25,110.60 (A fee of EUR 10,000 paid three times a year. 
 
 Exchange rate calculated on 28 October 2026)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Employment and earnings - Ongoing paid employment) — Tom Tugendhat</title>
-      <link>https://members.parliament.uk/member/4462/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4462-interest-17378</guid>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £4,530.00 — Agreement starting 02 October 2026 - £4,530.00 (An annual payment of $72,000 for service on the International Advisory Board, payable in monthly instalments of $6,000.
-
-This is £4,530 per month, estimated £54,300 annually, based on the exchange rate on 15 October 2026.)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Tom Tugendhat</title>
-      <link>https://members.parliament.uk/member/4462/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4462-interest-17328</guid>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £598.20 — Payment received on 22 October 2026 - £598.20</description>
     </item>
     <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Planning Permission</title>

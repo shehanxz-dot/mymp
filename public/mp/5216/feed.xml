@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5216/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Caroline Voaden (Liberal Democrat, South Devon): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -72,6 +72,14 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, when she plans to respond the Social Security Advisory Committee&apos;s recommendations in its report on irregular uprating: Keeping Pace? Reviewing benefits, thresholds and caps in a changing economy. — Official answer: The Secretary of State for Work and Pensions will respond to the Social Security Advisory Committee&apos;s report in the new year.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Fisheries: EU Countries</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52604</link>
+      <guid isPermaLink="false">mpcheck-5216-wq-1971851</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what steps are being taken to ensure the EU fleet complies with the agreed annual catch threshold for non-quota species in UK waters. — Official answer: Through monitoring of fishing for non-quota species by EU vessels in UK waters, we determined they were coming close to breaching the global tonnage limit as set out in the Trade and Cooperation Agreement. Defra notified the European Commission, which ask...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
@@ -160,14 +168,6 @@
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Transport: To ask the Secretary of State for Transport, what assessment she has made of the potential merits of Lumo&apos;s proposed Paignton–London services for economic growth in communities along the route. — Official answer: The Government recognises that Open Access can support economic growth and greater connectivity and is supportive of Open Access where the benefits outweigh costs to taxpayers and impacts on the efficient operation of the network.Access to the rail networ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Great Western Railway: Satellites</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/43931</link>
-      <guid isPermaLink="false">mpcheck-5216-wq-1960872</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, what the timeline is for the rollout of satellite connective technology on Great Western Railways. — Official answer: The Government has confirmed funding to roll out low earth orbit satellite connectivity on Great Western Railway services, improving on-train Wi-Fi for passengers. Detailed plans for implementation, including the timetable for rollout, will be announced s...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Caroline Voaden</title>

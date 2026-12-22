@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4107/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Dame Harriett Baldwin (Conservative, West Worcestershire): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -240,22 +240,6 @@
       <pubDate>Thu, 31 Oct 2024 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>A Member of the Executive Committee of the Commonwealth Parliamentary Association (UK Branch). This is an unpaid role.</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Dame Harriett Baldwin</title>
-      <link>https://members.parliament.uk/member/4107/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4107-interest-1734</guid>
-      <pubDate>Wed, 23 Aug 2023 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>A Member of the Executive Committee of the British Group of the Inter-Parliamentary Union. This is an unpaid role.</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Dame Harriett Baldwin</title>
-      <link>https://members.parliament.uk/member/4107/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4107-interest-2749</guid>
-      <pubDate>Fri, 11 Aug 2023 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>A Trustee of the Parliamentary Contributory Pension Fund. This is an unpaid role.</description>
     </item>
   </channel>
 </rss>

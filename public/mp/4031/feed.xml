@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4031/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Rachel Reeves (Labour, Leeds West and Pudsey): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -100,10 +100,34 @@
     <item>
       <title>Register of Interests (Employment and earnings - Ad hoc payments) — Rachel Reeves</title>
       <link>https://members.parliament.uk/member/4031/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4031-interest-17727</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £40,000.00 — Payment received on 18 November 2026 - £40,000.00 (Payment for two speaking engagements)</description>
+    </item>
+    <item>
+      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Rachel Reeves</title>
+      <link>https://members.parliament.uk/member/4031/registeredinterests</link>
       <guid isPermaLink="false">mpcheck-4031-interest-17726</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £136.20 — Payment received on 17 November 2026 - £136.20 (Travel expenses for a speaking engagement)</description>
+    </item>
+    <item>
+      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Rachel Reeves</title>
+      <link>https://members.parliament.uk/member/4031/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4031-interest-17726</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £136.20 — Payment received on 17 November 2026 - £136.20 (Travel expenses for a speaking engagement)</description>
+    </item>
+    <item>
+      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Rachel Reeves</title>
+      <link>https://members.parliament.uk/member/4031/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4031-interest-17725</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £153.28 — Payment received on 09 November 2026 - £153.28 (Travel expenses for a speaking engagement)</description>
     </item>
     <item>
       <title>Register of Interests (Employment and earnings - Ad hoc payments) — Rachel Reeves</title>
@@ -146,36 +170,12 @@
       <description>Declared value £550.00 — Rachel Parker - £550.00 (A portrait depicting me at the Despatch Box in the House of Commons donated to me by the artist)</description>
     </item>
     <item>
-      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Rachel Reeves</title>
-      <link>https://members.parliament.uk/member/4031/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4031-interest-17062</guid>
-      <pubDate>Mon, 05 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £5,000.00 — Sir Trevor Chinn - £5,000.00 (For political activity and campaigning)</description>
-    </item>
-    <item>
       <title>IPSA Business Costs Summary (2025-26) — Rachel Reeves</title>
       <link>https://mpcheck.uk/mp/4031#sec-expenses</link>
       <guid isPermaLink="false">mpcheck-4031-ipsa-2025-26</guid>
       <pubDate>Tue, 31 Mar 2026 00:00:00 +0000</pubDate>
       <category>IPSA Expenses</category>
       <description>IPSA 2025-26 release for Rachel Reeves (Leeds West and Pudsey): Discretionary office, accommodation &amp; travel: £28,091.45 (Below interquartile range (100–250 Miles peer group)); Separated staffing payroll: £271,009.75; Demand-led costs: £210.60 (64 published claim lines).</description>
-    </item>
-    <item>
-      <title>Register of Interests (Land and property (within or outside the UK)) — Rachel Reeves</title>
-      <link>https://members.parliament.uk/member/4031/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4031-interest-10823</guid>
-      <pubDate>Fri, 27 Sep 2024 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Property in London (House)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Employment and earnings) — Rachel Reeves</title>
-      <link>https://members.parliament.uk/member/4031/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4031-interest-4424</guid>
-      <pubDate>Mon, 18 Mar 2024 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Writing a book - Peters Fraser &amp; Dunlop Limited</description>
     </item>
   </channel>
 </rss>

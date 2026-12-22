@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5303/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Patrick Spencer (Conservative, Central Suffolk and North Ipswich): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -131,6 +131,14 @@
     </item>
     <item>
       <title>Written Question (Department for Education): Schools: ICT</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44534</link>
+      <guid isPermaLink="false">mpcheck-5303-wq-1961607</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, pursuant to the Answer of 15 October 2026 to Question 33916, what steps her Department has taken to confirm the accuracy of the challenges reported by the schools; and what information her Department holds on ( — Official answer: All schools in England are contractually autonomous and the department therefore has no way of acting on their behalf should they have challenges with suppliers, including no means of formally requesting suppliers to respond to concerns. The department ha...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Education): Schools: ICT</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44533</link>
       <guid isPermaLink="false">mpcheck-5303-wq-1961606</guid>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
@@ -160,14 +168,6 @@
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Education: To ask the Secretary of State for Education, whether her Department considered any changes to the teacher pay award for (a) 2026/27 and (b) 2027/28 in light of changes to the inflation outlook since February 2026. — Official answer: The department accepted the School Teachers’ Review Body’s (STRB) recommendations for a 3.5% pay award in 2026/27 and a 3% award in 2027/28. In addition, the Unqualified Teacher Pay Range outside London will increase by 5% in 2026/27. By September 2027, t...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Teachers: Pay</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41845</link>
-      <guid isPermaLink="false">mpcheck-5303-wq-1958283</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what her Department’s estimate is of the change in teachers’ pay in real terms in (a) 2026/27 and (b) 2027/28, based on the latest data and forecasts for inflation. — Official answer: The department accepted the School Teachers’ Review Body’s (STRB) recommendations for a 3.5% pay award in 2026/27 and a 3% award in 2027/28. In addition, the Unqualified Teacher Pay Range outside London will increase by 5% in 2026/27. By September 2027, t...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Patrick Spencer</title>

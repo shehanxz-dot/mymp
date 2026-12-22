@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4857/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Carla Lockhart (Independent, Upper Bann): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -184,14 +184,6 @@
       <pubDate>Mon, 03 Feb 2020 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Agricultural in County Fermanagh</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Carla Lockhart</title>
-      <link>https://members.parliament.uk/member/4857/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4857-interest-1872</guid>
-      <pubDate>Mon, 03 Feb 2020 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Governor of Dickson Primary School, Lurgan, Magheralin Primary School and Lurgan Junior High School.</description>
     </item>
     <item>
       <title>Register of Interests (Employment and earnings - Ongoing paid employment) — Carla Lockhart</title>

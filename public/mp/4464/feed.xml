@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4464/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Melanie Onn (Labour, Great Grimsby and Cleethorpes): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): Dentistry</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53135</link>
+      <guid isPermaLink="false">mpcheck-4464-wq-1972474</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment her Department has made of the role of new dental schools in enabling regions, including Lincolnshire, to develop homegrown dental talent and build a sustainable workforce. — Official answer: I refer the Hon. Member to the answer provided on 21 December in response to Question 52596.</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
@@ -138,6 +146,14 @@
       <description>To Department for Education: To ask the Secretary of State for Education, how many looked after children were cared for in a family and friends foster placement as of 31 March 2026, in each local authority. — Official answer: Information on the number of children looked after who were cared for in a relative or friends foster placement at national level - by age, sex and ethnicity - and local authority level in 2026 is shown in the attached tables.</description>
     </item>
     <item>
+      <title>Written Question (Department for Education): Special Educational Needs: Grimsby</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45323</link>
+      <guid isPermaLink="false">mpcheck-4464-wq-1962450</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, what the current status is of the proposed new special school near Freeman Street in Grimsby; and what her Department&apos;s planned timetable is for its delivery. — Official answer: North East Lincolnshire Council confirmed in August that it wanted the department to proceed with delivery of the special free school in Grimsby. The project team was subsequently remobilised and engagement with the council and Wellspring Academy Trust re...</description>
+    </item>
+    <item>
       <title>Written Question (Home Office): Migrant Workers: Visas</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-03/40445</link>
       <guid isPermaLink="false">mpcheck-4464-wq-1956120</guid>
@@ -152,22 +168,6 @@
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what assessment her Department has made of the potential impact of monthly Universal Credit assessment periods on claimants; and whether she plans to review regulations to address circumstances in which — Official answer: The Government has recognised that, in some circumstances, customers who are paid calendar-monthly by the same employer may receive two salary payments within a single assessment period due to the interaction between their pay date and assessment period. ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Earwax: Medical Treatments</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-23/37686</link>
-      <guid isPermaLink="false">mpcheck-4464-wq-1952758</guid>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps her Department is taking to support Integrated Care Boards to provide community ear wax removal services in line with NICE guidance, and what assessment she has made of trends in the lev — Official answer: I refer the Hon. Member to the answer provided on 18 March in response to Question 119665.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Electronic Commerce: Conditions of Employment</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-23/37575</link>
-      <guid isPermaLink="false">mpcheck-4464-wq-1952647</guid>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment his Department has made of the adequacy of existing enforcement powers in holding large online retailers to account for breaches of employment, consumer protection — Official answer: The government keeps enforcement frameworks under review.For employment protections, the Fair Work Agency has powers to inspect workplaces, issue penalties and investigate a wider range of labour abuse.In the case of consumer protection, the government ha...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Melanie Onn</title>

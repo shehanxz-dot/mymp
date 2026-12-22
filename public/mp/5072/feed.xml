@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5072/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mr Andrew Snowden (Conservative, Fylde): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,36 +66,12 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Nurses: Apprentices</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52792</link>
-      <guid isPermaLink="false">mpcheck-5072-wq-1971637</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment she has made of the potential impact of reducing government funding for apprenticeships for people aged 25 and over on the supply of (a) nursing associates and (b) registered nurses — Official answer: The Department for Work and Pensions is responsible for the Apprenticeship Levy funding policy, and for any impact assessments that need to be published in relation to that policy.</description>
-    </item>
-    <item>
       <title>Written Question (Department for Work and Pensions): Young People and Work Independent Review</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52791</link>
       <guid isPermaLink="false">mpcheck-5072-wq-1971636</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, whether he plans to implement the recommendation in paragraph 470 of the Milburn Review final report. — Official answer: Alan Milburn is right to highlight the decline in youth apprenticeships, a 40% drop over the last decade, as a significant problem. This Government has been clear for the past year that it will shift the apprenticeships programme back towards young people...</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Apprentices: Finance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52790</link>
-      <guid isPermaLink="false">mpcheck-5072-wq-1971635</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, whether his Department plans to implement the recommendation in paragraph 469 of the Milburn Review final report to set the English apprenticeship budget at the full value of English Apprenticeship Levy receipts. — Official answer: The Government welcomes Alan Milburn&apos;s final report and is carefully considering its recommendations.</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): First Time Buyers: Individual Savings Accounts</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52850</link>
-      <guid isPermaLink="false">mpcheck-5072-wq-1971598</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, if he will make his policy for people who have inherited a minority beneficial interest in a residential property but have never owned a home in their own right to qualify as first-time buyers under the proposed Fir — Official answer: The Government is committed to making the aspiration of home ownership a reality for as many first-time buyers as possible. At Autumn Budget 2026, the Government confirmed that the new First Time Buyer ISA will launch in April 2029, providing a 25% govern...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
@@ -122,20 +98,20 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Department for Work and Pensions): Social Security Benefits: Fraud</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52184</link>
-      <guid isPermaLink="false">mpcheck-5072-wq-1971371</guid>
+      <title>Written Question (Attorney General&apos;s Office): Attorney General&apos;s Office: Correspondence</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52260</link>
+      <guid isPermaLink="false">mpcheck-5072-wq-1971333</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what the average length of time was between the opening and conclusion of investigations into suspected benefit fraud in each year from 2021 to 2026; and what was the longest period of time taken to con — Official answer: The Department for Work and Pensions publishes information each year on its fraud investigation activity in its Annual Reports and Accounts. DWP annual reports and accounts - GOV.UK These published figures provide information on fraud investigation activi...</description>
+      <description>To Attorney General&apos;s Office: To ask the Attorney General, what proportion of ministerial correspondence has failed to meet her Department&apos;s stated response time in this parliamentary session. — Official answer: The Attorney General’s Office is committed to providing timely and high-quality responses to ministerial correspondence.The Cabinet Office publishes and annual report on responding to correspondence from MPs and Peers across Government, which includes dep...</description>
     </item>
     <item>
-      <title>Written Question (Department for Work and Pensions): Department for Work and Pensions: Buildings</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52177</link>
-      <guid isPermaLink="false">mpcheck-5072-wq-1971364</guid>
+      <title>Written Question (Department of Health and Social Care): Department of Health and Social Care: Correspondence</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52259</link>
+      <guid isPermaLink="false">mpcheck-5072-wq-1971332</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, how much unused office space exists in the DWP estate. — Official answer: As set out in the Written Ministerial Statement of 25 June 2026, Written statements - Written questions, answers and statements - UK Parliament, the Department’s estate was underused by around a third. The Workplace Transformation Programme began in 2021 ...</description>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what proportion of ministerial correspondence has failed to meet her Department&apos;s stated response time in this parliamentary session. — Official answer: The requested data is routinely published in the Department’s annual reports.</description>
     </item>
     <item>
       <title>Written Question (Department for Digital, Culture, Media and Sport): Department for Digital, Culture, Media and Sport: Correspondence</title>
@@ -146,20 +122,36 @@
       <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what proportion of ministerial correspondence has failed to meet her Department&apos;s stated response time in this parliamentary session. — Official answer: The Cabinet Office publishes annual statistics on the timeliness of responses to correspondence from MPs and peers across government, which are available at: https://www.gov.uk/government/collections/data-on-responses-to-correspondence-from-mps-and-peers....</description>
     </item>
     <item>
-      <title>Written Question (Department for Work and Pensions): Department for Work and Pensions: Correspondence</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52248</link>
-      <guid isPermaLink="false">mpcheck-5072-wq-1971321</guid>
+      <title>Written Question (Department for Energy Security and Net Zero): Department for Energy Security and Net Zero: Correspondence</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52254</link>
+      <guid isPermaLink="false">mpcheck-5072-wq-1971327</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what proportion of ministerial correspondence has failed to meet his Department&apos;s stated response time in this parliamentary session. — Official answer: The Government attaches great importance to the timely handling of ministerial correspondence. The Cabinet Office publishes official statistics on the timeliness of responses to correspondence from Members of Parliament and Peers, including performance da...</description>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what proportion of ministerial correspondence has failed to meet her Department&apos;s stated response time in this parliamentary session. — Official answer: The Department for Energy Security and Net Zero is committed to providing timely and high-quality responses to ministerial correspondence. The Department for Energy Security and Net Zero does not collate correspondence response times by parliamentary sess...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Blackpool Teaching Hospitals NHS Foundation Trust</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52300</link>
-      <guid isPermaLink="false">mpcheck-5072-wq-1971287</guid>
+      <title>Written Question (Ministry of Justice): Ministry of Justice: Correspondence</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52251</link>
+      <guid isPermaLink="false">mpcheck-5072-wq-1971324</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment she has made of trends in the level of corridor care at Blackpool Teaching Hospitals NHS Foundation Trust. — Official answer: I refer the Hon. Member to the announcements made by my Rt Hon. Friend, the Secretary of State for Health and Social Care, on 6 December 2026, which set out the Government’s plans to eradicate corridor care, including the commitment to publish detailed st...</description>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, what proportion of ministerial correspondence has failed to meet his Department&apos;s stated response time in this parliamentary session. — Official answer: The Ministry of Justice is committed to providing timely and high-quality responses to ministerial correspondence. The Department does not collate correspondence response times by parliamentary session. However, the Cabinet Office publishes an annual repo...</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Defence): Ministry of Defence: Correspondence</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52249</link>
+      <guid isPermaLink="false">mpcheck-5072-wq-1971322</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what proportion of ministerial correspondence has failed to meet his Department&apos;s stated response time in this parliamentary session. — Official answer: Of the 3,170 ministerial correspondence due for answer between 13 May and 14 December 2026, 56% was answered within the Cabinet Office target of 20 working days. This is an increase in volume of 18% on the 2,683 received during same period in 2025, when 6...</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Refugees: Offenders</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50075</link>
+      <guid isPermaLink="false">mpcheck-5072-wq-1968990</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, with reference to the Answer of 3 December 2026 to Question 47647 on Offenders: Foreign Nationals, whether a foreign national convicted of a particularly serious crime can be granted or retain refugee — Official answer: Section 72 of the Nationality, Immigration and Asylum Act 2002 provides that individuals convicted of a particularly serious crime are presumed to constitute a danger to the community. Under section 72(6), this presumption may be rebutted by the individua...</description>
     </item>
     <item>
       <title>Written Question (Cabinet Office): Cabinet Office: Remote Working</title>
@@ -184,6 +176,14 @@
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>International visit to Israel between 09 November 2026 and 13 November 2026 (Fact finding political delegation)</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Work and Pensions): Universal Credit: Migrants</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41448</link>
+      <guid isPermaLink="false">mpcheck-5072-wq-1957830</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, whether his Department has modelled the potential impact on the public purse of restricting access to Universal Credit for people granted indefinite leave to remain. — Official answer: I have been asked to answer on behalf of the Home Office with the following response: The Home Office has undertaken analysis of the Earned Settlement framework using the MAC fiscal modelling framework to set out the case for change. The Home Office has m...</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Mr Andrew Snowden</title>

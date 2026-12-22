@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5247/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Sojan Joseph (Labour, Ashford): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -96,6 +96,14 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Register of Interests (Visits outside the UK) — Sojan Joseph</title>
+      <link>https://members.parliament.uk/member/5247/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5247-interest-17780</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to South Africa between 14 November 2026 and 21 November 2026 (Overseas visit to South Africa to see clinical research sites, primary healthcare facilities, Global Fund funded-programmes and the country&apos;s integrated and multisectoral and multi-departmental response to tuberculosis.)</description>
     </item>
     <item>
       <title>Written Question (Cabinet Office): Artificial Intelligence: International Cooperation</title>

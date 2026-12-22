@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/1489/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Dawn Butler (Labour, Brent East): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -92,6 +92,14 @@
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Dawn Butler</title>
       <link>https://members.parliament.uk/member/1489/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-1489-interest-17782</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £8,673.14 — Diversity Umbrella Limited - £8,673.14 (Seconded staff member to support my work and campaigns in London)</description>
+    </item>
+    <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Dawn Butler</title>
+      <link>https://members.parliament.uk/member/1489/registeredinterests</link>
       <guid isPermaLink="false">mpcheck-1489-interest-17368</guid>
       <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
@@ -168,14 +176,6 @@
       <pubDate>Thu, 07 Nov 2024 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Director and Trustee of the Commonwealth Parliamentary Association (UK Branch). This is an unpaid role.</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Dawn Butler</title>
-      <link>https://members.parliament.uk/member/1489/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-1489-interest-1732</guid>
-      <pubDate>Fri, 03 Mar 2023 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Trustee of the National Youth Theatre of Great Britain. This is an unpaid role.</description>
     </item>
   </channel>
 </rss>

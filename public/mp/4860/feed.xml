@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4860/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Dr Kieran Mullan (Conservative, Bexhill and Battle): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -176,14 +176,6 @@
       <pubDate>Tue, 31 Mar 2026 00:00:00 +0000</pubDate>
       <category>IPSA Expenses</category>
       <description>IPSA 2025-26 release for Dr Kieran Mullan (Bexhill and Battle): Discretionary office, accommodation &amp; travel: £49,644.59 (Within interquartile range (Under 100 Miles peer group)); Separated staffing payroll: £257,937.22; Demand-led costs: £3,368.10 (97 published claim lines).</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Dr Kieran Mullan</title>
-      <link>https://members.parliament.uk/member/4860/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4860-interest-1583</guid>
-      <pubDate>Thu, 09 Jan 2020 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Trustee of ValueYou, a volunteer recognition scheme.</description>
     </item>
   </channel>
 </rss>

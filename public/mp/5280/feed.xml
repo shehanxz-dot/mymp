@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5280/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Seamus Logan (Scottish National Party, Aberdeenshire North and Moray East): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,20 +90,20 @@
       <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what estimate he has made of the proportion of basic food items sold at promotional loyalty prices that were artificially inflated in the preceding 30 days. — Official answer: The Department has not made a specific estimate of the proportion of basic food items whose prices were artificially inflated in the 30 days preceding loyalty promotions. However, in November 2024, the Competition and Markets Authority (CMA) published fin...</description>
     </item>
     <item>
-      <title>Written Question (Treasury): Drinks and Food: VAT</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52991</link>
-      <guid isPermaLink="false">mpcheck-5280-wq-1972653</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, if he will publish an estimate of the revenue raised from Value Added Tax on food and drink products in each financial year since 2021–22, broken down by standard-rated food and drink categories. — Official answer: HMRC do not hold information on the revenue raised from Value Added Tax on food and drink products. This is because businesses are not required to provide a breakdown by product or service on their VAT returns, as this would impose an excessive administra...</description>
-    </item>
-    <item>
       <title>Written Question (Treasury): Public Finance: Inflation</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52990</link>
       <guid isPermaLink="false">mpcheck-5280-wq-1972652</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Treasury: To ask the Chancellor of the Exchequer, what estimate his Department has made of the cost to the public purse of a 1 percentage point increase in Consumer Prices Index inflation above the Office for Budget Responsibility’s November 2026 forecast in 2027–2 — Official answer: The Office for Budget Responsibility (OBR) is the government’s official forecaster. The OBR will publish its next forecast assessing the UK economic and fiscal outlook in the spring.</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): Fisheries: Scotland</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52515</link>
+      <guid isPermaLink="false">mpcheck-5280-wq-1971964</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, pursuant to the Answer of 8 December 2026 to Question 49301 on Fisheries: Scotland, whether he has made an assessment of the potential impact of the new system of funding allocation on the Scottish fishing industrie — Official answer: Responsibility for fisheries is devolved to the Scottish Government, who have discretion over their fisheries and coastal budgets. The Barnett formula will apply in the normal way to future changes in fisheries spending in England, as outlined in the Stat...</description>
     </item>
     <item>
       <title>Written Question (Department for Work and Pensions): Social Security Benefits: Uprating</title>
@@ -114,20 +114,20 @@
       <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, when he plans to respond to the Social Security Advisory Committee&apos;s report entitled Keeping Pace? Reviewing benefits, thresholds and caps in a changing economy, published in October 2026, including the — Official answer: The Secretary of State for Work and Pensions will respond to the Social Security Advisory Committee&apos;s report in the new year.</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Alcoholic Drinks: Labelling</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52680</link>
-      <guid isPermaLink="false">mpcheck-5280-wq-1971825</guid>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Scallops: English Channel</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52677</link>
+      <guid isPermaLink="false">mpcheck-5280-wq-1971822</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether her Department plans to include the introduction of health warnings in its proposed consultation on alcohol labelling. — Official answer: I refer the Hon. Member to the answer provided on 2 November in response to Question 38138.</description>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment she has made of the adequacy of compliance by EU vessels with (a) scallop management measures and (b) agreed limits on catches of non-quota stocks in advance of signing — Official answer: The Marine Management Organisation monitors fishing activity in English waters and works with UK and EU authorities to support compliance and enforcement. No assessment of compliance by EU vessels with scallop management measure was undertaken prior to si...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Alcoholic Drinks: Labelling</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52678</link>
-      <guid isPermaLink="false">mpcheck-5280-wq-1971823</guid>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Scallops: English Channel</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52676</link>
+      <guid isPermaLink="false">mpcheck-5280-wq-1971821</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what discussions her Department has had with devolved administrations on the preparation of its consultation on alcohol labelling. — Official answer: I refer the Hon. Member to the answer provided on 2 November in response to Question 38138.</description>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether she has assessed the potential impact of proposed new technical and spatial management measures for the English Channel scallop fishery on UK vessels, processors and coastal co — Official answer: The Department considered scientific and economic evidence alongside stakeholder representations, including potential impacts on UK vessels, processors and coastal communities. While recognising there are economic impacts on parts of the fleet and supply ...</description>
     </item>
     <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Scallops: English Channel</title>
@@ -162,12 +162,12 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Department for Digital, Culture, Media and Sport): Social Media: Children</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51321</link>
-      <guid isPermaLink="false">mpcheck-5280-wq-1970140</guid>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Members: Correspondence</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51322</link>
+      <guid isPermaLink="false">mpcheck-5280-wq-1970141</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what discussions her Department has had with Ofcom on the effectiveness of enforcement action against social media platforms that fail to protect children from online content encouraging — Official answer: The Government is committed to protecting children from harmful content online, including dangerous stunts and challenges. The Online Safety Act requires platforms to assess and address these risks under its child safety duties.Ofcom has robust powers to ...</description>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, when he plans to respond to correspondence from the hon. Member for Aberdeenshire North and Moray East dated 27 August 2026 in relation to the Cost of RAM and Data Centres, which w — Official answer: I apologise for the delay in responding to the hon. Member&apos;s correspondence of 27 August 2026 (reference SL07484) regarding the cost of RAM and data centres, and his subsequent follow-ups. A response has been sent to the hon. Member.</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Seamus Logan</title>

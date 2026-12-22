@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4616/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Rosie Duffield (Independent, Canterbury): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -114,6 +114,14 @@
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, when Ministers in her Department plan to meet representatives of families affected by the meningococcal group B outbreak in Kent in March 2026 to discuss future vaccination provision for teenagers — Official answer: I refer the Hon. Member to the answer provided on 8 December in response to Question 47841. The Government is considering both the recommendation and the additional considerations outlined by the Joint Committee on Vaccination and Immunisation.Ministers a...</description>
     </item>
     <item>
+      <title>Written Question (Department for Education): Children: Education and Social Services</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41554</link>
+      <guid isPermaLink="false">mpcheck-4616-wq-1957936</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, whether her Department takes steps to monitor the extent to which local authorities comply with their own published policies relating to education and children’s services; and what steps her Department takes wh — Official answer: The department considers a range of evidence to identify concerns about local authority delivery of education and children&apos;s services, including data on system health and performance, progress in delivering reforms and Ofsted judgements, alongside other c...</description>
+    </item>
+    <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Packaging: Recycling</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41553</link>
       <guid isPermaLink="false">mpcheck-4616-wq-1957935</guid>
@@ -136,14 +144,6 @@
       <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Women and Equalities: To ask the Minister for Women and Equalities, with reference to her article in The Independent on 18 October 2026 relating to the draft Conversion Practices Bill, what constitutes an &quot;abuse of power&quot;. — Official answer: The draft Bill will criminalise abusive, harmful acts which are intended to change a person’s sexual orientation or transgender identity. The three elements of the offence are set out in the draft legislation, which is currently undergoing pre-legislative...</description>
-    </item>
-    <item>
-      <title>Written Question (Women and Equalities): Conversion Practice Protection Orders</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-26/37761</link>
-      <guid isPermaLink="false">mpcheck-4616-wq-1952973</guid>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Women and Equalities: To ask the Minister for Women and Equalities, whether she has issued guidance to local authority children’s services on its role when a Conversion Practice Protection Order is sought in respect of a child against their parent. — Official answer: As is regular practice, any guidance associated with new legislation is published and comes into effect once legislation has been passed.The draft Conversion Practices Bill has been published for pre-legislative scrutiny, and we welcome cross-party engage...</description>
     </item>
     <item>
       <title>Written Question (Women and Equalities): Children: Conversion Therapy</title>

@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5342/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for John Whitby (Labour, Derbyshire Dales): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -154,20 +154,20 @@
       <description>To Department for Transport: To ask the Secretary of State for Transport, what steps her Department is taking to support the adoption of vehicle-to-grid and bidirectional charging, and whether she will consider introducing a vehicle-to-grid credit within the Vehicle Emissions Trading — Official answer: The Zero Emission Vehicle (ZEV) Mandate Review consultation, which sought views from the public and stakeholders on a range of aspects of the ZEV Mandate, including the headline targets and the potential introduction of a vehicle-to-grid credit, closed on...</description>
     </item>
     <item>
-      <title>Written Question (Department for Transport): Electric Vehicles: Manufacturing Industries</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46437</link>
-      <guid isPermaLink="false">mpcheck-5342-wq-1964394</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, whether she plans to publish an impact assessment alongside the Government’s response to the ZEV Mandate consultation. — Official answer: The Zero Emission Vehicle (ZEV) Mandate Review consultation, which sought views from the public and stakeholders on a range of aspects of the ZEV Mandate, including the headline targets and the potential introduction of a vehicle-to-grid credit, closed on...</description>
-    </item>
-    <item>
       <title>Written Question (Department for Education): Special Educational Needs</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46627</link>
       <guid isPermaLink="false">mpcheck-5342-wq-1964253</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Education: To ask the Secretary of State for Education, what steps her Department is taking to ensure that Specialist Provision Packages will meet the needs of children and young people with complex and overlapping needs, including those requiring integrated educati — Official answer: Specialist Provision Packages (SPPs) will provide comprehensive, evidence-informed packages of support for children and young people with the most complex needs. They will set out the special educational provision required, including support delivered by ...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Education): Special Educational Needs</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46625</link>
+      <guid isPermaLink="false">mpcheck-5342-wq-1964251</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, what steps her Department is taking to (a) identify the volume and location of the specialist professionals who will deliver support through Experts at Hand, (b) determine how schools will access that expertise — Official answer: Local area partnerships are expected to identify how many specialists are available and where they are based. They should use their existing data to assess local services and workforce capacity, identify gaps and plan for growth. These assessments will in...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — John Whitby</title>

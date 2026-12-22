@@ -6,9 +6,33 @@
     <atom:link href="https://mpcheck.uk/mp/5267/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Yuan Yang (Labour, Earley and Woodley): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Yuan Yang</title>
+      <link>https://members.parliament.uk/member/5267/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5267-interest-17866</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £100.00 — Centre for British Progress - £100.00 (Centre for British Progress hosted a political economy retreat for which food and accommodation was provided)</description>
+    </item>
+    <item>
+      <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Yuan Yang</title>
+      <link>https://members.parliament.uk/member/5267/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5267-interest-17865</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £190.00 — Centre for British Progress - £190.00 (Centre for British Progress hosted a political economy retreat for which food and accommodation was provided)</description>
+    </item>
+    <item>
+      <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Yuan Yang</title>
+      <link>https://members.parliament.uk/member/5267/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5267-interest-17863</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £95.00 — Centre for British Progress - £95.00 (Centre for British Progress hosted a political economy retreat for which food and accommodation was provided)</description>
+    </item>
     <item>
       <title>Commons Division: Government Amendment to Opposition day debate on Defence spending (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2537</link>
@@ -88,6 +112,14 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Yuan Yang</title>
+      <link>https://members.parliament.uk/member/5267/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5267-interest-17820</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £5,000.00 — John Armitage - £5,000.00</description>
     </item>
     <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Water: Standards</title>
@@ -224,30 +256,6 @@
       <pubDate>Fri, 30 Jan 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Secretary and Member of Executive Committee of Tribune Group of Labour MPs. This is an unpaid role.</description>
-    </item>
-    <item>
-      <title>Register of Interests (Land and property (within or outside the UK)) — Yuan Yang</title>
-      <link>https://members.parliament.uk/member/5267/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5267-interest-13829</guid>
-      <pubDate>Tue, 11 Nov 2025 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Property in London</description>
-    </item>
-    <item>
-      <title>Register of Interests (Employment and earnings) — Yuan Yang</title>
-      <link>https://members.parliament.uk/member/5267/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5267-interest-11326</guid>
-      <pubDate>Thu, 21 Nov 2024 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Polish edition of book published - Grupa Wydawnicza Foksal Ltd</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Yuan Yang</title>
-      <link>https://members.parliament.uk/member/5267/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5267-interest-11271</guid>
-      <pubDate>Fri, 15 Nov 2024 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Member of the House Magazine Advisory Board. This is an unpaid role.</description>
     </item>
   </channel>
 </rss>

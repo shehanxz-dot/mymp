@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4739/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Jerome Mayhew (Conservative, Broadland and Fakenham): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -242,20 +242,20 @@
       <description>Property in Co Cork (house)</description>
     </item>
     <item>
-      <title>Register of Interests (Miscellaneous) — Jerome Mayhew</title>
+      <title>Register of Interests (Employment and earnings - Ongoing paid employment) — Jerome Mayhew</title>
       <link>https://members.parliament.uk/member/4739/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4739-interest-1532</guid>
-      <pubDate>Thu, 25 Nov 2021 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">mpcheck-4739-interest-4034</guid>
+      <pubDate>Tue, 07 Jan 2020 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
-      <description>My shareholding in Adventure Forest Group Ltd (adventure leisure) was transferred into an employee ownership trust on 21 October 2021. As part of this agreement a value for my shareholding is scheduled to be repaid to me periodically over the next 10 years.</description>
+      <description>Declared value £3,000.00 — Agreement - £3,000.00</description>
     </item>
     <item>
-      <title>Register of Interests (Miscellaneous) — Jerome Mayhew</title>
+      <title>Register of Interests (Shareholdings) — Jerome Mayhew</title>
       <link>https://members.parliament.uk/member/4739/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4739-interest-1531</guid>
-      <pubDate>Mon, 06 Jul 2020 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">mpcheck-4739-interest-2512</guid>
+      <pubDate>Tue, 07 Jan 2020 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
-      <description>Director of Walsingham Estate Company Ltd (farming, land and property management, retail and finance). I have not received any payment for this role. It will continue to be unpaid until further notice.</description>
+      <description>Shares in Thorpe and Felthorpe Trust</description>
     </item>
   </channel>
 </rss>

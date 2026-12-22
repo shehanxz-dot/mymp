@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5351/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Gregory Stafford (Conservative, Farnham and Bordon): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,22 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: Aye. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Local Government: Religious Practice</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52520</link>
+      <guid isPermaLink="false">mpcheck-5351-wq-1971969</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what evidence informed the decision not to review the Local Government (Religious etc. Observances) Act 2015. — Official answer: The Government has no current plans to review or amend this Act and therefore has made no assessment of any impacts.</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Local Government: Religious Practice</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52519</link>
+      <guid isPermaLink="false">mpcheck-5351-wq-1971968</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what assessment she has made of the potential impact of the Local Government (Religious etc. Observances) Act 2015 on equality. — Official answer: The Government has no current plans to review or amend this Act and therefore has made no assessment of any impacts.</description>
     </item>
     <item>
       <title>Written Question (Home Office): Undocumented Migrants: English Channel</title>
@@ -136,22 +152,6 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what the timetable is for introducing legally binding agreements in residential property transactions in England. — Official answer: I refer the hon. Member to the answer given to Question UIN 46621 on 3 December 2026.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Work and Pensions): Redundancy: Artificial Intelligence</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50923</link>
-      <guid isPermaLink="false">mpcheck-5351-wq-1969701</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what assessment he has made of the potential long-term cost to the public finances of redundancies resulting from the adoption of artificial intelligence; and what his strategy is to (a) reskill and (b) — Official answer: The Government recognises the transformative potential of AI and the opportunities and challenges it may bring for the labour market. We are actively monitoring its impact, including its potential to drive both job creation and displacement. Recognising t...</description>
-    </item>
-    <item>
-      <title>Written Question (Cabinet Office): Artificial Intelligence: Redundancy</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50922</link>
-      <guid isPermaLink="false">mpcheck-5351-wq-1969700</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, what monitoring her Department and the Office for National Statistics are undertaking of job losses attributable to artificial intelligence; what his latest estimate is of the scale of those losses; and which se — Official answer: AI has the potential to transform the UK and global economy, unlocking growth and prosperity while also present significant transition challenges for the government to address. We have established the AI Economics Institute to ensure the UK has the eviden...</description>
     </item>
     <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Private Rented Housing: Databases</title>

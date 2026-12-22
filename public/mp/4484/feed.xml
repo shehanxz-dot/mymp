@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4484/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Alan Mak (Conservative, Havant): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,14 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Alan Mak</title>
+      <link>https://members.parliament.uk/member/4484/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4484-interest-17852</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £4,000.00 — Thalexena Capital Ltd - £4,000.00</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-4484-vote-2530</guid>
@@ -88,6 +96,14 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Alan Mak</title>
+      <link>https://members.parliament.uk/member/4484/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4484-interest-17732</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £5,000.00 — Thalexena Capital Ltd - £5,000.00</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Alan Mak</title>
@@ -152,22 +168,6 @@
       <pubDate>Sun, 11 Oct 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £2,388.96 — Payment received on 09 October 2026 - £2,388.96 (Advance for translation of book written in personal time (received via literary agency Northbank Talent Management).)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Alan Mak</title>
-      <link>https://members.parliament.uk/member/4484/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4484-interest-17181</guid>
-      <pubDate>Sun, 11 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £1,093.06 — Payment received on 03 October 2026 - £1,093.06 (Advance to write book in personal time (received via literary agency Northbank Talent Management).)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Alan Mak</title>
-      <link>https://members.parliament.uk/member/4484/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4484-interest-17180</guid>
-      <pubDate>Sun, 11 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £5,000.00 — Graham Edwards - £5,000.00</description>
     </item>
     <item>
       <title>Written Question (Treasury): Technology: Venture Capital Trusts</title>

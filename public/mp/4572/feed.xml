@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4572/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Chris Elmore (Labour, Bridgend): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -96,30 +96,6 @@
       <pubDate>Tue, 31 Mar 2026 00:00:00 +0000</pubDate>
       <category>IPSA Expenses</category>
       <description>IPSA 2025-26 release for Chris Elmore (Bridgend): Discretionary office, accommodation &amp; travel: £69,941.63 (Within interquartile range (100–250 Miles peer group)); Separated staffing payroll: £281,577.77; Demand-led costs: £1,414.05 (76 published claim lines).</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Chris Elmore</title>
-      <link>https://members.parliament.uk/member/4572/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4572-interest-1900</guid>
-      <pubDate>Mon, 07 Aug 2023 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>A Trustee and Director of the Commonwealth Parliamentary Association (UK Branch).  This is an unpaid role.</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Chris Elmore</title>
-      <link>https://members.parliament.uk/member/4572/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4572-interest-1899</guid>
-      <pubDate>Mon, 06 Jun 2016 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Unpaid member of the Barry YMCA Board of Management.</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Chris Elmore</title>
-      <link>https://members.parliament.uk/member/4572/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4572-interest-1898</guid>
-      <pubDate>Mon, 06 Jun 2016 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Minor interest in a house in Caerphilly County Borough area owned by two members of my family.</description>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5198/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Chris Coghlan (Liberal Democrat, Dorking and Horley): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -106,6 +106,14 @@
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment she has made of the potential implications for her policies of the research on the effects on respiratory illness of creative health programmes such as ENO Breathe. — Official answer: No such guidance or assessments have been prepared, but on the wider issues raised, I refer the Hon. Member to the answer provided on 7 December in response to Question 48572.</description>
     </item>
     <item>
+      <title>Written Question (Department for Education): Alternative Education: Surrey</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52221</link>
+      <guid isPermaLink="false">mpcheck-5198-wq-1971408</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, with reference to letter 2026-0086461 from Minister Gould to the six Surrey Liberal Democrat hon. Members, dated 27 November 2026, what steps she plans to take against Surrey County Council for telling her that — Official answer: Following further concerns raised by the right hon. Member for Dorking and Horley regarding the continuity of alternative provision and education otherwise than at school in Surrey, I have requested the department&apos;s regional teams to look into the further...</description>
+    </item>
+    <item>
       <title>Written Question (Department for Digital, Culture, Media and Sport): Mobile Broadband: Standards</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51168</link>
       <guid isPermaLink="false">mpcheck-5198-wq-1970280</guid>
@@ -136,14 +144,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Education: To ask the Secretary of State for Education, what guidance her Department gives to schools on supporting pupils with ADHD who use drugs or alcohol. — Official answer: Substance misuse can have a devastating impact on young people, their families and communities.The department&apos;s statutory guidance ‘Keeping children safe in education’ (KCSIE) supports schools and colleges to identify and respond to safeguarding concerns,...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Special Educational Needs: Neurodiversity</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48695</link>
-      <guid isPermaLink="false">mpcheck-5198-wq-1966410</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, whether the National Inclusion Standards will require that schools provide support to pupils awaiting assessment for ADHD or another neurodevelopmental condition without requiring a diagnosis. — Official answer: Effective early identification and support is critical to improving outcomes for children and young people with special educational needs, including those who may have neurodevelopmental conditions such as ADHD.Support should be based on a child or young ...</description>
     </item>
     <item>
       <title>Written Question (Department for Education): Special Educational Needs: ADHD</title>
@@ -207,7 +207,7 @@
       <guid isPermaLink="false">mpcheck-5198-interest-17095</guid>
       <pubDate>Tue, 29 Sep 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
-      <description>Declared value £2,000.00 — Simon Atkins - £2,000.00</description>
+      <description>Declared value £4,000.00 — Simon Atkins - £4,000.00 (Donation is being made in eight payments of £500)</description>
     </item>
     <item>
       <title>Register of Interests (Employment and earnings - Ad hoc payments) — Chris Coghlan</title>

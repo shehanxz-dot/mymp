@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5221/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Steve Witherden (Labour, Montgomeryshire and Glyndŵr): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,6 +90,22 @@
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Horticulture: Packaging</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51135</link>
+      <guid isPermaLink="false">mpcheck-5221-wq-1970347</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether her Department plans to review the classification of commercial horticultural growing pots as packaging under the Producer Responsibility Obligations (Packaging and Packaging W — Official answer: Under the UK regulations, plant pot classification depends on their function and how they are supplied. We continue to engage with the horticultural sector and regulators, while considering opportunities for regulatory consistency to minimise costs and co...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Horticulture: Packaging</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51134</link>
+      <guid isPermaLink="false">mpcheck-5221-wq-1970346</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of the potential impact of differences between UK and EU classifications of commercial horticultural growing pots under extended producer respon — Official answer: Under the UK regulations, plant pot classification depends on their function and how they are supplied. We continue to engage with the horticultural sector and regulators, while considering opportunities for regulatory consistency to minimise costs and co...</description>
+    </item>
+    <item>
       <title>Written Question (Department for Digital, Culture, Media and Sport): Voice over Internet Protocol</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51394</link>
       <guid isPermaLink="false">mpcheck-5221-wq-1970009</guid>
@@ -144,22 +160,6 @@
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what representations her Department has received from the Association for Science and Discovery Centres regarding the financial and infrastructure challenges facing (a) the Centre — Official answer: The Department has received representations from the Association highlighting financial and infrastructure challenges, including those facing the Centre for Alternative Technology.The Government recognises the important role science and discovery centres ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Working Hours</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50160</link>
-      <guid isPermaLink="false">mpcheck-5221-wq-1968875</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what representations his Department has received from trade unions on the proposed eligibility threshold for the right to guaranteed hours; and if he will ensure that workers who r — Official answer: The government has spoken with trade unions throughout the development of the guaranteed hours policy and is assessing their responses to the consultation on reforms of zero hours and similar contracts. The government remains committed to ensuring that al...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Household Energy Payment</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50159</link>
-      <guid isPermaLink="false">mpcheck-5221-wq-1968874</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, whether her Department has made an estimate of the proportion of households eligible for the £100 Household Energy Payment in England and Wales, broken down by Council Tax band. — Official answer: The Household Energy Payment scheme applies in England only. Equivalent funding has been provided to the Welsh Government which has announced its own payment scheme. The Household Energy Payment will be paid to households occupying properties in council t...</description>
     </item>
     <item>
       <title>Written Question (Treasury): Council Tax: Valuation</title>

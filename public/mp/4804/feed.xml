@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4804/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mr Gagan Mohindra (Conservative, South West Hertfordshire): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -100,6 +100,14 @@
     <item>
       <title>Register of Interests (Miscellaneous) — Mr Gagan Mohindra</title>
       <link>https://members.parliament.uk/member/4804/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4804-interest-17758</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Member of the Executive Committee of the British Group of the Inter-Parliamentary Union (BGIPU). This is an unpaid role.</description>
+    </item>
+    <item>
+      <title>Register of Interests (Miscellaneous) — Mr Gagan Mohindra</title>
+      <link>https://members.parliament.uk/member/4804/registeredinterests</link>
       <guid isPermaLink="false">mpcheck-4804-interest-17331</guid>
       <pubDate>Sun, 25 Oct 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
@@ -176,14 +184,6 @@
       <pubDate>Sun, 15 Dec 2024 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Elected member of the Executive of the British Group of the Inter Parliamentary Union (BGIPU). This is an unpaid role.</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Mr Gagan Mohindra</title>
-      <link>https://members.parliament.uk/member/4804/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4804-interest-11156</guid>
-      <pubDate>Sun, 03 Nov 2024 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Director and Trustee of the Commonwealth Parliamentary Association (UK Branch). This is an unpaid role.</description>
     </item>
   </channel>
 </rss>

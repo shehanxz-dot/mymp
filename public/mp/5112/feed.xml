@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5112/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Luke Akehurst (Labour, North Durham): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,12 +90,12 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Livestock Worrying: DNA</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51901</link>
-      <guid isPermaLink="false">mpcheck-5112-wq-1971101</guid>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Waste: Crime</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51898</link>
+      <guid isPermaLink="false">mpcheck-5112-wq-1971098</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether her Department has assessed the potential implications for its policies of the findings of research by King&apos;s College London and the Royal Veterinary College on the use of cani — Official answer: Defra supports work on canine DNA collection kits and part-funded phase one of the canine DNA recovery projects led by Liverpool John Moores University. Defra continues to receive updates on the project’s progress. The Department will continue to work wit...</description>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the Answer of 2 December 2026 to Question 47382 on Waste: Organised Crime, whether her Department has considered the potential merits of distinguishing between organised an — Official answer: The Environment Agency already assesses organised crime involvement in the waste sector, working alongside and in line with other law enforcement agencies. Distinguishing organised crime from other offending requires investigation to establish and verify ...</description>
     </item>
     <item>
       <title>Written Question (Ministry of Defence): Eskdalemuir Seismological Array</title>

@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5301/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Rebecca Smith (Conservative, South West Devon): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -138,14 +138,6 @@
       <description>To Restoration and Renewal Client Board: To ask the hon. Member for Blaenau Gwent and Rhymney, representing the Restoration and Renewal Client Board, whether Westminster Hall will remain accessible for major ceremonial occasions, including addresses by visiting Heads of State and lying-in-state, — Official answer: The Restoration and Renewal (R&amp;R) Client Board (the two House Commissions meeting jointly) has recommended two delivery options for the R&amp;R works are taken forward for further development—full decant and enhanced maintenance and improvement plus (...</description>
     </item>
     <item>
-      <title>Written Question (Restoration and Renewal Client Board): Opening of Parliament</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48824</link>
-      <guid isPermaLink="false">mpcheck-5301-wq-1967492</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Restoration and Renewal Client Board: To ask the hon. Member for Blaenau Gwent and Rhymney, representing the Restoration and Renewal Client Board, whether plans have been made for the location and staging of the State Opening of Parliament during the period when the Chambers and the Royal Gal — Official answer: The Restoration and Renewal R&amp;R Client Board (the two House Commissions meeting jointly) recognises the constitutional and public importance of the State Opening of Parliament.The Client Board has recommended two delivery options for the R&amp;R works...</description>
-    </item>
-    <item>
       <title>Written Question (Department for Transport): A66: Construction</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48548</link>
       <guid isPermaLink="false">mpcheck-5301-wq-1966565</guid>
@@ -176,6 +168,14 @@
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>International visit to Italy between 01 November 2026 and 05 November 2026 (Cross-party visit to Italy to engage with government officials, political and civil society stakeholders on shared UK-Italy priorities, as well as Holy See priorities)</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Education): Schools: ICT</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-12/33998</link>
+      <guid isPermaLink="false">mpcheck-5301-wq-1948015</guid>
+      <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, what assessment her Department has made of the potential impact of its proposed data ownership and data use provisions on the ability of suppliers to provide anonymised benchmarking, sector insights and product — Official answer: The department considered the operation of data use and ownership provisions in the context of its objective of supporting an open and interoperable Management Information System market. The provisions were not intended to prevent suppliers from offering ...</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Rebecca Smith</title>

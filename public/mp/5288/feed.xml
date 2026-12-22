@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5288/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Dr Al Pinkerton (Liberal Democrat, Surrey Heath): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): Hospital Wards: Standards</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53051</link>
+      <guid isPermaLink="false">mpcheck-5288-wq-1972582</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, with reference to the January 2026 National Audit Office review of the New Hospital Programme, what steps her Department is taking to ensure that Hospital 2.0 sites provide staffing levels for sing — Official answer: Hospital 2.0 is being designed and developed with NHS staff, trusts, royal colleges, patient and public groups, and the supply chain to ensure that new hospitals will meet current and future healthcare needs.The New Hospital Programme (NHP) expects the fi...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
@@ -152,14 +160,6 @@
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what estimate she has made of the percentage of UK exporting businesses that operate in sectors covered by the UK-EU SPS agreement. — Official answer: Defra has not made an estimate of the percentage of UK exporting businesses that will operate in sectors covered by the SPS Agreement. However, the SPS Agreement will make it easier and cheaper to export to the EU.</description>
-    </item>
-    <item>
-      <title>Written Question (Cabinet Office): UK Relations with EU</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45792</link>
-      <guid isPermaLink="false">mpcheck-5288-wq-1962820</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, what assessment she has made with Cabinet colleagues of the combined potential economic impact of the Sanitary and Phytosanitary, Emissions Trading System and Youth Experience Scheme agreements with the EU in ea — Official answer: Our latest estimates show that the combined impact of the Sanitary and Phytosanitary (SPS); Emissions Trading System (ETS); and Youth Experience Scheme (YES) agreements could add up to 0.5% to UK GDP by 2040 – equivalent to around £17 billion a year for t...</description>
     </item>
     <item>
       <title>Written Question (Department for Business, Innovation, Science and Trade): EU Carbon Border Adjustment Mechanism</title>

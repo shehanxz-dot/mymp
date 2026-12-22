@@ -6,9 +6,17 @@
     <atom:link href="https://mpcheck.uk/mp/4118/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Sir Julian Smith (Conservative, Skipton and Ripon): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Sir Julian Smith</title>
+      <link>https://members.parliament.uk/member/4118/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4118-interest-17862</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £144.90 — Payment received on 16 December 2026 - £144.90 (Reimbursement for expenses incurred)</description>
+    </item>
     <item>
       <title>Commons Division: Government Amendment to Opposition day debate on Defence spending (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2537</link>
@@ -248,14 +256,6 @@
       <pubDate>Mon, 15 Dec 2025 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £385.51 — Payment received on 08 December 2025 - £385.51 (Incidental expenses reimbursment, incurred end Oct- Nov 2025)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Sir Julian Smith</title>
-      <link>https://members.parliament.uk/member/4118/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4118-interest-3429</guid>
-      <pubDate>Fri, 19 Jan 2018 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £760.00 — Carlton Club - £760.00 (Honorary membership for life (value provided is that in 2024))</description>
     </item>
   </channel>
 </rss>

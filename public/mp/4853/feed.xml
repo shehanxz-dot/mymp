@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4853/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Dr Neil Hudson (Conservative, Epping Forest): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -98,6 +98,14 @@
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, with reference to the Animal Welfare (Import of Dogs, Cats and Ferrets) Act 2025, whether an assessment was made of the potential merits of including a ban on the importation of mutila — Official answer: Under the SPS Agreement, this Government can still deliver our planned ban on dogs and cats with non-exempted mutilations being brought to Great Britain, as set out in the Animal Welfare (Import of Dogs, Cats and Ferrets) Act 2025. Delivery of this ban an...</description>
     </item>
     <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Animal Products: Import Controls</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52872</link>
+      <guid isPermaLink="false">mpcheck-4853-wq-1971620</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether current restrictions for importing meat and dairy products from EU Member States due to ongoing animal disease outbreaks will remain in force when the proposed UK EU SPS Agreem — Official answer: Under the UK-EU Sanitary and Phytosanitary (SPS) Agreement, Great Britain will align with the EU’s SPS regime for movements of meat and dairy products within the SPS Zone, including measures imposed in response to animal disease outbreaks.</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-4853-vote-2530</guid>
@@ -160,14 +168,6 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, with reference to the Minister for Water and Flooding’s answer to an Oral Question on 3 December 2026, when each of the eight Regional Water Councils referred to was formally establish — Official answer: I have asked Mayors and Council Leaders to respond by the end of 2026 with proposals for how regional water councils could be established in their regions, building on the work already taken forward by technical groups in most regions. Further information...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Agriculture: UK Trade with EU</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48793</link>
-      <guid isPermaLink="false">mpcheck-4853-wq-1967536</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what mechanisms will enable British (a) veterinary professionals and (b) government officials to influence proposed changes to EU animal health and welfare rules before those changes b — Official answer: The SPS Agreement gives the UK a strong decision-shaping role. UK experts will be involved at every stage of developing new rules, bringing UK science and the needs of our food and farming sector into the process. We will continue to engage with the veter...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Dr Neil Hudson</title>

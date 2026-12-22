@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5041/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Shaun Davies (Labour, Telford): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,6 +90,14 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Shaun Davies</title>
+      <link>https://members.parliament.uk/member/5041/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5041-interest-17790</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £1,650.00 — National Trust - £1,650.00 (Value of venue hire and refreshments for Ministeral Telford Visitor Economy Conference with local businesses and stakeholders.)</description>
+    </item>
+    <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Shaun Davies</title>
       <link>https://members.parliament.uk/member/5041/registeredinterests</link>
       <guid isPermaLink="false">mpcheck-5041-interest-17717</guid>
@@ -160,14 +168,6 @@
       <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £750.00 — Bridge Cheese Ltd - £750.00 (Support for a working dinner with educational stakeholders)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Shaun Davies</title>
-      <link>https://members.parliament.uk/member/5041/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5041-interest-16994</guid>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £1,950.00 — SEAH Ltd - £1,950.00 (Support for charity MP Christmas card, with all surplus going directly to a local cancer charity)</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Shaun Davies</title>

@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4253/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Seema Malhotra (Labour (Co-op), Feltham and Heston): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -176,22 +176,6 @@
       <pubDate>Tue, 31 Mar 2026 00:00:00 +0000</pubDate>
       <category>IPSA Expenses</category>
       <description>IPSA 2025-26 release for Seema Malhotra (Feltham and Heston): Discretionary office, accommodation &amp; travel: £27,022.80 (Within interquartile range (London peer group)); Separated staffing payroll: £271,210.02; Demand-led costs: £0.00 (104 published claim lines).</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Seema Malhotra</title>
-      <link>https://members.parliament.uk/member/4253/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4253-interest-1927</guid>
-      <pubDate>Mon, 21 Mar 2022 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>A trustee of the Dartmouth Street Trust, a grant-making body for policy research in relation to poverty.</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Seema Malhotra</title>
-      <link>https://members.parliament.uk/member/4253/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4253-interest-1925</guid>
-      <pubDate>Mon, 01 Jul 2019 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Chair of Hounslow’s Promise, a charity set up by local MPs, schools, businesses and community organisations to support the education attainment, social mobility and employability of young people in Hounslow.</description>
     </item>
     <item>
       <title>Register of Interests (Land and property (within or outside the UK)) — Seema Malhotra</title>

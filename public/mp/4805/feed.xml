@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4805/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Alicia Kearns (Conservative, Rutland and Stamford): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -98,20 +98,20 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Home Office: China</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52195</link>
-      <guid isPermaLink="false">mpcheck-4805-wq-1971382</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, how many visits to China have been made by (a) Ministers and (b) officials of their Department since July 2024. — Official answer: The Home Office publishes details of ministerial overseas travel as part of its quarterly ministerial transparency returns, which are available on GOV.UK.Information on the number of visits made to China by Home Office officials since July 2024 is not hel...</description>
-    </item>
-    <item>
       <title>Written Question (Department for Digital, Culture, Media and Sport): Department for Digital, Culture, Media and Sport: China</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52193</link>
       <guid isPermaLink="false">mpcheck-4805-wq-1971380</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, how many visits to China have been made by (a) Ministers and (b) officials of their Department since July 2024. — Official answer: The Government publishes quarterly transparency data on ministerial overseas travel, including destinations and purposes of trips. Ministers in the Department for Culture, Media and Sport have not recorded any visits to China since July 2024.Lord Patrick ...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Department for Energy Security and Net Zero: Visits Abroad</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52192</link>
+      <guid isPermaLink="false">mpcheck-4805-wq-1971379</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, how many visits to China have been made by (a) Ministers and (b) officials of their Department since July 2024. — Official answer: The Department for Energy Security and Net Zero publishes quarterly on GOV.UK details of all ministerial overseas travel. This data is available here. The Department for Energy Security and Net Zero also publishes quarterly on GOV.UK senior officials&apos; bus...</description>
     </item>
     <item>
       <title>Written Question (Department for Business, Innovation, Science and Trade): Department for Business, Innovation, Science and Trade: China</title>
@@ -128,6 +128,14 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Education: To ask the Secretary of State for Education, how many visits to China have been made by (a) Ministers and (b) officials of their Department since July 2024. — Official answer: The Department for Education publishes quarterly on GOV.UK details of all ministerial overseas travel. This data is available here: https://www.gov.uk/government/collections/dfe-ministerial-overseas-travel-and-meetings.The Department for Education also pu...</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): Department of Health and Social Care: China</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52189</link>
+      <guid isPermaLink="false">mpcheck-4805-wq-1971376</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, how many visits to China have been made by (a) Ministers and (b) officials of their Department since July 2024. — Official answer: Details of overseas travel by ministers and senior officials is routinely published in the Department’s quarterly transparency updates.</description>
     </item>
     <item>
       <title>Written Question (Ministry of Defence): Ministry of Defence: China</title>
@@ -154,20 +162,12 @@
       <description>To Treasury: To ask the Chancellor of the Exchequer, how many visits to China have been made by (a) Ministers and (b) officials of their Department since July 2024. — Official answer: Information on HM Treasury ministerial and senior official travel can be found on gov.uk: https://www.gov.uk/government/collections/hm-treasury-ministerial-overseas-travel-and-meetings https://www.gov.uk/government/collections/senior-officials-expenses</description>
     </item>
     <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Hamas: Sexual Offences</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50540</link>
-      <guid isPermaLink="false">mpcheck-4805-wq-1969005</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Women and Equalities): Fertility: Health Services</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47853</link>
+      <guid isPermaLink="false">mpcheck-4805-wq-1966114</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether he will invite survivors of the sexual violence perpetrated by Hamas during the attacks of 7 October 2023 and the subsequent hostage-taking to participate in the glob — Official answer: The UK’s global summit in April will bring together voices and experiences to drive action to prevent violence against women and girls (VAWG) wherever it occurs. Invitations to the Summit have not yet been issued and the list is currently being developed,...</description>
-    </item>
-    <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Russia: Sanctions</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49624</link>
-      <guid isPermaLink="false">mpcheck-4805-wq-1967823</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether the Sanctions Directorate has commenced a formal assessment of the evidence submitted by the Rt Hon Member for Rutland and Stamford on 6 November 2026 recommending th — Official answer: I thank the Rt Hon Member for Rutland and Stamford for providing evidence to the Foreign, Commonwealth and Development Office. It is the Government&apos;s long-standing policy not to comment on potential future sanctions designations, as doing so could reduce ...</description>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, what discussions she has had with the Secretary of State for Health and Social Care on addressing inequalities in access to fertility treatment for women with absolute uterine factor infertility. — Official answer: Equalities portfolio Ministers regularly have conversations with Ministerial colleagues regarding a range of matters, including women’s health.More broadly, the Government recognises that access to National Health Service funded fertility services is vari...</description>
     </item>
     <item>
       <title>Register of Interests (Visits outside the UK) — Alicia Kearns</title>
@@ -248,14 +248,6 @@
       <pubDate>Tue, 23 Apr 2024 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Director of the China Research Group, a company limited by guarantee which works to inform MPs on the long term challenges arising from the rise of China. This is an unpaid role with no financial benefits.</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Alicia Kearns</title>
-      <link>https://members.parliament.uk/member/4805/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4805-interest-1692</guid>
-      <pubDate>Thu, 28 Jul 2022 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Board Member of the Great British-China Centre, a not-for-profit company limited by guarantee operating as an executive non-departmental public body, established by the Foreign, Commonwealth and Development Office to support UK-China relations.</description>
     </item>
   </channel>
 </rss>

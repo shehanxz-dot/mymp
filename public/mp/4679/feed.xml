@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4679/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Neil O&apos;Brien (Conservative, Harborough, Oadby and Wigston): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,12 +66,28 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Ministry of Defence): Cadets: Finance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53082</link>
+      <guid isPermaLink="false">mpcheck-4679-wq-1972613</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, with reference to the announcement of 20 August 2025 entitled &apos;30 by 30&apos; - New funding to boost cadet force by over 40,000 by 2030, how much of the £70 million announced has been spent in each financial year sinc — Official answer: The Cadet Action Plan 2026–2035, published on 30 November 2026, sets out the Government’s ambition to grow the MOD-sponsored Cadet Forces in two phases: 10% by 2030; 30% by 2035. This will include widening access to cadet opportunities in both state and i...</description>
+    </item>
+    <item>
       <title>Written Question (Ministry of Defence): Cadets: Schools</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53086</link>
       <guid isPermaLink="false">mpcheck-4679-wq-1972517</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Defence: To ask the Secretary of State for Defence, how many new cadet units have opened and closed in (i) state and (ii) independent schools in each year since 2023-24; and how many cadet units there were in total in (i) state and (ii) independent schools in each — Official answer: The Ministry of Defence supports school-based cadet activity through the Combined Cadet Force (CCF), which operates in both state and independent schools. The total numbers including MSSC units, closed ACFs and approved units preparing to parade are as fo...</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Defence): Cadets: Finance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53084</link>
+      <guid isPermaLink="false">mpcheck-4679-wq-1972515</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, how much his Department (a) spent on the Cadet Expansion Programme in 2024-25 and 2025-26 and (b) plans to spend in each year to 2029-30, and what the budget is for the Future Schools Cadet Programme announced in — Official answer: Expenditure on the schools-based, joint Department for Education and Ministry of Defence Cadet Expansion Programme was approximately £3.6 million in 2024-25, with expenditure for 2025-26 expected to be approximately £3.7 million. Future funding allocation...</description>
     </item>
     <item>
       <title>Written Question (Women and Equalities): Conversion Therapy: Victim Support Schemes</title>
@@ -144,22 +160,6 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Home Office: To ask the Secretary of State for the Home Department, with reference to Annex B of her Department&apos;s response to Freedom of Information request FOI2026/07636, what was the number of asylum claims made by people whose last grant of leave was a study visa p — Official answer: The Home Office asylum statistics identify asylum claims by people whose most recent recorded visa was a study visa. They do not break those claims down by sponsor or show how many Confirmations of Acceptance for Studies (CAS) were used.The published stat...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Undocumented Workers: Fines</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50673</link>
-      <guid isPermaLink="false">mpcheck-4679-wq-1969454</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, with reference to the Answer of 4 December 2026 to Question 48370, what value of illegal working civil penalty debt was written off in each quarter since Q3 2024. — Official answer: The Home Office currently undertakes a bi-annual write-off and therefore the requested information is not held.Home Office systems do not support the reporting of written-off or outstanding illegal working civil penalty debt by quarterly cohorts. Obtainin...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Childbirth</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50097</link>
-      <guid isPermaLink="false">mpcheck-4679-wq-1968912</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, how many deliveries were recorded in Hospital Episode Statistics in England in each financial year from 2019-20 to 2024-25, broken down by (a) the mother&apos;s ethnic category, using the full set of NH — Official answer: The annual NHS Maternity Statistics publication provides ethnicity breakdowns in five broad ethnic groups plus one &quot;not stated/unknown&quot; category, as well as a breakdown by the mother’s age, in five-year age bands. This data is available at the f...</description>
     </item>
     <item>
       <title>Written Question (Church Commissioners): Southwell Minster: Finance</title>

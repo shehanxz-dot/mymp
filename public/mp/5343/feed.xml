@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5343/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mr Joshua Reynolds (Liberal Democrat, Maidenhead): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -98,6 +98,22 @@
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Department of Health and Social Care): NHS: Software</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52078</link>
+      <guid isPermaLink="false">mpcheck-5343-wq-1971465</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether her Department has considered establishing a single national NHS IT team with responsibility for coordinating interoperability between electronic patient record systems across NHS trusts; a — Official answer: The Government’s digital ambitions for the National Health Service are published as part of the 10-Year Health Plan for England: fit for the future, published July 2025, and specifically the chapter From analogue to digital: the power is in your hands. De...</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): NHS: Software</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52077</link>
+      <guid isPermaLink="false">mpcheck-5343-wq-1971464</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps her Department is taking to ensure that hospital appointments booked through NHS trusts are consistently displayed within the NHS App. — Official answer: The Government’s digital ambitions for the National Health Service are published as part of the 10-Year Health Plan for England: fit for the future, published July 2025, and specifically the chapter From analogue to digital: the power is in your hands. De...</description>
+    </item>
+    <item>
       <title>Written Question (Department for Business, Innovation, Science and Trade): Retail Trade: Summertime</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48988</link>
       <guid isPermaLink="false">mpcheck-5343-wq-1967351</guid>
@@ -112,14 +128,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Home Office: To ask the Secretary of State for the Home Department, what steps she is taking to support in-person access to police services. — Official answer: Through the Neighbourhood Policing Guarantee, we are making local policing more visible and accessible.Every police force has named, contactable officers dedicated to local issues, and beat meetings give residents a chance to speak with local officers in ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Internet: Sales</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/47163</link>
-      <guid isPermaLink="false">mpcheck-5343-wq-1964620</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what discussions the Department has had with the Competition and Markets Authority on the timetable for concluding its investigations into fake and misleading reviews opened in Mar — Official answer: The Competition and Markets Authority (CMA) is the UK&apos;s independent competition and consumer protection authority. The CMA operates independently of Government in carrying out its enforcement functions and decision making. This independence helps ensure t...</description>
     </item>
     <item>
       <title>Written Question (Department for Digital, Culture, Media and Sport): Universal United Kingdom Resort: Finance</title>
@@ -154,20 +162,12 @@
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether the Government plans to bring forward legislation to prohibit the sale of rodent glue traps to members of the public in England. — Official answer: I refer the hon. Member to the reply given to the hon. Member for Bristol East, Kerry McCarthy, given on 17 November 2026, PQ UIN 41798.</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Immigration: Turkey</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/45997</link>
-      <guid isPermaLink="false">mpcheck-5343-wq-1963679</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Education): Special Educational Needs: Reform</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45296</link>
+      <guid isPermaLink="false">mpcheck-5343-wq-1962507</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, whether periods of lawful residence accrued under the European Community Association Agreement (ECAA) route before switching to the Skilled Worker route will count towards the qualifying period for in — Official answer: Those individuals in the United Kingdom applying for settlement solely on the basis of their stay under the terms of the ECAA will be excluded from the Earned Settlement proposals and will continue on the route to settlement under the existing requirement...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Starlink: Public Bodies</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41294</link>
-      <guid isPermaLink="false">mpcheck-5343-wq-1957676</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what use is currently made of Starlink services by Government departments, executive agencies and public bodies; and what alternative arrangements are available should such service — Official answer: Currently, individual Government departments, executive agencies and public bodies are responsible for determining their connectivity requirements and procurement arrangements, including any use of commercial satellite communications services such as Star...</description>
+      <description>To Department for Education: To ask the Secretary of State for Education, what estimate she has made of the number of additional teaching assistants and specialist staff that mainstream schools will need to deliver the proposed inclusion reforms in the Schools White Paper; and what p — Official answer: The department is introducing National Inclusion Standards which will set out the ordinarily available provision that should be available in mainstream schools. They will equip educators in mainstream schools with the evidence-informed tools, strategies a...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Mr Joshua Reynolds</title>

@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4474/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Kevin Hollinrake (Conservative, Thirsk and Malton): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -178,6 +178,14 @@
       <description>International visit to Israel between 09 November 2026 and 13 November 2026 (Fact finding political delegation)</description>
     </item>
     <item>
+      <title>Register of Interests (Visits outside the UK) — Kevin Hollinrake</title>
+      <link>https://members.parliament.uk/member/4474/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4474-interest-17742</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Israel between 09 November 2026 and 13 November 2026 (Fact finding political delegation)</description>
+    </item>
+    <item>
       <title>Register of Interests (Shareholdings) — Kevin Hollinrake</title>
       <link>https://members.parliament.uk/member/4474/registeredinterests</link>
       <guid isPermaLink="false">mpcheck-4474-interest-17141</guid>
@@ -249,14 +257,6 @@ and public ticket for entry to the Chelsea Flower Show charity Gala night (£635
       <pubDate>Mon, 10 Jan 2022 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Shares in Habitats Online Ltd</description>
-    </item>
-    <item>
-      <title>Register of Interests (Shareholdings) — Kevin Hollinrake</title>
-      <link>https://members.parliament.uk/member/4474/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4474-interest-1334</guid>
-      <pubDate>Mon, 26 Apr 2021 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Shares in Property Franchise Group plc</description>
     </item>
   </channel>
 </rss>

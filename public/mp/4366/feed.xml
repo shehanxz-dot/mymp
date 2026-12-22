@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4366/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Sir James Cleverly (Conservative, Braintree): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,22 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Sir James Cleverly</title>
+      <link>https://members.parliament.uk/member/4366/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4366-interest-17841</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £2,500.00 — Lord (Jonathan) Moynihan CBE - £2,500.00 (To support staffing costs associated with my London mayoral campaign.)</description>
+    </item>
+    <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Sir James Cleverly</title>
+      <link>https://members.parliament.uk/member/4366/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4366-interest-17840</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £10,000.00 — Orange Aero Limited - £10,000.00 (To support staffing costs associated with my London mayoral campaign.)</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-4366-vote-2530</guid>
@@ -88,6 +104,46 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Register of Interests (Shareholdings) — Sir James Cleverly</title>
+      <link>https://members.parliament.uk/member/4366/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4366-interest-17810</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Shares in Cleverly &amp; Cleverly Ltd</description>
+    </item>
+    <item>
+      <title>Register of Interests (Miscellaneous) — Sir James Cleverly</title>
+      <link>https://members.parliament.uk/member/4366/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4366-interest-17808</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Director of Cleverly &amp; Cleverly Ltd (company number 16198857), a company through which payments for speaking engagements are received.</description>
+    </item>
+    <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Sir James Cleverly</title>
+      <link>https://members.parliament.uk/member/4366/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4366-interest-17778</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £5,385.00 — Knox Digital Limited - £5,385.00 (Staff support provided in support of my London mayoral campaign during November 2026)</description>
+    </item>
+    <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Sir James Cleverly</title>
+      <link>https://members.parliament.uk/member/4366/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4366-interest-17777</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £1,426.94 — Knox Digital Limited - £1,426.94 (Annual subscription for the campaign website and database in support of my London mayoral campaign (the value is estimated))</description>
+    </item>
+    <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Sir James Cleverly</title>
+      <link>https://members.parliament.uk/member/4366/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4366-interest-17775</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £2,300.00 — Knox Digital Limited - £2,300.00 (Support provided for my London mayoral campaign during November 2026, comprising photography, filming and video editing (£1,770, 3–23 November), event venue hire (£250, 7 November) and campaign transport (£280, 27 November))</description>
     </item>
     <item>
       <title>Written Question (Home Office): Asylum: MOD Wethersfield</title>
@@ -120,38 +176,6 @@
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £7,400.00 — Knox Digital Limited - £7,400.00 (Polling and research services provided in support of Sir James Cleverly&apos;s London mayoral selection campaign)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Sir James Cleverly</title>
-      <link>https://members.parliament.uk/member/4366/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4366-interest-17447</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £2,022.00 — Knox Digital Limited - £2,022.00 (Campaign merchandise, comprising lanyards, bags and pin badges, provided for my London mayoral selection campaign)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Sir James Cleverly</title>
-      <link>https://members.parliament.uk/member/4366/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4366-interest-17433</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £5,000.00 — IPGL Limited - £5,000.00</description>
-    </item>
-    <item>
-      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Sir James Cleverly</title>
-      <link>https://members.parliament.uk/member/4366/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4366-interest-17432</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £10,000.00 — Dow Investments PLC - £10,000.00</description>
-    </item>
-    <item>
-      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Sir James Cleverly</title>
-      <link>https://members.parliament.uk/member/4366/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4366-interest-17356</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £5,950.00 — Payment received on 12 October 2026 - £5,950.00</description>
     </item>
     <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Affordable Housing: Expenditure</title>
@@ -232,30 +256,6 @@
       <pubDate>Tue, 31 Mar 2026 00:00:00 +0000</pubDate>
       <category>IPSA Expenses</category>
       <description>IPSA 2025-26 release for Sir James Cleverly (Braintree): Discretionary office, accommodation &amp; travel: £24,610.54 (Below interquartile range (Under 100 Miles peer group)); Separated staffing payroll: £276,724.06; Demand-led costs: £0.00 (30 published claim lines).</description>
-    </item>
-    <item>
-      <title>Register of Interests (Visits outside the UK) — Sir James Cleverly</title>
-      <link>https://members.parliament.uk/member/4366/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4366-interest-14684</guid>
-      <pubDate>Thu, 05 Mar 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>International visit to United States between 29 January 2026 and 22 February 2026 (I visited Los Angeles and Sacramento accompanied by Lady Cleverly, as the guests of The Schwarzenegger Institute for State and Global Policy. I was invited as a fellow and guest lecturer and to meet with the British and American Business Council, as well as notable figures and politicians in the Housing, Building, Regulation and Political sphere.)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Employment and earnings - Ongoing paid employment) — Sir James Cleverly</title>
-      <link>https://members.parliament.uk/member/4366/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4366-interest-14270</guid>
-      <pubDate>Wed, 07 Jan 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £52,000.00 — Agreement starting 02 January 2026 - £52,000.00 (paid monthly)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Sir James Cleverly</title>
-      <link>https://members.parliament.uk/member/4366/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4366-interest-14246</guid>
-      <pubDate>Mon, 05 Jan 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £5,950.00 — Payment received on 19 December 2025 - £5,950.00</description>
     </item>
   </channel>
 </rss>

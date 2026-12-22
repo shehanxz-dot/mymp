@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5235/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Al Carns (Labour, Birmingham Selly Oak): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,6 +90,22 @@
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Ministry of Defence): Unmanned Air Systems</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51061</link>
+      <guid isPermaLink="false">mpcheck-5235-wq-1970373</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what assessment his Department has made of the rate at which uncrewed aerial systems need to be replaced to maintain operational capability. — Official answer: The Ministry of Defence continues to invest in uncrewed aerial systems (UAS) so that the Armed Forces can respond to evolving threats. To maintain operational capability, the Department regularly reviews how often these systems need to be replaced, taking...</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Defence): Uncrewed Systems</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51059</link>
+      <guid isPermaLink="false">mpcheck-5235-wq-1970371</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, how many and what proportion of the uncrewed aerial systems held by the armed forces are currently operational and available for deployment. — Official answer: The Ministry of Defence continues to invest in uncrewed aerial systems (UAS) so that the Armed Forces can respond to evolving threats. To maintain operational capability, the Department regularly reviews how often these systems need to be replaced, taking...</description>
+    </item>
+    <item>
       <title>Written Question (Ministry of Defence): Unmanned Air Systems: Procurement</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51056</link>
       <guid isPermaLink="false">mpcheck-5235-wq-1970368</guid>
@@ -168,22 +184,6 @@
       <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what steps her Department is taking to help resolve the ongoing dispute between Greensquare Accord and the Stirchley Co-operative Development; and if she will set out what measur — Official answer: Over the past 10 years, GreenSquareAccord Limited has entered into eight contracts with Homes England. One of those contracts relates to delivery that is currently taking place, namely its Strategic Partnership under the Affordable Homes Programme 2021-26...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): GreenSquareAccord: Birmingham</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-09-03/27105</link>
-      <guid isPermaLink="false">mpcheck-5235-wq-1938058</guid>
-      <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what assessment she has made of the potential impact of the ongoing negotiations between Greensquare Accord and Stirchley Co-operative Development on the future relationship betw — Official answer: Over the past 10 years, GreenSquareAccord Limited has entered into eight contracts with Homes England. One of those contracts relates to delivery that is currently taking place, namely its Strategic Partnership under the Affordable Homes Programme 2021-26...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Homes England: GreenSquareAccord</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-09-03/27104</link>
-      <guid isPermaLink="false">mpcheck-5235-wq-1938057</guid>
-      <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, how many contracts Homes England currently holds with Green Square Accord. — Official answer: Over the past 10 years, GreenSquareAccord Limited has entered into eight contracts with Homes England. One of those contracts relates to delivery that is currently taking place, namely its Strategic Partnership under the Affordable Homes Programme 2021-26...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Al Carns</title>

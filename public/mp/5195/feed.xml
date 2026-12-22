@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5195/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Andrew Cooper (Labour, Mid Cheshire): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,6 +90,14 @@
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Department for Education): School Support Staff Negotiating Body</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52171</link>
+      <guid isPermaLink="false">mpcheck-5195-wq-1971458</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, what progress her Department has made on establishing the School Support Staff Negotiating Body. — Official answer: The government is concluding the steps to deliver its manifesto commitment to establish the School Support Staff Negotiating Body (SSSNB) so that it can commence negotiations in early 2027.On 14 December, the government laid regulations in Parliament to c...</description>
+    </item>
+    <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Social Rented Housing: Disability</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48600</link>
       <guid isPermaLink="false">mpcheck-5195-wq-1966492</guid>
@@ -128,14 +136,6 @@
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what consideration she has given to issuing guidance regarding local plan examination to the Planning Inspectorate to ensure that local planning authorities give due consideratio — Official answer: I refer the hon. Member to the answers given to Questions UIN 24199 on 4 November 2026 and 33909 on 9 November 2026. Annex A of the National Planning Policy Framework set outs implementation timelines for the purposes of plan and decision making.</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Housing: Access</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-03/40469</link>
-      <guid isPermaLink="false">mpcheck-5195-wq-1956144</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, how her Department plans to monitor adherence by (a) developers and (b) local authorities to the requirement in the National Planning Policy Framework for 40 per cent of new home — Official answer: I refer the hon. Member to the answers given to Questions UIN 24199 on 4 November 2026 and 33909 on 9 November 2026. Annex A of the National Planning Policy Framework set outs implementation timelines for the purposes of plan and decision making.</description>
     </item>
     <item>
       <title>Written Question (Department of Health and Social Care): Cancer: Diagnosis</title>

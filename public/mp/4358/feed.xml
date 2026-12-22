@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4358/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Wendy Morton (Conservative, Aldridge-Brownhills): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -250,12 +250,12 @@
       <description>Advisory Board Member to the Friends of the British Overseas Territories. This is an unpaid role.</description>
     </item>
     <item>
-      <title>Register of Interests (Miscellaneous) — Wendy Morton</title>
+      <title>Register of Interests (Land and property (within or outside the UK)) — Wendy Morton</title>
       <link>https://members.parliament.uk/member/4358/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4358-interest-1581</guid>
-      <pubDate>Wed, 22 Mar 2023 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">mpcheck-4358-interest-2907</guid>
+      <pubDate>Tue, 02 Jun 2015 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
-      <description>Vice-President of the Lotteries Council. This is an unpaid role.</description>
+      <description>Commercial in North Yorkshire (small industrial units on a business park)</description>
     </item>
   </channel>
 </rss>

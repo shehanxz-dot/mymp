@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4384/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mike Wood (Conservative, Kingswinford and South Staffordshire): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -98,6 +98,30 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Cabinet Office): Government Departments: Public Relations</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52220</link>
+      <guid isPermaLink="false">mpcheck-4384-wq-1971407</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, what information the Government Communication Service and the Government Media Unit holds on the use of external public relations firms by departments. — Official answer: This information is not centrally held.</description>
+    </item>
+    <item>
+      <title>Written Question (Cabinet Office): Civil Servants: Media and Public Speaking</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52217</link>
+      <guid isPermaLink="false">mpcheck-4384-wq-1971404</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, pursuant to the answer of 3 December 2026, to Question 44101, on Civil Servants: Media and Public Speaking, if she will place in the Library a copy of the previous guidance on this topic. — Official answer: There is no previous version of this guidance.</description>
+    </item>
+    <item>
+      <title>Written Question (Cabinet Office): UK Relations with EU</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52215</link>
+      <guid isPermaLink="false">mpcheck-4384-wq-1971402</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, pursuant to the answer of 8 December 2026 to Question 41137 on Free Movement of People, whether those red lines permit the (a) discussion and (b) negotiation of free movement, customs union and single market par — Official answer: The Prime Minister remains fully committed to the manifesto red lines for this Parliament, meaning there will be no return to the Single Market, Customs Union, or Freedom of Movement. The Prime Minister has agreed that informal brainstorming will take pla...</description>
+    </item>
+    <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Bottles: EU Law</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52211</link>
       <guid isPermaLink="false">mpcheck-4384-wq-1971398</guid>
@@ -114,12 +138,20 @@
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the answer of 4 December 2026 to Question 48064 on EU Budget: Contributions, whether the UK Government’s contributions under the SPS agreement will be to (a) the EU budget, — Official answer: There is nothing in the UK-EU SPS Agreement that will require the UK Government to make contributions to the EU budget. As set out in Article 43 and Annex 3 of the SPS Agreement, both the UK and EU will pay proportionate contributions for the running cost...</description>
     </item>
     <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): USA: Public Relations</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51808</link>
-      <guid isPermaLink="false">mpcheck-4384-wq-1970758</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Cabinet Office): UK Relations with EU</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52206</link>
+      <guid isPermaLink="false">mpcheck-4384-wq-1971393</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, pursuant to the answer of 25 November 2026, to Question 45219, on USA: Public Relations, if he will name each of the firms and contractors that have been commissioned to prov — Official answer: The Foreign, Commonwealth and Development Office works with a range of external organisations in the United States to support UK objectives, as set out in the answer to Question 45219 on 25 November 2026.These arrangements can involve commercially sensiti...</description>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, what Administrative Arrangements have been signed with the European Union and its agencies, and with representatives of HM Government, since July 2024; and how many have not been deposited in the House of Common — Official answer: Examples of Administrative Arrangements signed between the UK and the EU since July 2024 include:Administrative Arrangement enabling UK observers to participate in EU Election Observation Missions signed on 3 July 2026.Administrative Arrangement establish...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Television Licences: Fees and Charges</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52198</link>
+      <guid isPermaLink="false">mpcheck-4384-wq-1971385</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, whether exemptions to BBC licence fees will be continued in the new BBC levy model, including discounts for pensioners. — Official answer: All existing concessions will be maintained under the new funding model, meaning that those currently benefiting from free TV licences for people aged 75 and over who receive Pension Credit, or reduced-cost licences for eligible residents of care homes, s...</description>
     </item>
     <item>
       <title>Written Question (Cabinet Office): Prime Minister: Facilities Agreements</title>
@@ -130,44 +162,12 @@
       <description>To Cabinet Office: To ask the Minister for the Cabinet Office, pursuant to the answer of 23 November 2026, to Question 43162, on Prime Minister: Facilities Agreements, how many line managers are in the business unit of 10 Downing Street, as defined by line managers who have — Official answer: We don&apos;t routinely publish staffing structures broken down by business unit. The OPMC organogram is published online, available here: Organogram of Staff Roles &amp; Salaries - National Data Library.</description>
     </item>
     <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Libya: Diplomatic Relations</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51254</link>
-      <guid isPermaLink="false">mpcheck-4384-wq-1970166</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Television Licences: Lobbying</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50836</link>
+      <guid isPermaLink="false">mpcheck-4384-wq-1969814</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, pursuant to the answer of 25 November 2026, to Question 45222, on Libya: Diplomatic Relations, whether consultancies, interlocutors or advisory firms have been commissioned t — Official answer: The UK continues to support the UN&apos;s efforts to broker a Libyan-owned and led political settlement, including by engaging with administrations in the east and west in support of that aim. The Government has not commissioned consultancies, interlocutors or...</description>
-    </item>
-    <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Sanctuary Counsel: Contracts</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51251</link>
-      <guid isPermaLink="false">mpcheck-4384-wq-1970163</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, pursuant to the answer of 25 November 2026, to Question 44115, on Sanctuary Counsel, what is the value of the contract signed with Sanctuary Council on 12 February 2026. — Official answer: The value of the contract is £112,800 including VAT. More information can be found on Find-a-Tender-Service: https://www.find-tender.service.gov.uk/Notice/119242-2026</description>
-    </item>
-    <item>
-      <title>Written Question (Cabinet Office): Chequers</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51242</link>
-      <guid isPermaLink="false">mpcheck-4384-wq-1970154</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, whether the Prime Minister has made use of Chequers since his appointment. — Official answer: Yes.</description>
-    </item>
-    <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Lord Mandelson</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51294</link>
-      <guid isPermaLink="false">mpcheck-4384-wq-1970113</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, with reference to Volume III of the Government response to the Humble Address on Lord Mandelson, HC2-IV, November 2026, page 5, if he will publish the document shared with Lo — Official answer: The documents shared with Lord Mandelson on conflict of interests are documents 5A and 5B on pages 34-48 of Volume I of the Government Response to the Humble Address on Lord Mandelson, published on 11 March 2026. The associated public lines are document t...</description>
-    </item>
-    <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Contracts: Electronic Government</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51397</link>
-      <guid isPermaLink="false">mpcheck-4384-wq-1970012</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what changes his Department has made to thresholds in relation to publishing a contract on (a) ContractFinder, (b) Find a Tender and (c) gov.uk Transparency data since July 2 — Official answer: As a result of the introduction of the Procurement Act (PA23) in February 2025 the Foreign, Commonwealth Development Office have two different thresholds for the publication of a contract. 1) For new contracts established under PA23 the threshold for publ...</description>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, pursuant to the answer of 7 December 2026, to Question 48744, on Television Licences: Lobbying, what meetings her Department has had, and what written representations received, from the — Official answer: The Department for Digital, Culture, Media and Sport has received over 124,000 responses from members of the public, industry, interest groups and other associations as part of the charter review consultation process. This has included a written briefing ...</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Mike Wood</title>

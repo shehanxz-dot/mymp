@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4471/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Rachael Maskell (Labour (Co-op), York Central): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Air Pollution: Warnings</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52626</link>
+      <guid isPermaLink="false">mpcheck-4471-wq-1971873</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the Answer to Question 47357 on the Check Air Quality service, in which the Minister stated that the figures provided include visitors from alert links, whether her Departm — Official answer: We do not currently hold disaggregated data on the number of visits to the Check Air Quality Service originating specifically from links contained within SMS and email air pollution alerts. The figures provided in the answer to PQ UIN 47357 were overall f...</description>
     </item>
     <item>
       <title>Written Question (Department of Health and Social Care): Alcoholic Drinks: Labelling</title>
@@ -128,14 +136,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, if he will support a new UN human rights treaty for older people to be drafted by the UN Intergovernmental Working Group on older persons. — Official answer: We welcomed the adoption of resolution HRC58/13 which established an Intergovernmental Working Group for the elaboration of a legally-binding instrument on the rights of older persons. The UK is open in principle to the idea of a multilateral instrument d...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Post Offices: York</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48107</link>
-      <guid isPermaLink="false">mpcheck-4471-wq-1966938</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what was the cost of fitting a post office in the then WH Smiths on Coney Street, York. — Official answer: While the Post Office is publicly owned, it is responsible for the day-to-day running of the company. The information requested relates to operational matters that Post Office is responsible for and the Department does not hold the information requested.</description>
     </item>
     <item>
       <title>Written Question (Department of Health and Social Care): Alcoholic Drinks: Parliamentary Estate</title>

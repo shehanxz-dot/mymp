@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4716/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Ruth Jones (Labour, Newport West and Islwyn): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -83,6 +83,22 @@
     </item>
     <item>
       <title>Written Question (Department for Business, Innovation, Science and Trade): Animal Experiments</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53315</link>
+      <guid isPermaLink="false">mpcheck-4716-wq-1972346</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what steps he has taken to eliminate the use of animals in (a) botulinum toxin batch potency testing and (b) adventitious agent testing. — Official answer: The Government’s Replacing Animals in Science Strategy, published in November 2025, prioritises replacing animal use in both testing areas. As confirmed in the November 2026 progress update, neither test requires animal use to meet UK regulatory requireme...</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Animal Experiments: Licensing</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53300</link>
+      <guid isPermaLink="false">mpcheck-4716-wq-1972331</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, how many scientific procedures involving animals were licensed in 2025 for submission to non-UK regulators for tests that are no longer required by UK regulators. — Official answer: The number of procedures licensed in 2025 for this purpose cannot be determined from the published statistics. The Home Office’s statistics for Great Britain record procedures carried out during the year. They include a breakdown by regulatory requirement...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Animal Experiments</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53292</link>
       <guid isPermaLink="false">mpcheck-4716-wq-1972323</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
@@ -106,12 +122,12 @@
       <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what steps he is taking to increase the independence of a) UKVAM and b) AMEC in the context of the role of NC3Rs. — Official answer: The Government is establishing UKCVAM and AMEC with distinct, complementary roles. UKCVAM will deliver validation studies for alternative methods identified as priorities by UK regulators. It is therefore not intended to operate independently of governmen...</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Cats: Theft</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52627</link>
-      <guid isPermaLink="false">mpcheck-4716-wq-1971874</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): Animal Experiments: Finance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53339</link>
+      <guid isPermaLink="false">mpcheck-4716-wq-1972270</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, with reference to The Pet Theft and Abduction Report 2026 published by Keele University in October 2026, what discussions her Department has had with a) the Department for Environment, Food and Rural — Official answer: The Pet Abduction Act 2024 came into force on 24 August 2024, introducing specific criminal offences for the abduction of cats and dogs in England and Northern Ireland. These offences recognise the impact of pet abduction on both animals and their owners....</description>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what the total amount of public funding was in 2025-26 for research using animals. — Official answer: The Government has not made an estimate of the total amount of public funding provided for research involving animals in 2025-26. Public funding for research involving animals is provided through a range of organisations and programmes, including UK Resea...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
@@ -136,22 +152,6 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Pets: Imports</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52024</link>
-      <guid isPermaLink="false">mpcheck-4716-wq-1971024</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, following the announcement of the EU SPS Agreement and planned exemptions to the Import of Dogs, Cats and Ferrets Act, what steps her Department are taking to a) identify and b) tackle — Official answer: Defra will carefully monitor use of these exemptions and continue work with stakeholders as we develop the relevant secondary legislation to deliver these measures. As part of this, the department will work closely with enforcement bodies to develop guida...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Pets: Imports</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52020</link>
-      <guid isPermaLink="false">mpcheck-4716-wq-1971020</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, with reference to the announcement of the EU SPS Agreement and planned exemptions to the Import of Dogs, Cats and Ferrets Act 2025 for genuine pet owners, (a) what constitutes the defi — Official answer: Defra will carefully monitor use of these exemptions and continue work with stakeholders as we develop the relevant secondary legislation to deliver these measures. As part of this, the department will work closely with enforcement bodies to develop guida...</description>
     </item>
     <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Animal Welfare (Import of Dogs, Cats and Ferrets) Act 2025</title>

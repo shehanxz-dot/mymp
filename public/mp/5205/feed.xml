@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5205/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Ben Goldsborough (Labour, South Norfolk): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -123,6 +123,14 @@
     </item>
     <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Environmental Delivery Plans: Norfolk</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51837</link>
+      <guid isPermaLink="false">mpcheck-5205-wq-1971140</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, how frequently the Environment Agency will undertake water quality monitoring at sites within the Norfolk Broads and River Wensum catchments during the lifetime of the Environmental De — Official answer: The Environment Agency undertakes monthly water quality monitoring across the Norfolk Broads and River Wensum, alongside targeted weekly monitoring within the Wensum catchment. Monitoring programmes are reviewed annually, considering statutory requirement...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Environmental Delivery Plans: Norfolk</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51831</link>
       <guid isPermaLink="false">mpcheck-5205-wq-1971134</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
@@ -160,14 +168,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment she has made of the current ecological condition of the River Wensum, including populations of brown trout, bullhead, brook lamprey and white-clawed crayfish. — Official answer: The Wensum has moderate ecological status and good fish status. The upcoming strengthened Water Bill will tackle pollution and support investment in nature-based solutions to deliver cleaner water and a more resilient water system. We are also supporting ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Environmental Delivery Plans: Norfolk</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48402</link>
-      <guid isPermaLink="false">mpcheck-5205-wq-1966617</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether guarantees will be in place to ensure that sufficient funding is available to maintain the conservation measures after the ten-year Norfolk Environmental Delivery Plan period h — Official answer: The draft Norfolk EDP has a 10 year lifespan. However, the conservation measures and their positive effect will be secured for 100 years. Legal agreements will be required to ensure that conservation measures delivered through this EDP are maintained thro...</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Ben Goldsborough</title>

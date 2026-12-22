@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5108/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Dr Sam Rushworth (Labour, Bishop Auckland): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -122,6 +122,14 @@
       <description>To Home Office: To ask the Secretary of State for the Home Department, what assessment she has made of the potential impact of the ban on social media for under-16s on issues relating to County Lines and its advertisement through social media platforms. — Official answer: County Lines are the most violent and exploitative model of drug supply and a harmful form of child criminal exploitation. We know that criminal networks use social media to advertise drugs, recruit young people into county lines activity and glamourise c...</description>
     </item>
     <item>
+      <title>Written Question (Home Office): Crime: North East</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51157</link>
+      <guid isPermaLink="false">mpcheck-5108-wq-1970269</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, what steps she has taken to reduce violent and sexual offences in the North East. — Official answer: Our VAWG Strategy includes a range of commitments to improve the response to sexual offences, including ensuring there is a specialist rape and sexual offence team in every police force by December 2027 and introducing free, independent legal advice for v...</description>
+    </item>
+    <item>
       <title>Written Question (Home Office): Anti-social Behaviour: Rural Areas</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51154</link>
       <guid isPermaLink="false">mpcheck-5108-wq-1970266</guid>
@@ -176,14 +184,6 @@
       <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether he has made a recent assessment of the risk to the Pretoria Agreement from renewed hostilities in Tigray; and what diplomatic steps his Department is taking to help p — Official answer: The Government is deeply concerned by the renewed conflict in northern Ethiopia and the implications across the Horn of Africa. We have called on all parties to end hostilities, respect international humanitarian law, allow safe and unhindered humanitaria...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Food Supply</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-15/901657</link>
-      <guid isPermaLink="false">mpcheck-5108-wq-1952018</guid>
-      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what steps she is taking to help improve access to affordable food. — Official answer: This Government is committed to ensuring everyone can access healthy, affordable food. That is why I announced the Good Food Neighbourhoods programme last month. This £10 million fund will support those communities in greatest need, to access healthier, m...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Dr Sam Rushworth</title>

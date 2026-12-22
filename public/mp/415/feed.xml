@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/415/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Fabian Hamilton (Labour, Leeds North East): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,54 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Department of Health and Social Care): Hormone Replacement Therapy</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52740</link>
+      <guid isPermaLink="false">mpcheck-415-wq-1971685</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps her Department is taking to ensure that women experiencing the perimenopause and menopause receive timely information when their prescribed hormone replacement therapy product becomes un — Official answer: I refer the Hon. Member to the answer provided on 14 December in response to Question 51139.</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): Hormone Replacement Therapy</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52739</link>
+      <guid isPermaLink="false">mpcheck-415-wq-1971684</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps her Department is taking to strengthen the long-term resilience of the supply of hormone replacement therapy for women experiencing the perimenopause and menopause. — Official answer: I refer the Hon. Member to the answer provided on 14 December in response to Question 51139.</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): Tourette&apos;s syndrome: Health Services</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52818</link>
+      <guid isPermaLink="false">mpcheck-415-wq-1971663</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what plans her Department has to increase the number of specialist practitioners researching and treating Tourette’s Syndrome. — Official answer: I refer the Hon. Member to the answers provided on 25 November 2026 in response to Question HL5389, and on 30 June 2025 in response to Question 61548.</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): Tourette&apos;s syndrome: Health Services</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52817</link>
+      <guid isPermaLink="false">mpcheck-415-wq-1971662</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what plans her Department has to improve the quality of training on Tourette’s syndrome and other tic disorders for service providers throughout the country. — Official answer: I refer the Hon. Member to the answers provided on 25 November 2026 in response to Question HL5389, and on 30 June 2025 in response to Question 61548.</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): Tourette&apos;s syndrome</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52816</link>
+      <guid isPermaLink="false">mpcheck-415-wq-1971661</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment she has made of the potential merits of NICE guidance for Tourette’s Syndrome and other tic disorders. — Official answer: I refer the Hon. Member to the answers provided on 25 November 2026 in response to Question HL5389, and on 30 June 2025 in response to Question 61548.</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): Tourette&apos;s Syndrome: Research</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52814</link>
+      <guid isPermaLink="false">mpcheck-415-wq-1971659</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what plans her Department has to increase funding into the causes of and treatments for Tourette’s syndrome. — Official answer: I refer the Hon. Member to the answers provided on 25 November 2026 in response to Question HL5389, and on 30 June 2025 in response to Question 61548.</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-415-vote-2530</guid>
@@ -115,59 +163,11 @@
     </item>
     <item>
       <title>Written Question (Department for Energy Security and Net Zero): Community Energy: Regulation</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49362</link>
-      <guid isPermaLink="false">mpcheck-415-wq-1968062</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what consideration she has given to whether the Energy Independence Bill&apos;s definition of a community energy group could cover schemes that are not owned or led by the community. — Official answer: The Energy Independence Bill establishes a clear statutory definition of a Community Energy Group, providing certainty about which organisations fall within scope of its community energy measures. The definition has been designed to reflect the diversity ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Energy Security and Net Zero): Community Energy: Regulation</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49361</link>
-      <guid isPermaLink="false">mpcheck-415-wq-1968061</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what consideration she has given to making sure that regulations under the community energy provisions of the Energy Independence Bill allow community energy groups to sell electricity direct — Official answer: The Government is committed to enabling communities to benefit directly from the clean energy they produce. The Energy Independence Bill introduces powers to require specified large electricity suppliers to offer services to community energy groups. These...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Energy Security and Net Zero): Community Energy: Regulation</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49360</link>
       <guid isPermaLink="false">mpcheck-415-wq-1968060</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what consideration she has given to placing a duty on Ministers to make regulations supporting community energy groups within a set period after the Energy Independence Bill receives Royal As — Official answer: The Government is committed to delivering community energy reforms and will set out a timeline for enacting these measures and secondary legislation once royal assent has been granted for the Energy Independence Bill.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Special Educational Needs: Staff</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-27/47263</link>
-      <guid isPermaLink="false">mpcheck-415-wq-1965502</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what estimate her Department has made of the number of specialist staff required to deliver its proposed reforms to special educational needs and disabilities provision. — Official answer: Specialists are critical to the department’s proposed reforms, and the provision of support for children and young people, including those with special educational needs and disabilities (SEND).To help build specialist capacity needed for delivery, we are...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Work and Pensions): Maternity Pay</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/47065</link>
-      <guid isPermaLink="false">mpcheck-415-wq-1964715</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, whether the Parental Leave and Pay Review will assess the potential merits of increasing the rate of Statutory Maternity Pay. — Official answer: I refer my hon. Friend to the answer given on 26 October 2026 to Question UIN 35651.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Special Educational Needs: Tribunals</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/47210</link>
-      <guid isPermaLink="false">mpcheck-415-wq-1964605</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what assessment she has made of the potential impact of the proposed reforms on access to the SEND Tribunal for children who would not meet the threshold for an EHCP. — Official answer: Children and young people with special educational needs and disabilities (SEND) should receive the support they need, with effective routes to resolve concerns regardless of whether they have an education, health and care plan (EHCP). Our reforms aim to ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Erasmus+ Programme</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44022</link>
-      <guid isPermaLink="false">mpcheck-415-wq-1960963</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what steps her Department is taking with the British Council to ensure that the UK’s participation in Erasmus+ from 2027 benefits participants and staff from youth groups, sports clubs, schools, colleges and un — Official answer: The department, the Cabinet Office, the Department for Digital, Culture, Media &amp; Sport, the Department for Work and Pensions, the devolved governments and the British Council are delivering a coordinated communications and engagement programme to ensu...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Fabian Hamilton</title>

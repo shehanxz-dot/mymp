@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5316/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mike Reader (Labour, Northampton South): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -104,6 +104,14 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Education: To ask the Secretary of State for Education, whether the mobile phones in schools guidance announced on 10 November 2026 will distinguish between smartphones and basic call-and-text-only phones. — Official answer: Schools have been expected to follow the statutory ‘mobile phones in schools’ guidance since 1 September 2026 and be mobile phone-free environments by default. This guidance can be found at: https://www.gov.uk/government/publications/mobile-phones-in-scho...</description>
+    </item>
+    <item>
+      <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Mike Reader</title>
+      <link>https://members.parliament.uk/member/5316/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5316-interest-17773</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £1,373.20 — Mace Consult Limited - £1,373.20 (November 2026 costs of legal services arranged and paid for by Mace Consult Limited, instructing Pinsent Masons LLP to act on their behalf in employment tribunal case)</description>
     </item>
     <item>
       <title>Written Question (Department for Transport): Roads: Repairs and Maintenance</title>
@@ -240,14 +248,6 @@
       <pubDate>Thu, 16 Jul 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £4,300.00 — Silverstone Circuits Limited - £4,300.00 (Attended the British Grand Prix as local MP, chair of the Northamptonshire Growth Board,  and member of the All-Party Parliamentary Group on Motorsports)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Mike Reader</title>
-      <link>https://members.parliament.uk/member/5316/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5316-interest-15559</guid>
-      <pubDate>Mon, 22 Jun 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £725.76 — Mace Consult Limited - £725.76 (May 2026 costs of legal services arranged and paid for by Mace Consult Limited, instructing Pinsent Masons LLP to act on their behalf in employment tribunal case)</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Mike Reader</title>

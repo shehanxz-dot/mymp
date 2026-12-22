@@ -6,14 +6,14 @@
     <atom:link href="https://mpcheck.uk/party/democratic-unionist-party/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK Parliament &amp; IPSA transparency updates for sitting Democratic Unionist Party MPs (4 members).</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
-      <title>Democratic Unionist Party MPs — Dataset Sync (2026-12-20, IPSA 2023–27)</title>
+      <title>Democratic Unionist Party MPs — Dataset Sync (2026-12-22, IPSA 2023–27)</title>
       <link>https://mpcheck.uk/?party=Democratic Unionist Party</link>
-      <guid isPermaLink="false">mpcheck-party-democratic-unionist-party-sync-2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 05:31:43 +0000</pubDate>
+      <guid isPermaLink="false">mpcheck-party-democratic-unionist-party-sync-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 10:55:48 +0000</pubDate>
       <category>Dataset Sync</category>
       <description>Covers 4 sitting Democratic Unionist Party MPs for IPSA period 2023–27.</description>
     </item>
@@ -114,14 +114,6 @@
       <description>Residential in no location provided (holiday home)</description>
     </item>
     <item>
-      <title>Mr Gregory Campbell (East Londonderry): Miscellaneous</title>
-      <link>https://mpcheck.uk/mp/1409#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-party-democratic-unionist-party-interest-1409-1224</guid>
-      <pubDate>Sun, 10 Dec 2023 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Unremunerated interests currently registered on the NI Assembly website register do not appear here as they are not registrable under House of Commons rules.</description>
-    </item>
-    <item>
       <title>Sammy Wilson (East Antrim): Miscellaneous</title>
       <link>https://mpcheck.uk/mp/1593#sec-interests</link>
       <guid isPermaLink="false">mpcheck-party-democratic-unionist-party-interest-1593-1271</guid>
@@ -136,22 +128,6 @@
       <pubDate>Mon, 31 May 2021 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Agricultural in Ballygarvin (40 acres of land and farm)</description>
-    </item>
-    <item>
-      <title>Gavin Robinson (Belfast East): Miscellaneous</title>
-      <link>https://mpcheck.uk/mp/4360#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-party-democratic-unionist-party-interest-4360-1509</guid>
-      <pubDate>Tue, 06 Aug 2019 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Director of EastSide Partnership, which is a broad-based social partnership with community, statutory, political and business members who are dedicated to the regeneration of East Belfast. This is an unpaid role.</description>
-    </item>
-    <item>
-      <title>Gavin Robinson (Belfast East): Miscellaneous</title>
-      <link>https://mpcheck.uk/mp/4360#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-party-democratic-unionist-party-interest-4360-1508</guid>
-      <pubDate>Tue, 06 Aug 2019 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Chair of EastSide Tourism Ltd, which promotes East Belfast as a tourist destination. This is an unpaid role.</description>
     </item>
     <item>
       <title>Gavin Robinson (Belfast East): Family members employed</title>

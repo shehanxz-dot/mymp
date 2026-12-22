@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/1211/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Sir Andrew Mitchell (Conservative, Sutton Coldfield): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: Aye. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Museums and Galleries: West Midlands</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52495</link>
+      <guid isPermaLink="false">mpcheck-1211-wq-1971944</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what steps she is taking to support the museum sector in the West Midlands. — Official answer: Birmingham Museum and Art Gallery, the British Motor Museum and Black Country Living Museum have been awarded funding for 2026/27 as part of the latest round of the £4 million DCMS/Wolfson Museums and Galleries Improvement Fund, a philanthropic partnershi...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
@@ -160,14 +168,6 @@
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what steps his Department is taking to prevent increases in employment costs from discouraging small businesses from employing young people in Royal Sutton Coldfield. — Official answer: The Government is committed to enabling young people to enter and progress in work across the UK. It is investing an additional £2.5 billion in the Youth Guarantee and Growth and Skills Levy, creating up to 500,000 opportunities for young people to earn o...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Hospitality Industry: Sutton Coldfield</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-02/39770</link>
-      <guid isPermaLink="false">mpcheck-1211-wq-1955341</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what recent support his Department has provided to hospitality businesses in Royal Sutton Coldfield. — Official answer: The Government recognises the vital contribution hospitality businesses make to jobs and local economies, including in Royal Sutton Coldfield.At Budget 2026, the Chancellor announced that, from April 2027, Small Business Rates Relief thresholds for eligib...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Sir Andrew Mitchell</title>

@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4394/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Imran Hussain (Labour, Bradford East): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -88,6 +88,22 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Register of Interests (Visits outside the UK) — Imran Hussain</title>
+      <link>https://members.parliament.uk/member/4394/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4394-interest-17822</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Saudi Arabia between 28 November 2026 and 05 December 2026 (To strengthen UK-Saudi relations and foster cooperation on security, trade, regional stability and tourism (Hajj/Umrah) through discussions, visits and events that support deeper bilateral engagement.)</description>
+    </item>
+    <item>
+      <title>Register of Interests (Visits outside the UK) — Imran Hussain</title>
+      <link>https://members.parliament.uk/member/4394/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4394-interest-17821</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Bangladesh between 04 November 2026 and 14 November 2026 (Humanitarian visit to Bangladesh to support orphans, widows and families in need in the Rohingya camps and host communities, and to meet Ministers, officials and humanitarian partners on the Rohingya response.)</description>
     </item>
     <item>
       <title>Written Question (Department for Transport): Railway Stations: Bradford</title>
@@ -192,14 +208,6 @@
       <pubDate>Fri, 10 Jun 2016 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Kamran Hussain employed (Senior Caseworker)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Imran Hussain</title>
-      <link>https://members.parliament.uk/member/4394/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4394-interest-1993</guid>
-      <pubDate>Thu, 04 Jun 2015 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Barrister, not currently practising.</description>
     </item>
   </channel>
 </rss>

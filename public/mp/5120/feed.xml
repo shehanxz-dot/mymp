@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5120/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Shockat Adam (Independent, Leicester South): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,6 +90,14 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Department of Health and Social Care): Oesophageal Cancer: Health Services</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52167</link>
+      <guid isPermaLink="false">mpcheck-5120-wq-1971454</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps her Department is taking to improve public awareness of oesophageal cancer symptoms, support earlier diagnosis and improve access to specialist support in England. — Official answer: I refer the Hon. Member to the answer provided on 24 November in response to Question 39682, which sets out the latest action we are taking to support the detection of oesophageal cancer, and I also refer him to the National Health Service webpage on the ...</description>
+    </item>
+    <item>
       <title>Written Question (Department of Health and Social Care): NHS: Drugs</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51969</link>
       <guid isPermaLink="false">mpcheck-5120-wq-1971069</guid>
@@ -112,14 +120,6 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, if he will review the rules on upfront casting directory fees under the Conduct of Employment Agencies and Employment Businesses Regulations 2003. — Official answer: From 6 February to 1 May 2026 the government consulted on modernising the Agency Work Regulatory Framework. The primary focus of the consultation was how the regulations should be amended to bring umbrella companies within scope.Regulation 26(5) of the Co...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): NHS: Procurement</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49424</link>
-      <guid isPermaLink="false">mpcheck-5120-wq-1968023</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, in what way does her department ensure compliance with requirements over Carbon Reduction Plans and modern slavery checks are monitored and reported. — Official answer: One of the main procurement routes for uniforms for NHS organisations in England is via NHS Supply Chain. Their data reports that the NHS in England spends approximately £23 million every year on uniforms. Further details are provided on the NHS Supply Ch...</description>
     </item>
     <item>
       <title>Written Question (Department of Health and Social Care): NHS: Uniforms</title>

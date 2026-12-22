@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4641/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Alex Norris (Labour (Co-op), Nottingham North and Kimberley): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -96,14 +96,6 @@
       <pubDate>Tue, 31 Mar 2026 00:00:00 +0000</pubDate>
       <category>IPSA Expenses</category>
       <description>IPSA 2025-26 release for Alex Norris (Nottingham North and Kimberley): Discretionary office, accommodation &amp; travel: £58,463.04 (Within interquartile range (100–250 Miles peer group)); Separated staffing payroll: £255,195.17; Demand-led costs: £0.00 (76 published claim lines).</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Alex Norris</title>
-      <link>https://members.parliament.uk/member/4641/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4641-interest-1610</guid>
-      <pubDate>Thu, 13 Apr 2023 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Chair of Governors at Rosslyn Park Primary &amp; Nursery School in Nottingham. This is an unpaid position.</description>
     </item>
   </channel>
 </rss>

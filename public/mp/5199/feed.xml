@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5199/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mr Luke Charters (Labour, York Outer): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): Medical Records: Data Protection</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52400</link>
+      <guid isPermaLink="false">mpcheck-5199-wq-1972045</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what guidance is provided to hospitals regarding supporting bereaved families seeking medical records; and what steps her Department is taking to ensure Trusts comply with statutory disclosure time — Official answer: The guidance for health and care professionals can be found at the following link:https://digital.nhs.uk/data-and-information/information-governance/guidance/access-to-the-health-and-care-records-of-deceased-people/guidance-for-health-and-care-professiona...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
@@ -152,14 +160,6 @@
       <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, whether he has made an assessment of the potential merits of introducing automatic late-payment interest on arrears of child maintenance owed through the Child Maintenance Service. — Official answer: Under the statutory child maintenance scheme, the Child Maintenance Service (CMS) does not have the legal power to charge interest on arrears. This applies to both arrears accrued under the Child Support Agency and the CMS. Our focus is on recovering arre...</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Taxation: Electronic Government</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-09-11/29269</link>
-      <guid isPermaLink="false">mpcheck-5199-wq-1941643</guid>
-      <pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, what plans he has to ensure an orderly implementation of Making Tax Digital for people due to join between April 2027 and April 2028. — Official answer: Making Tax Digital (MTD) for Income Tax is being introduced gradually, with taxpayers joining in phases according to their level of qualifying income. The phased approach enables HMRC to build on experience from each stage of implementation before addit...</description>
     </item>
     <item>
       <title>Written Question (Department of Health and Social Care): Rare Diseases: Drugs</title>

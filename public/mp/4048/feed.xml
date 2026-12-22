@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4048/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Caroline Nokes (Conservative, Romsey and Southampton North): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -112,14 +112,6 @@
       <pubDate>Tue, 31 Mar 2026 00:00:00 +0000</pubDate>
       <category>IPSA Expenses</category>
       <description>IPSA 2025-26 release for Caroline Nokes (Romsey and Southampton North): Discretionary office, accommodation &amp; travel: £62,267.92 (Not enough data to compare); Separated staffing payroll: £203,560.70; Demand-led costs: £560.00 (91 published claim lines).</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Caroline Nokes</title>
-      <link>https://members.parliament.uk/member/4048/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4048-interest-1603</guid>
-      <pubDate>Wed, 13 Jan 2016 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>A trustee of World Horse Welfare. This position is not remunerated.</description>
     </item>
   </channel>
 </rss>

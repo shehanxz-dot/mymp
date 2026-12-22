@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4743/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Lee Anderson (Reform UK, Ashfield): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,28 +66,12 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
-      <title>Written Question (Treasury): Economic Situation</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53191</link>
-      <guid isPermaLink="false">mpcheck-4743-wq-1972422</guid>
+      <title>Written Question (Department for Work and Pensions): Unemployment</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53192</link>
+      <guid isPermaLink="false">mpcheck-4743-wq-1972423</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, what recent assessment his Department has made of the potential combined impact of (a) inflation and (b) wage growth on households in England. — Official answer: The Office for National Statistics (ONS) publishes monthly data on both nominal wages, inflation and real wage growth. The ONS published its latest figures on UK Consumer Prices Index inflation and its latest figures on nominal and real wage growth on 16 ...</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Interest Rates: Economic Situation</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52600</link>
-      <guid isPermaLink="false">mpcheck-4743-wq-1971847</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, what recent discussions he has had with the Bank of England on (a) trends in the level of interest rates and (b) the potential impact of interest rates on working people. — Official answer: The Chancellor and the Governor of the Bank of England meet regularly to discuss economic developments.The independent Monetary Policy Committee (MPC) at the Bank of England is responsible for setting monetary policy, including Bank Rate. The government f...</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Interest Rates: Nottinghamshire</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52598</link>
-      <guid isPermaLink="false">mpcheck-4743-wq-1971845</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, what recent assessment he has made of the potential impact of trends in the level of interest rates on households in (a) Ashfield and (b) Nottinghamshire. — Official answer: Changes in interest rates affect households differently, depending on their borrowing and savings arrangements. Higher interest rates can increase borrowing costs, particularly for mortgage holders, while benefiting some savers.Monetary policy is the resp...</description>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what recent assessment his Department has made of the potential impact of levels of unemployment on households in England. — Official answer: On 2 December 2026, the Office for National Statistics published their latest Working and Workless Households statistical bulletin Working and workless households in the UK: July to September 2026 - this covers the working status of households across the ...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
@@ -114,6 +98,22 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Ministry of Justice): Prisoners: Foreign Nationals</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52113</link>
+      <guid isPermaLink="false">mpcheck-4743-wq-1971500</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, what data his department holds on the average annual cost of foreign nationals in prisons in England and Wales. — Official answer: Data on foreign national offenders (FNOs) is routinely published in Offender Management Statistics.Latest available data as at 30 September 2026:https://www.gov.uk/government/statistics/offender-management-statistics-quarterly-april-to-june-2026.A breakdo...</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Justice): Prisoners: Foreign Nationals</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52111</link>
+      <guid isPermaLink="false">mpcheck-4743-wq-1971498</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Justice: To ask the Secretary of State for Justice, what recent data his department holds on (a) the number of foreign nationals in prisons in England and Wales and (b) how this number has changed over the past 10 years. — Official answer: Data on foreign national offenders (FNOs) is routinely published in Offender Management Statistics.Latest available data as at 30 September 2026:https://www.gov.uk/government/statistics/offender-management-statistics-quarterly-april-to-june-2026.A breakdo...</description>
+    </item>
+    <item>
       <title>Written Question (Treasury): Taxation</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52109</link>
       <guid isPermaLink="false">mpcheck-4743-wq-1971496</guid>
@@ -123,11 +123,19 @@
     </item>
     <item>
       <title>Written Question (Treasury): Economic Growth</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52108</link>
-      <guid isPermaLink="false">mpcheck-4743-wq-1971495</guid>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52107</link>
+      <guid isPermaLink="false">mpcheck-4743-wq-1971494</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, what recent assessment he has made of the impact of the rate of economic growth on (a) employment and (b) wages. — Official answer: Sustained economic growth is essential to support growth in real wages, and living standards. Employment in turn affects growth: more workers can generate more output, and a higher share of people in work is an important driver of household living standar...</description>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, what steps he is taking to deliver sustainable economic growth. — Official answer: The Government is focused on achieving good growth in every postcode. The Chancellor’s speech on 7 September and the Budget set out a package of measures to back British businesses, increase public control to create the conditions for investment – for exa...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Energy: National Security</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52158</link>
+      <guid isPermaLink="false">mpcheck-4743-wq-1971445</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what steps her department is taking to reduce UK vulnerability to international energy supply disruption. — Official answer: UK fuel and gas supplies remain secure and resilient. The UK benefits from a diverse and flexible range of gas supply sources and in their Winter Outlook, National Gas, confirmed we will have sufficient gas capacity to meet demand this year, even in the e...</description>
     </item>
     <item>
       <title>Written Question (Department for Education): Children: Care Homes</title>
@@ -160,14 +168,6 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Education: To ask the Secretary of State for Education, what steps her department is taking to improve teacher (a) recruitment and (b) retention in deprived areas in England. — Official answer: High-quality teaching is the in-school factor that has the biggest positive impact on a child’s outcomes. The department has committed to recruit an additional 6,500 teachers in secondary and special schools and further education colleges by the end of th...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Work and Pensions): Cost of Living</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51787</link>
-      <guid isPermaLink="false">mpcheck-4743-wq-1970736</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what steps he is taking to support (a) pensioners and (b) vulnerable people with the cost of living this winter. — Official answer: The Government is committed to maintaining the Triple Lock for the duration of this Parliament to help protect pensioners against rising costs. Subject to Parliamentary approval, the basic and full rates of the new State Pension will increase by 3.9% from...</description>
     </item>
     <item>
       <title>Register of Interests (Employment and earnings - Ad hoc payments) — Lee Anderson</title>

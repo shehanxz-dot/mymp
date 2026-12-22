@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4316/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mike Kane (Labour, Wythenshawe and Sale East): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -128,14 +128,6 @@
       <pubDate>Tue, 24 Feb 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Unpaid paid trustee and Chair of Initiatives of Change</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Mike Kane</title>
-      <link>https://members.parliament.uk/member/4316/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4316-interest-1689</guid>
-      <pubDate>Tue, 13 Sep 2022 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>A non-Executive Director of The Oxford Group, whose programmes include initiatives to develop sustainable communities; making films about conflict resolution; working to bring trust and integrity into the business and financial sectors; helping young people to find a sense of vocation. This is an unpaid role.</description>
     </item>
   </channel>
 </rss>

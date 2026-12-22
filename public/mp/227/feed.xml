@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/227/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Andrew George (Liberal Democrat, St Ives): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,6 +90,46 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Department for Business, Innovation, Science and Trade): CIFAS: Data Protection</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52285</link>
+      <guid isPermaLink="false">mpcheck-227-wq-1971272</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, if his Department will assess the adequacy of regulatory oversight of the recording, sharing and retention of personal data on the CIFAS National Fraud Database. — Official answer: There are currently no plans for the Department to undertake a specific assessment of the regulatory oversight of the CIFAS National Fraud Database.However, the Government recognises the importance of ensuring that personal data used for fraud prevention ...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): National Lottery Community Fund: Fraud</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52281</link>
+      <guid isPermaLink="false">mpcheck-227-wq-1971268</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, whether her Department has responsibility for the use of CIFAS fraud markers by the National Lottery Community Fund. — Official answer: Operational responsibility for day-to-day grant-making and counter-fraud measures, including the use of Cifas fraud markers, sits with the National Lottery Community Fund, which operates independently of the Government. As its sponsor department, the Depa...</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): CIFAS: Complaints</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52280</link>
+      <guid isPermaLink="false">mpcheck-227-wq-1971267</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, if he will establish an independent (a) appeals and (b) review mechanism for individuals seeking to challenge CIFAS fraud markers where the organisation responsible falls outside the jurisdiction of the Financial Om — Official answer: The Credit Industry Fraud Avoidance Scheme (CIFAS) is the UK’s fraud prevention service. Services like CIFAS play a crucial role in safeguarding against financial fraud, supporting the Government’s broader efforts to protect individuals and businesses fro...</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): CIFAS: Complaints</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52278</link>
+      <guid isPermaLink="false">mpcheck-227-wq-1971265</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, whether his Department has made a comparative assessment of access to independent redress schemes between individuals subject to CIFAS markers submitted by regulated financial service providers and those submitted b — Official answer: The Credit Industry Fraud Avoidance Scheme (CIFAS) is the UK’s fraud prevention service. Services like CIFAS play a crucial role in safeguarding against financial fraud, supporting the Government’s broader efforts to protect individuals and businesses fro...</description>
+    </item>
+    <item>
+      <title>Written Question (Treasury): CIFAS: Complaints</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52277</link>
+      <guid isPermaLink="false">mpcheck-227-wq-1971264</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, whether his Department has assessed the adequacy of independent complaints and redress mechanisms available to individuals who have been recorded on the CIFAS National Fraud Database by organisations which fall outs — Official answer: The Credit Industry Fraud Avoidance Scheme (CIFAS) is the UK’s fraud prevention service. Services like CIFAS play a crucial role in safeguarding against financial fraud, supporting the Government’s broader efforts to protect individuals and businesses fro...</description>
+    </item>
+    <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Food Supply</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51702</link>
       <guid isPermaLink="false">mpcheck-227-wq-1970851</guid>
@@ -128,46 +168,6 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, if she will establish a Market Garden Support Fund. — Official answer: The Government recognises the important role market gardens can play in local economies, including the social and wellbeing benefits they bring. We want a thriving and diverse horticulture sector and regularly engage with growers, including smaller-scale ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Public Transport: Disability</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45704</link>
-      <guid isPermaLink="false">mpcheck-227-wq-1962907</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, what assessment her Department has made of the extent to which existing public transport provision provides a practical alternative to Motability Scheme vehicles for disabled people, particularly in rural and c — Official answer: The Motability Scheme is operated independently of Government, with decisions about its operation being a matter for Motability. The Scheme plays an important role in supporting disabled people’s mobility and independence. The Government is committed to r...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Work and Pensions): Motability Scheme</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45703</link>
-      <guid isPermaLink="false">mpcheck-227-wq-1962906</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, whether his Department has made an assessment of the potential impact of changes to the Motability Scheme on (a) customer participation, (b) vehicle affordability, (c) vehicle resale values, (d) the use — Official answer: The Motability Scheme is independent of Government and is regulated by the Charity Commission. The Department continues to engage regularly with Motability on matters relating to the operation of the Scheme. As part of the Autumn Budget announcements an E...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Work and Pensions): Motability Scheme</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45702</link>
-      <guid isPermaLink="false">mpcheck-227-wq-1962905</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what assessment he has made of the potential net impact of changes to the Motability Scheme on the public purse, taking account of (a) Exchequer revenues, (b) costs to the NHS, (c) costs to local author — Official answer: The Motability Scheme is independent of Government and is regulated by the Charity Commission. The Department continues to engage regularly with Motability on matters relating to the operation of the Scheme. As part of the Autumn Budget announcements an E...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Work and Pensions): Motability Scheme</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45701</link>
-      <guid isPermaLink="false">mpcheck-227-wq-1962904</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what discussions his Department has had with (a) Motability Operations Ltd, (b) the Motability Foundation and (c) disabled people&apos;s organisations on the potential impact of changes to the Motability Sch — Official answer: The Motability Scheme is independent of Government and is regulated by the Charity Commission. The Department continues to engage regularly with Motability on matters relating to the operation of the Scheme. As part of the Autumn Budget announcements an E...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Work and Pensions): Motability Scheme</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45700</link>
-      <guid isPermaLink="false">mpcheck-227-wq-1962903</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what assessment his Department has made of the potential impact of changes to the Motability Scheme on (a) customer affordability, (b) participation in the scheme, (c) independent living, (d) access to — Official answer: The Motability Scheme is independent of Government and is regulated by the Charity Commission. The Department continues to engage regularly with Motability on matters relating to the operation of the Scheme. As part of the Autumn Budget announcements an E...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Andrew George</title>

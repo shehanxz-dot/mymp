@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5068/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Shivani Raja (Conservative, Leicester East): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,20 +66,12 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Seasonal Workers: Working Hours</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52897</link>
-      <guid isPermaLink="false">mpcheck-5068-wq-1972728</guid>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Local Government: Disclosure of Information</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52890</link>
+      <guid isPermaLink="false">mpcheck-5068-wq-1972721</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment his Department has made of the potential impact of guaranteed-hours provisions under the Employment Rights Act on the willingness of employers in Leicester East to — Official answer: The government has published a comprehensive assessment of the potential impacts of the zero hours and similar contract measures in the Employment Rights Act 2025, including the impact on employers with seasonal demand.The government is carefully consider...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Manufacturing Industries: Apprentices</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52891</link>
-      <guid isPermaLink="false">mpcheck-5068-wq-1972722</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what proportion of the pledged 45,000 annual engineering and manufacturing apprenticeships will be funded by government rather than employer levy contributions. — Official answer: This Government&apos;s ambition to achieve 45,000 annual engineering and manufacturing apprenticeship starts by 2030 is a collective commitment with industry.Apprenticeship training and assessment will continue be supported through existing Growth and Skills L...</description>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what assessment her Department has made of the potential impact of abolishing the Local Government Transparency Code 2015 on transparency across Leicester City Council and local — Official answer: The government has reviewed the information currently collected in the Transparency Code. The majority of this information will continue to be available through other routes, including through audited accounts and information that is published under the P...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
@@ -106,68 +98,68 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Department for Education): Nurseries: ICT</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51653</link>
-      <guid isPermaLink="false">mpcheck-5068-wq-1970903</guid>
+      <title>Written Question (Department for Work and Pensions): Apprentices: Small Businesses</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51646</link>
+      <guid isPermaLink="false">mpcheck-5068-wq-1970896</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what assessment her Department has made of the effectiveness of how designated technology officers in nurseries will be trained and held accountable for safeguarding compliance. — Official answer: In February 2026, the department appointed an expert advisory panel to review how digital devices and video surveillance systems such as CCTV are used in early years settings, and the panel considered their use from a safeguarding perspective.​The departm...</description>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what steps his Department is taking to tackle administrative barriers for small employers offering apprenticeship places to young people. — Official answer: The Government is taking a number of steps to reduce administrative barriers for small employers offering apprenticeship opportunities to young people.To support employers to use the apprenticeship service, we have introduced a supportive onboarding proce...</description>
     </item>
     <item>
-      <title>Written Question (Department for Education): Pre-school Education: Smart Devices</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51652</link>
-      <guid isPermaLink="false">mpcheck-5068-wq-1970902</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what steps her Department is taking to ensure early years providers enforce bans on personal phones and tablets around young children during daily care. — Official answer: The Early Years Foundation Stage statutory framework requires all settings’ safeguarding policies to cover how electronic devices with imaging and sharing capabilities are used in the setting.​​In February 2026, the department appointed an expert advisory...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Pre-school Education: CCTV</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51651</link>
-      <guid isPermaLink="false">mpcheck-5068-wq-1970901</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what assessment her Department has made of the effectiveness of video surveillance in early years settings protects children from abuse while respecting privacy in sensitive areas. — Official answer: ​​In February 2026, the department appointed an expert advisory panel to review how digital devices and video surveillance systems (VSS) are used in early years settings. The panel considered the balance of VSS as a safeguarding tool while ensuring childr...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Justice): Domestic Abuse Protection Orders</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51645</link>
-      <guid isPermaLink="false">mpcheck-5068-wq-1970895</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, what assessment his Department has made of the effectiveness of courts to safeguard children&apos;s welfare when making Domestic Abuse Protection Orders for victims aged 16 and over. — Official answer: Domestic Abuse Protection Notices and Orders (DAPNs and DAPOs) were rolled out across England and Wales on 25 November 2026, strengthening protection for victims of domestic abuse by providing courts and police with enhanced powers to impose tougher restr...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Justice): Domestic Abuse Protection Orders</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51643</link>
-      <guid isPermaLink="false">mpcheck-5068-wq-1970893</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, what steps his Department is taking to ensure victims applying directly to the Family Court for a Domestic Abuse Protection Order have their applications processed effectively. — Official answer: Domestic Abuse Protection Notices and Orders (DAPNs and DAPOs) were rolled out across England and Wales on 25 November 2026, strengthening protection for victims of domestic abuse by providing courts and police with enhanced powers to impose tougher restr...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Vocational Education</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51084</link>
-      <guid isPermaLink="false">mpcheck-5068-wq-1970396</guid>
+      <title>Written Question (Department for Work and Pensions): Vocational Education: East Midlands</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51077</link>
+      <guid isPermaLink="false">mpcheck-5068-wq-1970389</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what assessment her Department has made of the effectiveness of school work experience placements in preparing pupils aged 14 to 16 for technical and vocational pathways. — Official answer: The government’s reforms to work experience will ensure every pupil benefits from two weeks of meaningful experiences during secondary education.Through employer-led activities and placements, pupils will gain insight into different industries and occupat...</description>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what steps his Department is taking to align post-16 vocational courses with local employer demand across the East Midlands. — Official answer: Through Skills England, the Department analyses skills needs nationally, locally and by sector, sharing labour market intelligence with East Midlands partners to help align post-16 technical education and training with employer demand. This includes Skill...</description>
     </item>
     <item>
-      <title>Written Question (Department for Education): Intimate Image Abuse: Children</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51083</link>
-      <guid isPermaLink="false">mpcheck-5068-wq-1970395</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Women and Equalities): Domestic Abuse</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45379</link>
+      <guid isPermaLink="false">mpcheck-5068-wq-1963207</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what assessment her Department has made of the adequacy of safeguarding standards in early years settings in protecting girls and boys from image-based abuse and exploitation. — Official answer: ​​In February 2026, the department appointed an expert advisory panel to review how digital devices and video surveillance systems such as CCTV are used in early years settings. The panel considered incidents where devices had been used for image-based ab...</description>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, what steps the National Taskforce for Tackling Misogyny is taking with Ofcom and the Department for Science, Innovation and Technology to enforce existing duties under the Online Safety Act 2023 regarding onli — Official answer: The National Taskforce for Tackling Misogyny brings together government, local leaders and external experts to understand what drives misogynistic attitudes and develop practical action to prevent them taking root.Membership of the Taskforce includes mini...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Gender and Sex: Health Services</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51081</link>
-      <guid isPermaLink="false">mpcheck-5068-wq-1970393</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Women and Equalities): Disadvantaged: East Midlands</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43291</link>
+      <guid isPermaLink="false">mpcheck-5068-wq-1960161</guid>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment her Department has made of the adequacy of guidance on sex and gender in the health service. — Official answer: On 15 October, NHS England published guidance on ‘Privacy, dignity and safety in hospital accommodation and NHS staff facilities’, which is available online. This provides a set of principles to support the health service to follow the law, as set out in ...</description>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, how the Class Unit plans to measure progress against its stated priority of tackling geographic deprivation and unequal outcomes in public services across the East Midlands. — Official answer: The Government is committed to tackling geographic deprivation and unequal outcomes in public services. The Class Unit’s remit focuses on improving working-class experiences of public services, health disparities and access to employment. One of its early...</description>
+    </item>
+    <item>
+      <title>Written Question (Women and Equalities): Social Mobility: Urban Areas</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43290</link>
+      <guid isPermaLink="false">mpcheck-5068-wq-1960160</guid>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, what assessment the Class Unit has made of the role of small business growth, local enterprise and private-sector job creation in improving social mobility in urban constituencies such as Leicester East. — Official answer: The Government recognises the important role that small businesses, local enterprise and private-sector job creation can play in supporting economic growth and improving opportunities for people from disadvantaged backgrounds.The Government has establishe...</description>
+    </item>
+    <item>
+      <title>Written Question (Women and Equalities): Misogyny Prevention Fund</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-11/42142</link>
+      <guid isPermaLink="false">mpcheck-5068-wq-1958663</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, whether workplace training resources delivered through the Misogyny Prevention Fund will be voluntary or mandatory for public sector employees and local authority staff. — Official answer: The Misogyny Prevention Fund will underpin the work of our National Tackling Misogyny Taskforce. The £15m fund will invest in supportive schemes and campaigns to root out misogynistic attitudes and prevent them from developing.Plans for the fund are being...</description>
+    </item>
+    <item>
+      <title>Written Question (Women and Equalities): Misogyny Prevention Fund</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-11/42141</link>
+      <guid isPermaLink="false">mpcheck-5068-wq-1958662</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, whether annual quantitative metrics will be published to evaluate whether projects funded by the £15 million Misogyny Prevention Fund have directly resulted in lower rates of crime against women and girls in p — Official answer: The Misogyny Prevention Fund will underpin the work of our National Tackling Misogyny Taskforce. The £15m fund will invest in supportive schemes and campaigns to root out misogynistic attitudes and prevent them from developing.Plans for the fund are being...</description>
+    </item>
+    <item>
+      <title>Written Question (Women and Equalities): Misogyny Prevention Fund</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41104</link>
+      <guid isPermaLink="false">mpcheck-5068-wq-1957486</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, what comparative assessment her Department made of the value for money of (a) the Misogyny Prevention Fund and (b) directing equivalent funding toward frontline policing and the Crown Prosecution Service to ta — Official answer: The Misogyny Prevention Fund will underpin the work of our National Tackling Misogyny Taskforce. The £15m fund will invest in supportive schemes and campaigns to root out misogynistic attitudes and prevent them from developing.Plans for the fund are being...</description>
     </item>
     <item>
       <title>Register of Interests (Visits outside the UK) — Shivani Raja</title>
@@ -176,6 +168,14 @@
       <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>International visit to India between 07 October 2026 and 11 October 2026 (To visit a major wildlife rescue and rehabilitation centre in Jamnagar and meet its veterinary teams and leadership.)</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Education): Special Educational Needs: Leicestershire</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-19/35773</link>
+      <guid isPermaLink="false">mpcheck-5068-wq-1950302</guid>
+      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, what steps she is taking to reduce processing times for Education, Health and Care Plans in Leicestershire. — Official answer: Improving the quality of provision for children and young people with special educational needs and disabilities (SEND) is a priority for the department and is at the heart of the government’s SEND reforms.Following Leicestershire’s SEND inspection in Dec...</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Shivani Raja</title>

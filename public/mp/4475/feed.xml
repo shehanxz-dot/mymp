@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4475/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Suella Braverman (Reform UK, Fareham and Waterlooville): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -99,6 +99,14 @@
     </item>
     <item>
       <title>Written Question (Home Office): Offences against Children: Southampton</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51143</link>
+      <guid isPermaLink="false">mpcheck-4475-wq-1970255</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, whether the Statutory Independent Inquiry into Grooming Gangs plans to examine the response of agencies in Southampton and Hampshire,; what steps have been taken to ensure that victims in Southampton — Official answer: As the Independent Inquiry into Grooming Gangs is independent of Government and established under the Inquiries Act 2005, the conduct and procedure of the Inquiry is a matter for the Chair.The Inquiry has announced Oldham, Bradford and Keighley, London, B...</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Offences against Children: Southampton</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51142</link>
       <guid isPermaLink="false">mpcheck-4475-wq-1970254</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
@@ -160,14 +168,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Defence: To ask the Secretary of State for Defence, what assessment his Department has made of potential national security and operational implications of the proposed AQUIND cable route through Portsmouth; and whether his Department&apos;s considerations on this matte — Official answer: Aquind&apos;s application for a development consent order in respect of their proposed project is subject to an ongoing re-determination process led by the Department for Energy Security and Net Zero, to which the Ministry of Defence is contributing. It would ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Energy Security and Net Zero): Aquind</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48428</link>
-      <guid isPermaLink="false">mpcheck-4475-wq-1966643</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, whether her Department has received representations from AQUIND Limited since 1 January 2026; and how many meetings Ministers and officials have had with the company or its representatives in — Official answer: Details of Ministers&apos; and Permanent Secretaries&apos; meetings with external individuals and organisations are published quarterly in arrears on GOV.UK. This department has received two representations from AQUIND since 1 January 2026. At the point of decision...</description>
     </item>
     <item>
       <title>Register of Interests (Employment and earnings - Ad hoc payments) — Suella Braverman</title>

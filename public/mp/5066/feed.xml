@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5066/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Steve Darling (Liberal Democrat, Torbay): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -146,14 +146,6 @@
       <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, when his department will respond to the hon. Member for Torbay&apos;s correspondence from the 2nd November, with reference SD21679. — Official answer: The Child Maintenance Service is continuing to investigate the concerns raised in this case, including reviewing outstanding maintenance arrears and potential enforcement action.We issued an interim response on 10/12/26 to the hon. Member and the customer...</description>
     </item>
     <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Human Rights: Older People</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50773</link>
-      <guid isPermaLink="false">mpcheck-5066-wq-1969851</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what steps the Government is taking to agree a lead Department for the negotiations of a legally binding instrument on the human rights of older persons currently taking plac — Official answer: I refer the Honourable Member to Question 35500 answered on 20 October 2026.</description>
-    </item>
-    <item>
       <title>Written Question (Department for Work and Pensions): Access to Work Programme: Staff</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49928</link>
       <guid isPermaLink="false">mpcheck-5066-wq-1968317</guid>
@@ -184,6 +176,14 @@
       <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £2,000.00 — Jerome Betts - £2,000.00</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Education): PE and Sport Premium</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/31754</link>
+      <guid isPermaLink="false">mpcheck-5066-wq-1945757</guid>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, whether she plans to consult school leaders before implementing changes to the PE and Sport Premium for primary schools. — Official answer: The department engages regularly with school leadership organisations on the changes to the PE and School Sport funding. We will ensure that we continue to engage closely with school leadership teams throughout this transition.We recognise that moving to ...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Steve Darling</title>

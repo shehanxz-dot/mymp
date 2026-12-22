@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4074/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mark Garnier (Conservative, Wyre Forest): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -178,6 +178,14 @@
       <description>Non executive director - Global Physical Commodities</description>
     </item>
     <item>
+      <title>Register of Interests (Employment and earnings) — Mark Garnier</title>
+      <link>https://members.parliament.uk/member/4074/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4074-interest-17759</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Non executive director - Global Physical Commodities</description>
+    </item>
+    <item>
       <title>Register of Interests (Employment and earnings - Ad hoc payments) — Mark Garnier</title>
       <link>https://members.parliament.uk/member/4074/registeredinterests</link>
       <guid isPermaLink="false">mpcheck-4074-interest-17119</guid>
@@ -248,14 +256,6 @@
       <pubDate>Mon, 22 Dec 2025 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>International visit to Qatar between 19 May 2025 and 23 May 2025 (To Attend the Boomberg Qatar Economic Forum 2025 and to meet with ministers and associated organisations to discuss Qatar&apos;s leading role in peace negotiations and humanitarian issues.)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Mark Garnier</title>
-      <link>https://members.parliament.uk/member/4074/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4074-interest-12540</guid>
-      <pubDate>Mon, 22 Dec 2025 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £2,000.00 — Payment received on 02 June 2025 - £2,000.00 (One day additional work for Super Sharp Space Systems as non executive director)</description>
     </item>
   </channel>
 </rss>

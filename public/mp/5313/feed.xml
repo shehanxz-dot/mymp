@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5313/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Zöe Franklin (Liberal Democrat, Guildford): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -162,20 +162,20 @@
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, with reference to the Written Statement of 10 November 2026 on the GP Winter Proactive Care Programme, HCWS463, whether GP practices serving patients in Guildford constituency will receive funding — Official answer: Funding for the GP Winter Proactive Care Scheme can be claimed by primary care networks (PCNs) as part of the Network Contract Directed Enhanced Services contractual framework. The funding allocation will be calculated as 0.5% of the PCN’s adjusted popula...</description>
     </item>
     <item>
-      <title>Written Question (Department for Work and Pensions): Poverty: Guildford</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44236</link>
-      <guid isPermaLink="false">mpcheck-5313-wq-1961177</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, with reference to the Marie Curie report entitled Dying in Poverty 2026, published in November 2026, what assessment he has made of the finding that 12% of people died in poverty in Guildford constituen — Official answer: This Government is committed to providing a financial safety net for those who need it. Support is available through the Social Security system to those who are unable to work, are on a low income or have additional costs as a consequence of a long-term h...</description>
-    </item>
-    <item>
       <title>Register of Interests (Miscellaneous) — Zöe Franklin</title>
       <link>https://members.parliament.uk/member/5313/registeredinterests</link>
       <guid isPermaLink="false">mpcheck-5313-interest-17460</guid>
       <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>President of the Association of Liberal Democrat Councillors and Campaigners. This is an unpaid role.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Education): Special Educational Needs</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-19/36151</link>
+      <guid isPermaLink="false">mpcheck-5313-wq-1950680</guid>
+      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, what guidance her Department provides to local authorities regarding the legal threshold for an Education, Health and Care Needs Assessment, to ensure that requirements to demonstrate &apos;sufficiency of support&apos; v — Official answer: The threshold for an education, health and care (EHC) needs assessment is set out in section 36 of the Children and Families Act 2014 and the factors a local authority should consider in deciding whether it needs to undertake an assessment are set out in ...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Zöe Franklin</title>

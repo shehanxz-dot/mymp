@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4245/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Paul Maskey (Sinn Féin, Belfast West): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -88,6 +88,14 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Register of Interests (Visits outside the UK) — Paul Maskey</title>
+      <link>https://members.parliament.uk/member/4245/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4245-interest-17691</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to United States between 16 November 2026 and 21 November 2026 (The visit to engage with tourism partners, trade unions, cultural organisations, diaspora networks and key stakeholders, highlighting the unique experiences, rich history and authentic stories that West Belfast has to offer. Engagement also included promoting the work and significance of the James Connolly Visitor Centre.)</description>
     </item>
     <item>
       <title>Register of Interests (Visits outside the UK) — Paul Maskey</title>

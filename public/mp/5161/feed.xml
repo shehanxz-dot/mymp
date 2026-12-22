@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5161/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Richard Tice (Reform UK, Boston and Skegness): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -96,6 +96,14 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what assessment she has made of the potential implications for her policies of increases in Internal Drainage Board special levy costs borne by local authorities since 2022-23; a — Official answer: The government acknowledges the crucial role that Internal Drainage Boards (IDBs) play in managing water levels and flood risk. Defra and MHCLG jointly commissioned a research project on IDBs Funding and Costs, which was recently completed. The research w...</description>
+    </item>
+    <item>
+      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Richard Tice</title>
+      <link>https://members.parliament.uk/member/5161/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5161-interest-17766</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £2,000.00 — Payment received on 03 December 2026 - £2,000.00</description>
     </item>
     <item>
       <title>Register of Interests (Employment and earnings - Ad hoc payments) — Richard Tice</title>
@@ -248,14 +256,6 @@
       <pubDate>Sat, 03 Aug 2024 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Unpaid Director of JMT Settlement Ltd.</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Richard Tice</title>
-      <link>https://members.parliament.uk/member/5161/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5161-interest-9806</guid>
-      <pubDate>Sat, 03 Aug 2024 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Unpaid Director of Galecroft Solutions Ltd.</description>
     </item>
   </channel>
 </rss>

@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5032/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Tom Gordon (Liberal Democrat, Harrogate and Knaresborough): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,46 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Insulation: Housing</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53107</link>
+      <guid isPermaLink="false">mpcheck-5032-wq-1972538</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, how many installers have been suspended from government-backed insulation schemes since January 2025. — Official answer: The government is not directly responsible for suspending installers that have participated in Government backed insulation schemes, including ECO4 and GBIS. This responsibility rests with TrustMark and the relevant certification bodies, which can suspend...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Insulation: Housing</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53106</link>
+      <guid isPermaLink="false">mpcheck-5032-wq-1972537</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what recent discussions she has had with mortgage lenders and equity release providers on lending against homes with spray foam insulation. — Official answer: Following the spray foam roundtable I held with lenders and other interested parties in spring, my department has continued to engage with lenders to better understand their lending positions on spray foam and clarify the requirements for those who do len...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Insulation: Housing</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53105</link>
+      <guid isPermaLink="false">mpcheck-5032-wq-1972536</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what progress her Department has made on implementing the policy paper entitled Spray foam insulation: Remediation, removal and lending, published on 22 October 2026. — Official answer: The department continues to be in touch with lenders and interested parties and we will update the consumer guidance on GOV.UK as new information becomes available. Officials are also working with the Information Commissioners Office to tackle nuisance sa...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Insulation: Housing</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53102</link>
+      <guid isPermaLink="false">mpcheck-5032-wq-1972533</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what steps her Department is taking to support households whose spray foam insulation was installed under a government-backed scheme by an installer that has since ceased trading. — Official answer: Since 2020, all installations under a government-backed scheme have required TrustMark registered installers and financial protection. This is most commonly an insurance-backed guarantee. In cases where the spray foam installer is no longer trading and th...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Insulation: Housing</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53101</link>
+      <guid isPermaLink="false">mpcheck-5032-wq-1972532</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, how many complaints relating to spray foam insulation installed under government-backed schemes have been received by TrustMark since 2020; and how many of those complaints have been resolved — Official answer: Since 2020, TrustMark report 39 complaints relating to spray foam insulation. Of the 39 complaints, 37 are closed and 2 remain open. One of these is deemed outside the scope of the complaints process and the other is currently going through the complaints...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
@@ -128,46 +168,6 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, how often her Department meets the Getting It Right First Time gastroenterology programme leads to discuss implementation of its recommendations. — Official answer: The Getting It Right First Time programme, including gastroenterology programme leads, works with departmental officials, NHS England, providers, and relevant professional bodies to support the implementation of its specialty specific recommendations. Thi...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Immigration: Hong Kong</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50352</link>
-      <guid isPermaLink="false">mpcheck-5032-wq-1969185</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, from what date she plans to apply the B2 English language requirement for settlement to the British National (Overseas) route; and what minimum notice period she plans to give existing visa holders be — Official answer: The current expectation is that the B2 language requirement for the BN(O) route will be introduced through Immigration Rules changes in March 2027 and will take effect following a 12-month notice period.Once the changes take effect, the B2 requirement wil...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Immigration: Hong Kong</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50351</link>
-      <guid isPermaLink="false">mpcheck-5032-wq-1969184</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, whether she plans to introduce transitional arrangements allowing British National (Overseas) visa holders who entered the UK before the publication of A Fairer Pathway to Settlement to apply for inde — Official answer: The current expectation is that the B2 language requirement for the BN(O) route will be introduced through Immigration Rules changes in March 2027 and will take effect following a 12-month notice period.Once the changes take effect, the B2 requirement wil...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Immigration: Hong Kong</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50350</link>
-      <guid isPermaLink="false">mpcheck-5032-wq-1969183</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, whether a B1 English language qualification obtained by a British National (Overseas) visa holder before any increase in the English language requirement for settlement on that route takes effect will — Official answer: The current expectation is that the B2 language requirement for the BN(O) route will be introduced through Immigration Rules changes in March 2027 and will take effect following a 12-month notice period.Once the changes take effect, the B2 requirement wil...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Justice): HM Prison and Probation Service: Migrant Workers</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50515</link>
-      <guid isPermaLink="false">mpcheck-5032-wq-1969038</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, how many certificates of sponsorship his department and HMPPS assigned in 2025 and 2026. — Official answer: The requested data is not held centrally in a reportable format.</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Justice): HM Prison and Probation Service: Staff</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50514</link>
-      <guid isPermaLink="false">mpcheck-5032-wq-1969037</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, what the average time was between conditional offer and start date for HMPPS staff, including security vetting, in each of the last three years. — Official answer: The median number of calendar days between a provisional offer being sent and the employment start date for HMPPS recruitment, by employment start year, can be found in the following table:YearMedian calendar days from provisional offer sent to employment...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Tom Gordon</title>

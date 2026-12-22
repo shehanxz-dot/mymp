@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5109/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Chris Bloore (Labour, Redditch): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -154,20 +154,20 @@
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of the effectiveness of its recent interventions in the Packaging Recovery Note market in reducing compliance costs and protecting compliant UK — Official answer: Regulatory statements for all four nations were issued on 19 October to address shortfalls in supply of PRNs for plastic, wood and steel. Defra and environmental regulators are closely monitoring recycling evidence availability. Current data suggests that...</description>
     </item>
     <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Packaging: Recycling</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51532</link>
-      <guid isPermaLink="false">mpcheck-5109-wq-1970530</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what arrangements are in place to ensure that competing packaging products performing equivalent functions are subject to adequate interpretation and enforcement of packaging Extended — Official answer: All packaging that is in scope of the regulations will be subject to the equivalent regulatory obligations. There is guidance available to support producers to comply with their obligations. Environmental regulators have been provided additional enforceme...</description>
-    </item>
-    <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Plastic Bags</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51529</link>
       <guid isPermaLink="false">mpcheck-5109-wq-1970527</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether reusable shopping bags sold or otherwise supplied at retail checkouts for the purpose of carrying customers&apos; purchases constitute packaging for the purposes of Extended Produce — Official answer: The intended number of uses does not, on its own, determine whether a shopping bag is packaging. The UK environmental regulators deem carrier bags used to carry purchases as packaging, including bags retailers replace when they break. Classification is de...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Packaging: Recycling</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51507</link>
+      <guid isPermaLink="false">mpcheck-5109-wq-1970505</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, if she will publish, by packaging material, the tonnages classified as red, amber and green under the Recyclability Assessment Methodology and the resulting net financial transfers bet — Official answer: Red, amber and green packaging tonnages reported by large producers are published by material on the National Packaging Waste Database. PackUK has published confirmed pEPR fees for 2026/27 on GOV.UK. Together, these datasets enable calculation of red and ...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Chris Bloore</title>

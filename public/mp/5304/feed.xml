@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5304/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Dr Danny Chambers (Liberal Democrat, Winchester): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -146,28 +146,12 @@
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment she has made of the potential impact of article 17 of the SPS agreement on the smuggling of dogs and cats. — Official answer: Defra remain committed to ending pet smuggling. Under the Agreement, the department have agreed an exception so that we can introduce our own measures to tackle pet smuggling, including stricter rules to ban dogs and cats under six months or heavily pregn...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Antimicrobial Resistance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48573</link>
-      <guid isPermaLink="false">mpcheck-5304-wq-1966515</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment she has made of variations in the AMR burden between different Integrated Care Boards. — Official answer: The United Kingdom’s 2024–2029 National Action Plan on antimicrobial resistance (AMR) recognises that AMR does not affect all people equally and includes action to understand and address this. It also includes specific targets to drive appropriate antibio...</description>
-    </item>
-    <item>
       <title>Written Question (Department of Health and Social Care): Antibiotics: Hospitals</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48584</link>
       <guid isPermaLink="false">mpcheck-5304-wq-1966476</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps her department is taking to reduce hospital antibiotic consumption. — Official answer: The United Kingdom’s 2024–2029 National Action Plan on antimicrobial resistance (AMR) recognises that AMR does not affect all people equally and includes action to understand and address this. It also includes specific targets to drive appropriate antibio...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Antibiotics: Children</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48579</link>
-      <guid isPermaLink="false">mpcheck-5304-wq-1966471</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps she is taking to support the Integrated Care Boards that failed to meet the NHS Oversight Framework target on paediatric antibiotic prescribing. — Official answer: The United Kingdom’s 2024–2029 National Action Plan on antimicrobial resistance (AMR) recognises that AMR does not affect all people equally and includes action to understand and address this. It also includes specific targets to drive appropriate antibio...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Dr Danny Chambers</title>
@@ -184,6 +168,22 @@
       <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>International visit to Zambia between 04 October 2026 and 10 October 2026 (Travelled to Zambia to see programmes supported by The Global Fund to Fight AIDS, Tuberculosis and Malaria.)</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Education): Education</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/31533</link>
+      <guid isPermaLink="false">mpcheck-5304-wq-1945325</guid>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, whether she plans to publish the Education for All Bill in draft for pre-legislative scrutiny statement. — Official answer: The Education for All Bill was announced in the King’s Speech in May this year. ​I am committed to ensuring that the Education for All Bill is introduced as early as possible in the new year, when Parliamentary time allows. The Bill will be subject to the...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Education): Education</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/30708</link>
+      <guid isPermaLink="false">mpcheck-5304-wq-1944523</guid>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, when she plans to introduce the Education for All Bill to Parliament. — Official answer: The Education for All Bill was announced in the King’s Speech in May this year. ​I am committed to ensuring that the Education for All Bill is introduced as early as possible in the new year, when Parliamentary time allows. The Bill will be subject to the...</description>
     </item>
     <item>
       <title>Register of Interests (Visits outside the UK) — Dr Danny Chambers</title>

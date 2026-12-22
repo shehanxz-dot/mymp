@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5100/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Blake Stephenson (Conservative, Mid Bedfordshire): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,12 +66,28 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
-      <title>Written Question (Department for Digital, Culture, Media and Sport): Luton Islamic Centre: Regulation</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52666</link>
-      <guid isPermaLink="false">mpcheck-5100-wq-1971811</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Department for Energy Security and Net Zero): Data Centres: Energy Supply</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53094</link>
+      <guid isPermaLink="false">mpcheck-5100-wq-1972525</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, whether the Charity Commission has opened a regulatory compliance case in relation to the Luton Islamic Centre. — Official answer: The Charity Commission has opened a regulatory compliance case in relation to the Luton Islamic Centre.</description>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, how many data centre projects in the electricity network connection queue have indicated an intention to use behind-the-meter generation. — Official answer: On 7 December, Ofgem published its analysis of data centre projects in Great Britain’s electricity connections queue, with the queue comprising 75.8GW across 373 projects. It is not currently possible to provide a count of how many of these projects have ...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Data Centres: Energy Supply</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53093</link>
+      <guid isPermaLink="false">mpcheck-5100-wq-1972524</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, whether the temporary framework for behind-the-meter power for data centres will set a maximum period for which such power may be used before a grid connection is required. — Official answer: Our priority is connecting data centres to the grid so that they benefit from our rapidly decarbonising power sector. For exceptionally strategic data centres, behind the meter power generation may be available on a temporary basis until a grid connection...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Data Centres: Energy Supply</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53091</link>
+      <guid isPermaLink="false">mpcheck-5100-wq-1972522</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, with reference to paragraph 159 of the Initial Proposal for a National Policy Statement for Data Centres, when the temporary framework for behind-the-meter power will be published; and whethe — Official answer: The Government is currently consulting on the draft National Policy Statement for Data Centres, which closes on 8 January 2027, and will share further details on the temporary framework for behind-the-meter power in due course.</description>
     </item>
     <item>
       <title>Written Question (Home Office): Visas: Eritrea</title>
@@ -122,14 +138,6 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Asylum: Overseas Students</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51234</link>
-      <guid isPermaLink="false">mpcheck-5100-wq-1970246</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, how many people whose student permission was cancelled following the revocation of their sponsor&apos;s licence have subsequently claimed asylum in each of the last three years. — Official answer: The Home Office does not publish annual figures on the number of people who claimed asylum after their Student permission was cancelled because their sponsor’s licence had been revoked. This information is not readily available and could only be obtained ...</description>
-    </item>
-    <item>
       <title>Written Question (Home Office): Asylum: Housing</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51230</link>
       <guid isPermaLink="false">mpcheck-5100-wq-1970242</guid>
@@ -152,14 +160,6 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Home Office: To ask the Secretary of State for the Home Department, of the 303 people who arrived in the UK by small boat on 4 December 2026, how many have been (a) detained, (b) referred to the French authorities for return under the UK–France Returns Treaty, (c) pla — Official answer: Of the 303 individuals who arrived in the UK by small boat on 4 December 2026:(a) 290 individuals were detained during initial processing. Those not detained can include (not limited to) medical emergencies and those assessed as unsuitable for detention.(...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Undocumented Migrants: English Channel</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51250</link>
-      <guid isPermaLink="false">mpcheck-5100-wq-1970162</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what information her Department holds on how many people who arrived in the UK by small boat between 1 January and 31 October 2026 were matched through biometric checks on arrival against (a) counter- — Official answer: Protecting this country is our highest priority. Our world-class police, security and intelligence agencies work every day to identify, investigate, and disrupt threats and keep the public safe.Every small boat arrival is subject to robust identity, secur...</description>
     </item>
     <item>
       <title>Written Question (Home Office): Undocumented Migrants</title>

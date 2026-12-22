@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4874/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Andrew Griffith (Conservative, Arundel and South Downs): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -96,6 +96,14 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, when he plans to respond to the letters of 15th October 2026 and 20 November 2026 from the hon. Member for Arundel and South Downs. — Official answer: The Department for Business, Innovation, Science and Trade aims to respond to correspondence within 15 working days, although in some instances responses may take longer. Neither my officials nor I have any record of having received this correspondence – ...</description>
+    </item>
+    <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Andrew Griffith</title>
+      <link>https://members.parliament.uk/member/4874/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4874-interest-17814</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £40,000.00 — Lord (John) Nash - £40,000.00</description>
     </item>
     <item>
       <title>Written Question (Department for Business, Innovation, Science and Trade): AI Growth Zones: North East</title>
@@ -248,14 +256,6 @@
       <pubDate>Tue, 09 Dec 2025 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £5,000.00 — RCL Partners Ltd - £5,000.00</description>
-    </item>
-    <item>
-      <title>Register of Interests (Land and property (within or outside the UK)) — Andrew Griffith</title>
-      <link>https://members.parliament.uk/member/4874/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4874-interest-2432</guid>
-      <pubDate>Mon, 10 Oct 2022 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Residential in Chichester District (house)</description>
     </item>
   </channel>
 </rss>

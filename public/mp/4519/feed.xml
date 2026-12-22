@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4519/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for James Cartlidge (Conservative, South Suffolk): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -122,14 +122,6 @@
       <description>To Ministry of Defence: To ask the Secretary of State for Defence, with reference to the Defence Medical Research Strategy 2026-31, how much funding his Department has allocated to Defence Medical Services to enable it to undertake interventional trials of novel pharmaceuticals — Official answer: The Defence Medical Research Strategy 2026–31 recognises that civilian research alone, including that of interventional trials of novel pharmaceuticals and medical devices, cannot address the distinct operational needs faced by our Armed Forces such as tr...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Defence Medical Services</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51193</link>
-      <guid isPermaLink="false">mpcheck-4519-wq-1970205</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what steps his Department is taking to ensure that Defence Medical Services are able in future to act as Research Sponsor for interventional trials of novel pharmaceuticals and medical devices, including through — Official answer: The Defence Medical Research Strategy 2026–31 recognises that civilian research alone, including that of interventional trials of novel pharmaceuticals and medical devices, cannot address the distinct operational needs faced by our Armed Forces such as tr...</description>
-    </item>
-    <item>
       <title>Written Question (Ministry of Defence): Armed Forces: Recruitment</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51275</link>
       <guid isPermaLink="false">mpcheck-4519-wq-1970187</guid>
@@ -168,6 +160,14 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Defence: To ask the Secretary of State for Defence, how many Regular basic training places were (1) available and (2) filled in the (a) Royal Navy and Royal Marines, (b) British Army and (c) Royal Air Force in (i) 2023-24, (ii) 2024-25 and (iii) 2025-26. — Official answer: Training places are as per below: Royal Navy/ Royal Marines Financial Year (FY)FY 2023/24FY 2024/25FY 2025/26Capacity4,2704,3103,880Officers460440480Other Ranks3,8003,8703,400Filled2,4303,2703,150Officers390410410Other Ranks2,0402,8602,740Source: Royal Na...</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Defence): Army: Vetting</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48802</link>
+      <guid isPermaLink="false">mpcheck-4519-wq-1967545</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, whether his Department has recently reviewed Army security clearance for commanding officers; and whether his Department has assessed the adequacy of security vetting procedures for Army personnel moving from ini — Official answer: The Army has reviewed the overall adequacy of security vetting procedures for all Service personnel, including Commanding Officers and those moving from initial training into their first operational role. Risk has been addressed through several interventi...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — James Cartlidge</title>

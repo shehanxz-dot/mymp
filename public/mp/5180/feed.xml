@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5180/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Nesil Caliskan (Labour, Barking): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -74,6 +74,14 @@
       <description>To Home Office: To ask the Secretary of State for the Home Department, how many neighbourhood police officers operate in Barking and Dagenham; and what the equivalent figure was in each of the last five years. — Official answer: The Home Office does not centrally hold data on the number of neighbourhood police officers in Barking and Dagenham.</description>
     </item>
     <item>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Devolution: Greater London</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52910</link>
+      <guid isPermaLink="false">mpcheck-5180-wq-1972741</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what steps she is taking to devolve power in London. — Official answer: This Government is preparing to publish the Rewiring the State Delivery Plan, which will set out how we shift further power and resources away from Whitehall, giving local leaders, including the Mayor of London, the tools to make decisions for their regio...</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-5180-vote-2530</guid>
@@ -136,14 +144,6 @@
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what assessment his department has made of the adequacy of the UK contribution to the World Food Programme&apos;s appeal for $450 million to keep food assistance going in Gaza and — Official answer: The UK is committed to supporting the humanitarian needs of Palestinians. The UK has protected our funding for Palestine this financial year. We will continue to support the World Food Programme (WFP), which provides vital emergency food assistance on the...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Energy Security and Net Zero): Energy: Debts</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-28/39149</link>
-      <guid isPermaLink="false">mpcheck-5180-wq-1954538</guid>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what steps her Department is taking to protect energy customers from being charged for historic debt arising from estimated billing where a meter was incorrectly installed by the energy suppl — Official answer: The Government expects suppliers to treat customers fairly and resolve billing complaints promptly. Ofgem’s back-billing rules protect domestic customers from charges for energy used more than 12 months ago where they were not accurately billed or notifie...</description>
     </item>
     <item>
       <title>Written Question (Department of Health and Social Care): Infant Mortality</title>

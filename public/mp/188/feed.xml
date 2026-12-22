@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/188/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Ed Davey (Liberal Democrat, Kingston and Surbiton): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -92,10 +92,42 @@
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Ed Davey</title>
       <link>https://members.parliament.uk/member/188/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-188-interest-17817</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £20,000.00 — Ahmed Hindawi - £20,000.00</description>
+    </item>
+    <item>
+      <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Ed Davey</title>
+      <link>https://members.parliament.uk/member/188/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-188-interest-17811</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £21,000.00 — Ramesh Dewan - £21,000.00 (Two tickets to the Royal Variety Show)</description>
+    </item>
+    <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Ed Davey</title>
+      <link>https://members.parliament.uk/member/188/registeredinterests</link>
       <guid isPermaLink="false">mpcheck-188-interest-17755</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £2,500.00 — Onecross Partners Ltd - £2,500.00</description>
+    </item>
+    <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Ed Davey</title>
+      <link>https://members.parliament.uk/member/188/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-188-interest-17755</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £2,500.00 — Onecross Partners Ltd - £2,500.00</description>
+    </item>
+    <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Ed Davey</title>
+      <link>https://members.parliament.uk/member/188/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-188-interest-17751</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £8,000.00 — James Moore - £8,000.00</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Ed Davey</title>
@@ -144,38 +176,6 @@
       <pubDate>Tue, 31 Mar 2026 00:00:00 +0000</pubDate>
       <category>IPSA Expenses</category>
       <description>IPSA 2025-26 release for Ed Davey (Kingston and Surbiton): Discretionary office, accommodation &amp; travel: £19,806.61 (Below interquartile range (London peer group)); Separated staffing payroll: £283,192.61; Demand-led costs: £0.00 (61 published claim lines).</description>
-    </item>
-    <item>
-      <title>Register of Interests (Employment and earnings) — Ed Davey</title>
-      <link>https://members.parliament.uk/member/188/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-188-interest-11770</guid>
-      <pubDate>Fri, 07 Feb 2025 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Writing a book - HarperCollins Publishing</description>
-    </item>
-    <item>
-      <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Ed Davey</title>
-      <link>https://members.parliament.uk/member/188/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-188-interest-1049</guid>
-      <pubDate>Mon, 17 Jan 2022 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £798.00 — National Liberal Club - £798.00 (Honorary life membership as Leader of the Liberal Democrats (value provided is that in 2023))</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Ed Davey</title>
-      <link>https://members.parliament.uk/member/188/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-188-interest-1409</guid>
-      <pubDate>Thu, 01 Nov 2018 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Board member of POWERful Women (PfW), a professional initiative to advance gender diversity within the energy sector.</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Ed Davey</title>
-      <link>https://members.parliament.uk/member/188/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-188-interest-1407</guid>
-      <pubDate>Thu, 06 Jul 2017 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Trustee of Tourism for all, a charity.</description>
     </item>
   </channel>
 </rss>

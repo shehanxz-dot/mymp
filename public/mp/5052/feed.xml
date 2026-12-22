@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5052/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Patrick Hurley (Labour, Southport): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -74,6 +74,14 @@
       <description>To Home Office: To ask the Secretary of State for the Home Department, whether she has considered amending the statutory guidance issued under section 182 of the Licensing Act 2003 to encourage licensing authorities to undertake cross-boundary checks on the enforcement h — Official answer: The Government recognises the importance of ensuring that licensing authorities have access to relevant information when considering applications for premises and personal licences under the Licensing Act 2003.The Act provides mechanisms for relevant info...</description>
     </item>
     <item>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): New Businesses: Urban Areas</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52985</link>
+      <guid isPermaLink="false">mpcheck-5052-wq-1972647</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what assessment her Department has made of the effectiveness of match-funded commercial property refurbishment schemes in supporting independent business formation in town centre — Official answer: We have not assessed the effectiveness of these schemes specifically. However, refurbishing and subdividing larger commercial units, including former department stores, can create smaller, more flexible premises better suited to independent businesses, pa...</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-5052-vote-2530</guid>
@@ -136,14 +144,6 @@
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what steps his Department is taking to improve the sharing of intelligence between Companies House, trading standards authorities, HM Revenue and Customs and police forces in relat — Official answer: The Economic Crime and Corporate Transparency Act enables Companies House to share information with law enforcement bodies, including HMRC, the Insolvency Service, the National Crime Agency and around 80 other partners. The department is supporting Compan...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Business Premises: Organised Crime</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50148</link>
-      <guid isPermaLink="false">mpcheck-5052-wq-1968863</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what assessment she has made of the potential merits of introducing additional sanctions against commercial landlords who knowingly permit their premises to be used for organised criminal activity. — Official answer: The Government recognises the potential of Clear, Hold, Build to tackle organised crime affecting high streets and town centres. The approach combines targeted enforcement, sustained neighbourhood policing and partnership working to disrupt criminal activ...</description>
     </item>
     <item>
       <title>Written Question (Treasury): Buildings: Repairs and Maintenance</title>

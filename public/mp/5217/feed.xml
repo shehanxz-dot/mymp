@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5217/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Lloyd Hatton (Labour, South Dorset): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -96,6 +96,14 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what assessment his department has made of how many SMI recipients are unable to obtain a new mortgage when their existing mortgage term ends because of age, affordability, low income or reliance on ben — Official answer: Whether or not a new mortgage can be obtained is a commercial decision for mortgage lenders. In the 2023 Mortgage Charter, lenders committed to supporting customers including by considering extending their mortgage term. This means there may be options av...</description>
+    </item>
+    <item>
+      <title>Register of Interests (Miscellaneous) — Lloyd Hatton</title>
+      <link>https://members.parliament.uk/member/5217/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5217-interest-17805</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>School Governor at Holy Trinity CofE Primary School and Community Nursery, Weymouth. This is an unpaid role.</description>
     </item>
     <item>
       <title>Written Question (Foreign, Commonwealth and Development Office): Bermuda: Companies</title>

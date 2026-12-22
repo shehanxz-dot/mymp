@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4360/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Gavin Robinson (Democratic Unionist Party, Belfast East): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -106,6 +106,14 @@
       <description>To Home Office: To ask the Secretary of State for the Home Department, how many Immigration Enforcement cases have been opened in Northern Ireland in each of the last 5 years; and how many have resulted in deportation in each of the last 5 years. — Official answer: The information requested is not currently available from published statistics and the relevant data could only be collated and verified for the purpose of answering this question, at a disproportionate cost. Our published data on returns is available her...</description>
     </item>
     <item>
+      <title>Written Question (Home Office): Asylum</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52114</link>
+      <guid isPermaLink="false">mpcheck-4360-wq-1971501</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, how many third country asylum applicants have had their applications considered in the UK in each of the last 5 calendar years. — Official answer: An asylum claim may be declared inadmissible on safe third country grounds if prior to claiming asylum in the UK the claimant was present in or has a connection to a safe third country where they have or could reasonably have been expected to claim asylum...</description>
+    </item>
+    <item>
       <title>Written Question (Home Office): Asylum: Northern Ireland</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52112</link>
       <guid isPermaLink="false">mpcheck-4360-wq-1971499</guid>
@@ -162,14 +170,6 @@
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, when the Year Two Fees for the Extended Producer Responsibility Scheme will be published. — Official answer: Illustrative pEPR fees for Year 2 (2026/27) were published on Gov.uk in December 2025. PackUK intends to publish confirmed fees for Year 2 and issue Notices of Liabilities to liable producers by the end of November 2026. This follows the final deadline of...</description>
     </item>
     <item>
-      <title>Written Question (Northern Ireland Office): British Industrial Competitiveness Scheme: Northern Ireland</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/20037</link>
-      <guid isPermaLink="false">mpcheck-4360-wq-1930469</guid>
-      <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Northern Ireland Office: To ask the Secretary of State for Northern Ireland, what assessment he has made of the effectiveness of the introduction of the British Industrial Competitiveness Scheme to Northern Ireland; and what assessment he has made of the adequacy of the progress — Official answer: As energy policy is devolved to the Northern Ireland Executive, the British Industrial Competitiveness Scheme (BICS) will not directly extend to Northern Ireland. However, the UK Government will provide funding to the Northern Ireland Executive to enable ...</description>
-    </item>
-    <item>
       <title>Register of Interests (Visits outside the UK) — Gavin Robinson</title>
       <link>https://members.parliament.uk/member/4360/registeredinterests</link>
       <guid isPermaLink="false">mpcheck-4360-interest-16569</guid>
@@ -184,22 +184,6 @@
       <pubDate>Tue, 31 Mar 2026 00:00:00 +0000</pubDate>
       <category>IPSA Expenses</category>
       <description>IPSA 2025-26 release for Gavin Robinson (Belfast East): Discretionary office, accommodation &amp; travel: £77,316.33 (Within interquartile range (250+ Miles peer group)); Separated staffing payroll: £158,018.58; Demand-led costs: £1,909.52 (89 published claim lines).</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Gavin Robinson</title>
-      <link>https://members.parliament.uk/member/4360/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4360-interest-1509</guid>
-      <pubDate>Tue, 06 Aug 2019 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Director of EastSide Partnership, which is a broad-based social partnership with community, statutory, political and business members who are dedicated to the regeneration of East Belfast. This is an unpaid role.</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Gavin Robinson</title>
-      <link>https://members.parliament.uk/member/4360/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4360-interest-1508</guid>
-      <pubDate>Tue, 06 Aug 2019 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Chair of EastSide Tourism Ltd, which promotes East Belfast as a tourist destination. This is an unpaid role.</description>
     </item>
     <item>
       <title>Register of Interests (Family members employed) — Gavin Robinson</title>

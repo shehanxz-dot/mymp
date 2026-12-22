@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4783/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Kate Osborne (Labour, Jarrow and Gateshead East): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -192,14 +192,6 @@
       <pubDate>Fri, 14 Oct 2022 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Shares in Kate Osborne Campaigns Ltd</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Kate Osborne</title>
-      <link>https://members.parliament.uk/member/4783/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4783-interest-1630</guid>
-      <pubDate>Fri, 14 Oct 2022 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Director of Kate Osborne Campaigns Ltd. This is an unpaid role.</description>
     </item>
   </channel>
 </rss>

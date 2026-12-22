@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5103/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Luke Taylor (Liberal Democrat, Sutton and Cheam): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -114,14 +114,6 @@
       <description>To Department for Transport: To ask the Secretary of State for Transport, what assessment she has made of the cost and feasibility of removing the 9:30am weekday restriction on National Rail travel for Disabled Person’s Freedom Pass holders in London. — Official answer: The Department has not made an assessment of the cost or feasibility of removing this restriction. The Disabled Person’s Freedom Pass concession and its hours of validity are matters for the relevant London authorities and transport operators, with any ch...</description>
     </item>
     <item>
-      <title>Written Question (Department for Work and Pensions): Self-employed: Arts</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-03/40294</link>
-      <guid isPermaLink="false">mpcheck-5103-wq-1955969</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what assessment he has made of the adequacy of financial support available to self-employed workers in the creative industries who experience irregular earnings and prolonged periods without employment. — Official answer: The Department aims to support self-employment via Universal Credit where it is a realistic route for customers to become financially self-sufficient. The policy focuses on a customer’s earnings rather than the sector they work in. To support the full ran...</description>
-    </item>
-    <item>
       <title>Written Question (Department for Business, Innovation, Science and Trade): Film and Television: Self-employed</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-03/40293</link>
       <guid isPermaLink="false">mpcheck-5103-wq-1955968</guid>
@@ -160,6 +152,14 @@
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Education: To ask the Secretary of State for Education, what guidance her Department provides to specialist SEND schools and colleges on (a) powers and responsibilities to manage traffic on public highways during pupil drop-off and collection times and (b) coordinat — Official answer: Local authorities are responsible for managing traffic on their roads, including around schools and colleges, as they are best placed to determine appropriate measures for their local area.The Department for Transport and Active Travel England have publis...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Education): Further Education: Adrenaline Auto-injectors</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-03/40288</link>
+      <guid isPermaLink="false">mpcheck-5103-wq-1955963</guid>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, whether statutory guidance on allergy safety in schools applies to specialist post-16 SEND colleges. — Official answer: The current legislation setting out the new allergy safety duties set out in the statutory guidance does not apply to specialist post-16 institutions.Allergy safety remains an important consideration in post-16 institutions, and the department encourages ...</description>
     </item>
     <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Rented Housing</title>

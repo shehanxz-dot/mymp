@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4030/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Karl Turner (Labour, Kingston upon Hull East): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,22 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Karl Turner</title>
+      <link>https://members.parliament.uk/member/4030/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4030-interest-17851</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £2,500.00 — Payment received on 16 December 2026 - £2,500.00</description>
+    </item>
+    <item>
+      <title>Register of Interests (Visits outside the UK) — Karl Turner</title>
+      <link>https://members.parliament.uk/member/4030/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4030-interest-17848</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Iraq between 01 December 2026 and 07 December 2026 (A fact-finding visit to promote informed engagement, strengthen dialogue and allow parliamentarians to examine the region’s opportunities and challenges directly.)</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
@@ -200,14 +216,6 @@
       <pubDate>Thu, 22 Jan 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £3,000.00 — Neil Hudgell Limited - £3,000.00 (Solicitors letter and King&apos;s Counsel advising Fee for a political case)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Karl Turner</title>
-      <link>https://members.parliament.uk/member/4030/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4030-interest-1264</guid>
-      <pubDate>Fri, 02 Dec 2022 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Trustee of Pelican Park Community Trust. This is an unpaid role.</description>
     </item>
   </channel>
 </rss>

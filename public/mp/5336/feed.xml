@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5336/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Helen Maguire (Liberal Democrat, Epsom and Ewell): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -74,6 +74,38 @@
       <description>To Department for Transport: To ask the Secretary of State for Transport, pursuant to the Answer of 9 December 2026 to Question 49670, whether she has considered the potential merits of inviting external stakeholders to contribute to the cross-departmental working group or establishi — Official answer: There are no plans to include external stakeholders within the Ministerial working group or to establish any form of parallel advisory group. However, officials engage regularly with interested external stakeholders and will continue to take their concern...</description>
     </item>
     <item>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Internet: Disinformation</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52619</link>
+      <guid isPermaLink="false">mpcheck-5336-wq-1971866</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment she has made of the potential implications for her Department&apos;s policies of The Council for Countering Online Disinformation&apos;s report titled &apos;The Epsom Cascade Part Two: — Official answer: The Government welcomes this report and recognises the harm that online misinformation and disinformation can cause for public safety and our communities.We are strengthening our response through the Online Safety Act, including new Additional Safety Meas...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): 5G: Standards</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52618</link>
+      <guid isPermaLink="false">mpcheck-5336-wq-1971865</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what steps the Government is taking to address gaps in 5G mobile coverage across the UK, and what estimate it has made of the number of households and communities experiencing poor mobil — Official answer: The Government’s ambition is for all populated areas of the UK to have access to higher-quality standalone 5G by 2030. Mobile network operators have committed to significant investment plans aligned with this ambition. We continue to work closely with ind...</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): Ophthalmic Services: Children</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52614</link>
+      <guid isPermaLink="false">mpcheck-5336-wq-1971861</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment her Department has made of funding the Children&apos;s Eye Care Screening program via ring-fenced funding on the ability of councils to provide such screening services. — Official answer: The UK National Screening Committee recommends vision screening for all children aged four to five years old. Local authorities are responsible for commissioning this service through the Healthy Child Programme, supported by the ring-fenced Public Health ...</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): Long Covid and ME/CFS: Research</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52612</link>
+      <guid isPermaLink="false">mpcheck-5336-wq-1971859</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment she has made of the recommendations of Beth Dobbin&apos;s campaign on ME research funding; and whether she plans to (a) contribute funding to complete the genetic analysis of the Sequenc — Official answer: Further to the answer provided on 4 November in response to Question 37888, I can confirm that ministers will shortly be meeting Beth Dobbin to discuss her campaign.</description>
+    </item>
+    <item>
       <title>Written Question (Department of Health and Social Care): Hospitals: Standards</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52607</link>
       <guid isPermaLink="false">mpcheck-5336-wq-1971854</guid>
@@ -112,38 +144,6 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Health Services: Digital Technology</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51307</link>
-      <guid isPermaLink="false">mpcheck-5336-wq-1970126</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment she has made of the potential merits of the recommendations provided in the All Party Parliamentary Health Group&apos;s report on Mapping pathways for digital creative health. — Official answer: I thank the Hon Member for her four questions on 9 December highlighting a number of reports from external organisations and all-party parliamentary groups on a variety of important health issues. Policy officials in the Department examine all such report...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): NHS: Reform</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51305</link>
-      <guid isPermaLink="false">mpcheck-5336-wq-1970124</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment her department has made of the potential merits of the policy recommendations outlined in The Consumer Healthcare Associations report titled the self-care opportunity, a road-map fo — Official answer: I thank the Hon Member for her four questions on 9 December highlighting a number of reports from external organisations and all-party parliamentary groups on a variety of important health issues. Policy officials in the Department examine all such report...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Cancer and Chronic illnesses: Health Services</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51304</link>
-      <guid isPermaLink="false">mpcheck-5336-wq-1970123</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment she has made of the potential merits of the recommendations in the Royal College of Pharmacy&apos;s report titled Making every medicine matter: transforming the care of people with cance — Official answer: I thank the Hon Member for her four questions on 9 December highlighting a number of reports from external organisations and all-party parliamentary groups on a variety of important health issues. Policy officials in the Department examine all such report...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Migraines: Medical Treatments</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51302</link>
-      <guid isPermaLink="false">mpcheck-5336-wq-1970121</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps she is taking to help improve access to migraine treatments in primary care. — Official answer: I refer the Hon. Member to the answer provided on 29 October 2025 in response to Question 78085.</description>
     </item>
     <item>
       <title>Written Question (Department of Health and Social Care): Pharmacy: Publicity</title>

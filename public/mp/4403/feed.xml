@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4403/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Chris Law (Scottish National Party, Dundee Central): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -208,14 +208,6 @@
       <pubDate>Fri, 24 Nov 2023 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>A Member of the Executive Committee of the British Group of the Inter-Parliamentary Union. This is an unpaid role.</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Chris Law</title>
-      <link>https://members.parliament.uk/member/4403/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4403-interest-1842</guid>
-      <pubDate>Wed, 27 Feb 2019 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Unpaid director of CMAL Ltd, financial services company.</description>
     </item>
     <item>
       <title>Register of Interests (Land and property (within or outside the UK)) — Chris Law</title>

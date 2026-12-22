@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4844/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Matt Vickers (Conservative, Stockton West): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -82,6 +82,14 @@
       <description>To Ministry of Defence: To ask the Secretary of State for Defence, how many veterans have been (a) referred to Op FORTITUDE and (b) supported into accommodation through that programme since its establishment in (i) England, (ii) the North East and (iii) Stockton-on-Tees. — Official answer: As of 13 December, Op FORTITUDE has received over 5,800 referrals, helping more than 700 veterans into supported accommodation and over 500 into temporary accommodation. Of those veterans placed in supported accommodation, more than 600 were in England, i...</description>
     </item>
     <item>
+      <title>Written Question (Ministry of Defence): Armed Forces: Homelessness</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53216</link>
+      <guid isPermaLink="false">mpcheck-4844-wq-1972447</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what processes his Department has in place to identify Armed Forces personnel at risk of homelessness prior to discharge and refer them to appropriate housing and support services. — Official answer: The Ministry of Defence (MOD) is committed to ensuring that Service personnel receive appropriate advice and support as they transition to civilian life, particularly those at risk of homelessness. Joint Service Publication (JSP) 770, Tri-Service Operatio...</description>
+    </item>
+    <item>
       <title>Written Question (Ministry of Defence): Veterans: Supported Housing</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53215</link>
       <guid isPermaLink="false">mpcheck-4844-wq-1972446</guid>
@@ -130,14 +138,6 @@
       <description>To Treasury: To ask the Chancellor of the Exchequer, whether he has made an assessment of the potential merits of introducing a relief, equivalent to Business Property Relief, for pension scheme assets used in the trade of a sponsoring employer. — Official answer: Most unused pension funds and death benefits payable from a pension will form part of a person’s estate for inheritance tax purposes from 6 April 2027. This will help ensure that pensions are being used for their intended purpose of encouraging saving for...</description>
     </item>
     <item>
-      <title>Written Question (Treasury): Business: Inheritance Tax</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50717</link>
-      <guid isPermaLink="false">mpcheck-4844-wq-1969398</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, what assessment he has made of the potential impact of the inclusion of unused pension funds in estates for Inheritance Tax purposes on investment by business owners in commercial premises and other business infrast — Official answer: Most unused pension funds and death benefits payable from a pension will form part of a person’s estate for inheritance tax purposes from 6 April 2027. This will help ensure that pensions are being used for their intended purpose of encouraging saving for...</description>
-    </item>
-    <item>
       <title>Written Question (Ministry of Justice): Young Offender Institutions: Education</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50710</link>
       <guid isPermaLink="false">mpcheck-4844-wq-1969391</guid>
@@ -168,6 +168,14 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Justice: To ask the Secretary of State for Justice, how much has been paid to each education provider in young offender institutions in each financial year since 2022-23; and what financial deductions have been applied for failure to deliver the contracted hours o — Official answer: We recognise that the current standard of education in young offender institutions is unacceptable. Earlier this year, I asked Dame Rachel de Souza, the Children&apos;s Commissioner, to review education services in youth custody. I set out our response to the ...</description>
+    </item>
+    <item>
+      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Matt Vickers</title>
+      <link>https://members.parliament.uk/member/4844/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4844-interest-17748</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £540.00 — Payment received on 03 December 2026 - £540.00 (Fee for appearing on Jeremy Vine Show on Channel 5)</description>
     </item>
     <item>
       <title>Register of Interests (Employment and earnings - Ad hoc payments) — Matt Vickers</title>

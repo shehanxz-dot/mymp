@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5101/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Sir Ashley Fox (Conservative, Bridgwater): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -88,6 +88,22 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Register of Interests (Miscellaneous) — Sir Ashley Fox</title>
+      <link>https://members.parliament.uk/member/5101/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5101-interest-17809</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Member, Bridgwater South Pride in Place Board. This is an unpaid role.</description>
+    </item>
+    <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Sir Ashley Fox</title>
+      <link>https://members.parliament.uk/member/5101/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5101-interest-17801</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £20,000.00 — Edward Strachen - £20,000.00 (Donation to Somerset Conservatives for the purpose of supporting the Local Election Campaign 2027)</description>
     </item>
     <item>
       <title>Written Question (Department for Transport): Renewable Transport Fuel Obligation</title>

@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4018/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Helen Grant (Conservative, Maidstone and Malling): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -240,14 +240,6 @@
       <pubDate>Thu, 26 Aug 2021 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Residential in Surrey (property)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Land and property (within or outside the UK)) — Helen Grant</title>
-      <link>https://members.parliament.uk/member/4018/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4018-interest-2815</guid>
-      <pubDate>Fri, 01 May 2015 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Commercial in Croydon (offices and storage)</description>
     </item>
   </channel>
 </rss>

@@ -6,14 +6,14 @@
     <atom:link href="https://mpcheck.uk/party/scottish-national-party/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK Parliament &amp; IPSA transparency updates for sitting Scottish National Party MPs (8 members).</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
-      <title>Scottish National Party MPs — Dataset Sync (2026-12-20, IPSA 2023–27)</title>
+      <title>Scottish National Party MPs — Dataset Sync (2026-12-22, IPSA 2023–27)</title>
       <link>https://mpcheck.uk/?party=Scottish National Party</link>
-      <guid isPermaLink="false">mpcheck-party-scottish-national-party-sync-2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 05:31:43 +0000</pubDate>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-sync-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 10:55:48 +0000</pubDate>
       <category>Dataset Sync</category>
       <description>Covers 8 sitting Scottish National Party MPs for IPSA period 2023–27.</description>
     </item>
@@ -144,6 +144,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Pete Wishart (Perth and Kinross-shire) — Recorded position: No Vote Recorded.</description>
+    </item>
+    <item>
+      <title>Brendan O&apos;Hara (Argyll, Bute and South Lochaber): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/4371#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-scottish-national-party-interest-4371-17781</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Germany between 15 November 2026 and 19 November 2026 (Attended the Yazidi Truth Commission in Berlin in my capacity as Chair of APPG on International Law, Justice &amp; Accountability)</description>
     </item>
     <item>
       <title>Lara Bird (Arbroath and Broughty Ferry): Visits outside the UK</title>
@@ -288,14 +296,6 @@
       <pubDate>Tue, 07 Jan 2020 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Councillor, Perth and Kinross Council from 1st January 2020. I receive no allowances for this role.</description>
-    </item>
-    <item>
-      <title>Chris Law (Dundee Central): Miscellaneous</title>
-      <link>https://mpcheck.uk/mp/4403#sec-interests</link>
-      <guid isPermaLink="false">mpcheck-party-scottish-national-party-interest-4403-1842</guid>
-      <pubDate>Wed, 27 Feb 2019 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Unpaid director of CMAL Ltd, financial services company.</description>
     </item>
     <item>
       <title>Brendan O&apos;Hara (Argyll, Bute and South Lochaber): Family members employed</title>

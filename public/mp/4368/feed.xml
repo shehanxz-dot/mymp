@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4368/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Neil Coyle (Labour, Bermondsey and Old Southwark): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,12 +66,44 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Register of Interests (Visits outside the UK) — Neil Coyle</title>
+      <link>https://members.parliament.uk/member/4368/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4368-interest-17835</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Iraq between 01 December 2026 and 07 December 2026 (To take part in a cross-party parliamentary delegation to the Kurdistan Region of Iraq and North and East Syria, including attending the Middle East Peace and Security (MEPS) Forum in Duhok and meeting senior political leaders, to discuss regional security, governance and the UK&apos;s relationship with the region.)</description>
+    </item>
+    <item>
       <title>Written Question (Foreign, Commonwealth and Development Office): Russia: Diplomatic Service</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52639</link>
       <guid isPermaLink="false">mpcheck-4368-wq-1971784</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether he plans to require Russian officials to leave the UK in response to recent attacks on UK infrastructure. — Official answer: The UK will not tolerate Russian state-backed attacks against our infrastructure or on our allies. We are taking coordinated action with allies to counter Russian hostile activity, including exposing the activities of Russian intelligence services, expell...</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Buildings: Fire Prevention</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52722</link>
+      <guid isPermaLink="false">mpcheck-4368-wq-1971767</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what steps her Department is taking to ensure that living walls are not effectively proscribed by new fire safety regulations. — Official answer: Public consultation on proposed changes to Approved Document B (fire safety) closed on 1 July 2026. Evidence received included views relating to living walls, green roofs and other forms of green infrastructure. The Building Safety Regulator is analysing ...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Gambling: Advertising</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52788</link>
+      <guid isPermaLink="false">mpcheck-4368-wq-1971633</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what recent discussions her Department has had with Ofcom on the adequacy of its existing powers under the Online Safety Act 2023 to tackle the online promotion of illegal gambling. — Official answer: DCMS is committed to tackling illegal gambling and launched the Illegal Gambling Taskforce earlier this year, convening stakeholders to address the illegal market.The Online Safety Act already requires services to tackle illegal content and protect childr...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Gambling: Advertising</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52787</link>
+      <guid isPermaLink="false">mpcheck-4368-wq-1971632</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment her Department has made of the potential merits of using powers under the Online Safety Act 2023 to (a) designate advertising unlawful gambling and inviting or permitting — Official answer: DCMS is committed to tackling illegal gambling and launched the Illegal Gambling Taskforce earlier this year, convening stakeholders to address the illegal market.The Online Safety Act already requires services to tackle illegal content and protect childr...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
@@ -122,36 +154,12 @@
       <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what assessment he has made of the potential implications for his policies of the outcomes of the NATO Summit in Ankara. — Official answer: The NATO Summit in Ankara strengthened Allied unity and reinforced NATO’s commitment to collective defence against the long-term threat from Russia. It showcased UK leadership in driving a stronger Europe within a stronger NATO, securing commitments on de...</description>
     </item>
     <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Syria: Development Aid</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50982</link>
-      <guid isPermaLink="false">mpcheck-4368-wq-1969660</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether he has made an assessment of the potential merits of allocating any of the ODA settlement for Syria to the University of Rojava. — Official answer: The UK is committed to supporting education in Syria as part of the country&apos;s long-term recovery. Our ODA funding for education focuses on primary education, particularly strengthening foundational literacy and numeracy. Through our Syria Education Progra...</description>
-    </item>
-    <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Mazloum Abdi</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50981</link>
-      <guid isPermaLink="false">mpcheck-4368-wq-1969659</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether he plans to meet with Mazloum Abdi, former Commander in Chief of the Syrian Democratic Forces and current advisor to President Ahmed al-Sharaa when he is in London. — Official answer: The UK maintains regular engagement with Mr Abdi, including on the implementation of the agreement between the Syrian Government and the former Syrian Democratic Forces. We will continue to engage with all parties to support a stable and inclusive politic...</description>
-    </item>
-    <item>
       <title>Written Question (Foreign, Commonwealth and Development Office): Iraq: Development Aid</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50998</link>
       <guid isPermaLink="false">mpcheck-4368-wq-1969580</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether conditions are placed on UK ODA or wider assistance and support to Iraq with regards to the full implementation of its constitution. — Official answer: UK assistance supports Iraq&apos;s long-term stability and development by addressing underlying drivers of fragility and conflict through support for economic resilience, climate action, durable solutions for displacement and stronger institutions. UK assistan...</description>
-    </item>
-    <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Iraq: Development Aid</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50997</link>
-      <guid isPermaLink="false">mpcheck-4368-wq-1969579</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether his Department has provided support to Iraq to resolve disputes around the implementation and understanding of the constitution, in particular in disputes between Erb — Official answer: I refer the Honourable member to the response given to Question 47471 on 7 December.</description>
     </item>
     <item>
       <title>Written Question (Department for Education): Arts and Humanities: Education</title>

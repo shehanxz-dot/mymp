@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4597/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mrs Kemi Badenoch (Conservative, North West Essex): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -92,6 +92,14 @@
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Mrs Kemi Badenoch</title>
       <link>https://members.parliament.uk/member/4597/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4597-interest-17776</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £1,512.00 — Global Media and Entertainment Ltd - £1,512.00 (Tickets and hospitality to the Jingle Bell Ball for myself and four members of family)</description>
+    </item>
+    <item>
+      <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Mrs Kemi Badenoch</title>
+      <link>https://members.parliament.uk/member/4597/registeredinterests</link>
       <guid isPermaLink="false">mpcheck-4597-interest-17239</guid>
       <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
@@ -168,14 +176,6 @@
       <pubDate>Wed, 11 Mar 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £7,548.55 — Neil Record - £7,548.55 (Accommodation and hospitality for me and four members of my family, with an estimated value of £7548.55 provided by Mr Record at his private residence)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Mrs Kemi Badenoch</title>
-      <link>https://members.parliament.uk/member/4597/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4597-interest-14568</guid>
-      <pubDate>Mon, 16 Feb 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £10,000.00 — RNIE Group LTD - £10,000.00 (In support of the role of Leader of the Opposition)</description>
     </item>
   </channel>
 </rss>

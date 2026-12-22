@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4778/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Greg Smith (Conservative, Mid Buckinghamshire): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -88,6 +88,14 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Register of Interests (Miscellaneous) — Greg Smith</title>
+      <link>https://members.parliament.uk/member/4778/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4778-interest-17721</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Patron of SEND Matters Coalition. This is an unpaid role.</description>
     </item>
     <item>
       <title>Written Question (Treasury): Public Expenditure</title>
@@ -248,14 +256,6 @@
       <pubDate>Wed, 28 May 2025 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Chairman Conservative Friends of Israel Parliamentary Board (previously Vice Chairman from 1 May 2025). This is an unpaid role.</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Greg Smith</title>
-      <link>https://members.parliament.uk/member/4778/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4778-interest-2066</guid>
-      <pubDate>Wed, 28 Apr 2021 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Co-Chairman of the Free Market Forum, a project of the Institute of Economic Affairs. This is an unpaid role.</description>
     </item>
   </channel>
 </rss>

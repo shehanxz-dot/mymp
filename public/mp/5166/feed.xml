@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5166/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mark Sewards (Labour, Leeds South West and Morley): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -74,6 +74,22 @@
       <description>To Home Office: To ask the Secretary of State for the Home Department, what consideration her Department gives to changes in country conditions after an individual&apos;s lawful entry to the UK when assessing asylum claims from people who originally entered on a student or wo — Official answer: It is open to individuals who have entered the UK lawfully, including on student or work visas, to subsequently claim asylum if circumstances in their home country change such that it is no longer safe for them to return. All asylum and human rights claim...</description>
     </item>
     <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Chemicals: Regulation</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52441</link>
+      <guid isPermaLink="false">mpcheck-5166-wq-1971986</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what discussions she has had with Cabinet colleagues on mutual recognition of chemical registrations in future UK-EU negotiations to reduce regulatory costs for British businesses. — Official answer: We continue to consider opportunities for closer UK-EU cooperation on chemicals regulations such as UK REACH. Registration under UK REACH remains central to understanding and managing the risks posed by chemicals that are manufactured and used in Great Br...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Chemicals: Regulation</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52440</link>
+      <guid isPermaLink="false">mpcheck-5166-wq-1971985</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether she has considered recognising existing EU REACH registrations under UK REACH to reduce regulatory costs for UK manufacturers and importers; and what estimate she has made of t — Official answer: The Government is committed to reducing regulatory burdens and trade barriers for British businesses. We are already reducing the potential cost to business of UK REACH transitional registration by 70%.</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-5166-vote-2530</guid>
@@ -138,20 +154,12 @@
       <description>To Home Office: To ask the Secretary of State for the Home Department, what assessment she has made of whether UK-based media organisations are engaged in influence activities connected to organisations associated with the Chinese Communist Party; and whether any such ac — Official answer: It is, and always will be, an absolute priority to protect the UK against foreign interference. We work closely with a range of partners to tackle hostile activity from state actors and their proxies. We are also determined to ensure that the UK&apos;s legisla...</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Subversion: China</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52155</link>
-      <guid isPermaLink="false">mpcheck-5166-wq-1971442</guid>
+      <title>Written Question (Cabinet Office): Government Departments: Media</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52152</link>
+      <guid isPermaLink="false">mpcheck-5166-wq-1971439</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, how many investigations relating to foreign information manipulation or influence operations connected to the People&apos;s Republic of China have been undertaken since 2020. — Official answer: It is, and always will be, an absolute priority to protect the UK against foreign interference. We work closely with a range of partners to tackle hostile activity from state actors and their proxies. We are also determined to ensure that the UK&apos;s legisla...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Subversion: China</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52153</link>
-      <guid isPermaLink="false">mpcheck-5166-wq-1971440</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, whether she has made an assessment of the potential role of media organisations connected to the United Front Work Department in advancing foreign influence objectives within the United Kingdom. — Official answer: It is, and always will be, an absolute priority to protect the UK against foreign interference. We work closely with a range of partners to tackle hostile activity from state actors and their proxies. We are also determined to ensure that the UK&apos;s legisla...</description>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, what due diligence guidance is available to departments, public bodies and arm&apos;s-length organisations when engaging with overseas media organisations that may have connections to foreign state entities. — Official answer: When engaging with overseas media, Civil Service Press Offices follow core Civil Service Code principles (integrity, impartiality, honesty, and objectivity) and Government Communication Service (GCS) Propriety &amp; Ethics (P&amp;E) guidance.Officials mus...</description>
     </item>
     <item>
       <title>Written Question (Home Office): Migrant Workers: Skilled Workers</title>
@@ -160,14 +168,6 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Home Office: To ask the Secretary of State for the Home Department, what assessment she has made of the potential impact of the costs associated with Skilled Worker sponsorship on the ability of (a) NHS trusts, (b) local authorities, (c) charities and (d) community or — Official answer: It is the Government’s policy that those who use and benefit from the immigration system should contribute towards the cost of operating it, reducing the amount of taxpayer funding required.No assessment has been made of the potential impact of the costs ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): ADHD: Drugs</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51153</link>
-      <guid isPermaLink="false">mpcheck-5166-wq-1970265</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps she is taking nationally to ensure that people who have been diagnosed with ADHD are not left without access to NICE-recommended medication. — Official answer: The Government recognises the importance of ensuring that people diagnosed with attention deficit hyperactivity disorder (ADHD) can access appropriate medication, and we work closely with supplies of those medicines towards that end. In general, supply of...</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Mark Sewards</title>

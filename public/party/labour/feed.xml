@@ -6,16 +6,64 @@
     <atom:link href="https://mpcheck.uk/party/labour/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK Parliament &amp; IPSA transparency updates for sitting Labour MPs (362 members).</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
-      <title>Labour MPs — Dataset Sync (2026-12-20, IPSA 2023–27)</title>
+      <title>Labour MPs — Dataset Sync (2026-12-22, IPSA 2023–27)</title>
       <link>https://mpcheck.uk/?party=Labour</link>
-      <guid isPermaLink="false">mpcheck-party-labour-sync-2026-12-20</guid>
-      <pubDate>Sun, 20 Dec 2026 05:31:43 +0000</pubDate>
+      <guid isPermaLink="false">mpcheck-party-labour-sync-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 10:55:48 +0000</pubDate>
       <category>Dataset Sync</category>
       <description>Covers 362 sitting Labour MPs for IPSA period 2023–27.</description>
+    </item>
+    <item>
+      <title>Yuan Yang (Earley and Woodley): Gifts, benefits and hospitality from UK sources</title>
+      <link>https://mpcheck.uk/mp/5267#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-labour-interest-5267-17866</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £100.00 — Centre for British Progress - £100.00 (Centre for British Progress hosted a political economy retreat for which food and accommodation was provided)</description>
+    </item>
+    <item>
+      <title>Yuan Yang (Earley and Woodley): Gifts, benefits and hospitality from UK sources</title>
+      <link>https://mpcheck.uk/mp/5267#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-labour-interest-5267-17865</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £190.00 — Centre for British Progress - £190.00 (Centre for British Progress hosted a political economy retreat for which food and accommodation was provided)</description>
+    </item>
+    <item>
+      <title>Yuan Yang (Earley and Woodley): Gifts, benefits and hospitality from UK sources</title>
+      <link>https://mpcheck.uk/mp/5267#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-labour-interest-5267-17863</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £95.00 — Centre for British Progress - £95.00 (Centre for British Progress hosted a political economy retreat for which food and accommodation was provided)</description>
+    </item>
+    <item>
+      <title>Kirith Entwistle (Bolton North East): Donations and other support (including loans) for activities as an MP</title>
+      <link>https://mpcheck.uk/mp/5095#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-labour-interest-5095-17861</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £2,934.31 — Labour Asians Society Ltd - £2,934.31 ((50% of this donation was passed on to another MP))</description>
+    </item>
+    <item>
+      <title>Emma Reynolds (Wycombe): Gifts, benefits and hospitality from UK sources</title>
+      <link>https://mpcheck.uk/mp/4077#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-labour-interest-4077-17860</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £470.00 — The Ditchley Foundation - £470.00 (Full board accommodation (at £235 per person for 24 hours or part thereof) for myself and my husband to attend the Chair&apos;s Dinner at Christmas, 2026)</description>
+    </item>
+    <item>
+      <title>Lilian Greenwood (Nottingham South): Donations and other support (including loans) for activities as an MP</title>
+      <link>https://mpcheck.uk/mp/4029#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-labour-interest-4029-17859</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £2,093.00 — E.ON UK Ltd - £2,093.00 (Printing costs, shopping vouchers for prize winners and sports equipment for two of the prize-winners’ schools, relating to a Christmas card competition)</description>
     </item>
     <item>
       <title>Sagal Abdi-Wali voted Aye: Government Amendment to Opposition day debate on Defence spending</title>
@@ -280,54 +328,6 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Sean Woodcock (Banbury) — Recorded position: Aye.</description>
-    </item>
-    <item>
-      <title>Sean Woodcock voted No: Opposition day: Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2536</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5328-2536</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Sean Woodcock (Banbury) — Recorded position: No.</description>
-    </item>
-    <item>
-      <title>Sarah Russell voted No Vote Recorded: Government Amendment to Opposition day debate on Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2537</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5324-2537</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Sarah Russell (Congleton) — Recorded position: No Vote Recorded.</description>
-    </item>
-    <item>
-      <title>Sarah Russell voted No Vote Recorded: Opposition day: Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2536</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5324-2536</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Sarah Russell (Congleton) — Recorded position: No Vote Recorded.</description>
-    </item>
-    <item>
-      <title>Matt Bishop voted No Vote Recorded: Government Amendment to Opposition day debate on Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2537</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5323-2537</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Matt Bishop (Forest of Dean) — Recorded position: No Vote Recorded.</description>
-    </item>
-    <item>
-      <title>Matt Bishop voted No Vote Recorded: Opposition day: Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2536</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5323-2536</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Matt Bishop (Forest of Dean) — Recorded position: No Vote Recorded.</description>
-    </item>
-    <item>
-      <title>Paul Davies voted Aye: Government Amendment to Opposition day debate on Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2537</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5317-2537</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Paul Davies (Colne Valley) — Recorded position: Aye.</description>
     </item>
   </channel>
 </rss>

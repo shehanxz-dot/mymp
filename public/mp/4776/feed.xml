@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4776/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Munira Wilson (Liberal Democrat, Twickenham): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,6 +90,14 @@
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Munira Wilson</title>
+      <link>https://members.parliament.uk/member/4776/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4776-interest-17804</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £12,000.00 — James Sleeman - £12,000.00 (Donation received by the local party, in monthly instalments of £1,000 from November 2026 until October 2027, for use by me as Twickenham MP.)</description>
+    </item>
+    <item>
       <title>Written Question (Department for Education): Students: Housing</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51445</link>
       <guid isPermaLink="false">mpcheck-4776-wq-1970543</guid>
@@ -131,30 +139,6 @@
     </item>
     <item>
       <title>Written Question (Home Office): Asylum: Afghanistan</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50866</link>
-      <guid isPermaLink="false">mpcheck-4776-wq-1969744</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what safe and legal routes are open to a woman in Afghanistan who wishes to seek asylum in the UK. — Official answer: There is no provision to claim asylum in the UK from overseas.Afghan women outside Afghanistan may be eligible for resettlement through the UK Resettlement Scheme, which operates through UNHCR referrals.The Government does not seek to influence which indi...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Refugees: Afghanistan</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50865</link>
-      <guid isPermaLink="false">mpcheck-4776-wq-1969743</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, whether the new named sponsorship and refugee study routes will be open to women in Afghanistan who are not already classified as refugees. — Official answer: To be sponsored under the named community sponsorship or refugee study routes, individuals must meet the identity, security and eligibility requirements for the route. This includes verification by UNHCR that an individual meets the refugee definition und...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Resettlement: Afghanistan</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50864</link>
-      <guid isPermaLink="false">mpcheck-4776-wq-1969742</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, how many places on the reopened UK Resettlement Scheme are set aside for Afghan women and girls. — Official answer: There is no provision to claim asylum in the UK from overseas.Afghan women outside Afghanistan may be eligible for resettlement through the UK Resettlement Scheme, which operates through UNHCR referrals.The Government does not seek to influence which indi...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Asylum: Afghanistan</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50863</link>
       <guid isPermaLink="false">mpcheck-4776-wq-1969741</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
@@ -168,6 +152,22 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, if his Department will support the formal recognition of gender apartheid as a crime under international law. — Official answer: The UK Government acknowledges calls for gender apartheid to be formally recognised as a crime under international law, including through the proposed Crimes Against Humanity Convention. We are engaging with civil society and international partners to und...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Education): Schools: Complaints</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46706</link>
+      <guid isPermaLink="false">mpcheck-4776-wq-1964132</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, what assessment she has made of the potential merits of issuing updated guidance to schools on handling AI generated complaints. — Official answer: As part of the school accountability announcement on 8 December, my right hon. Friend, the Secretary of State for Education, set out plans to work with school and trust leaders, governance professionals, parent groups and other experts to develop and test...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Education): Special Educational Needs</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-02/39819</link>
+      <guid isPermaLink="false">mpcheck-4776-wq-1955390</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, how many requests for an Education, Health and Care, needs assessment were received in each month from January 2021 to the latest month for which data are available. — Official answer: The department publishes information on education, health and care (EHC) plans annually in the ‘Education, Health and Care plans’ statistical publication. This report includes the overall number of requests for an EHC needs assessment.The number of reques...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Munira Wilson</title>
@@ -184,6 +184,14 @@
       <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £20,000.00 — Fiona Forbes &amp; Jonathan Hiscock - £20,000.00 (Donation received by the local party, but for use by me as Twickenham MP)</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Education): Special Educational Needs: Reform</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-09-10/28815</link>
+      <guid isPermaLink="false">mpcheck-4776-wq-1940204</guid>
+      <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, when her Department plans to notify local authorities of the outcome of their Local Area SEND Reform Plans; and what criteria her Department is using to assess whether a submitted plan qualifies for the full 90 — Official answer: The department notified local area partnerships of the outcome of their Local Area Special Educational Needs and Disabilities (SEND) Reform Plans in October 2026.A written ministerial statement was published on 29 October setting out the list of approved ...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Munira Wilson</title>
@@ -248,14 +256,6 @@
       <pubDate>Fri, 27 Mar 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £600.00 — Asian Media Group (UK) Ltd - £600.00 (Invited to the GG2 Leadership &amp; Diversity Awards event, at which I presented an award)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Munira Wilson</title>
-      <link>https://members.parliament.uk/member/4776/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4776-interest-14731</guid>
-      <pubDate>Wed, 11 Mar 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £8,000.00 — James Sleeman - £8,000.00 (The donation is received by the local party, but for use by me as Twickenham MP)</description>
     </item>
   </channel>
 </rss>

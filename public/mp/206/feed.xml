@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/206/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mr David Lammy (Labour, Tottenham): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,14 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Mr David Lammy</title>
+      <link>https://members.parliament.uk/member/206/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-206-interest-17834</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £350.00 — Southbank Centre - £350.00 (Two tickets to see Bob Dylan for myself and a guest)</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-206-vote-2530</guid>
@@ -88,6 +96,14 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Register of Interests (Visits outside the UK) — Mr David Lammy</title>
+      <link>https://members.parliament.uk/member/206/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-206-interest-17653</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Poland between 20 November 2026 and 22 November 2026 (Speaking at the Trilateral Commission in Warsaw)</description>
     </item>
     <item>
       <title>Register of Interests (Visits outside the UK) — Mr David Lammy</title>
@@ -232,22 +248,6 @@
       <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>International visit to United States between 22 September 2026 and 24 September 2026 (Attending Climate Week NYC 2026 to provide remarks at a session on sustainable cities and attend various roundtable sessions.)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Visits outside the UK) — Mr David Lammy</title>
-      <link>https://members.parliament.uk/member/206/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-206-interest-17075</guid>
-      <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>International visit to Italy between 02 September 2026 and 03 September 2026 (To attend the European Defence Roundtable, hosted by Munich Security Conference.)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Mr David Lammy</title>
-      <link>https://members.parliament.uk/member/206/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-206-interest-16891</guid>
-      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £5,000.00 — Hannah Clements - £5,000.00 (Support towards staffing and office costs.)</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Mr David Lammy</title>

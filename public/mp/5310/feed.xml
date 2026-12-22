@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5310/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mr Lee Dillon (Liberal Democrat, Newbury): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -122,20 +122,20 @@
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Register of Interests (Miscellaneous) — Mr Lee Dillon</title>
+      <link>https://members.parliament.uk/member/5310/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5310-interest-17826</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Trustee of the British Horse Society. This is an unpaid role.</description>
+    </item>
+    <item>
       <title>Written Question (Department for Energy Security and Net Zero): Fuels: Prices</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51133</link>
       <guid isPermaLink="false">mpcheck-5310-wq-1970345</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what assessment her Department has made using Fuel Finder data of trends in the level of variations in retail petrol and diesel prices between neighbouring towns in Newbury constituency. — Official answer: The Department has not undertaken specific trend analysis of fuel prices in the Newbury constituency using Fuel Finder data. However, the Competition and Markets Authority&apos;s (CMA) 2026 Road Fuel Monitoring Annual Report highlights significant local price ...</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Electricity: VAT</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51172</link>
-      <guid isPermaLink="false">mpcheck-5310-wq-1970284</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, what steps he is taking to ensure that the temporary rate of VAT on qualifying domestic electricity supplies is passed on to park home residents who purchase electricity from site owners. — Official answer: To support households with the cost of living, the Government has temporarily removed VAT from domestic electricity until 30 June 2027.Where park home residents purchase electricity from site owners, Ofgem&apos;s Maximum Resale Price provisions prevent site ow...</description>
     </item>
     <item>
       <title>Written Question (Department for Energy Security and Net Zero): Fuels: Prices</title>
@@ -168,6 +168,14 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of the adequacy of a) monitoring, b) maintenance and c) replacement programmes for ageing wastewater rising mains; and what steps she is taking — Official answer: Pollution incidents are unacceptable, and the environmental regulators in England and Wales investigate and enforce against incidents. Water companies must ensure their infrastructure is well-maintained and renewed when necessary, both to prevent pollutio...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Education): Special Educational Needs</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44689</link>
+      <guid isPermaLink="false">mpcheck-5310-wq-1961762</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, what data her Department collects on the reasons why special educational provision specified in Education, Health and Care Plans is not delivered in particular cases. — Official answer: The department collects a range of information on the system for pupils with special educational needs and disabilities (SEND) but does not collect data on the reasons why special educational provision specified in individual education, health and care (E...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Mr Lee Dillon</title>

@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4831/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Ian Byrne (Labour, Liverpool West Derby): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -192,14 +192,6 @@
       <pubDate>Mon, 02 Feb 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £4,868.12 — Social Workers Union (SWU) and British Association of Social Workers (BASW) - £4,868.12 (In my capacity as Chair of the new Cross-Party Group for Social Work, I sponsored an event hosted by Campaign Collective for the Social Workers Union (SWU) and the British Association of Social Workers (BASW), showcasing their important work to MPs)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Ian Byrne</title>
-      <link>https://members.parliament.uk/member/4831/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4831-interest-1733</guid>
-      <pubDate>Fri, 10 Jan 2020 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Member of the management committee, Spirit of Shankly, which promotes the interests of football supporters.</description>
     </item>
   </channel>
 </rss>

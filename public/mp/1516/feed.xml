@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/1516/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Andy Slaughter (Labour, Hammersmith and Chiswick): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -176,14 +176,6 @@
       <pubDate>Tue, 31 Mar 2026 00:00:00 +0000</pubDate>
       <category>IPSA Expenses</category>
       <description>IPSA 2025-26 release for Andy Slaughter (Hammersmith and Chiswick): Discretionary office, accommodation &amp; travel: £20,134.12 (Below interquartile range (London peer group)); Separated staffing payroll: £280,024.13; Demand-led costs: £0.00 (43 published claim lines).</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Andy Slaughter</title>
-      <link>https://members.parliament.uk/member/1516/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-1516-interest-2061</guid>
-      <pubDate>Sun, 17 Dec 2023 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Barrister (not practising)</description>
     </item>
   </channel>
 </rss>

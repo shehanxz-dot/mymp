@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/3935/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Sir Mel Stride (Conservative, Central Devon): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -88,6 +88,14 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Sir Mel Stride</title>
+      <link>https://members.parliament.uk/member/3935/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-3935-interest-17762</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £900.00 — Prosperity Institute - £900.00 (Two tickets including hospitality for myself and Lady Stride, to attend the Royal Hospital Chelsea)</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Sir Mel Stride</title>
@@ -224,14 +232,6 @@
       <pubDate>Thu, 09 Jul 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Education: To ask the Secretary of State for Education, with reference to her speech to Ruskin College on 8 July 2026, what estimate her Department has made of the annual cost to the public purse of extending 30 hours free childcare eligibility to non-working parent — Official answer: ​As the last government set out when announcing the expansion of government funded childcare in 2023, this aimed to tackle the fact that ‘the employment rate and hours worked by parents, particularly mothers, drops after childbirth and persists until afte...</description>
-    </item>
-    <item>
-      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Sir Mel Stride</title>
-      <link>https://members.parliament.uk/member/3935/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-3935-interest-16245</guid>
-      <pubDate>Wed, 08 Jul 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £5,000.00 — John Ruskin - £5,000.00 (Political activity)</description>
     </item>
     <item>
       <title>Written Question (Treasury): Government Departments: Public Expenditure</title>

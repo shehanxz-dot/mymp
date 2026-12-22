@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5141/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Alex Mayer (Labour, Dunstable and Leighton Buzzard): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,14 +66,6 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
-      <title>Written Question (Department for Transport): Unadopted Roads: Housing</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52965</link>
-      <guid isPermaLink="false">mpcheck-5141-wq-1972696</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, what steps her Department is taking to encourage local highway authorities to ensure that roads on new housing developments are adopted in a timely manner; and what information her Department holds on the time — Official answer: The Department for Transport has commissioned research into declining road adoption rates in England to better understand the barriers to adoption and identify potential improvements to the process.The Department does not hold centrally collected data on ...</description>
-    </item>
-    <item>
       <title>Written Question (Department for Transport): Unadopted Roads: Central Bedfordshire</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52964</link>
       <guid isPermaLink="false">mpcheck-5141-wq-1972695</guid>
@@ -82,20 +74,36 @@
       <description>To Department for Transport: To ask the Secretary of State for Transport, what information her Department holds on the number of roads on housing developments in Central Bedfordshire that have remained unadopted for more than (a) two, (b) five and (c) ten years. — Official answer: The Department for Transport does not maintain a record of unadopted roads on housing developments.</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Loneliness: Older People</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52959</link>
-      <guid isPermaLink="false">mpcheck-5141-wq-1972690</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what steps her Department is taking to support the use of social prescribing to tackle loneliness and social isolation among older people. — Official answer: As part of the 10-Year Health Plan, the Government is committed to taking a preventive approach to improve health and address health inequalities.We are determined to improve people’s physical and mental health to support them to live longer and healthier...</description>
-    </item>
-    <item>
       <title>Written Question (Department of Health and Social Care): Dementia: Diagnosis</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52956</link>
       <guid isPermaLink="false">mpcheck-5141-wq-1972687</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, how many people have a recorded diagnosis of dementia in the area covered by Central East ICB; and what the dementia diagnosis rate is in that area. — Official answer: NHS England collects and publishes data about people with dementia at each general practice in England, to enable National Health Service GPs and commissioners to make informed choices about how to plan their dementia services around patients’ needs. This...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Work and Pensions): Apprentices: Central Bedfordshire</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52955</link>
+      <guid isPermaLink="false">mpcheck-5141-wq-1972686</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, how many apprenticeship starts there were in Central Bedfordshire in the latest academic year, broken down by sector subject area. — Official answer: Apprenticeship starts, including breakdowns by region and sector subject area, are published in the Apprenticeships statistics publication, which can be accessed at: &apos;Geography Region and LAD - Starts, Achievements by Sex, Level, Ethnicity, SSA&apos; from &apos;App...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Bus Services</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52952</link>
+      <guid isPermaLink="false">mpcheck-5141-wq-1972683</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what steps her Department is taking to encourage local transport authorities to adopt Enhanced Partnership Plus arrangements. — Official answer: This Government has made the improvement of bus services a priority. It is committed to supporting local authorities as they improve bus services for passengers in every part of the country. We have carried out a full review of Enhanced Partnerships, the ...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Transport): Bus Services: Complaints</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53260</link>
+      <guid isPermaLink="false">mpcheck-5141-wq-1972410</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, whether her Department plans to issue guidance to bus and coach operators on handling customer complaints generated using artificial intelligence. — Official answer: The Department has no current plans to issue guidance to bus and coach operators specifically on handling customer complaints that have been generated using artificial intelligence. Bus and coach operators are subject to Regulation (EU) No 181/2011 concer...</description>
     </item>
     <item>
       <title>Written Question (Department for Transport): Electric Scooters: Regulation</title>
@@ -112,6 +120,22 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Transport: To ask the Secretary of State for Transport, what recent assessment her Department has made of the potential impact of legalising private e-scooters on modal shift and transport emissions. — Official answer: The Government recognises that e-scooters have the potential to provide an alternative transport option for shorter journeys and contribute to reducing transport emissions where they replace journeys made by private motor vehicles and taxis. The Departmen...</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Police: Communication</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52632</link>
+      <guid isPermaLink="false">mpcheck-5141-wq-1971879</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, what proportion of police forces provide an individual as a named contactable officer for each community. — Official answer: The Home Office does not hold information on the proportion of named neighbourhood policing officers contactable by (a) phone, (b) specific email, (c) generic email. However, all neighbourhood policing teams are contactable via the contact function on www...</description>
+    </item>
+    <item>
+      <title>Written Question (Home Office): Police: Communication</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52631</link>
+      <guid isPermaLink="false">mpcheck-5141-wq-1971878</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, what estimate she has made of the proportion of named neighbourhood policing officers for each community that are contactable by (a) phone, (b) specific email, (c) generic email and (d) web contact fo — Official answer: The Home Office does not hold information on the proportion of named neighbourhood policing officers contactable by (a) phone, (b) specific email, (c) generic email. However, all neighbourhood policing teams are contactable via the contact function on www...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
@@ -136,30 +160,6 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Blue Badge Scheme: Eligibility</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52089</link>
-      <guid isPermaLink="false">mpcheck-5141-wq-1971476</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, when was the national Blue Badge eligibility criteria last updated. — Official answer: The Blue Badge eligibility criteria in England were extended on 30 August 2019, to include more people with non-visible disabilities or conditions.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Digital, Culture, Media and Sport): BBC and Netflix: Broadcasting Programmes</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51771</link>
-      <guid isPermaLink="false">mpcheck-5141-wq-1970821</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, whether she has made an estimate of the percentage of new British children&apos;s programming shown on the BBC and Netflix. — Official answer: The Government recognises the importance of high quality British children&apos;s programming, given its significance in helping children learn about the world around them and see themselves and their communities reflected back at them. The BBC is a cornerstone...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Digital, Culture, Media and Sport): BBC and Netflix: Broadcasting Programmes</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51766</link>
-      <guid isPermaLink="false">mpcheck-5141-wq-1970816</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, whether she has made an estimate of how much BBC content is British compared to Netflix. — Official answer: The BBC remains the UK&apos;s largest single investor in original UK content. Last year it spent £1.5 billion on original British TV content, and £400 million on original British radio. The BBC has stated that less than 5% of its content budget is spent on int...</description>
     </item>
     <item>
       <title>Written Question (Department for Transport): Shipping: Crew</title>

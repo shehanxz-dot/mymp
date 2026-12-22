@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5348/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for David Taylor (Labour, Hemel Hempstead): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Department of Health and Social Care): Dental Services: Contracts</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52376</link>
+      <guid isPermaLink="false">mpcheck-5348-wq-1972121</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment she has made of the potential merits of amending the NHS dental contract to require practices to update their availability on the NHS website weekly rather than quarterly. — Official answer: I refer the Hon. Member to the answer provided on 3 April 2025 in response to Question 42944, in relation to the current requirements for NHS dentists to update their availability on the NHS website.We are committed to improving access to NHS dentistry, a...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>
@@ -160,14 +168,6 @@
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what plans he has to implement the recommendations from the Standing Group on Atrocity Crimes. — Official answer: I refer the Honourable Member to the answer provided in the House of Lords on 28 October in response to Question HL4103, which - for ease of reference - is reproduced below:We welcome the report of the Standing Group on Atrocity Crimes, published on 13 Oc...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Justice): Victim Support Schemes: Training</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/44876</link>
-      <guid isPermaLink="false">mpcheck-5348-wq-1962083</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, with reference to the Answer of 18 November 2026 to Question 41668 on Victim Contact Scheme, what arrangements are in place for (a) refresher training, (b) ongoing supervision and (c) assessment of Victim Liaison — Official answer: The Probation Service Victim Contact Scheme (VCS) is available to victims of offenders convicted of specified serious violent or sexual offences who have received a custodial sentence of 12 months or more. Victims who choose to engage with the Scheme are ...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — David Taylor</title>

@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4742/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Stuart Anderson (Conservative, South Shropshire): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,70 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Ministry of Defence): Cadets: Cybersecurity</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53332</link>
+      <guid isPermaLink="false">mpcheck-4742-wq-1972363</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what steps he is taking to double cadet participation in cyber activities. — Official answer: The Cadet Action Plan, published at the end of November 2026, commits to establishing a Tri-Service Cyber Cadet Pathway by 2028, working with Defence Cyber Command to align existing Service programmes. Currently, around 2,300 cadets annually receive cyber...</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Defence): Cadets: Cybersecurity</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53325</link>
+      <guid isPermaLink="false">mpcheck-4742-wq-1972356</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, how many cadets participated in cyber activities during 2025. — Official answer: The Cadet Action Plan, published at the end of November 2026, commits to establishing a Tri-Service Cyber Cadet Pathway by 2028, working with Defence Cyber Command to align existing Service programmes. Currently, around 2,300 cadets annually receive cyber...</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Defence): Cadets: Cybersecurity</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53323</link>
+      <guid isPermaLink="false">mpcheck-4742-wq-1972354</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what progress he has made on establishing a Tri-Service Cyber Cadet Pathway. — Official answer: The Cadet Action Plan, published at the end of November 2026, commits to establishing a Tri-Service Cyber Cadet Pathway by 2028, working with Defence Cyber Command to align existing Service programmes. Currently, around 2,300 cadets annually receive cyber...</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Defence): Cadets: Training</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53320</link>
+      <guid isPermaLink="false">mpcheck-4742-wq-1972351</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what progress he has made on aligning common learning pathways across Cadet Forces. — Official answer: The Cadet Action Plan, published at the end of November 2026, commits to developing a Cadet Skills, Learning and Qualifications Framework, including greater alignment of learning pathways across the Cadet Forces. This will involve engagement with employer...</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Defence): Cadets: Qualifications</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53319</link>
+      <guid isPermaLink="false">mpcheck-4742-wq-1972350</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what recent discussions he has had with education providers regarding the recognition of cadet qualifications. — Official answer: The Cadet Action Plan, published at the end of November 2026, commits to developing a Cadet Skills, Learning and Qualifications Framework, including greater alignment of learning pathways across the Cadet Forces. This will involve engagement with employer...</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Defence): Cadets: Qualifications</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53318</link>
+      <guid isPermaLink="false">mpcheck-4742-wq-1972349</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, how many employers will be invited to participate in the development of the Cadet Skills Framework. — Official answer: The Cadet Action Plan, published at the end of November 2026, commits to developing a Cadet Skills, Learning and Qualifications Framework, including greater alignment of learning pathways across the Cadet Forces. This will involve engagement with employer...</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Defence): Cadets: Uncrewed Systems</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53337</link>
+      <guid isPermaLink="false">mpcheck-4742-wq-1972268</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what progress he has made on creating a Tri-Service Drone and Autonomous Systems Cadet Pathway. — Official answer: The Cadet Action Plan, published at the end of November 2026, commits to building on the existing RAF Air Cadet scheme by developing a Tri-Service Drone and Autonomous Systems Cadet Pathway. Work is at an early stage, and detailed delivery arrangements wi...</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Defence): Cadets: Cybersecurity</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53334</link>
+      <guid isPermaLink="false">mpcheck-4742-wq-1972265</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, how much funding has been allocated to the development of the Tri-Service Cyber Cadet Pathway. — Official answer: The Cadet Action Plan, published at the end of November 2026, commits to establishing a Tri-Service Cyber Cadet Pathway by 2028, working with Defence Cyber Command to align existing Service programmes. Currently, around 2,300 cadets annually receive cyber...</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-4742-vote-2530</guid>
@@ -90,84 +154,28 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Cadets</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52322</link>
-      <guid isPermaLink="false">mpcheck-4742-wq-1971309</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what criteria will be used within the Enterprise Growth Framework to determine the provision for Cadet Forces. — Official answer: I refer the hon. Member to my answer to Questions 51893, 51896 and 51897.https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51893</description>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Stuart Anderson</title>
+      <link>https://members.parliament.uk/member/4742/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4742-interest-17795</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £5,000.00 — Farmpoint Limited - £5,000.00 (Contribution to the General Election Fighting Fund)</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Cadets: Recruitment</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52321</link>
-      <guid isPermaLink="false">mpcheck-4742-wq-1971308</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Local Government: Cybersecurity</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50204</link>
+      <guid isPermaLink="false">mpcheck-4742-wq-1968819</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what progress he has made on completing national mapping of cadet provision. — Official answer: The Cadet Action Plan was published just 16 days ago. Cadet provision is already mapped by individual Cadet Forces, and work is underway to consolidate this information into a comprehensive national picture. This will help identify gaps in provision and i...</description>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, how much funding was allocated to local government cyber resilience in each of the last three years. — Official answer: The Ministry of Housing, Communities and Local Government (MHCLG) is committed to strengthening cyber resilience across English local government.Between financial years 2023/24 to 2025/26 MHCLG has spent £26.6 million on cyber resilience for local governm...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Cadets: Recruitment</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52320</link>
-      <guid isPermaLink="false">mpcheck-4742-wq-1971307</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Local Government: Cybercrime</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49869</link>
+      <guid isPermaLink="false">mpcheck-4742-wq-1968358</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, whether his Department possesses data on the current enquiry-to-enrolment conversion rate for Cadet Forces. — Official answer: The latest published Cadet Forces statistics, as at 1 April 2026, show approximately 137,000 cadets enrolled in MOD-sponsored Cadet Forces. More recent enrolment figures and enquiry-to-enrolment conversion data are held by individual Cadet Forces. The Cad...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Cadets</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52319</link>
-      <guid isPermaLink="false">mpcheck-4742-wq-1971306</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, when he expects the national postcode finder for Cadet Forces to become operational. — Official answer: The Cadet Action Plan, published just 16 days ago, commits to developing a national ‘Join the Cadets’ website by the end of 2027. This will include a postcode finder, to improve access to information and opportunities across the MOD-Sponsored Cadet Forces...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Cadets: Recruitment</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52318</link>
-      <guid isPermaLink="false">mpcheck-4742-wq-1971305</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what progress he has made on developing a national Join the Cadets website. — Official answer: The Cadet Action Plan, published just 16 days ago, commits to developing a national ‘Join the Cadets’ website by the end of 2027. This will include a postcode finder, to improve access to information and opportunities across the MOD-Sponsored Cadet Forces...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Cadets: Recruitment</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52317</link>
-      <guid isPermaLink="false">mpcheck-4742-wq-1971304</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, how many cadets are enrolled in MOD-sponsored Cadet Forces. — Official answer: The latest published Cadet Forces statistics, as at 1 April 2026, show approximately 137,000 cadets enrolled in MOD-sponsored Cadet Forces. More recent enrolment figures and enquiry-to-enrolment conversion data are held by individual Cadet Forces. The Cad...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Cadets: Recruitment</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52316</link>
-      <guid isPermaLink="false">mpcheck-4742-wq-1971303</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what recent progress has he made towards supporting the recruitment of at least 151,000 cadets by 2030. — Official answer: The Cadet Action Plan, published just 16 days ago, establishes the foundations for a more coordinated approach to recruitment. Individual Cadet Forces continue to recruit, with targeted campaigns planned for later in 2027 to support our ambition of at lea...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Cadets: Digital Technology</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52315</link>
-      <guid isPermaLink="false">mpcheck-4742-wq-1971302</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what steps he intends to take to achieve 90% user adoption of the Cadet Digital Environment. — Official answer: The Cadet Action Plan, published just 16 days ago, commits to achieving 90% user adoption of the Cadet Digital Environment. This will build on existing digital arrangements across the Cadet Forces, providing familiar and accessible routes into the new sys...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Cadets: Digital Technology</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52314</link>
-      <guid isPermaLink="false">mpcheck-4742-wq-1971301</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what assessment his Department has made of the adequacy of user satisfaction with digital services within Cadet Forces. — Official answer: The Cadet Adult Volunteer Survey 2026 highlighted demand for improved digital services, including digital forms, centralised IT systems and better resource sharing. The Cadet Action Plan, released 16 days ago, commits to modernising digital services and r...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Cadets: Recruitment</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52312</link>
-      <guid isPermaLink="false">mpcheck-4742-wq-1971299</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what efficiencies will be achieved through integration within the Cadet Forces resulting from the Cadet Action Plan. — Official answer: The Cadet Action Plan, published just 16 days ago, commits to greater integration across the Cadet Forces to reduce duplication, streamline processes and improve the use of resources. This includes more consistent approaches to policy, governance and digi...</description>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what information her Department holds on how many local authorities reported cyber incidents during 2025. — Official answer: During 2025, the Ministry of Housing, Communities and Local Government was aware of, and supported cyber incidents affecting five local authorities in England.This figure reflects incidents known to, and supported by my department, rather than all inciden...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Stuart Anderson</title>

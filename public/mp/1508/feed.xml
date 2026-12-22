@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/1508/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Sir Geoffrey Cox (Conservative, Torridge and Tavistock): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -95,7 +95,7 @@
       <guid isPermaLink="false">mpcheck-1508-wq-1971489</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, whether the National Energy System Operator has completed its reassessment under the connections reform process of the two interconnector connection agreements held by Xlinks 1 Ltd at Alverdi</description>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, whether the National Energy System Operator has completed its reassessment under the connections reform process of the two interconnector connection agreements held by Xlinks 1 Ltd at Alverdi — Official answer: The National Energy System Operator (NESO) is responsible for assessing and managing grid connection applications under the connections reform process, and it operates independently of Government. Individual connection agreements are commercially sensitiv...</description>
     </item>
     <item>
       <title>Written Question (Department for Energy Security and Net Zero): Data Centres: National Grid</title>
@@ -103,7 +103,7 @@
       <guid isPermaLink="false">mpcheck-1508-wq-1971488</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, whether eligibility for strategic prioritisation of electricity transmission connections for data centres is dependent upon the proposed development being consented to under the Planning Act</description>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, whether eligibility for strategic prioritisation of electricity transmission connections for data centres is dependent upon the proposed development being consented to under the Planning Act — Official answer: Through the Data Centre Covenant, we have committed to helping the most strategic data centres access power faster and overcome planning barriers, supported by a new Ministerial Control Centre. Projects seeking enhanced government support will be required...</description>
     </item>
     <item>
       <title>Written Question (Department for Energy Security and Net Zero): Electricity Interconnectors: Xlinks Morocco-UK Power Project</title>
@@ -111,7 +111,7 @@
       <guid isPermaLink="false">mpcheck-1508-wq-1971487</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, whether ministers or officials in her Department have held discussions with Xlinks or the National Energy System Operator concerning the modification of the existing Morocco–UK interconnector</description>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, whether ministers or officials in her Department have held discussions with Xlinks or the National Energy System Operator concerning the modification of the existing Morocco–UK interconnector — Official answer: Details of Ministers&apos; and Permanent Secretaries&apos; meetings with external individuals and organisations are published quarterly in arrears on GOV.UK.</description>
     </item>
     <item>
       <title>Written Question (Department for Business, Innovation, Science and Trade): Data Centres: Devon</title>
@@ -127,7 +127,15 @@
       <guid isPermaLink="false">mpcheck-1508-wq-1971485</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, when she expects to publish the identities of the first projects selected for strategic prioritisation of electricity transmission connections.</description>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, when she expects to publish the identities of the first projects selected for strategic prioritisation of electricity transmission connections. — Official answer: The Government will publish a Strategic Framework setting out the scope, criteria and process for selecting the projects that can benefit from strategic prioritisation and directions to NESO on how they should be prioritised.The required regulatory change...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Electricity: National Grid</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52097</link>
+      <guid isPermaLink="false">mpcheck-1508-wq-1971484</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, when she intends to publish the Strategic Framework for the Connections Accelerator Service. — Official answer: A Strategic Framework Document for the Connections Accelerator Service (CAS) setting out the scope, criteria and process for identifying projects that may benefit from the prioritisation mechanisms, will be published in 2027.</description>
     </item>
     <item>
       <title>Written Question (Department for Business, Innovation, Science and Trade): AI Growth Zones: North Devon</title>
@@ -144,6 +152,14 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, whether his Department has agreed, or is considering, sponsorship of the proposed Devon Data Campus at Alverdiscott under the Connections Accelerator Service. — Official answer: We would not comment regarding whether specific private sector projects are requesting sponsorship or support through individual schemes. The Government&apos;s AI Growth Zones programme remains ongoing, with applications being considered against the published ...</description>
+    </item>
+    <item>
+      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Sir Geoffrey Cox</title>
+      <link>https://members.parliament.uk/member/1508/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-1508-interest-17767</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £12,500.00 — Payment received on 15 November 2026 - £12,500.00</description>
     </item>
     <item>
       <title>Register of Interests (Employment and earnings - Ad hoc payments) — Sir Geoffrey Cox</title>
@@ -232,22 +248,6 @@
       <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether she plans to take urgent measures to ensure the long-term sustainability of maternity services at North Devon District Hospital. — Official answer: The situation in North Devon in recent weeks has been unacceptable. As the Prime Minister told the House on 2 September, we expect the situation in North Devon to be resolved in the coming weeks. The local National Health Service trust has set out a provi...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Maternity Services: Devon</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-09-02/26511</link>
-      <guid isPermaLink="false">mpcheck-1508-wq-1937317</guid>
-      <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment she has made of the potential impact of (a) the suspension of maternity services at North Devon District Hospital and (b) travel to Exeter Hospital on expectant mothers in Torridge. — Official answer: The situation in North Devon in recent weeks has been unacceptable. As the Prime Minister told the House on 2 September, we expect the situation in North Devon to be resolved in the coming weeks. The local National Health Service trust has set out a provi...</description>
-    </item>
-    <item>
-      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Sir Geoffrey Cox</title>
-      <link>https://members.parliament.uk/member/1508/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-1508-interest-16827</guid>
-      <pubDate>Mon, 24 Aug 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £27,500.00 — Payment received on 31 July 2026 - £27,500.00</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Sir Geoffrey Cox</title>

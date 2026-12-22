@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4396/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Rebecca Long Bailey (Labour, Salford): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -104,6 +104,22 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what assessment he has made of the potential impact of the Youth Allowance recommended in the Milburn review on poverty rates among disabled young people and young people with long-term health condition — Official answer: The government’s key priority is supporting young people. We welcome Alan Milburn’s final report of his independent review into young people and work. This is a thorough report which makes a strong case for change. The proposed Youth Allowance was one of ...</description>
+    </item>
+    <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Rebecca Long Bailey</title>
+      <link>https://members.parliament.uk/member/4396/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4396-interest-17788</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £20,413.00 — Bakers, Food and Allied Workers Union - £20,413.00 (Administration and coordination of the BFAWU Parliamentary Group, which I chair, provided by Solidarity Consulting Ltd between 30 October 26 and 29 October 27)</description>
+    </item>
+    <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Rebecca Long Bailey</title>
+      <link>https://members.parliament.uk/member/4396/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4396-interest-17787</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £20,586.00 — National Union of Journalists - £20,586.00 (The administration and coordination of the NUJ Parliamentary Group of which I am the Co-Chair, provided by Solidarity Consulting Ltd between 22 October 2026 to 21 October 2027)</description>
     </item>
     <item>
       <title>Written Question (Department for Work and Pensions): State Retirement Pensions: Women</title>

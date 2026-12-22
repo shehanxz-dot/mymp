@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/249/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Sir Geoffrey Clifton-Brown (Conservative, North Cotswolds): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -202,28 +202,12 @@
       <description>Property in Norfolk (A single agricultural holding in Norfolk owned before becoming a Member of Parliament in 1992, and part of a family partnership (East Beckham) used for arable farming and tourism)</description>
     </item>
     <item>
-      <title>Register of Interests (Miscellaneous) — Sir Geoffrey Clifton-Brown</title>
-      <link>https://members.parliament.uk/member/249/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-249-interest-1389</guid>
-      <pubDate>Sun, 17 Dec 2023 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Fellow of the Royal Institute of Chartered Surveyors (unremunerated).</description>
-    </item>
-    <item>
       <title>Register of Interests (Shareholdings) — Sir Geoffrey Clifton-Brown</title>
       <link>https://members.parliament.uk/member/249/registeredinterests</link>
       <guid isPermaLink="false">mpcheck-249-interest-2457</guid>
       <pubDate>Mon, 09 Jan 2023 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Shares in Gresham Hall Glamping Ltd</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Sir Geoffrey Clifton-Brown</title>
-      <link>https://members.parliament.uk/member/249/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-249-interest-1390</guid>
-      <pubDate>Mon, 09 Jan 2023 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Director of Gresham Hall Glamping Ltd (unremunerated).</description>
     </item>
     <item>
       <title>Register of Interests (Employment and earnings - Ongoing paid employment) — Sir Geoffrey Clifton-Brown</title>

@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5089/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Ben Obese-Jecty (Conservative, Huntingdon): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,36 +66,60 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Russia: Satellites</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53162</link>
-      <guid isPermaLink="false">mpcheck-5089-wq-1972501</guid>
+      <title>Written Question (Ministry of Defence): Guided Weapons: Procurement</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53160</link>
+      <guid isPermaLink="false">mpcheck-5089-wq-1972499</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, with reference to the news story entitled UK joins nine other nations in Norway to discuss space security, what assessment he has made of the level of threat posed by the close approach of Russia’s COSMOS 2612 mi — Official answer: Increasingly reckless and irresponsible behaviour in space highlights the growing threats facing the UK and its allies. On behalf of 27 nations, the UK recently raised concerns at the United Nations regarding the dangerous and provocative close approach o...</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, with reference to page 30 of the United States Government’s Department of War report entitled Modernized Selected Acquisition Report (MSAR) Joint Air-to-Surface Standoff Missile (JASSM), of April 2026, what progr — Official answer: The briefings referenced on page 30 of the United States Government’s Department of War report entitled Modernized Selected Acquisition Report (MSAR) Joint Air-to-Surface Standoff Missile (JASSM), of April 2026, informed development of the Defence Investm...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Duke of Lancaster&apos;s Regiment: Military Exercises</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53274</link>
-      <guid isPermaLink="false">mpcheck-5089-wq-1972384</guid>
+      <title>Written Question (Treasury): Defence: National Wealth Fund</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53294</link>
+      <guid isPermaLink="false">mpcheck-5089-wq-1972325</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, with reference to the appearance of the Chief of the Defence Staff’s comments to the Defence Select Committee that, to quote, I think a total of 14 particular exercises that have been cancelled, if he will confir — Official answer: None of the training exercises cancelled due to In Year Budget Management and prioritisation affected the 1st Battalion The Duke of Lancaster&apos;s Regiment.</description>
+      <description>To Treasury: To ask the Chancellor of the Exchequer, pursuant to the answer of 14 December 2026, to question 50638 on Defence: National Wealth Fund, if he will provide a breakdown of how the £138 million has been allocated across commitments in the defence sector in f — Official answer: In the financial year 2026/27, the National Wealth Fund (NWF) committed £25 million in Rowden Technologies and £113 million in UFORCE. Further details of these investments can be found on the NWF&apos;s website: Rowden TechnologiesUFORCE</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Military Aid: Fire and Rescue Services</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52418</link>
-      <guid isPermaLink="false">mpcheck-5089-wq-1972063</guid>
+      <title>Written Question (Ministry of Defence): Canada: Uncrewed Systems</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52419</link>
+      <guid isPermaLink="false">mpcheck-5089-wq-1972064</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, pursuant to the answer of 10 December 2026, to question 49183 on Military Aid: Fire and Rescue Services, what is the initial containerised aerial firefighting capability procured within the £210,000 allocated. — Official answer: The Caylym Guardian system has been procured to develop an initial containerised aerial firefighting capability deployable from the A400M Atlas.</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what assessment has he made of the Canadian Army’s MINERVA initiative capability development programme in relation to the development of an Arctic-capable ISR drone. — Official answer: The British Army is aware of the Canadian Army’s MINERVA initiative and its work to develop uncrewed systems, including for operations in Arctic environments. We continue to engage with our Canadian counterparts to identify areas of mutual interest and op...</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Arctic: Joint Expeditionary Force</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52689</link>
-      <guid isPermaLink="false">mpcheck-5089-wq-1971734</guid>
+      <title>Written Question (Ministry of Defence): Unmanned Air Systems: Procurement</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52417</link>
+      <guid isPermaLink="false">mpcheck-5089-wq-1972062</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what assessment he has made of the potential impact of Article 9 of the Svalbard Treaty on any JEF defence of the archipelago. — Official answer: We assess that Article 9 would not prevent Norway from requesting defensive support from either JEF nations or NATO allies should this be required. Article 9 of the Svalbard Treaty prohibits the establishment of naval bases and fortifications on Svalbard ...</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what progress has he made regarding the development of Stormchrome. — Official answer: The Royal Air Force continues to refine the capability requirements for Storm Chrome, with preparations underway to initiate the project.</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Defence): Armoured Fighting Vehicles: Procurement</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52416</link>
+      <guid isPermaLink="false">mpcheck-5089-wq-1972061</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, pursuant to the answer of 11 December 2026, to question 49323 on Armoured Fighting Vehicles: Procurement, which Governments are required to approve the Heavy Protected Mobility Outline Business Case and which of — Official answer: The Heavy Protected Mobility Programme Outline Business Case is subject to approval through the UK&apos;s Defence Investment Approvals process and does not require approval from any non-UK governments. For clarity, the reference to &quot;cross-government endor...</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Defence): Shipbuilding</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52415</link>
+      <guid isPermaLink="false">mpcheck-5089-wq-1972060</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, by when in 2027 does he expect The National Shipbuilding Office to publish a new Shipbuilding and Maritime Technology Action Plan. — Official answer: The National Shipbuilding Office plans to launch the Action Plan in the coming months.</description>
+    </item>
+    <item>
+      <title>Written Question (Ministry of Defence): F-35 Aircraft: Software</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52868</link>
+      <guid isPermaLink="false">mpcheck-5089-wq-1971616</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, pursuant to the answer of 7 December 2026, to question 47303 on F-35 Aircraft, how many of the F-35B Lightning II fleet that have undergone Technology Refresh 3 have received the (a) 40P01 and the (b) 40P02 softw — Official answer: As I stated in my response of 15 December 2026 to Question 51668, specific details pertaining to the operational capabilities and standards of aircraft within the UK F-35 fleet are operationally sensitive. I am withholding the information as its release w...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
@@ -122,52 +146,28 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Navy: Unmanned Air Systems</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52087</link>
-      <guid isPermaLink="false">mpcheck-5089-wq-1971474</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Foreign, Commonwealth and Development Office): Jonathan Powell</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50505</link>
+      <guid isPermaLink="false">mpcheck-5089-wq-1969028</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, pursuant to the answer of 10 December 2026, to question 48663 on Navy: Unmanned Air Systems, what assessment he has made of the potential merits of procuring the Peregrine RWUAS variant developed by Thales and Sc — Official answer: The Ministry of Defence continues to monitor industry developments concerning the integration of Martlet Lightweight Multirole Missiles onto the Peregrine Rotary Wing Uncrewed Air System and works with industry to develop containerised solutions. Any futu...</description>
+      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, whether Jonathan Powell was officially in post as the Prime Minister’s Special Envoy to the British Indian Ocean Territories on 5 August 2024. — Official answer: I refer the Hon Member to the answers provided on 11, 18 and 19 March in response to Questions 117954, 118781 and 119899.</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Norway: Unmanned Marine Systems</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51912</link>
-      <guid isPermaLink="false">mpcheck-5089-wq-1971112</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Defence): Veterans: Visas</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44833</link>
+      <guid isPermaLink="false">mpcheck-5089-wq-1961906</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what is the full scope of Project HITRA. — Official answer: Project HITRA is a bilateral UK–Norway initiative under the Lunna House Agreement, focused on developing a shared understanding of the employment of uncrewed systems in the High North. Drawing on lessons from Ukraine, the project will examine the challeng...</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, pursuant to the Answer 19 October 2026 to Question 32202 on Veterans: Visas, if he will clarify what he means by implementing the policy in a way that enables eligible individuals to access it at the point they b — Official answer: The necessary changes to the Fees Regulations will set out the service personnel, veterans and family members to which the waiver applies.</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Navy: Unmanned Air Systems</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51689</link>
-      <guid isPermaLink="false">mpcheck-5089-wq-1970838</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Ministry of Defence): Armed Forces: Visas</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-28/38942</link>
+      <guid isPermaLink="false">mpcheck-5089-wq-1954331</guid>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, what progress has 700X Naval Air Squadron made on developing a containerised PODS solution for Peregrine RWUAS. — Official answer: The Ministry of Defence continues to monitor industry developments concerning the integration of Martlet Lightweight Multirole Missiles onto the Peregrine Rotary Wing Uncrewed Air System and works with industry to develop containerised solutions. Any futu...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Defence Investment Unit</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51686</link>
-      <guid isPermaLink="false">mpcheck-5089-wq-1970835</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, pursuant to the answer of 9 December 2026 to question 48466 on Defence: Finance, what the composition is of the personnel within the Defence Investment Unit; and what the breakdown is of military and civilian per — Official answer: Recruitment to the Defence Investment Unit (DIU) is currently underway. As set out in the Defence Investment Plan, the DIU will be the Ministry of Defence&apos;s centre of expertise for finance and investment, drawing on expertise from across Government and pr...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Defence): Norway: Military Alliances</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50639</link>
-      <guid isPermaLink="false">mpcheck-5089-wq-1969521</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, with reference to the policy paper “Lunna House first anniversary - joint ministerial statement”, published on 3 December 2026, what is the scope of the MOD’s efforts to jointly address climate-related security c — Official answer: The United Kingdom and Norway are working together under the Lunna House Agreement to understand and address the security implications of climate change, energy transition and environmental degradation, in order to maintain operational effectiveness and s...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Russia: Oil</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-27/47435</link>
-      <guid isPermaLink="false">mpcheck-5089-wq-1965373</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, what information her Department holds on whether the United States has imported oil from Russia via the English Channel. — Official answer: The department does not hold this information as it relates to US trade with a third country.</description>
+      <description>To Ministry of Defence: To ask the Secretary of State for Defence, pursuant to the answer of 27 October 2026, to question 32184 on Armed Forces: Visas, for what reason has he decided to bring forward an amendment at Third Reading to deliver a visa fee waiver. — Official answer: The Government brought forward the amendment following constructive engagement with peers, including the noble and gallant Lord Craig of Radley, to give effect to its manifesto commitment.</description>
     </item>
     <item>
       <title>Register of Interests (Employment and earnings - Ad hoc payments) — Ben Obese-Jecty</title>

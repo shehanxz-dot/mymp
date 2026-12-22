@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5219/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mike Martin (Liberal Democrat, Tunbridge Wells): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -88,6 +88,22 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Mike Martin</title>
+      <link>https://members.parliament.uk/member/5219/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5219-interest-17779</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £2,000.00 — Durham Group Estates Limited - £2,000.00</description>
+    </item>
+    <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Mike Martin</title>
+      <link>https://members.parliament.uk/member/5219/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5219-interest-17769</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £800.00 — Dominic Mathon - £800.00</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Mike Martin</title>
@@ -192,22 +208,6 @@
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £800.00 — Dominic Mathon - £800.00</description>
-    </item>
-    <item>
-      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Mike Martin</title>
-      <link>https://members.parliament.uk/member/5219/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5219-interest-17403</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £2,000.00 — Carl Michel - £2,000.00</description>
-    </item>
-    <item>
-      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Mike Martin</title>
-      <link>https://members.parliament.uk/member/5219/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5219-interest-17402</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £2,000.00 — Dominic Mathon - £2,000.00</description>
     </item>
     <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Housing: Disability and Older People</title>

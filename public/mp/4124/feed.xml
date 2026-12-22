@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4124/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Dame Chi Onwurah (Labour, Newcastle upon Tyne Central and West): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -74,6 +74,14 @@
       <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what estimate he has made of the absolute number and proportion of Energy sector supply chain businesses who have taken up the cyber essentials package as set out in 3.1 of the Governments En — Official answer: The Government does not hold comprehensive data on the number or proportion of businesses in the energy sector supply chain that have obtained Cyber Essentials certification. The Energy Sector Cyber Security Strategy, published in May 2026, committed to e...</description>
     </item>
     <item>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Business: Cybersecurity</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52815</link>
+      <guid isPermaLink="false">mpcheck-4124-wq-1971660</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, what estimate she has made of the take up of cyber essentials a) in absolute figures and b) as a proportion of the number of small and medium enterprises. — Official answer: In the 12 months to September 2026, a total of 64,146 Cyber Essentials and Cyber Essentials Plus certificates were awarded. The breakdown by organisation size is set out in the table below from publicly available data on gov.uk: Cyber Essentials managemen...</description>
+    </item>
+    <item>
       <title>Written Question (Foreign, Commonwealth and Development Office): Syria: Curriculum</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52883</link>
       <guid isPermaLink="false">mpcheck-4124-wq-1971631</guid>
@@ -112,14 +120,6 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Water: Contamination</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/52069</link>
-      <guid isPermaLink="false">mpcheck-4124-wq-1970931</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, if the Government will consider introducing a legal responsibility requiring water companies to understand the integrity of all assets and equipment where defects or failures could all — Official answer: The safety of drinking water is confirmed through regular sampling programmes, and any breaches are investigated and enforcement action taken when necessary. Water companies adopt a water safety planning approach, in line with WHO advice. Risks are identi...</description>
     </item>
     <item>
       <title>Written Question (Department for Education): Free School Meals: Academic Year</title>

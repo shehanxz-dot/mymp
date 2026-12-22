@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4813/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mr Richard Holden (Conservative, Basildon and Billericay): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,14 +90,6 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Department for Transport): Aviation: Alternative Fuels</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50591</link>
-      <guid isPermaLink="false">mpcheck-4813-wq-1969573</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, how much her Department has received in buy-out payments under the Sustainable Aviation Fuel Mandate in each reporting year since its introduction; and what estimate she has made of such receipts in each year t — Official answer: We have received £0 of buyout under the SAF Mandate. The most recent information on the mandate can be found here - https://www.gov.uk/government/publications/delivering-the-saf-mandate-strengthening-the-scheme-for-the-future</description>
-    </item>
-    <item>
       <title>Written Question (Department for Transport): Roads: Repairs and Maintenance</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50587</link>
       <guid isPermaLink="false">mpcheck-4813-wq-1969569</guid>
@@ -138,6 +130,14 @@
       <description>To Department for Transport: To ask the Secretary of State for Transport, pursuant to the Answer of 1 December 2026 to Question 46347 on Driver Information Systems: Repairs and Maintenance, what assessment her Department has made of the road safety risks associated with incorrect rec — Official answer: The Government is committed to promoting road safety and recognises the contribution that ADAS can make towards that. As set out in the Road Safety Strategy, the Government is working with industry and other stakeholders to maximise the safety benefits of...</description>
     </item>
     <item>
+      <title>Written Question (Department for Transport): Renewable Transport Fuel Obligation: Fraud</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/48741</link>
+      <guid isPermaLink="false">mpcheck-4813-wq-1967585</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, what estimate she has made of the value of Renewable Transport Fuel Certificates issued in respect of fraudulent claims in each of the last five years. — Official answer: The Department has powers to investigate the sustainability claims for any application for reward of fuel under our schemes. If evidence of fraud or non-compliance is found, we have powers to withhold or revoke certificates, issue civil penalties and, whe...</description>
+    </item>
+    <item>
       <title>Written Question (Department for Transport): Great British Railways</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44048</link>
       <guid isPermaLink="false">mpcheck-4813-wq-1960989</guid>
@@ -162,20 +162,20 @@
       <description>To Department for Transport: To ask the Secretary of State for Transport, pursuant to the Answer of 22 June 2026 to Question 10742 on Department for Transport: Executive Agencies, what the forecast annual operating surplus or deficit is for (a) the Vehicle Certification Agency, (b) t — Official answer: Budgets for 26/27 were set at the Main Estimate.The Main Estimate referenced is on page 237 of the Supply Estimates https://assets.publishing.service.gov.uk/media/69ef85139ca985145673ba3a/E03593505_-_HC_1855_Main_Supply_Estimates_26-27_TEXT_Print.pdf.The ...</description>
     </item>
     <item>
+      <title>Written Question (Department for Transport): Department for Transport: Overseas Workers</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-11/42162</link>
+      <guid isPermaLink="false">mpcheck-4813-wq-1958683</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Transport: To ask the Secretary of State for Transport, how many overseas postings maintained by her Department are currently classified as qualifying hardship posts; and how many additional journeys have been approved from each such posting since 4 July 2024. — Official answer: There are currently no qualifying hardship posts in the Department. The other data requested is not readily available, but I will undertake to write to the Honourable Member when it has been assembled.</description>
+    </item>
+    <item>
       <title>Register of Interests (Visits outside the UK) — Mr Richard Holden</title>
       <link>https://members.parliament.uk/member/4813/registeredinterests</link>
       <guid isPermaLink="false">mpcheck-4813-interest-17427</guid>
       <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>International visit to Germany between 22 October 2026 and 24 October 2026 (Parliamentary delegation to the CSU (Christian Social Union) Party Conference - the Bavarian sister party of the Conservatives - including meetings with Bavarian politicians and UK/German businesses)</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): East West Rail Line: Winslow</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-02/39687</link>
-      <guid isPermaLink="false">mpcheck-4813-wq-1955258</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, pursuant to the Answer of 21 October 2026 to Question 34083, what requirements must be completed before Winslow station can be handed over; which organisation is responsible for completing each requirement; and — Official answer: Winslow station has completed the necessary construction and operational readiness activities, including Chiltern Railways&apos; internal safety validation. Final legal processes between the relevant parties are being completed imminently ahead of the station&apos;...</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Mr Richard Holden</title>

@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/146/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Barry Gardiner (Labour, Brent West): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,12 +66,28 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Agriculture: Ammonia</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52571</link>
+      <guid isPermaLink="false">mpcheck-146-wq-1971916</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the Answer of 8 December 2026 to UIN 49661, what position the UK delegation took at the Geneva meeting of 7-10 December 2026 on retaining and strengthening mandatory ammoni — Official answer: At the Executive Body meeting, Parties agreed to continue negotiations on revising the Gothenburg Protocol, including a revised agricultural annex. They asked the Task Force on Reactive Nitrogen to develop options further, encouraged technical dialogue, a...</description>
+    </item>
+    <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Thames Water: Standards</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52556</link>
       <guid isPermaLink="false">mpcheck-146-wq-1971901</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether she considers the Ofwat Enforcement Order issued to Thames Water in 2025 to constitute a serious breach of the company&apos;s statutory duties. — Official answer: Ofwat found Thames Water was in serious breach of its obligations under Section 94 of the Water Industry Act 1991 and the Urban Waste Water Treatment Regulations 1994. Ofwat is monitoring the delivery of the company&apos;s obligations under this Enforcement Or...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Air Pollution</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52549</link>
+      <guid isPermaLink="false">mpcheck-146-wq-1971894</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the Answer of 10 December 2026 to Question 50223 on Air Pollution, whether her assessment of forecast air pollution on 9 November 2026 included the UK-AIR bulletin emailed — Official answer: With reference to PQ UIN 50223, the response was based on the initial air pollution forecast and did not consider the revised text that was issued to reflect that some elevated pollution had been measured, as per the UK-AIR bulletin referred to.</description>
     </item>
     <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Air Pollution: Warnings</title>
@@ -164,26 +180,26 @@
     <item>
       <title>Register of Interests (Employment and earnings - Ad hoc payments) — Barry Gardiner</title>
       <link>https://members.parliament.uk/member/146/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-146-interest-17719</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £1,000.00 — Payment received on 24 November 2026 - £1,000.00</description>
+    </item>
+    <item>
+      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Barry Gardiner</title>
+      <link>https://members.parliament.uk/member/146/registeredinterests</link>
       <guid isPermaLink="false">mpcheck-146-interest-17718</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £650.00 — Payment received on 17 November 2026 - £650.00</description>
     </item>
     <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Department for Environment, Food and Rural Affairs: Written Questions</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48435</link>
-      <guid isPermaLink="false">mpcheck-146-wq-1966650</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, when she plans to respond to Question 46513. — Official answer: I refer the Hon. Member to the reply given on 8 December 2026, PQ UIN 46513.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Department for Environment, Food and Rural Affairs: Written Questions</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48434</link>
-      <guid isPermaLink="false">mpcheck-146-wq-1966649</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, when she plans to respond to Question 46504. — Official answer: I refer the Hon. Member to the reply given on 3 December 2026, PQ UIN 46504.</description>
+      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Barry Gardiner</title>
+      <link>https://members.parliament.uk/member/146/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-146-interest-17718</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £650.00 — Payment received on 17 November 2026 - £650.00</description>
     </item>
     <item>
       <title>Register of Interests (Visits outside the UK) — Barry Gardiner</title>
@@ -232,22 +248,6 @@
       <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £1,000.00 — Payment received on 26 August 2026 - £1,000.00</description>
-    </item>
-    <item>
-      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Barry Gardiner</title>
-      <link>https://members.parliament.uk/member/146/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-146-interest-16822</guid>
-      <pubDate>Mon, 24 Aug 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £1,150.00 — Payment received on 14 August 2026 - £1,150.00</description>
-    </item>
-    <item>
-      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Barry Gardiner</title>
-      <link>https://members.parliament.uk/member/146/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-146-interest-16658</guid>
-      <pubDate>Fri, 31 Jul 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £1,000.00 — Payment received on 24 July 2026 - £1,000.00 (Various speaking events)</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Barry Gardiner</title>

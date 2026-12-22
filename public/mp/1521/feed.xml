@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/1521/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mrs Sharon Hodgson (Labour, Washington and Gateshead South): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Register of Interests (Visits outside the UK) — Mrs Sharon Hodgson</title>
+      <link>https://members.parliament.uk/member/1521/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-1521-interest-17837</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Iraq between 01 December 2026 and 07 December 2026 (To take part in a cross-party parliamentary delegation to the Kurdistan Region of Iraq and North and East Syria, including attending the Middle East Peace and Security (MEPS) Forum in Duhok and meeting senior political leaders, to discuss regional security, governance and the UK&apos;s relationship with the region.)</description>
     </item>
     <item>
       <title>Written Question (Department for Education): Students: Childcare</title>
@@ -162,6 +170,14 @@
       <description>Full Member of the UK Delegation to the Parliamentary Assembly of the Council of Europe (PACE). This is an unpaid role.</description>
     </item>
     <item>
+      <title>Register of Interests (Miscellaneous) — Mrs Sharon Hodgson</title>
+      <link>https://members.parliament.uk/member/1521/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-1521-interest-17760</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Full Member of the UK Delegation to the Parliamentary Assembly of the Council of Europe (PACE). This is an unpaid role.</description>
+    </item>
+    <item>
       <title>Written Question (Ministry of Defence): Reserve Forces</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49991</link>
       <guid isPermaLink="false">mpcheck-1521-wq-1968280</guid>
@@ -176,6 +192,14 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Defence: To ask the Secretary of State for Defence, when his Department plans to complete its evaluation of the Veterans’ Mobility Fund, and when it plans to make a decision on funding beyond the current grant period. — Official answer: I refer the hon. Member to the answer I gave on 25 November 2026 to Question 44213 to the hon. Member for Melksham and Devizes.https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44213</description>
+    </item>
+    <item>
+      <title>Register of Interests (Miscellaneous) — Mrs Sharon Hodgson</title>
+      <link>https://members.parliament.uk/member/1521/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-1521-interest-17749</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Director and Trustee of the British Group Inter-Parliamentary Union. This is an unpaid role.</description>
     </item>
     <item>
       <title>Register of Interests (Miscellaneous) — Mrs Sharon Hodgson</title>
@@ -232,14 +256,6 @@
       <pubDate>Thu, 31 Oct 2024 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Director and Trustee of the Commonwealth Parliamentary Association (UK Branch). This is an unpaid role.</description>
-    </item>
-    <item>
-      <title>Register of Interests (Family members employed) — Mrs Sharon Hodgson</title>
-      <link>https://members.parliament.uk/member/1521/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-1521-interest-2716</guid>
-      <pubDate>Sat, 30 Dec 2023 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Alan Hodgson employed (Office Manager)</description>
     </item>
   </channel>
 </rss>

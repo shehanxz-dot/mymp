@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4872/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for David Simmonds (Conservative, Ruislip, Northwood and Pinner): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -18,12 +18,12 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 275, Noes 2.</description>
     </item>
     <item>
-      <title>Commons Division: Opposition day: Defence spending (No Vote Recorded)</title>
+      <title>Commons Division: Opposition day: Defence spending (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2536</link>
       <guid isPermaLink="false">mpcheck-4872-vote-2536</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
-      <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 79, Noes 279.</description>
+      <description>Recorded position: Aye. House of Commons division result: Ayes 79, Noes 279.</description>
     </item>
     <item>
       <title>Commons Division: Civil Aviation (Consumer Protection and Regulatory Reform) Bill [HL]: Amendment 5 (Aye)</title>
@@ -98,6 +98,14 @@
       <description>To Home Office: To ask the Secretary of State for the Home Department, with reference to the answer of 20 January 2026 to Question 104902 on Public Order Act 1936, what feedback and representations her Department has received from police (a) forces and (b) representative — Official answer: The Government regularly engages with police forces and their representative bodies, on the issues raised by public order policing. The Home Secretary met senior police leaders in September to discuss their response to recent protest activity and the adeq...</description>
     </item>
     <item>
+      <title>Written Question (Home Office): Immigration: Commonwealth</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49566</link>
+      <guid isPermaLink="false">mpcheck-4872-wq-1967865</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Home Office: To ask the Secretary of State for the Home Department, pursuant to the answer of 23 October 2026 to Question 30514 on Candidates and Electoral Register: Commonwealth, when (a) asylum seekers and (b) refugees gain limited leave to remain, such that a Commo — Official answer: A refugee is granted leave to remain at the point that their asylum claim is granted under the Immigration Rules and they are issued with an e-Visa. In the context of Commonwealth citizens, this means that once they are granted refugee status, they become...</description>
+    </item>
+    <item>
       <title>Written Question (House of Commons Commission): Parliament: Visits</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49563</link>
       <guid isPermaLink="false">mpcheck-4872-wq-1967862</guid>
@@ -122,6 +130,14 @@
       <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what advice she has given to billing authorities on publicity on business rate refunds for transitional relief. — Official answer: Transitional relief is applied automatically by billing authorities to eligible ratepayers’ business rates bills. It is for local authorities to determine eligibility for reliefs, having regard to guidance issued by the Government. Decisions on how billin...</description>
     </item>
     <item>
+      <title>Written Question (Ministry of Housing, Communities and Local Government): Council Tax: Surcharges</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49547</link>
+      <guid isPermaLink="false">mpcheck-4872-wq-1967846</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, with reference to the HM Treasury&apos;s guidance entitled High Value Council Tax Surcharge, updated on 28 October 2026, what is the timetable for producing the new burdens assessment — Official answer: The government is committed to fully funding local authorities for implementation of the High Value Council Tax Surcharge, and will set out more detail about arrangements for new burdens funding at the provisional local government finance settlement.</description>
+    </item>
+    <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Council Housing: Waiting Lists</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49543</link>
       <guid isPermaLink="false">mpcheck-4872-wq-1967842</guid>
@@ -136,22 +152,6 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, pursuant to the Answer of 9 November 2026 to Question 39003, on Council tax: Valuation, which data fields are provided by the Land Registry to HMRC Valuation Office from the Nati — Official answer: HM Land Registry provides HM Revenue &amp; Customs with three datasets comprising its National Polygon Service: The National Polygon dataset, the Title Descriptor dataset and the Title Number and UPRN Look Up dataset. Details of the data fields included i...</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Housing: Sales</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/49211</link>
-      <guid isPermaLink="false">mpcheck-4872-wq-1967155</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what number of dwellings, and what proportion of residential transactions, were sold for (a) £1.8 million to £2.0 million and (b) £2.0 million to £2.2 million, in each month for — Official answer: HM Land Registry publishes Price Paid Data for property sales in England and Wales lodged with it for registration. That dataset, which can be found on gov.uk here, is updated monthly and includes the sale price, date of transfer and property.</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Empty Dwelling Management Orders</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/49206</link>
-      <guid isPermaLink="false">mpcheck-4872-wq-1967150</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, in what circumstances can the property owner of a dwelling subject to an Empty Dwelling Management Order apply to take back control of the property; and what ability does the own — Official answer: I refer the hon. Member to Schedule 7 of the Housing Act 2004. The Housing Act 2004 Explanatory Notes can be found here.</description>
     </item>
     <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Travellers: Caravan Sites</title>

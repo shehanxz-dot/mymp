@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4811/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Navendu Mishra (Labour, Stockport): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Register of Interests (Visits outside the UK) — Navendu Mishra</title>
+      <link>https://members.parliament.uk/member/4811/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4811-interest-17853</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to India between 05 December 2026 and 15 December 2026 (Building interparliamentary relations with Indian Members of the Lok Sabha and Rajya Sabha, ahead of reciprocal visit planned for January 2027. The visit was under a Memorandum of Understanding between CPAUK, the Foreign Commonwealth and Development Office (FCDO) and the GEDU. It was jointly funded by CPAUK and GEDU.)</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
@@ -208,14 +216,6 @@
       <pubDate>Mon, 25 Mar 2024 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>An unpaid member of the Global Advisory Council for Tech India Advocates</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Navendu Mishra</title>
-      <link>https://members.parliament.uk/member/4811/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4811-interest-1568</guid>
-      <pubDate>Thu, 09 Jan 2020 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>I am a member of the Unite North West Black Asian &amp; Ethnic Minorities Committee.</description>
     </item>
   </channel>
 </rss>

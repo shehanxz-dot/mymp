@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5327/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Vikki Slade (Liberal Democrat, Mid Dorset and North Poole): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -74,6 +74,14 @@
       <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what assessment he has made of the potential implications of the recommendations of the Milburn Review for his policies on the eligibility of carers of disabled young people to access Carer&apos;s Allowance. — Official answer: &quot;From a Welfare State to a Working State” report makes a strong case for change, and the Government agrees with its core principles, including the need for a new settlement for young people focused on opportunity, responsibility, support into work, a...</description>
     </item>
     <item>
+      <title>Written Question (Department for Energy Security and Net Zero): Energy: Meters</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52367</link>
+      <guid isPermaLink="false">mpcheck-5327-wq-1972112</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what steps her Department plans to take to ensure that households&apos; transition away from 2G- and 3G-supported smart meters happens smoothly. — Official answer: The Government is working closely with the Data Communications Company, mobile network operators and energy suppliers to ensure a smooth transition to 4G communications and continuity of smart meter services ahead of the 2G switch-off by the end of 2033. ...</description>
+    </item>
+    <item>
       <title>Written Question (Department for Work and Pensions): Disabled Facilities Grants: Young People</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52366</link>
       <guid isPermaLink="false">mpcheck-5327-wq-1972111</guid>
@@ -128,14 +136,6 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Energy Security and Net Zero): Energy: Meters</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51664</link>
-      <guid isPermaLink="false">mpcheck-5327-wq-1970914</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what estimate she has made of the cost of adaption to new smart meters following the phasing out of 2G and 3G supported smart meters; and upon whom this cost is expected to fall. — Official answer: The rollout of 4G communications hubs forms part of the planned upgrade and maintenance arrangements for the smart metering network in Great Britain. The cost of the communications hubs to support 4G communications remains similar to that for the 2G/3G de...</description>
     </item>
     <item>
       <title>Written Question (Home Office): Armed Forces: Commonwealth</title>

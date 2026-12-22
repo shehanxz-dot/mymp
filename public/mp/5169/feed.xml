@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5169/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Charlie Dewhirst (Conservative, Bridlington and The Wolds): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,36 +66,20 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
-      <title>Written Question (Wales Office): Wales Office: Working Hours</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53365</link>
-      <guid isPermaLink="false">mpcheck-5169-wq-1972296</guid>
+      <title>Written Question (Department for Energy Security and Net Zero): Department for Energy Security and Net Zero: Communication</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53040</link>
+      <guid isPermaLink="false">mpcheck-5169-wq-1972571</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Wales Office: To ask the Secretary of State for Wales, with reference to the answer of 11 March 2026, to Question 110793, on Ministry of Housing, Communities and Local Government: Flexible Working, how many and what proportion of full-time staff on full pay (1.0 FTE) i — Official answer: As of 16 December 2026, no staff in my Department have compressed hour working arrangements over a four-day week.</description>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, pursuant to the answer of 3 December 2026 to Question 46739 on Department for Energy Security and Net Zero: Communication, if she will list the transaction numbers and dates for the relevant — Official answer: Information on department spend above £25,000 is published online at https://www.gov.uk/government/collections/desnz-departmental-spending-over-25000 and filtering the third column of this data for “Advertising” and “Marketing and Media” would provide the...</description>
     </item>
     <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): Foreign, Commonwealth and Development Office: Social Media</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52528</link>
-      <guid isPermaLink="false">mpcheck-5169-wq-1971977</guid>
+      <title>Written Question (Department for Energy Security and Net Zero): Department for Energy Security and Net Zero: Remote Working</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52706</link>
+      <guid isPermaLink="false">mpcheck-5169-wq-1971751</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, pursuant to the Answer of 3 December 2026 to Question 46743 on FCDO: Social Media, how much his Department has spent on (a) social media influencers and (b) content creators — Official answer: The Foreign, Commonwealth and Development Office&apos;s communications team does not distinguish between social media influencers and creators. It runs a marketing campaign that pays youth ambassadors to share travel advice messaging on social media. The depar...</description>
-    </item>
-    <item>
-      <title>Written Question (Treasury): Revenue and Customs: Social Media</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52524</link>
-      <guid isPermaLink="false">mpcheck-5169-wq-1971973</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, pursuant to the answer of 30 November 2026, to Question 46196, on Revenue and Customs: Social Media, if his Department and HMRC holds a list of the names of the 44 social media influencers commissioned by Accenture — Official answer: HMRC works with Accenture Song, as its specialist agency for social media influencer activity. HMRC&apos;s contractual relationship is with the agency rather than individual creators. The agency identifies, contracts and manages influencers on HMRC&apos;s behalf, i...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Work and Pensions): Department for Work and Pensions: Social Media</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52523</link>
-      <guid isPermaLink="false">mpcheck-5169-wq-1971972</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, pursuant to the answer of 30 November 2026, to Question 43309, on DWP: Social Media, if he will name the 50 individual social media influencers and content creators who have been commissioned, including — Official answer: Influencers are selected based on their reach and alignment with the communications campaign. To protect commercial confidentiality and interests, information relating to specific individuals will not be released. All influencers and content creators are ...</description>
+      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, pursuant to the answer of 3 December 2026, to Question 46736, on DESNZ: Remote Working, whether her department holds office attendance data for staff in each of its regional offices. — Official answer: The department holds office attendance data for staff in the following regional offices for which it receives building pass swipe data; Belfast – Erskine HouseBirmingham – Victoria Square HouseBristol – 3 Glass WharfDarlington – Feethams HouseEdinburgh – ...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
@@ -122,52 +106,68 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Defence): Ministry of Defence: Marketing</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52207</link>
-      <guid isPermaLink="false">mpcheck-5169-wq-1971394</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Women and Equalities): Equality and Human Rights Commission: Facilities Agreements</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48412</link>
+      <guid isPermaLink="false">mpcheck-5169-wq-1966627</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Defence: To ask the Secretary of State for Defence, pursuant to the answer of 9 October 2026 to Question 24165 on Ministry of Defence: Marketing, how much has been spent by the core department on branded goods and merchandise in the last six months. — Official answer: The information is not held centrally and could be provided only at disproportionate cost.</description>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, pursuant to the answer of 14 September 2026 to Question 24008 on Equality and Human Rights Commission and Office for Equality and Opportunity: Facilities Agreements, if she will ask the Commission to provide t — Official answer: The Equality and Human Rights Commission (EHRC) is independent of government. Decisions regarding operational matters are for the EHRC. These questions have been passed to the EHRC who will be providing a written response to the hon. Member.</description>
     </item>
     <item>
-      <title>Written Question (Scotland Office): Scotland Office: Secondment</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52296</link>
-      <guid isPermaLink="false">mpcheck-5169-wq-1971283</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Women and Equalities): Equality and Human Rights Commission: Anti-Muslim Hostility</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48411</link>
+      <guid isPermaLink="false">mpcheck-5169-wq-1966626</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Scotland Office: To ask the Secretary of State for Scotland, which organisations have (a) had departmental Civil Servants seconded to them since July 2024 and (b) seconded staff to his Department. — Official answer: In the period since July 2024, there have been (a) no departmental civil servants seconded to organisations and (b) no staff from organisations seconded to the Scotland Office. It may be helpful to explain that the Scotland Office does not employ any staf...</description>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, with reference to the answer of 12 October 2026 to Question HL3258 on Anti-Muslim hostility, if she will ask the Equality and Human Rights Commission to provide the information requested. — Official answer: The Equality and Human Rights Commission (EHRC) is independent of government. Decisions regarding operational matters are for the EHRC. These questions have been passed to the EHRC who will be providing a written response to the hon. Member.</description>
     </item>
     <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Department for Business, Innovation, Science and Trade: BBC</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52294</link>
-      <guid isPermaLink="false">mpcheck-5169-wq-1971281</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Women and Equalities): Equality and Human Rights Commission: Unpaid Work</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48410</link>
+      <guid isPermaLink="false">mpcheck-5169-wq-1966625</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, pursuant to the answer of 17 November 2026 to Question 40873 on Government Statistical Services: Secondment, whether his Department has seconded any staff to BBC Verify since July — Official answer: There have been no secondments to BBC Verify from BIST, former DBT, DSIT, or DCMS.</description>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, pursuant to the answer of 14 September 2026 to Question 24034 on Equality and Human Rights Commission and Office for Equality and Opportunity: Unpaid Work, if she will ask the Commission to provide the informa — Official answer: The Equality and Human Rights Commission (EHRC) is independent of government. Decisions regarding operational matters are for the EHRC. These questions have been passed to the EHRC who will be providing a written response to the hon. Member.</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Department of Health and Social Care: Training</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51733</link>
-      <guid isPermaLink="false">mpcheck-5169-wq-1970790</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Women and Equalities): Equality and Human Rights Commission: Flint Global</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48409</link>
+      <guid isPermaLink="false">mpcheck-5169-wq-1966624</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, pursuant to the answer of 15 September 2026 to Question 23926 on Department of Health and Social Care: Senior Civil Servants, how many departmental Junior Civil Service away days have taken place i — Official answer: No events of the kind the Hon Member describes have been centrally organised by the Department in 2026. As stated in the previous answer to which his questions refer, details of any locally arranged events are not centrally held by the Department and coul...</description>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, pursuant to the answer of 10 September 2026 to Question 24075 on Equality and Human Rights Commission and Office for Equality and Opportunity: Flint Global, if she will ask the Commission to provide the inform — Official answer: The Equality and Human Rights Commission (EHRC) is independent of government. Decisions regarding operational matters are for the EHRC. These questions have been passed to the EHRC who will be providing a written response to the hon. Member.</description>
     </item>
     <item>
-      <title>Written Question (Ministry of Justice): Ministry of Justice: Training</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51730</link>
-      <guid isPermaLink="false">mpcheck-5169-wq-1970784</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Women and Equalities): Equality and Human Rights Commission: Equality</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48408</link>
+      <guid isPermaLink="false">mpcheck-5169-wq-1966623</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, pursuant to the answer of 14 September 2026 to Question 23915 on Ministry of Justice: Senior Civil Servants, how many departmental Junior Civil Service away days have taken place in 2026; in what venues; at what — Official answer: The information requested could only be obtained at disproportionate cost.</description>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, pursuant to the answer of 14 September 2026 to Question 24130 on Equality and Human Rights Commission and Office for Equality and Opportunity: Equality, if she will ask the Commission to provide the informatio — Official answer: The Equality and Human Rights Commission (EHRC) is independent of government. Decisions regarding operational matters are for the EHRC. These questions have been passed to the EHRC who will be providing a written response to the hon. Member.</description>
     </item>
     <item>
-      <title>Written Question (Department for Energy Security and Net Zero): Department for Energy Security and Net Zero: Training</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51739</link>
-      <guid isPermaLink="false">mpcheck-5169-wq-1970777</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Women and Equalities): Equality and Human Rights Commission: Social Media</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48406</link>
+      <guid isPermaLink="false">mpcheck-5169-wq-1966621</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, pursuant to the answer of 8 September 2026 to Question 23923 on Department for Energy Security and Net Zero: Senior Civil Servants, how many departmental Junior Civil Service away days have t — Official answer: The Department for Energy Security and Net Zero does not hold a central record of away days organised by individual teams, including their venues, costs or associated social and team-building activities.</description>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, pursuant to the answer of 14 September 2026 to Question 23931 on Equality and Human Rights Commission and Office for Equality and Opportunity: Social Media, if she will ask the Commission to provide the inform — Official answer: The Equality and Human Rights Commission (EHRC) is independent of government. Decisions regarding operational matters are for the EHRC. These questions have been passed to the EHRC who will be providing a written response to the hon. Member.</description>
+    </item>
+    <item>
+      <title>Written Question (Women and Equalities): Equality and Human Rights Commission: Industrial Disputes</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48405</link>
+      <guid isPermaLink="false">mpcheck-5169-wq-1966620</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, pursuant to the answer of 14 September 2026 to Question 24014 on Equality and Human Rights Commission and Office for Equality and Opportunity: Industrial Disputes, if she will ask the Commission to provide the — Official answer: The Equality and Human Rights Commission (EHRC) is independent of government. Decisions regarding operational matters are for the EHRC. These questions have been passed to the EHRC who will be providing a written response to the hon. Member.</description>
+    </item>
+    <item>
+      <title>Written Question (Women and Equalities): Office for Equality and Opportunity: Industrial Disputes</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/46307</link>
+      <guid isPermaLink="false">mpcheck-5169-wq-1963376</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Women and Equalities: To ask the Minister for Women and Equalities, pursuant to the answer of 14 September 2026 to Question 24014 on Equality and Human Rights Commission and Office for Equality and Opportunity: Industrial Disputes, whether her Department holds that information — Official answer: The Office for Equality and Opportunity does not centrally hold information/data on Industrial Disputes.The EHRC is an independent arm’s length body that is operationally independent of the Government.</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Charlie Dewhirst</title>

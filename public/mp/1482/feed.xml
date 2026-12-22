@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/1482/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Graham Stuart (Conservative, Beverley and Holderness): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -96,6 +96,14 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Home Office: To ask the Secretary of State for the Home Department, what assessment her Department has made of the practical barriers police forces face in tackling illegal e-scooter use, including the cost of recovery, storage and safe disposal; and what support is a — Official answer: The Government recognises the challenges police forces face in tackling illegal e-scooter use. We have strengthened police powers through the Crime and Policing Act 2026, removing the requirement to issue a warning before seizing vehicles used anti-social...</description>
+    </item>
+    <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Graham Stuart</title>
+      <link>https://members.parliament.uk/member/1482/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-1482-interest-17807</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £2,500.00 — J Marr Limited - £2,500.00</description>
     </item>
     <item>
       <title>Written Question (Department for Digital, Culture, Media and Sport): Television Licences</title>
@@ -248,14 +256,6 @@
       <pubDate>Tue, 31 Mar 2026 00:00:00 +0000</pubDate>
       <category>IPSA Expenses</category>
       <description>IPSA 2025-26 release for Graham Stuart (Beverley and Holderness): Discretionary office, accommodation &amp; travel: £72,546.77 (Above interquartile range (100–250 Miles peer group)); Separated staffing payroll: £260,558.52; Demand-led costs: £0.00 (120 published claim lines).</description>
-    </item>
-    <item>
-      <title>Register of Interests (Visits outside the UK) — Graham Stuart</title>
-      <link>https://members.parliament.uk/member/1482/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-1482-interest-14725</guid>
-      <pubDate>Wed, 11 Mar 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>International visit to Ukraine between 19 February 2026 and 25 February 2026 (To attend the 4th anniversary ceremony of the war with Russia)</description>
     </item>
   </channel>
 </rss>

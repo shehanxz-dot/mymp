@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5339/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Danny Beales (Labour, Uxbridge and South Ruislip): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -114,7 +114,7 @@
       <description>Recorded position: No. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Department for Digital, Culture, Media and Sport): Department for Digital, Culture, Media and Sport</title>
+      <title>Written Question (Department for Digital, Culture, Media and Sport): Places of Worship Renewal Fund</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/902636</link>
       <guid isPermaLink="false">mpcheck-5339-wq-1973407</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
@@ -163,11 +163,11 @@
     </item>
     <item>
       <title>Written Question (Department for Education): Special Educational Needs: Reform</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45716</link>
-      <guid isPermaLink="false">mpcheck-5339-wq-1962844</guid>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45714</link>
+      <guid isPermaLink="false">mpcheck-5339-wq-1962842</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what steps her Department is taking to monitor local authority compliance with statutory timelines for Education, Health and Care (EHC) plans under the SEND reform framework. — Official answer: The department publishes annual SEN2 data on education, health and care (EHC) plans and assessments and regularly monitors local authority-level data on meeting statutory special educational needs and disabilities (SEND) timescales.The department also ass...</description>
+      <description>To Department for Education: To ask the Secretary of State for Education, what assessment her Department has made of the progress of local authorities in implementing Special Educational Needs and Disabilities (SEND) reforms. — Official answer: This government’s programme of special educational needs and disabilities (SEND) reform is intended to deliver a more inclusive system that works better for children and families. In March of this year, all local area partnerships were asked to set out pl...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Danny Beales</title>

@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/163/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Sir Stephen Timms (Labour, East Ham): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -96,30 +96,6 @@
       <pubDate>Tue, 31 Mar 2026 00:00:00 +0000</pubDate>
       <category>IPSA Expenses</category>
       <description>IPSA 2025-26 release for Sir Stephen Timms (East Ham): Discretionary office, accommodation &amp; travel: £23,928.26 (Within interquartile range (London peer group)); Separated staffing payroll: £252,346.32; Demand-led costs: £0.00 (55 published claim lines).</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Sir Stephen Timms</title>
-      <link>https://members.parliament.uk/member/163/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-163-interest-2121</guid>
-      <pubDate>Thu, 10 May 2018 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Trustee, Parliamentary Christian Trust.</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Sir Stephen Timms</title>
-      <link>https://members.parliament.uk/member/163/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-163-interest-2120</guid>
-      <pubDate>Thu, 10 May 2018 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Chair of Trustees, Traidcraft Foundation.</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Sir Stephen Timms</title>
-      <link>https://members.parliament.uk/member/163/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-163-interest-2119</guid>
-      <pubDate>Thu, 10 May 2018 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Trustee, East Thirteen Christian Trust.</description>
     </item>
   </channel>
 </rss>

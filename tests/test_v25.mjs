@@ -1488,3 +1488,72 @@ test("intake2024 advanced filter filters MPs, updates badge, and resets cleanly"
   assert.ok(getEl("mpGrid").innerHTML.includes(`data-member-id="${mpIntake.member_id}"`));
   assert.ok(getEl("mpGrid").innerHTML.includes(`data-member-id="${mpIncumbent.member_id}"`));
 });
+
+test("buildDirectoryCountHtml formats unfiltered, filtered, and zero-match counts with info-tip button", () => {
+  const unfiltered = tpl.buildDirectoryCountHtml(1, 9, 650, 650, 633);
+  assert.ok(unfiltered.includes("Showing 1–9 of 650 sitting MPs · 633 included in peer comparisons"));
+  assert.ok(unfiltered.includes('class="info-tip-btn"'));
+  assert.ok(unfiltered.includes('aria-label="Explain Peer comparison eligibility"'));
+
+  const filtered = tpl.buildDirectoryCountHtml(1, 9, 42, 650, 633);
+  assert.ok(filtered.includes("Showing 1–9 of 42 matching MPs (650 sitting · 633 in peer comparisons"));
+  assert.ok(filtered.includes('class="info-tip-btn"'));
+
+  const zero = tpl.buildDirectoryCountHtml(0, 0, 0, 650, 633);
+  assert.ok(zero.includes("Showing 0 of 650 sitting MPs · 633 included in peer comparisons"));
+  assert.ok(zero.includes('class="info-tip-btn"'));
+
+  const synthetic = tpl.buildDirectoryCountHtml(1, 2, 2, 2, 1);
+  assert.ok(synthetic.includes("Showing 1–2 of 2 sitting MPs · 1 included in peer comparisons"));
+  assert.ok(!synthetic.includes("650"));
+  assert.ok(!synthetic.includes("633"));
+});
+
+test("renderPercentileBarHtml shows helper note only on comparable MPs when showHelperNote=true", () => {
+  const comparableMp = {
+    member_id: 4597,
+    name: "Comparable Test",
+    party: "Conservative",
+    constituency: "Seat A",
+    comparison: {
+      comparison_category: "Within interquartile range",
+      percentile_rank: 52,
+      assigned_band_label: "London",
+      peer_group_stats: { min_gbp: 10000, median_gbp: 20000, max_gbp: 30000 },
+    },
+    edge_cases: {},
+  };
+  const excludedMp = {
+    member_id: 467,
+    name: "Speaker Test",
+    party: "Speaker",
+    constituency: "Seat B",
+    comparison: { comparison_category: "Not enough data to compare" },
+    edge_cases: { is_speaker_or_deputy: true },
+  };
+  const unstableMp = {
+    member_id: 999,
+    name: "Unstable Test",
+    party: "Labour",
+    constituency: "Seat C",
+    comparison: {
+      comparison_category: "Within interquartile range",
+      percentile_rank: 50,
+      comparison_stability: "Unstable",
+    },
+    edge_cases: {},
+  };
+
+  const withNote = tpl.renderPercentileBarHtml(comparableMp, true, true);
+  assert.ok(withNote.includes("pct-helper-note"));
+  assert.ok(withNote.includes("do not by themselves indicate wrongdoing"));
+
+  const withoutNote = tpl.renderPercentileBarHtml(comparableMp, true);
+  assert.ok(!withoutNote.includes("pct-helper-note"));
+
+  assert.ok(!tpl.renderPercentileBarHtml(excludedMp, false, true).includes("pct-helper-note"));
+  assert.ok(!tpl.renderPercentileBarHtml(unstableMp, false, true).includes("pct-helper-note"));
+
+  const cardHtml = tpl.renderMpCardHtml(comparableMp);
+  assert.ok(!cardHtml.includes("pct-helper-note"));
+});

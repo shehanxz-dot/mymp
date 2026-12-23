@@ -77,7 +77,9 @@ def _render_via_node(
         "const visible = input.mps.slice(0, input.pageSize);\n"
         "const mpGridHtml = visible.map((mp) => tpl.renderMpCardHtml(mp)).join('');\n"
         "const totalCount = input.mps.length;\n"
+        "const comparableCount = input.mps.filter((m) => (m.comparison && m.comparison.comparison_category) !== 'Not enough data to compare').length;\n"
         "const dirCountText = `Showing 1–${visible.length} of ${tpl.formatInt(totalCount)} matching MPs (${tpl.formatInt(totalCount)} total)`;\n"
+        "const dirCountHtml = tpl.buildDirectoryCountHtml(1, visible.length, totalCount, totalCount, comparableCount);\n"
         "const footerSyncText = `Data Updated: ${lastSyncStr} UTC`;\n"
         "process.stdout.write(JSON.stringify({\n"
         "  bannerText,\n"
@@ -88,8 +90,10 @@ def _render_via_node(
         "  leadersHtml,\n"
         "  mpGridHtml,\n"
         "  dirCountText,\n"
+        "  dirCountHtml,\n"
         "  footerSyncText,\n"
         "  totalCount,\n"
+        "  comparableCount,\n"
         "}));\n"
     )
 
@@ -375,7 +379,7 @@ def build_methodology_html(
         <li><strong>ONS &amp; Boundary Commissions:</strong> Post-July 2024 parliamentary constituency codes, registered electorates, and land area measurements.</li>
       </ul>
       <p>
-        <strong>Update schedule &amp; verification:</strong> Upstream UK Parliament and IPSA release markers are checked automatically every day at <strong>04:00 UTC</strong>; a full refresh and deploy runs whenever official data changes (with weekly contact checks on Mondays). Before any update is published, automated checks verify all {mp_count:,} Member IDs, reconcile summed IPSA claim lines to within &pound;0.01 against official annual totals, validate a {pilot_count}-MP stratified pilot sample, and run unit tests.
+        <strong>Update schedule &amp; verification:</strong> Upstream UK Parliament and IPSA release markers are checked automatically every day at <strong>04:00 UTC</strong>; a full refresh and deploy runs whenever official data changes (with weekly contact checks on Mondays). Before any update is published, automated checks verify all {mp_count:,} Member IDs, reconcile each MP&#39;s headline totals to within &pound;0.01 against their summed <code>individualBusinessCosts</code> IPSA claim rows, log category-level reconciliation against IPSA&#39;s separate annual <code>totalSpend</code> release, validate a {pilot_count}-MP stratified pilot sample, and run unit tests.
       </p>
       <p>
         <strong>Privacy &amp; third-party requests:</strong> MPCheckUK uses <strong>no cookies, no analytics, no ads, and no trackers</strong> (including no Cloudflare Web Analytics beacon). MP portrait photos load directly from UK Parliament's servers (<code>members-api.parliament.uk</code>) and typography loads from Google Fonts (<code>fonts.googleapis.com</code>).
@@ -402,7 +406,7 @@ def build_methodology_html(
         </table>
       </div>
       <p class="kpi-sub" style="margin-top: 0.65rem;">
-        <strong>Note:</strong> <em>MPs in Release</em> counts every Member ID in IPSA&#39;s annual <code>totalSpend</code> file (including former, outgoing, and newly elected MPs across election cycles, which is why counts exceed {mp_count:,}). The <em>Diff</em> columns equal summed individual IPSA claim CSV rows minus IPSA&#39;s published <code>totalSpend</code> category totals across that full release; positive or negative variances reflect publication timing, adjustments, or rounding between the two official IPSA files.
+        <strong>Note:</strong> <em>MPs in Release</em> counts every Member ID in IPSA&#39;s annual <code>totalSpend</code> file (including former, outgoing, and newly elected MPs across election cycles, which is why counts exceed {mp_count:,}). While each MP&#39;s profile totals reconcile to within &pound;0.01 against their own summed <code>individualBusinessCosts</code> CSV claim rows, the <em>Diff</em> columns above compare full-release summed claim CSVs against IPSA&#39;s separate <code>totalSpend</code> category totals; positive or negative variances reflect category-mapping differences (such as uncapped or demand-led lines grouped differently between files), publication timing, credit/repayment adjustments, or rounding.
       </p>
     </section>
 
@@ -1313,7 +1317,7 @@ def prerender_static_pages(
     index_html = _replace_marker_block(index_html, "BANNER", _esc(rendered["bannerText"]))
     index_html = _replace_marker_block(index_html, "MP_COUNT", str(mp_count))
     index_html = _replace_marker_block(index_html, "LEADERS", rendered["leadersHtml"])
-    index_html = _replace_marker_block(index_html, "DIRCOUNT", _esc(rendered["dirCountText"]))
+    index_html = _replace_marker_block(index_html, "DIRCOUNT", rendered["dirCountHtml"])
     index_html = _replace_marker_block(index_html, "MPGRID", rendered["mpGridHtml"])
     index_html = _replace_marker_block(index_html, "FOOTER_SYNC", _esc(rendered["footerSyncText"]))
     index_html = index_html.replace(

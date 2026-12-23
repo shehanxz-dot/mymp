@@ -500,7 +500,7 @@
         </details>
 
         <div class="filter-footer">
-          <div id="directoryCount"><!-- PRERENDER:DIRCOUNT -->Showing 1–9 of 650 matching MPs (650 total)<!-- /PRERENDER:DIRCOUNT --></div>
+          <div id="directoryCount"><!-- PRERENDER:DIRCOUNT -->Showing 1–9 of 650 sitting MPs · 633 included in peer comparisons <button type="button" class="info-tip-btn" aria-label="Explain Peer comparison eligibility" data-tip="Peer comparisons include full-year sitting MPs with complete 2025-26 data. The Commons Speaker, Deputy Speakers, non-sitting MPs (Sinn Féin), and part-year or recent by-election MPs are excluded so peer averages stay fair.">?</button><!-- /PRERENDER:DIRCOUNT --></div>
           <button type="button" id="resetFiltersBtn" class="btn-secondary">Reset filters</button>
         </div>
       </section>
@@ -535,6 +535,7 @@
           <span class="pct-iqr-zone" aria-hidden="true"></span>
           <span class="pct-marker-dot" style="left: 67.0%;" aria-hidden="true"></span>
         </div>
+        
         
       </div>
     
@@ -589,6 +590,7 @@
           <span class="pct-marker-dot" style="left: 92.0%;" aria-hidden="true"></span>
         </div>
         
+        
       </div>
     
 
@@ -641,6 +643,7 @@
           <span class="pct-iqr-zone" aria-hidden="true"></span>
           <span class="pct-marker-dot" style="left: 64.1%;" aria-hidden="true"></span>
         </div>
+        
         
       </div>
     
@@ -695,6 +698,7 @@
           <span class="pct-marker-dot" style="left: 50.4%;" aria-hidden="true"></span>
         </div>
         
+        
       </div>
     
 
@@ -748,6 +752,7 @@
           <span class="pct-marker-dot" style="left: 81.4%;" aria-hidden="true"></span>
         </div>
         
+        
       </div>
     
 
@@ -800,6 +805,7 @@
           <span class="pct-iqr-zone" aria-hidden="true"></span>
           <span class="pct-marker-dot" style="left: 26.7%;" aria-hidden="true"></span>
         </div>
+        
         
       </div>
     
@@ -904,6 +910,7 @@
           <span class="pct-marker-dot" style="left: 82.0%;" aria-hidden="true"></span>
         </div>
         
+        
       </div>
     
 
@@ -956,6 +963,7 @@
           <span class="pct-iqr-zone" aria-hidden="true"></span>
           <span class="pct-marker-dot" style="left: 66.6%;" aria-hidden="true"></span>
         </div>
+        
         
       </div>
     
@@ -1289,7 +1297,7 @@
               <li><strong>v2.3 Official Contact Ingestion &amp; Hygiene:</strong> Fetches <code>https://members-api.parliament.uk/api/Members/{id}/Contact</code> strictly by numeric Parliament Member ID; prepends <code>https://</code> when public website/social URLs omit a protocol; maps <code>Twitter</code> / <code>X (formerly Twitter)</code> contact types to <code>X (Twitter)</code>; and enriches Cloudflare Worker <code>Person</code> JSON-LD with cleaned <code>email</code>, <code>telephone</code>, and <code>url</code> properties when published.</li>
               <li><strong>v2.2–v2.7.1 Pre-Rendered Static Architecture &amp; Structured Data:</strong> Build-time static pre-rendering generates full HTML for <code>/</code>, <code>/methodology.html</code>, <code>/directory/</code> (A–Z, party, and distance-band hubs), and all sitting <code>/mp/{id}</code> profiles with canonical tags, Open Graph metadata (1200&times;630 PNGs), and <code>Person</code> / <code>BreadcrumbList</code> JSON-LD, alongside homepage <code>WebSite</code> + <code>FAQPage</code> JSON-LD, <code>/sitemap.xml</code>, <code>/llms.txt</code>, and <code>/.well-known/ard.json</code> (ARD v0.91).</li>
               <li><strong>v2.1 Parliamentary Activity Joins:</strong> Joined strictly on numeric Member ID across <code>commonsvotes-api.parliament.uk</code> (eligible division windows bounded by continuous Commons service start), <code>questions-statements-api.parliament.uk</code> (with HTML-sanitised ministerial answer text), and <code>committees-api.parliament.uk</code>.</li>
-              <li><strong>v2.0 IPSA Reconciliation &amp; Sensitivity Checks:</strong> Multi-year IPSA claim rows reconciled to &le; &pound;0.01 against annual <code>totalSpend</code> CSV releases; distance-band sensitivity re-tested at 20 / 85 / 220 miles to flag boundary-unstable constituencies; £0.00 drawn salary verified for abstentionist Sinn F&eacute;in MPs; and <code>www.parliament.uk</code> HTML HTTP 403 scraping blocks documented with official rectifications sourced via <code>interests-api.parliament.uk</code>.</li>
+              <li><strong>v2.0 IPSA Reconciliation &amp; Sensitivity Checks:</strong> Per-MP multi-year totals reconciled to &le; &pound;0.01 against summed <code>individualBusinessCosts</code> claim CSV rows, with release-wide category variances logged separately against IPSA&#39;s annual <code>totalSpend</code> CSVs; distance-band sensitivity re-tested at 20 / 85 / 220 miles to flag boundary-unstable constituencies; £0.00 drawn salary verified for abstentionist Sinn F&eacute;in MPs; and <code>www.parliament.uk</code> HTML HTTP 403 scraping blocks documented with official rectifications sourced via <code>interests-api.parliament.uk</code>.</li>
               <li><strong>Zero-Tracking Static Architecture &amp; Daily CI:</strong> Zero cookies, analytics beacons, or third-party tracking scripts; a scheduled automated workflow checks upstream UK Parliament and IPSA release markers daily at 04:00 UTC (with weekly Monday contact checks) and only rebuilds, runs tests, deploys static assets, and commits refreshed JSON snapshots when data changes.</li>
             </ul>
           </div>

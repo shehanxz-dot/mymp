@@ -625,6 +625,58 @@ class PrerenderMethodologyAndSitemapV25Tests(unittest.TestCase):
         self.assertIsNotNone(mp_grid_m)
         self.assertEqual(len(re.findall(r'class="mp-card"', mp_grid_m.group(1))), 9)
         self.assertEqual(len(re.findall(r'<a href="/mp/\d+" class="card-profile-link"', mp_grid_m.group(1))), 9)
+        self.assertNotIn("pct-helper-note", mp_grid_m.group(1))
+
+        mps_list = json.loads((self.public_dir / "data" / "mps.json").read_text(encoding="utf-8"))["mps"]
+        expected_total = len(mps_list)
+        expected_comparable = sum(
+            1
+            for m in mps_list
+            if (m.get("comparison") or {}).get("comparison_category") != "Not enough data to compare"
+        )
+        dir_count_m = re.search(r'<div id="directoryCount"[^>]*>(.*?)</div>', self.index_html, re.S)
+        self.assertIsNotNone(dir_count_m)
+        self.assertIn(
+            f"{expected_total:,} sitting MPs · {expected_comparable:,} included in peer comparisons",
+            dir_count_m.group(1),
+        )
+        self.assertIn('class="info-tip-btn"', dir_count_m.group(1))
+        self.assertIn('aria-label="Explain Peer comparison eligibility"', dir_count_m.group(1))
+
+        from pipeline.prerender import _render_via_node
+
+        syn_rendered = _render_via_node(
+            {
+                "metadata": {"generated_at": "2026-12-08T10:20:24Z", "financial_years": ["2025-26"], "mp_count": 2},
+                "mps": [
+                    {
+                        "member_id": 1001,
+                        "name": "Comparable MP",
+                        "party": "Labour",
+                        "constituency": "Seat A",
+                        "expenses": {"primary_year": "2025-26", "primary_year_summary": {"in_office": True, "discretionary_gbp": 1000.0, "staffing_gbp": 2000.0}},
+                        "interests": {"total_declared_gbp": 0.0},
+                        "comparison": {"comparison_category": "Within interquartile range", "percentile_rank": 50.0, "assigned_band_label": "London"},
+                        "edge_cases": {},
+                    },
+                    {
+                        "member_id": 1002,
+                        "name": "Excluded MP",
+                        "party": "Speaker",
+                        "constituency": "Seat B",
+                        "expenses": {"primary_year": "2025-26", "primary_year_summary": {"in_office": True, "discretionary_gbp": 1000.0, "staffing_gbp": 2000.0}},
+                        "interests": {"total_declared_gbp": 0.0},
+                        "comparison": {"comparison_category": "Not enough data to compare"},
+                        "edge_cases": {"is_speaker_or_deputy": True},
+                    },
+                ],
+            },
+            None,
+            templates_js_path=self.public_dir / "templates.js",
+        )
+        self.assertIn("2 sitting MPs · 1 included in peer comparisons", syn_rendered["dirCountHtml"])
+        self.assertNotIn("650", syn_rendered["dirCountHtml"])
+        self.assertNotIn("633", syn_rendered["dirCountHtml"])
 
     def test_missing_or_unparseable_metadata_fails_build(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
@@ -759,6 +811,14 @@ class PrerenderMethodologyAndSitemapV25Tests(unittest.TestCase):
 
         mp_4597_html = (self.public_dir / "mp" / "4597" / "index.html").read_text(encoding="utf-8")
         self.assertIn("Net paid after recorded repayments &amp; amendments in IPSA CSVs", mp_4597_html)
+        self.assertIn("pct-helper-note", mp_4597_html)
+        self.assertIn(
+            "Compares discretionary office, accommodation, and travel claims against MPs at a similar distance from Westminster",
+            mp_4597_html,
+        )
+        for excluded_id in ("1427", "467"):
+            ex_html = (self.public_dir / "mp" / excluded_id / "index.html").read_text(encoding="utf-8")
+            self.assertNotIn("pct-helper-note", ex_html)
 
     def test_v210_yoy_baseline_and_setup_spend_context(self) -> None:
         mps = json.loads((self.public_dir / "data" / "mps.json").read_text(encoding="utf-8"))["mps"]
@@ -834,6 +894,12 @@ class PrerenderMethodologyAndSitemapV25Tests(unittest.TestCase):
             re.S,
         )
         self.assertIsNotNone(tbl_m)
+        self.assertNotIn("within &pound;0.01 against official annual totals", self.methodology_html)
+        self.assertNotIn("against annual <code>totalSpend</code> CSV releases", self.index_html)
+        self.assertIn("individualBusinessCosts", self.methodology_html)
+        self.assertIn("category-mapping differences", self.methodology_html)
+        self.assertIn("individualBusinessCosts", self.index_html)
+        self.assertIn("totalSpend", self.index_html)
         tbody = tbl_m.group(1)
         self.assertNotIn("&pound;-", tbody)
 

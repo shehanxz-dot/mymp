@@ -168,6 +168,7 @@
     demandLed: "Constituency caseworker payroll, staff travel, security, disability adjustments, dependant travel, and winding-up costs—always shown separately and excluded from peer comparisons.",
     distanceBand: "Groups MPs by how far their constituency sits from Westminster so travel and accommodation allowances are compared fairly among peers with similar geographic needs.",
     constituencyContext: "Large geographic land areas or high registered electorates can increase constituency travel and casework demand among MPs within the same Westminster distance band.",
+    peerEligibility: "Peer comparisons include full-year sitting MPs with complete 2025-26 data. The Commons Speaker, Deputy Speakers, non-sitting MPs (Sinn Féin), and part-year or recent by-election MPs are excluded so peer averages stay fair.",
   };
 
   function infoTipBtnHtml(label, tipKey) {
@@ -492,78 +493,8 @@
   }
 
   /* Reusable Accessible Peer Percentile Visual Spectrum Bar */
-  function renderPercentileBarHtml(mp, compact = false) {
-    const comp = mp.comparison || {};
-    const cat = comp.comparison_category || "Not enough data to compare";
-    const pct = comp.percentile_rank;
-    const bandLabel = comp.assigned_band_label;
-    const isUnstable = comp.comparison_stability === "Unstable";
-    const stats = comp.peer_group_stats;
-
-    if (cat === "Not enough data to compare" || pct === null || pct === undefined) {
-      const reason = comp.note || "Not enough full-year peer data to compare";
-      const badgeLabel = reason.startsWith("Not enough data to compare") ? reason : "Not enough data to compare";
-      const trackAria = `Peer percentile unavailable: ${reason}`;
-      return `
-        <div class="pct-bar-wrap">
-          <div class="pct-bar-header">
-            <span class="peer-badge">${escapeHtml(badgeLabel)}</span>
-            <span class="kpi-sub" style="margin-top: 0;">Percentile: N/A</span>
-          </div>
-          <div class="pct-spectrum-track is-dashed" role="img" aria-label="${escapeHtml(trackAria)}" title="${escapeHtml(trackAria)}"></div>
-          ${
-            !reason.startsWith("Not enough data to compare") && !compact &&
-            !(mp.edge_cases?.is_speaker_or_deputy || mp.edge_cases?.is_non_sitting)
-              ? `<div class="kpi-sub">${escapeHtml(reason)}</div>`
-              : ""
-          }
-        </div>
-      `;
-    }
-
-    if (isUnstable) {
-      const unstableAria = "Peer percentile marker withheld: unstable across Westminster distance band definitions";
-      return `
-        <div class="pct-bar-wrap">
-          <div class="pct-bar-header">
-            <span class="peer-badge">${escapeHtml(cat)}</span>
-            <span class="kpi-sub" style="margin-top: 0;">Band unstable</span>
-          </div>
-          <div class="pct-spectrum-track is-dashed" role="img" aria-label="${escapeHtml(unstableAria)}" title="${escapeHtml(unstableAria)}"></div>
-          ${
-            compact
-              ? ""
-              : `<div class="kpi-sub" style="margin-top: 0.3rem;"><strong>Unstable across band definitions:</strong> comparison category changed under sensitivity distance bands; band label and marker withheld.</div>`
-          }
-        </div>
-      `;
-    }
-
-    const clamped = Math.max(0, Math.min(100, Number(pct)));
-    const pctOrd = formatOrdinal(pct);
-    const peerGroupLabel = bandLabel
-      ? `${bandLabel} Westminster distance peer group`
-      : "Westminster distance peer group";
-    const trackAria = `${pctOrd} percentile within ${peerGroupLabel} (${cat}; shaded zone marks 25th–75th percentile peer IQR)`;
-    const trackTitle = `${pctOrd} percentile within ${peerGroupLabel} — shaded zone marks 25th–75th percentile peer IQR`;
-
-    return `
-      <div class="pct-bar-wrap">
-        <div class="pct-bar-header">
-          <span class="peer-badge ${(cat === "Above interquartile range" || cat === "Well above interquartile range") ? "is-strong" : ""}">${escapeHtml(cat)}</span>
-          <strong style="font-family: var(--font-mono); font-size: 0.84rem;">${escapeHtml(pctOrd)} percentile</strong>
-        </div>
-        <div class="pct-spectrum-track" role="img" aria-label="${escapeHtml(trackAria)}" title="${escapeHtml(trackTitle)}">
-          <span class="pct-iqr-zone" aria-hidden="true"></span>
-          <span class="pct-marker-dot" style="left: ${clamped.toFixed(1)}%;" aria-hidden="true"></span>
-        </div>
-        ${
-          compact
-            ? ""
-            : `<div class="pct-scale-ticks"><span>0th (Min ${formatGBP(stats?.min_gbp)})</span><span>50th (Median ${formatGBP(stats?.median_gbp)})</span><span>100th (Max ${formatGBP(stats?.max_gbp)})</span></div>`
-        }
-      </div>
-    `;
+  function renderPercentileBarHtml(mp, compact = false, showHelperNote = false) {
+    return T.renderPercentileBarHtml(mp, compact, showHelperNote);
   }
 
   function getRoleBadges(mp) {
@@ -929,7 +860,7 @@
         <span class="summary-metric-value">${formatInt(counts["Above interquartile range"])} / ${formatInt(counts["Well above interquartile range"])}</span>
       </div>
       <div class="summary-metric" title="${formatInt(notCompCount)} MPs excluded (by-elections, Speaker/Deputy, non-sitting) and ${formatInt(unstableCount)} MPs sitting right on a distance-band boundary">
-        <span class="summary-metric-label">Excluded / Unstable Band:</span>
+        <span class="summary-metric-label">Excluded / Unstable Band${infoTipBtnHtml("Excluded and boundary-unstable MPs", "peerEligibility")}:</span>
         <span class="summary-metric-value">${formatInt(notCompCount)} / ${formatInt(unstableCount)}</span>
       </div>
       <button type="button" id="exportCsvBtn" class="btn-secondary csv-export-btn" aria-label="Export ${formatInt(filtered.length)} filtered MPs to CSV">Export CSV (${formatInt(filtered.length)})</button>
@@ -995,8 +926,13 @@
     const startIdx = (state.currentPage - 1) * PAGE_SIZE;
     const visible = filtered.slice(startIdx, startIdx + PAGE_SIZE);
 
+    const totalMps = state.dataset.mps.length;
+    const comparableCount = state.dataset.mps.filter(
+      (m) => (m.comparison?.comparison_category || "Not enough data to compare") !== "Not enough data to compare"
+    ).length;
+
     if (filtered.length === 0) {
-      els.directoryCount.textContent = `Showing 0 of ${formatInt(state.dataset.mps.length)} MPs`;
+      els.directoryCount.innerHTML = T.buildDirectoryCountHtml(0, 0, 0, totalMps, comparableCount);
       els.mpGrid.innerHTML = "";
       els.paginationBar.hidden = true;
       els.directoryEmpty.hidden = false;
@@ -1005,9 +941,9 @@
 
     const rangeStart = startIdx + 1;
     const rangeEnd = startIdx + visible.length;
-    const countText = `Showing ${formatInt(rangeStart)}–${formatInt(rangeEnd)} of ${formatInt(filtered.length)} matching MPs (${formatInt(state.dataset.mps.length)} total)`;
-    if (els.directoryCount.textContent.trim() !== countText) {
-      els.directoryCount.textContent = countText;
+    const countHtml = T.buildDirectoryCountHtml(rangeStart, rangeEnd, filtered.length, totalMps, comparableCount);
+    if ((els.directoryCount.innerHTML || "").trim() !== countHtml.trim()) {
+      els.directoryCount.innerHTML = countHtml;
     }
 
     els.directoryEmpty.hidden = true;
@@ -2022,7 +1958,7 @@
           </table>
         </div>
         <p class="kpi-sub" style="margin-top: 0.55rem;">
-          <strong>Note:</strong> <em>MPs in Release</em> counts every Member ID in IPSA&#39;s annual <code>totalSpend</code> file (including former, outgoing, and newly elected MPs across election cycles, which is why counts exceed the sitting MP total). The <em>Diff</em> columns equal summed individual IPSA claim CSV rows minus IPSA&#39;s published <code>totalSpend</code> category totals across that full release; positive or negative variances reflect publication timing, adjustments, or rounding between the two official IPSA files.
+          <strong>Note:</strong> <em>MPs in Release</em> counts every Member ID in IPSA&#39;s annual <code>totalSpend</code> file (including former, outgoing, and newly elected MPs across election cycles, which is why counts exceed the sitting MP total). While each MP&#39;s profile totals reconcile to within &pound;0.01 against their own summed <code>individualBusinessCosts</code> CSV claim rows, the <em>Diff</em> columns above compare full-release summed claim CSVs against IPSA&#39;s separate <code>totalSpend</code> category totals; positive or negative variances reflect category-mapping differences (such as uncapped or demand-led lines grouped differently between files), publication timing, credit/repayment adjustments, or rounding.
         </p>
 
         <h3 style="margin-top: 1.25rem;">4. Distribution by Parliamentary Role (Role &amp; Seniority Check)</h3>

@@ -126,11 +126,23 @@
     demandLed: "Constituency caseworker payroll, staff travel, security, disability adjustments, dependant travel, and winding-up costs—always shown separately and excluded from peer comparisons.",
     distanceBand: "Groups MPs by how far their constituency sits from Westminster so travel and accommodation allowances are compared fairly among peers with similar geographic needs.",
     constituencyContext: "Large geographic land areas or high registered electorates can increase constituency travel and casework demand among MPs within the same Westminster distance band.",
+    peerEligibility: "Peer comparisons include full-year sitting MPs with complete 2025-26 data. The Commons Speaker, Deputy Speakers, non-sitting MPs (Sinn Féin), and part-year or recent by-election MPs are excluded so peer averages stay fair.",
   };
 
   function infoTipBtnHtml(label, tipKey) {
     const tip = INFO_TIPS[tipKey] || "";
     return `<button type="button" class="info-tip-btn" aria-label="Explain ${escapeHtml(label)}" data-tip="${escapeHtml(tip)}">?</button>`;
+  }
+
+  function buildDirectoryCountHtml(rangeStart, rangeEnd, filteredCount, totalCount, comparableCount) {
+    const tipBtn = infoTipBtnHtml("Peer comparison eligibility", "peerEligibility");
+    if (filteredCount === 0) {
+      return `Showing 0 of ${formatInt(totalCount)} sitting MPs · ${formatInt(comparableCount)} included in peer comparisons ${tipBtn}`;
+    }
+    if (filteredCount === totalCount) {
+      return `Showing ${formatInt(rangeStart)}–${formatInt(rangeEnd)} of ${formatInt(totalCount)} sitting MPs · ${formatInt(comparableCount)} included in peer comparisons ${tipBtn}`;
+    }
+    return `Showing ${formatInt(rangeStart)}–${formatInt(rangeEnd)} of ${formatInt(filteredCount)} matching MPs (${formatInt(totalCount)} sitting · ${formatInt(comparableCount)} in peer comparisons ${tipBtn})`;
   }
 
   function getDistanceBandSlug(bandLabel) {
@@ -929,7 +941,7 @@
         <p id="profileComparisonSummary" class="profile-comparison-summary">${escapeHtml(summarySentence)}</p>
 
         <div class="profile-overview-spectrum">
-          ${renderPercentileBarHtml(mp, true)}
+          ${renderPercentileBarHtml(mp, true, true)}
         </div>
 
         <div class="constituency-context-card" aria-label="Constituency geography and electorate context">
@@ -1065,7 +1077,7 @@
                     }
                   </div>
                 </div>`
-              : `${renderPercentileBarHtml(mp, false)}
+              : `${renderPercentileBarHtml(mp, false, true)}
           ${bandExplanation ? `<p class="kpi-sub" style="margin-top: 0.55rem;">${escapeHtml(bandExplanation)}</p>` : ""}
 
           <div class="kpi-grid" style="margin-top: 1rem;">
@@ -1477,7 +1489,7 @@
     return parts.length ? `${base} | Official sources — ${parts.join(", ")}` : base;
   }
 
-  function renderPercentileBarHtml(mp, compact) {
+  function renderPercentileBarHtml(mp, compact, showHelperNote = false) {
     const isCompact = Boolean(compact);
     const comp = mp.comparison || {};
     const cat = comp.comparison_category || "Not enough data to compare";
@@ -1547,6 +1559,11 @@
           isCompact
             ? ""
             : `<div class="pct-scale-ticks"><span>0th (Min ${formatGBP(stats?.min_gbp)})</span><span>50th (Median ${formatGBP(stats?.median_gbp)})</span><span>100th (Max ${formatGBP(stats?.max_gbp)})</span></div>`
+        }
+        ${
+          showHelperNote
+            ? `<p class="kpi-sub pct-helper-note" style="margin-top: 0.35rem; margin-bottom: 0;">Compares discretionary office, accommodation, and travel claims against MPs at a similar distance from Westminster; higher figures reflect constituency and operational factors and do not by themselves indicate wrongdoing.</p>`
+            : ""
         }
       </div>
     `;
@@ -1722,6 +1739,7 @@
     getInterestCategoryBreakdown,
     INFO_TIPS,
     infoTipBtnHtml,
+    buildDirectoryCountHtml,
     getDistanceBandSlug,
     formatDateShort,
     formatMonthYear,

@@ -182,7 +182,7 @@
         <li><strong>ONS &amp; Boundary Commissions:</strong> Post-July 2024 parliamentary constituency codes, registered electorates, and land area measurements.</li>
       </ul>
       <p>
-        <strong>Update schedule &amp; verification:</strong> Upstream UK Parliament and IPSA release markers are checked automatically every day at <strong>04:00 UTC</strong>; a full refresh and deploy runs whenever official data changes (with weekly contact checks on Mondays). Before any update is published, automated checks verify all 650 Member IDs, reconcile summed IPSA claim lines to within &pound;0.01 against official annual totals, validate a 50-MP stratified pilot sample, and run unit tests.
+        <strong>Update schedule &amp; verification:</strong> Upstream UK Parliament and IPSA release markers are checked automatically every day at <strong>04:00 UTC</strong>; a full refresh and deploy runs whenever official data changes (with weekly contact checks on Mondays). Before any update is published, automated checks verify all 650 Member IDs, reconcile each MP&#39;s headline totals to within &pound;0.01 against their summed <code>individualBusinessCosts</code> IPSA claim rows, log category-level reconciliation against IPSA&#39;s separate annual <code>totalSpend</code> release, validate a 50-MP stratified pilot sample, and run unit tests.
       </p>
       <p>
         <strong>Privacy &amp; third-party requests:</strong> MPCheckUK uses <strong>no cookies, no analytics, no ads, and no trackers</strong> (including no Cloudflare Web Analytics beacon). MP portrait photos load directly from UK Parliament's servers (<code>members-api.parliament.uk</code>) and typography loads from Google Fonts (<code>fonts.googleapis.com</code>).
@@ -211,7 +211,7 @@
         </table>
       </div>
       <p class="kpi-sub" style="margin-top: 0.65rem;">
-        <strong>Note:</strong> <em>MPs in Release</em> counts every Member ID in IPSA&#39;s annual <code>totalSpend</code> file (including former, outgoing, and newly elected MPs across election cycles, which is why counts exceed 650). The <em>Diff</em> columns equal summed individual IPSA claim CSV rows minus IPSA&#39;s published <code>totalSpend</code> category totals across that full release; positive or negative variances reflect publication timing, adjustments, or rounding between the two official IPSA files.
+        <strong>Note:</strong> <em>MPs in Release</em> counts every Member ID in IPSA&#39;s annual <code>totalSpend</code> file (including former, outgoing, and newly elected MPs across election cycles, which is why counts exceed 650). While each MP&#39;s profile totals reconcile to within &pound;0.01 against their own summed <code>individualBusinessCosts</code> CSV claim rows, the <em>Diff</em> columns above compare full-release summed claim CSVs against IPSA&#39;s separate <code>totalSpend</code> category totals; positive or negative variances reflect category-mapping differences (such as uncapped or demand-led lines grouped differently between files), publication timing, credit/repayment adjustments, or rounding.
       </p>
     </section>
 

@@ -1,7 +1,7 @@
 {
-  "last_checked_at": "2026-12-24T11:04:54.165285+00:00",
-  "last_changed_at": "2026-12-24T11:04:54.165285+00:00",
-  "overall_hash": "61ddd93a6bd161813e626d14e5b03e465ae68f59dd3dab4f63824a34a503dae0",
+  "last_checked_at": "2026-12-25T11:15:11.910011+00:00",
+  "last_changed_at": "2026-12-25T11:15:11.910011+00:00",
+  "overall_hash": "7fd034afae85c88fc9ac29542a724aa495ec54f4044039146cd6c081431994ea",
   "markers": {
     "ipsa": {
       "2023-24:individual": {
@@ -64,8 +64,8 @@
     },
     "written_questions": {
       "total_results": 61449,
-      "top_id": 1970788,
-      "top_date_tabled": "2026-12-10",
+      "top_id": 1968048,
+      "top_date_tabled": "2026-12-03",
       "top_date_answered": "2026-12-24"
     },
     "committees": {

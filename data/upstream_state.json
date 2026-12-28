@@ -1,7 +1,7 @@
 {
-  "last_checked_at": "2026-12-25T11:15:11.910011+00:00",
-  "last_changed_at": "2026-12-25T11:15:11.910011+00:00",
-  "overall_hash": "7fd034afae85c88fc9ac29542a724aa495ec54f4044039146cd6c081431994ea",
+  "last_checked_at": "2026-12-28T12:40:51.962635+00:00",
+  "last_changed_at": "2026-12-28T12:40:51.962635+00:00",
+  "overall_hash": "6e31a34ef8488b3fe816ecf9c6cb87995dd1840e323a0d6308a5fbc508ca0eb2",
   "markers": {
     "ipsa": {
       "2023-24:individual": {
@@ -77,6 +77,6 @@
       "top_id": 172,
       "top_membership_start": "1987-06-11"
     },
-    "weekly_contact_bucket": ""
+    "weekly_contact_bucket": "2026-W53"
   }
 }

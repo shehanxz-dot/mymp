@@ -6,9 +6,25 @@
     <atom:link href="https://mpcheck.uk/mp/5198/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Chris Coghlan (Liberal Democrat, Dorking and Horley): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Chris Coghlan</title>
+      <link>https://members.parliament.uk/member/5198/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5198-interest-17883</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £2,400.00 — Geoff Eaton - £2,400.00 (Donation is being made in eight payments of £300)</description>
+    </item>
+    <item>
+      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Chris Coghlan</title>
+      <link>https://members.parliament.uk/member/5198/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5198-interest-17882</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £116.52 — Payment received on 30 November 2026 - £116.52 (Army Reservist pay)</description>
+    </item>
     <item>
       <title>Commons Division: Government Amendment to Opposition day debate on Defence spending (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2537</link>
@@ -232,22 +248,6 @@
       <pubDate>Fri, 21 Aug 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £3,340.00 — Philip Gosling - £3,340.00</description>
-    </item>
-    <item>
-      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Chris Coghlan</title>
-      <link>https://members.parliament.uk/member/5198/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5198-interest-16668</guid>
-      <pubDate>Fri, 31 Jul 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £883.30 — Payment received on 30 June 2026 - £883.30 (Reservist officer pay)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Chris Coghlan</title>
-      <link>https://members.parliament.uk/member/5198/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5198-interest-15442</guid>
-      <pubDate>Fri, 12 Jun 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £149.97 — Payment received on 29 May 2026 - £149.97 (Army Reserve pay)</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Chris Coghlan</title>

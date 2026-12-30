@@ -6,9 +6,49 @@
     <atom:link href="https://mpcheck.uk/mp/5219/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mike Martin (Liberal Democrat, Tunbridge Wells): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Mike Martin</title>
+      <link>https://members.parliament.uk/member/5219/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5219-interest-17910</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £2,000.00 — Stuart Alford - £2,000.00</description>
+    </item>
+    <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Mike Martin</title>
+      <link>https://members.parliament.uk/member/5219/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5219-interest-17906</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £1,500.00 — Duncan Greenland - £1,500.00</description>
+    </item>
+    <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Mike Martin</title>
+      <link>https://members.parliament.uk/member/5219/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5219-interest-17905</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £1,000.00 — Lorna Curry - £1,000.00</description>
+    </item>
+    <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Mike Martin</title>
+      <link>https://members.parliament.uk/member/5219/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5219-interest-17904</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £1,500.00 — Lorna Curry - £1,500.00</description>
+    </item>
+    <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Mike Martin</title>
+      <link>https://members.parliament.uk/member/5219/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5219-interest-17903</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £2,000.00 — Duncan Greenland - £2,000.00</description>
+    </item>
     <item>
       <title>Commons Division: Government Amendment to Opposition day debate on Defence spending (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2537</link>
@@ -108,14 +148,6 @@
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Mike Martin</title>
       <link>https://members.parliament.uk/member/5219/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5219-interest-17769</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £800.00 — Dominic Mathon - £800.00</description>
-    </item>
-    <item>
-      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Mike Martin</title>
-      <link>https://members.parliament.uk/member/5219/registeredinterests</link>
       <guid isPermaLink="false">mpcheck-5219-interest-17724</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
@@ -154,30 +186,6 @@
       <description>Declared value £1,500.00 — Yuko Hasegawa - £1,500.00</description>
     </item>
     <item>
-      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Mike Martin</title>
-      <link>https://members.parliament.uk/member/5219/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5219-interest-17675</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £1,500.00 — Antony Harris - £1,500.00</description>
-    </item>
-    <item>
-      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Mike Martin</title>
-      <link>https://members.parliament.uk/member/5219/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5219-interest-17674</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £900.00 — Antony Harris - £900.00</description>
-    </item>
-    <item>
-      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Mike Martin</title>
-      <link>https://members.parliament.uk/member/5219/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5219-interest-17618</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £786.64 — Payment received on 20 November 2026 - £786.64 (Royalties for books authored)</description>
-    </item>
-    <item>
       <title>Written Question (Department for Business, Innovation, Science and Trade): Housing: Repairs and Maintenance</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43420</link>
       <guid isPermaLink="false">mpcheck-5219-wq-1960290</guid>
@@ -200,14 +208,6 @@
       <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Home Office: To ask the Secretary of State for the Home Department, what protections or transitional arrangements are being considered for families who have lived continuously in the United Kingdom for many years and are close to meeting the ten-year qualifying period — Official answer: In A Fairer Pathway to Settlement, we have set out the new requirements that will apply under the planned pathways to settlement, including the 10-year pathway.As we have set out, the existing Long Residence route will be superseded by the new Earned Sett...</description>
-    </item>
-    <item>
-      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Mike Martin</title>
-      <link>https://members.parliament.uk/member/5219/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5219-interest-17414</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £800.00 — Dominic Mathon - £800.00</description>
     </item>
     <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Housing: Disability and Older People</title>

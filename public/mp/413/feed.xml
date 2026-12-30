@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/413/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Hilary Benn (Labour, Leeds South): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -98,6 +98,14 @@
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what financial support is being provided by the NHS to the Urology Simulation Boot Camp in Leeds. — Official answer: This information is not held centrally. As of 2026, the British Association of Urological Surgeons manages the finances of the Specialty Trainee Year 3 Urology Simulation Bootcamp. Leeds Teaching Hospitals NHS Trust facilitates the delivery of the course.</description>
     </item>
     <item>
+      <title>Written Question (Cabinet Office): Sustainable Development: Departmental Responsibilities</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/48042</link>
+      <guid isPermaLink="false">mpcheck-413-wq-1965903</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, if she will set out the Government’s approach to sustainable development and ministerial responsibility for it. — Official answer: The Government is committed to tackling climate and nature emergencies and global development challenges together, alongside promoting the economic growth needed to deliver opportunity for everyone. Responsibility for sustainable development is shared acr...</description>
+    </item>
+    <item>
       <title>Written Question (Home Office): Bloomsbury Institute: Overseas Students</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47586</link>
       <guid isPermaLink="false">mpcheck-413-wq-1965728</guid>
@@ -160,14 +168,6 @@
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what estimate she has made of the average waiting time for (a) appointments and (b) surgery for people with endometriosis in (i) Leeds and (ii) England. — Official answer: I refer the Hon Member to the answer he received on 23 November in response to Question 43103.</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Endometriosis: Leeds</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-13/43103</link>
-      <guid isPermaLink="false">mpcheck-413-wq-1959838</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what funding her Department provides to support the Leeds Endometriosis Service. — Official answer: In Leeds and elsewhere, we are committed to improving the diagnosis, treatment, and ongoing care for endometriosis, in recognition of the severe impact that the condition has on the lives and relationships of hundreds of thousands of women, as well as the...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Hilary Benn</title>

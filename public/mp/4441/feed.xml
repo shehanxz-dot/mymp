@@ -6,9 +6,25 @@
     <atom:link href="https://mpcheck.uk/mp/4441/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Sir Oliver Dowden (Conservative, Hertsmere): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Sir Oliver Dowden</title>
+      <link>https://members.parliament.uk/member/4441/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4441-interest-17856</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £21,250.00 — Payment received on 16 December 2026 - £21,250.00</description>
+    </item>
+    <item>
+      <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Sir Oliver Dowden</title>
+      <link>https://members.parliament.uk/member/4441/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4441-interest-17818</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £1,200.00 — Actia ACP Holdings Limited - £1,200.00 (An unsolicited thank you gift after speaking at an event hosted by this firm (value of this payment is an estimate))</description>
+    </item>
     <item>
       <title>Commons Division: Government Amendment to Opposition day debate on Defence spending (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2537</link>
@@ -232,22 +248,6 @@
       <pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £11,250.00 — Payment received on 23 September 2026 - £11,250.00</description>
-    </item>
-    <item>
-      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Sir Oliver Dowden</title>
-      <link>https://members.parliament.uk/member/4441/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4441-interest-16982</guid>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £15,000.00 — Payment received on 01 September 2026 - £15,000.00</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Sir Oliver Dowden</title>
-      <link>https://members.parliament.uk/member/4441/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4441-interest-16626</guid>
-      <pubDate>Tue, 28 Jul 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Patron to the Israeli Dance Institute. This is an unpaid role.</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Sir Oliver Dowden</title>

@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5111/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Martin Wrigley (Liberal Democrat, Newton Abbot): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -152,14 +152,6 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Energy Security and Net Zero: To ask the Secretary of State for Energy Security and Net Zero, what assessment her Department has made of (a) trends in the level of Smart Export Guarantee tariff rates since April 2025 and (b) the potential impact of reductions in those rates on househo — Official answer: The Department monitors Smart Export Guarantee export tariffs and is aware that some suppliers have reduced rates since April 2025. Households considering investing in renewable electricity generation will weigh the upfront cost against the savings and in...</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Martin Wrigley</title>
-      <link>https://members.parliament.uk/member/5111/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5111-interest-17735</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>I have a shareholding in a Community Interest Company that owns a pub in my constituency that is below the threshold for registration under Category 7.</description>
     </item>
     <item>
       <title>Register of Interests (Miscellaneous) — Martin Wrigley</title>

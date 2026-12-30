@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5072/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mr Andrew Snowden (Conservative, Fylde): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,14 +64,6 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: Aye. House of Commons division result: Ayes 93, Noes 14.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Work and Pensions): Young People and Work Independent Review</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52791</link>
-      <guid isPermaLink="false">mpcheck-5072-wq-1971636</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, whether he plans to implement the recommendation in paragraph 470 of the Milburn Review final report. — Official answer: Alan Milburn is right to highlight the decline in youth apprenticeships, a 40% drop over the last decade, as a significant problem. This Government has been clear for the past year that it will shift the apprenticeships programme back towards young people...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
@@ -160,6 +152,14 @@
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Home Office: To ask the Secretary of State for the Home Department, with reference to the Answer of 3 December 2026 to Question 47647 on Offenders: Foreign Nationals, whether a foreign national convicted of a particularly serious crime can be granted or retain refugee — Official answer: Section 72 of the Nationality, Immigration and Asylum Act 2002 provides that individuals convicted of a particularly serious crime are presumed to constitute a danger to the community. Under section 72(6), this presumption may be rebutted by the individua...</description>
+    </item>
+    <item>
+      <title>Written Question (Cabinet Office): Members: Correspondence</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49818</link>
+      <guid isPermaLink="false">mpcheck-5072-wq-1968407</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, if she will publish a list of government Departments by order of time taken to respond to members&apos; correspondence in this parliamentary session. — Official answer: The Cabinet Office does not collate correspondence response times by parliamentary session. However, the Cabinet Office publishes an annual report on responding to correspondence from MPs and Peers across Government, which includes departmental performanc...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Mr Andrew Snowden</title>

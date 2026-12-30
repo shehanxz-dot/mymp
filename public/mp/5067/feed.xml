@@ -6,9 +6,17 @@
     <atom:link href="https://mpcheck.uk/mp/5067/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Tony Vaughan (Labour, Folkestone and Hythe): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Tony Vaughan</title>
+      <link>https://members.parliament.uk/member/5067/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5067-interest-17909</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £4,491.90 — Payment received on 14 December 2026 - £4,491.90</description>
+    </item>
     <item>
       <title>Commons Division: Government Amendment to Opposition day debate on Defence spending (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2537</link>
@@ -240,14 +248,6 @@
       <pubDate>Tue, 09 Jun 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>International visit to China between 24 May 2026 and 29 May 2026 (To engage directly with Chinese government counterparts, improve understanding and help manage a complex bilateral relationship in the UK’s national interest.)</description>
-    </item>
-    <item>
-      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Tony Vaughan</title>
-      <link>https://members.parliament.uk/member/5067/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5067-interest-15236</guid>
-      <pubDate>Fri, 15 May 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £8,723.38 — Payment received on 29 April 2026 - £8,723.38 (All work carried out prior to 5 July 2024)</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Tony Vaughan</title>

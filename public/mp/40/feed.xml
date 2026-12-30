@@ -6,9 +6,25 @@
     <atom:link href="https://mpcheck.uk/mp/40/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Sir Bernard Jenkin (Conservative, Harwich and North Essex): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Sir Bernard Jenkin</title>
+      <link>https://members.parliament.uk/member/40/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-40-interest-17877</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £3,000.00 — Patrick Dalby - £3,000.00 (Donation to Harwich and North Essex Conservatives&apos; Fighting Fund)</description>
+    </item>
+    <item>
+      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Sir Bernard Jenkin</title>
+      <link>https://members.parliament.uk/member/40/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-40-interest-17874</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £22,000.00 — Christopher Moran - £22,000.00 (Dinner at home for party fundraiser, with security, staff support, serving staff, cooks, food and wines (value is estimaed))</description>
+    </item>
     <item>
       <title>Commons Division: Government Amendment to Opposition day debate on Defence spending (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2537</link>
@@ -240,22 +256,6 @@
       <pubDate>Tue, 21 Oct 2025 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>I am a Trustee of the Parliament Choir, which was an All Party Parliamentary Group until 2019, but is now an autonomous body under the patronage of the Speaker of the House of Commons and the Lords Speaker. The choir is open to all who work in Parliament.</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Sir Bernard Jenkin</title>
-      <link>https://members.parliament.uk/member/40/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-40-interest-3492</guid>
-      <pubDate>Mon, 11 Dec 2023 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Director and Chairman of Beach Road Water Ltd, a non-profit company limited by guarantee. This is an unpaid role.</description>
-    </item>
-    <item>
-      <title>Register of Interests (Miscellaneous) — Sir Bernard Jenkin</title>
-      <link>https://members.parliament.uk/member/40/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-40-interest-1604</guid>
-      <pubDate>Wed, 15 Dec 2021 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>A Vice President of Combat Stress, a charity offering mental health services to veterans. This is an unpaid role.</description>
     </item>
   </channel>
 </rss>

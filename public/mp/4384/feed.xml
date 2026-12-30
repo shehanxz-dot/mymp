@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4384/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mike Wood (Conservative, Kingswinford and South Staffordshire): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -82,14 +82,6 @@
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what advice has the Food Standards Agency given to food producers and retailers in Northern Ireland relating to the non-renewal by the European Union of the authorisation of smoke flavourings SF-00 — Official answer: I refer the Hon. Member to the page on the Cabinet Office website entitled “UK – EU Summit package – factsheet and mythbuster”.</description>
     </item>
     <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Manchester City FC</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53239</link>
-      <guid isPermaLink="false">mpcheck-4384-wq-1972375</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, further to the answer by the Parliamentary Under Secretary for Business, Innovation, Science and Trade of 14 December 2026, to Question HC50798, on Manchester FC, whether minutes w — Official answer: I refer the hon. Member to the answer I gave on 14th December to question 50798 (Written questions and answers - Written questions, answers and statements - UK Parliament).</description>
-    </item>
-    <item>
       <title>Written Question (Department for Business, Innovation, Science and Trade): Lord Leong</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53238</link>
       <guid isPermaLink="false">mpcheck-4384-wq-1972373</guid>
@@ -130,14 +122,6 @@
       <description>To Ministry of Justice: To ask the Secretary of State for Justice, pursuant to the Answer of 9 December 2026, to Question 48558, on Ministers: meetings, for what reason the meeting was included in his Department&apos;s transparency data in error. — Official answer: This was a party-political matter rather than Ministry of Justice business and therefore should not have been included in the transparency data. The record has been corrected accordingly.</description>
     </item>
     <item>
-      <title>Written Question (Foreign, Commonwealth and Development Office): UK Relations with EU: Treaties</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52640</link>
-      <guid isPermaLink="false">mpcheck-4384-wq-1971785</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, if he will place in the Library a copy of the full text and any associated documentation in relation to the Framework Participation Agreement for UK participation in EU civil — Official answer: The Framework Participation Agreement for UK participation in EU civilian Common Security and Defence Policy missions, together with its Explanatory Memorandum, was laid before Parliament on 8 December 2026 in accordance with the Constitutional Reform and...</description>
-    </item>
-    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-4384-vote-2530</guid>
@@ -162,12 +146,28 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Department for Education): British Council: Erasmus+ Programme</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49758</link>
-      <guid isPermaLink="false">mpcheck-4384-wq-1968547</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Cabinet Office): Prime Minister: Consultants</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52202</link>
+      <guid isPermaLink="false">mpcheck-4384-wq-1971389</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what information the British Council holds on requirements for UK applicants for Erasmus+ funding to commit to EU values as a condition of the grant agreement. — Official answer: As longstanding allies and Western democracies the UK and EU countries share many values that have long been supported cross-party. UK grant recipients must comply with the obligations relating to EU values when carrying out their projects, as set out in ...</description>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, whether external consultants have been commissioned to support the development of the Prime Minister’s Ten Year Plan. — Official answer: I refer the Hon. Member to the response of 15 December 2026 to Question 41607.</description>
+    </item>
+    <item>
+      <title>Written Question (Cabinet Office): Political Parties: Finance</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-19/36101</link>
+      <guid isPermaLink="false">mpcheck-4384-wq-1950630</guid>
+      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, with reference to the letter from the Ethics and Integrity Commission to the Prime Minister of 13 October 2026, whether she intends to adopt the recommendation that the Government task and finish team on politic — Official answer: I refer the Hon. Member to the response of 29 December 2026 to Question 31624.</description>
+    </item>
+    <item>
+      <title>Written Question (Cabinet Office): Government Departments: Disclosure of Information</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-13/34493</link>
+      <guid isPermaLink="false">mpcheck-4384-wq-1948598</guid>
+      <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, for what policy reason the Cabinet Office has ended the central publication of spend control data, and if she will publish an updated list of government transparency requirements that (a) Cabinet Office and (b) — Official answer: The Office for Value for Money, Cabinet Office and HM Treasury implemented Project RESET in April 2026. This reformed the spending control and accountability framework.Departments must continue to publish the details of all spend over £25,000, which conti...</description>
     </item>
     <item>
       <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Mike Wood</title>

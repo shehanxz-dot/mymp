@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4844/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Matt Vickers (Conservative, Stockton West): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -168,14 +168,6 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Justice: To ask the Secretary of State for Justice, how much has been paid to each education provider in young offender institutions in each financial year since 2022-23; and what financial deductions have been applied for failure to deliver the contracted hours o — Official answer: We recognise that the current standard of education in young offender institutions is unacceptable. Earlier this year, I asked Dame Rachel de Souza, the Children&apos;s Commissioner, to review education services in youth custody. I set out our response to the ...</description>
-    </item>
-    <item>
-      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Matt Vickers</title>
-      <link>https://members.parliament.uk/member/4844/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4844-interest-17748</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £540.00 — Payment received on 03 December 2026 - £540.00 (Fee for appearing on Jeremy Vine Show on Channel 5)</description>
     </item>
     <item>
       <title>Register of Interests (Employment and earnings - Ad hoc payments) — Matt Vickers</title>

@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4500/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Clive Lewis (Labour, Norwich South): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -114,20 +114,20 @@
       <description>To Department for Education: To ask the Secretary of State for Education, in cases where the 20% adjustment to provisional universal infant free school meals grants is not adequate, what support is available to schools to pay for the lunches they serve, ahead of the June reconciliati — Official answer: The expansion of eligibility for free school meals (FSM) means that some infant pupils who already receive a free lunch under the universal infant free school meals (UIFSM) scheme will now qualify under the benefits-based scheme. Schools will receive sepa...</description>
     </item>
     <item>
+      <title>Written Question (Cabinet Office): Policy</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50096</link>
+      <guid isPermaLink="false">mpcheck-4500-wq-1968911</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, what discussions her Department has had with stakeholders including business, civil society, trade unions on the proposed plan for Britain over the next 10 years, including the role of different departments and — Official answer: The government has committed to publish a plan for Britain over the next 10 years, setting a new direction for the country that is rooted in the idea of control and grounded in putting power back in the hands of people and places. As part of the developme...</description>
+    </item>
+    <item>
       <title>Written Question (Department for Business, Innovation, Science and Trade): Data Centres</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/47110</link>
       <guid isPermaLink="false">mpcheck-4500-wq-1964659</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, if he will publish a full list of any private companies, trade bodies, civil society groups and all other entities it engaged with to discuss the drafting of the National Policy St — Official answer: Prior to publication, the Government engaged with a range of stakeholders to discuss the drafting of the National Policy Statement for Data Centres (NPS). This included other government departments, arm’s-length bodies, and local government. There are no ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Data Centres: Public Consultation</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/44886</link>
-      <guid isPermaLink="false">mpcheck-4500-wq-1962093</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, whether his Department consulted private companies on the National Policy Statement for Data Centres. — Official answer: The government published the draft National Policy Statement for Data Centres for consultation on 28 October 2026. As part of the consultation process, the department is engaging developers alongside local authorities, trade bodies and environmental group...</description>
     </item>
     <item>
       <title>Register of Interests (Visits outside the UK) — Clive Lewis</title>

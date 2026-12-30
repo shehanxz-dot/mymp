@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5158/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Rupert Lowe (Restore Britain, Great Yarmouth): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -98,6 +98,14 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Cabinet Office): Cabinet Office: Written Questions</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50832</link>
+      <guid isPermaLink="false">mpcheck-5158-wq-1969810</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, when she will answer Question 39382, tabled on 29 October 2026, on Civil Servants: Dual Jobholding. — Official answer: The response to Question 39382 was issued on 23 December 2026.</description>
+    </item>
+    <item>
       <title>Written Question (Women and Equalities): Women and Equalities: Written Questions</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50829</link>
       <guid isPermaLink="false">mpcheck-5158-wq-1969807</guid>
@@ -160,14 +168,6 @@
       <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Women and Equalities: To ask the Minister for Women and Equalities, how participants were invited or recruited to respond to the Citizen Space consultation on mandatory ethnicity and disability pay gap reporting; and whether any weighting or adjustment of responses was underta — Official answer: The consultation on mandatory ethnicity and disability pay gap reporting was open to all members of the public and stakeholder organisations rather than a sample. A broad range of impacted organisations and individuals made their voices heard on the impac...</description>
-    </item>
-    <item>
-      <title>Written Question (Women and Equalities): Equal Pay: Public Consultation</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-10-13/34252</link>
-      <guid isPermaLink="false">mpcheck-5158-wq-1948357</guid>
-      <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Women and Equalities: To ask the Minister for Women and Equalities, whether respondents to the consultation on mandatory ethnicity and disability pay gap reporting were selected through a representative sampling methodology; and what assessment he has made of the potential eff — Official answer: The consultation on mandatory ethnicity and disability pay gap reporting was open to all members of the public and stakeholder organisations rather than a sample. A broad range of impacted organisations and individuals made their voices heard on the impac...</description>
     </item>
     <item>
       <title>Register of Interests (Employment and earnings - Ad hoc payments) — Rupert Lowe</title>

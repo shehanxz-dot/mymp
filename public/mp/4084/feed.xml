@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4084/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Esther McVey (Conservative, Tatton): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -138,6 +138,14 @@
       <description>To Scotland Office: To ask the Secretary of State for Scotland, what estimate he has made of the number of staff attending the office on each day of the week in (a) his Department and (b) his departmental government agencies and public bodies; and what the maximum occupancy — Official answer: The Scotland Office follows the agreed Civil Service position that 60% minimum office attendance for most staff continues to be the best balance of working for the Civil Service. Attendance statistics are not collated for individual offices. It has been t...</description>
     </item>
     <item>
+      <title>Written Question (Cabinet Office): Cabinet Office: Remote Working</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45134</link>
+      <guid isPermaLink="false">mpcheck-4084-wq-1962341</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, what estimate she has made of the number of staff attending the office on each day of the week in (a) her Department and (b) her departmental government agencies and public bodies; and what the maximum occupancy — Official answer: It has been the practice of this and successive governments not to comment, on grounds of both national security and staff safety, on the physical capacity or staffing numbers for individual buildings of the government estate.</description>
+    </item>
+    <item>
       <title>Written Question (Home Office): Home Office: Remote Working</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45120</link>
       <guid isPermaLink="false">mpcheck-4084-wq-1962327</guid>
@@ -176,14 +184,6 @@
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what estimate he has made of the number of staff attending the office on each day of the week in (a) his Department and (b) his departmental government agencies and public bodies; — Official answer: Individual daily attendance figures and the maximum occupancy capacity for each location have not been disclosed for security reasons.</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Justice): Emergency Services: Crimes of Violence</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44662</link>
-      <guid isPermaLink="false">mpcheck-4084-wq-1961735</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Justice: To ask the Secretary of State for Justice, pursuant to the Answer of 12 October 2026 to Question 29919, how many further such cases involving assaults against emergency workers have been heard and dealt with since 11 September 2026; what the outcome was i — Official answer: Between 11 September and 30 October 2026, 63 trials involving offences under the Assaults on Emergency Workers (Offences) Act 2018 were listed for hearing at the Old Bailey. Of these, 37 cases have been dealt with.The outcomes of those 37 cases were as fo...</description>
     </item>
     <item>
       <title>Register of Interests (Employment and earnings - Ad hoc payments) — Esther McVey</title>

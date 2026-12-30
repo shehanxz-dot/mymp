@@ -6,9 +6,17 @@
     <atom:link href="https://mpcheck.uk/mp/4074/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Mark Garnier (Conservative, Wyre Forest): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Register of Interests (Gifts, benefits and hospitality from UK sources) — Mark Garnier</title>
+      <link>https://members.parliament.uk/member/4074/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4074-interest-17888</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £3,995.00 — Institute of Directors - £3,995.00 (Training course on Role of Director, provided as part of the Industry and Parliament Trust scheme)</description>
+    </item>
     <item>
       <title>Commons Division: Government Amendment to Opposition day debate on Defence spending (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2537</link>
@@ -168,14 +176,6 @@
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Treasury: To ask the Chancellor of the Exchequer, what steps his Department is taking to support the UK DeFi sector. — Official answer: The Government is committed to making the UK a global hub for digital assets and recognises the importance of the financial sector in driving innovation.The Government recently legislated to create a new regulatory exemption for technical services which m...</description>
-    </item>
-    <item>
-      <title>Register of Interests (Employment and earnings) — Mark Garnier</title>
-      <link>https://members.parliament.uk/member/4074/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4074-interest-17759</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Non executive director - Global Physical Commodities</description>
     </item>
     <item>
       <title>Register of Interests (Employment and earnings) — Mark Garnier</title>

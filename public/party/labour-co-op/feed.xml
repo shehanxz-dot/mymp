@@ -6,16 +6,24 @@
     <atom:link href="https://mpcheck.uk/party/labour-co-op/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK Parliament &amp; IPSA transparency updates for sitting Labour (Co-op) MPs (43 members).</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
-      <title>Labour (Co-op) MPs — Dataset Sync (2026-12-22, IPSA 2023–27)</title>
+      <title>Labour (Co-op) MPs — Dataset Sync (2026-12-30, IPSA 2023–27)</title>
       <link>https://mpcheck.uk/?party=Labour (Co-op)</link>
-      <guid isPermaLink="false">mpcheck-party-labour-co-op-sync-2026-12-22</guid>
-      <pubDate>Tue, 22 Dec 2026 10:55:48 +0000</pubDate>
+      <guid isPermaLink="false">mpcheck-party-labour-co-op-sync-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 11:27:36 +0000</pubDate>
       <category>Dataset Sync</category>
       <description>Covers 43 sitting Labour (Co-op) MPs for IPSA period 2023–27.</description>
+    </item>
+    <item>
+      <title>Helena Dollimore (Hastings and Rye): Donations and other support (including loans) for activities as an MP</title>
+      <link>https://mpcheck.uk/mp/5192#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-labour-co-op-interest-5192-17896</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £1,500.00 — UNISON - £1,500.00 (Support towards my annual Christmas card printing and postage costs)</description>
     </item>
     <item>
       <title>Mr Douglas Alexander voted No Vote Recorded: Government Amendment to Opposition day debate on Defence spending</title>
@@ -320,14 +328,6 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Simon Lightwood (Wakefield and Rothwell) — Recorded position: No.</description>
-    </item>
-    <item>
-      <title>Florence Eshalomi voted No Vote Recorded: Government Amendment to Opposition day debate on Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2537</link>
-      <guid isPermaLink="false">mpcheck-party-labour-co-op-vote-4870-2537</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Florence Eshalomi (Vauxhall and Camberwell Green) — Recorded position: No Vote Recorded.</description>
     </item>
   </channel>
 </rss>

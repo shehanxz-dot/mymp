@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5110/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Euan Stainbank (Labour, Falkirk): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -138,22 +138,6 @@
       <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what discussions he has had with the Financial Conduct Authority and lenders on forbearance for benefit claimants who are not able to evidence their income to creditors as a result of the cyber-attack o — Official answer: The Department recognises the importance of ensuring that benefit claimants can demonstrate their income to lenders and other creditors. During the recent disruption to the Department&apos;s online services, regular Universal Credit payments continued to be ma...</description>
     </item>
     <item>
-      <title>Written Question (Home Office): Slavery: Victims</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/49213</link>
-      <guid isPermaLink="false">mpcheck-5110-wq-1967093</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what proportion of victims of modern slavery who were granted leave to remain in 2025 under s65(2)(a) of the Nationality and Borders Act 2022 were eligible under the obligations in s65(2)(b) and (c). — Official answer: The Home Office does not hold data on the proportion of victims of modern slavery who were granted leave to remain in 2025 under section 65(2)(a) of the Nationality and Borders Act 2022 who were also eligible under sections 65(2)(b) and 65(2)(c).</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Electronic Cigarettes</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48268</link>
-      <guid isPermaLink="false">mpcheck-5110-wq-1966783</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, what assessment she has made of the potential role of specialist vape retailers in supporting smokers who use local stop smoking services to switch to vaping. — Official answer: Full details of the planned consultation, including its contents and timing, will be set out in the usual way in due course.</description>
-    </item>
-    <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Electronic Cigarettes: Shops</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48260</link>
       <guid isPermaLink="false">mpcheck-5110-wq-1966775</guid>
@@ -168,6 +152,22 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, when she plans to publish the consultation on removing vape shops from Use Class E (Commercial, Business and Service uses). — Official answer: The consultation in question will be published in due course and will seek views on a proposed definition of a vape shop for the purpose of the Use Classes Order.</description>
+    </item>
+    <item>
+      <title>Written Question (Cabinet Office): Civil Servants: Workplace Pensions</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41901</link>
+      <guid isPermaLink="false">mpcheck-5110-wq-1958354</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, with reference to the oral evidence given by the Second Permanent Secretary of HM Revenue and Customs to the joint session of the Public Accounts Committee and the Public Administration and Constitutional Affair — Official answer: Ministers have been clear that Capita’s performance has fallen short of acceptable standards, which is why urgent intervention has taken place. An independent Remedial Adviser (Grant Thornton) was appointed at Capita’s expense to test and validate Capita’...</description>
+    </item>
+    <item>
+      <title>Written Question (Cabinet Office): Civil Servants: Workplace Pensions</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41900</link>
+      <guid isPermaLink="false">mpcheck-5110-wq-1958351</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, with reference to the Oral Statement of 26 October 2026 on Civil Service Pensions, column 50, whether her Department has made an assessment of the potential merits of publishing a redacted version of the report — Official answer: Ministers have been clear that Capita’s performance has fallen short of acceptable standards, which is why urgent intervention has taken place. An independent Remedial Adviser (Grant Thornton) was appointed at Capita’s expense to test and validate Capita’...</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Euan Stainbank</title>

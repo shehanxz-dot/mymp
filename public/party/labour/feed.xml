@@ -6,16 +6,88 @@
     <atom:link href="https://mpcheck.uk/party/labour/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK Parliament &amp; IPSA transparency updates for sitting Labour MPs (362 members).</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
-      <title>Labour MPs — Dataset Sync (2026-12-22, IPSA 2023–27)</title>
+      <title>Labour MPs — Dataset Sync (2026-12-30, IPSA 2023–27)</title>
       <link>https://mpcheck.uk/?party=Labour</link>
-      <guid isPermaLink="false">mpcheck-party-labour-sync-2026-12-22</guid>
-      <pubDate>Tue, 22 Dec 2026 10:55:48 +0000</pubDate>
+      <guid isPermaLink="false">mpcheck-party-labour-sync-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 11:27:36 +0000</pubDate>
       <category>Dataset Sync</category>
       <description>Covers 362 sitting Labour MPs for IPSA period 2023–27.</description>
+    </item>
+    <item>
+      <title>David Pinto-Duschinsky (Hendon): Donations and other support (including loans) for activities as an MP</title>
+      <link>https://mpcheck.uk/mp/5360#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-labour-interest-5360-17894</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £1,250.00 — Sir Trevor Chinn - £1,250.00</description>
+    </item>
+    <item>
+      <title>Leigh Ingham (Stafford): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/5290#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-labour-interest-5290-17898</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to India between 05 December 2026 and 12 December 2026 (Building interparliamentary relations with Indian Members of the Lok Sabha and Rajya Sabha, ahead of reciprocal visit planned for January 2027. The visit was jointly funded by CPAUK and GEDU.)</description>
+    </item>
+    <item>
+      <title>Steve Yemm (Mansfield): Donations and other support (including loans) for activities as an MP</title>
+      <link>https://mpcheck.uk/mp/5194#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-labour-interest-5194-17900</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £7,682.38 — The Association of the British Pharmaceutical Industry - £7,682.38 (Hosting the ABPI’s annual parliamentary reception, bringing together parliamentarians, senior figures from across industry, government and the wider health and life sciences community, to discuss the role of the sector in supporting growth, innovation and better patient outcomes)</description>
+    </item>
+    <item>
+      <title>Richard Quigley (Isle of Wight West): Gifts, benefits and hospitality from UK sources</title>
+      <link>https://mpcheck.uk/mp/5144#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-labour-interest-5144-17901</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £3,995.00 — Institute of Directors - £3,995.00 (Course at the Institute of Directors (available to all sitting MPs))</description>
+    </item>
+    <item>
+      <title>Tony Vaughan (Folkestone and Hythe): Employment and earnings - Ad hoc payments</title>
+      <link>https://mpcheck.uk/mp/5067#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-labour-interest-5067-17909</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £4,491.90 — Payment received on 14 December 2026 - £4,491.90</description>
+    </item>
+    <item>
+      <title>Mr James Frith (Bury North): Gifts, benefits and hospitality from UK sources</title>
+      <link>https://mpcheck.uk/mp/4637#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-labour-interest-4637-17890</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £362.00 — George Robinson - £362.00 (Donation to cover the charitable entry requirement for my participation in a HYROX Race for a charity. The funds were paid directly to the charity. The donor is a long-standing friend.)</description>
+    </item>
+    <item>
+      <title>Harpreet Uppal (Huddersfield): Donations and other support (including loans) for activities as an MP</title>
+      <link>https://mpcheck.uk/mp/5289#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-labour-interest-5289-17872</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £1,467.15 — Kirith Entwistle MP - £1,467.15 ((This represents 50% of a joint fundraising event which was organised by the Labour Asians Society Ltd))</description>
+    </item>
+    <item>
+      <title>David Smith (North Northumberland): Miscellaneous</title>
+      <link>https://mpcheck.uk/mp/5218#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-labour-interest-5218-17876</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Director of Blue Labour Movement Ltd. This is an unpaid role.</description>
+    </item>
+    <item>
+      <title>Luke Akehurst (North Durham): Miscellaneous</title>
+      <link>https://mpcheck.uk/mp/5112#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-labour-interest-5112-17873</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Trustee, Pelton Community Association. This is an unpaid role.</description>
     </item>
     <item>
       <title>Yuan Yang (Earley and Woodley): Gifts, benefits and hospitality from UK sources</title>
@@ -48,6 +120,14 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £2,934.31 — Labour Asians Society Ltd - £2,934.31 ((50% of this donation was passed on to another MP))</description>
+    </item>
+    <item>
+      <title>Rushanara Ali (Bethnal Green and Stepney): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/4138#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-labour-interest-4138-17864</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Qatar between 04 December 2026 and 08 December 2026 (To participate in the Doha Forum 2026 on diplomacy, dialogue and diversity, including meetings with fellow cross-party parliamentarians, and cross-party representatives of other countries and Qatari ministers.)</description>
     </item>
     <item>
       <title>Emma Reynolds (Wycombe): Gifts, benefits and hospitality from UK sources</title>
@@ -248,86 +328,6 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Terry Jermy (South West Norfolk) — Recorded position: Aye.</description>
-    </item>
-    <item>
-      <title>Terry Jermy voted No: Opposition day: Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2536</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5338-2536</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Terry Jermy (South West Norfolk) — Recorded position: No.</description>
-    </item>
-    <item>
-      <title>Olivia Bailey voted Aye: Government Amendment to Opposition day debate on Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2537</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5337-2537</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Olivia Bailey (Reading West and Mid Berkshire) — Recorded position: Aye.</description>
-    </item>
-    <item>
-      <title>Olivia Bailey voted No: Opposition day: Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2536</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5337-2536</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Olivia Bailey (Reading West and Mid Berkshire) — Recorded position: No.</description>
-    </item>
-    <item>
-      <title>Dr Allison Gardner voted Aye: Government Amendment to Opposition day debate on Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2537</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5334-2537</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Dr Allison Gardner (Stoke-on-Trent South) — Recorded position: Aye.</description>
-    </item>
-    <item>
-      <title>Dr Allison Gardner voted No: Opposition day: Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2536</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5334-2536</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Dr Allison Gardner (Stoke-on-Trent South) — Recorded position: No.</description>
-    </item>
-    <item>
-      <title>Lucy Rigby voted Aye: Government Amendment to Opposition day debate on Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2537</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5333-2537</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Lucy Rigby (Northampton North) — Recorded position: Aye.</description>
-    </item>
-    <item>
-      <title>Lucy Rigby voted No: Opposition day: Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2536</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5333-2536</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Lucy Rigby (Northampton North) — Recorded position: No.</description>
-    </item>
-    <item>
-      <title>Rosie Wrighting voted Aye: Government Amendment to Opposition day debate on Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2537</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5331-2537</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Rosie Wrighting (Kettering) — Recorded position: Aye.</description>
-    </item>
-    <item>
-      <title>Rosie Wrighting voted No: Opposition day: Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2536</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5331-2536</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Rosie Wrighting (Kettering) — Recorded position: No.</description>
-    </item>
-    <item>
-      <title>Sean Woodcock voted Aye: Government Amendment to Opposition day debate on Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2537</link>
-      <guid isPermaLink="false">mpcheck-party-labour-vote-5328-2537</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Sean Woodcock (Banbury) — Recorded position: Aye.</description>
     </item>
   </channel>
 </rss>

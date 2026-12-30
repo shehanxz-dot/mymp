@@ -6,9 +6,17 @@
     <atom:link href="https://mpcheck.uk/mp/4138/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Rushanara Ali (Labour, Bethnal Green and Stepney): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Register of Interests (Visits outside the UK) — Rushanara Ali</title>
+      <link>https://members.parliament.uk/member/4138/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4138-interest-17864</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Qatar between 04 December 2026 and 08 December 2026 (To participate in the Doha Forum 2026 on diplomacy, dialogue and diversity, including meetings with fellow cross-party parliamentarians, and cross-party representatives of other countries and Qatari ministers.)</description>
+    </item>
     <item>
       <title>Commons Division: Government Amendment to Opposition day debate on Defence spending (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2537</link>
@@ -111,7 +119,7 @@
       <guid isPermaLink="false">mpcheck-4138-wq-1950145</guid>
       <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, what assessment has his Department made of the adequacy of Capita&apos;s description on its website that it is an AI enabled business partner trusted by government.</description>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, what assessment has his Department made of the adequacy of Capita&apos;s description on its website that it is an AI enabled business partner trusted by government. — Official answer: The Cabinet Office has not made a formal assessment of Capita&apos;s website description. Promotional statements made by commercial entities do not constitute government endorsement.The government evaluates suppliers based on criteria specified in individual p...</description>
     </item>
     <item>
       <title>Written Question (Cabinet Office): Civil Servants: Workplace Pensions</title>

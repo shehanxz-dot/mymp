@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5141/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Alex Mayer (Labour, Dunstable and Leighton Buzzard): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -74,6 +74,14 @@
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what proportion of recorded fly-tipping incidents in Central Bedfordshire resulted in enforcement action in the latest year for which data is available; and how that compares with the — Official answer: This Government supports local authorities, including Central Bedfordshire, in tackling fly-tipping through enforcement powers such as fixed penalty notices and prosecutions. Defra collects data on incidents and enforcement actions, but these cannot estab...</description>
     </item>
     <item>
+      <title>Written Question (Department for Education): Special Educational Needs: Central Bedfordshire</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52962</link>
+      <guid isPermaLink="false">mpcheck-5141-wq-1972693</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Education: To ask the Secretary of State for Education, what proportion of Education, Health and Care Plans were issued within the statutory 20-week timeframe by Central Bedfordshire Council in each of the last five years. — Official answer: The department publishes figures on the number of education, health and care (EHC) plans issued within the statutory timeframe of 20 weeks, both including and excluding exemptions. The latest data covers EHC plans issued by all local authorities, and is a...</description>
+    </item>
+    <item>
       <title>Written Question (Department for Digital, Culture, Media and Sport): Mobile Phones: Dunstable and Leighton Buzzard</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52961</link>
       <guid isPermaLink="false">mpcheck-5141-wq-1972692</guid>
@@ -128,14 +136,6 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, what assessment she has made of the potential impact of the level of Russian influence in Georgia on the security of energy supplies and strategic transport corridors between — Official answer: The Government recognises Georgia&apos;s strategic importance for energy supplies and transport connectivity through the Middle Corridor, linking Europe and Asia. Through its economic influence and continued occupation of Abkhazia and South Ossetia in Georgia,...</description>
-    </item>
-    <item>
-      <title>Written Question (Home Office): Police: Communication</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52632</link>
-      <guid isPermaLink="false">mpcheck-5141-wq-1971879</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Home Office: To ask the Secretary of State for the Home Department, what proportion of police forces provide an individual as a named contactable officer for each community. — Official answer: The Home Office does not hold information on the proportion of named neighbourhood policing officers contactable by (a) phone, (b) specific email, (c) generic email. However, all neighbourhood policing teams are contactable via the contact function on www...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No)</title>

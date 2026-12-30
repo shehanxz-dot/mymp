@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5047/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for James Naish (Labour, Rushcliffe): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -66,6 +66,14 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
     </item>
     <item>
+      <title>Register of Interests (Visits outside the UK) — James Naish</title>
+      <link>https://members.parliament.uk/member/5047/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-5047-interest-17828</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Netherlands between 04 November 2026 and 06 November 2026 (Participated in the Inter-Parliamentary Alliance on China (IPAC) annual summit, held in The Hague.)</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-5047-vote-2530</guid>
@@ -122,20 +130,20 @@
       <description>To Department for Education: To ask the Secretary of State for Education, how her Department plans to monitor the implementation of its November 2026 guidance, particularly the requirement for schools to incorporate heat risks into examination contingency planning. — Official answer: The department published its updated guidance, ’Keeping children and staff safe in hot weather’, to support education settings to plan ahead, manage the risks associated with high temperatures and take appropriate action to protect children, young people ...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Antibiotics: Safety</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49841</link>
-      <guid isPermaLink="false">mpcheck-5047-wq-1968430</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, whether her Department or the MHRA has held discussions with relevant stakeholders on the formal recognition of Fluoroquinolone-Associated Disability (FQAD) in the United Kingdom. — Official answer: Further to the answer provided on 19 October in response to Question HL3915, the Medicines and Healthcare products Regulatory Agency (MHRA) uses the Medical Dictionary for Regulatory Activities (MedDRA) to code suspected adverse reactions to drugs (ARDs) ...</description>
-    </item>
-    <item>
       <title>Written Question (Department for Work and Pensions): Bereavement Support Payment</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49956</link>
       <guid isPermaLink="false">mpcheck-5047-wq-1968345</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what assessment his Department has made of the potential impact of the freezing of rates of Bereavement Support Payment since 2017 on the effectiveness of the programme. — Official answer: The Department’s 2021 evaluation of Bereavement Support Payment found high levels of satisfaction among those surveyed who were claiming Bereavement Support Payment: 97% were satisfied with their overall experience, 96% found the application process easy ...</description>
+    </item>
+    <item>
+      <title>Written Question (Cabinet Office): Public Sector: Israeli Settlements</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43395</link>
+      <guid isPermaLink="false">mpcheck-5047-wq-1960265</guid>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, how many public contracts have been awarded since 8 September 2026 to (a) companies listed in the UN Human Rights Office database of businesses involved in activities relating to Israeli settlements and (b) thei — Official answer: Information on individual procurements conducted under the Procurement Act 2023 and its predecessor legislation (including the Public Contracts Regulation 2015) can be viewed for free online using the Find a Tender service. Contracting Authorities are alr...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — James Naish</title>
@@ -248,14 +256,6 @@
       <pubDate>Thu, 03 Oct 2024 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Vice President of The Association for Decentralised Energy</description>
-    </item>
-    <item>
-      <title>Register of Interests (Land and property (within or outside the UK)) — James Naish</title>
-      <link>https://members.parliament.uk/member/5047/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-5047-interest-6013</guid>
-      <pubDate>Fri, 02 Aug 2024 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Property in London (Flat)</description>
     </item>
   </channel>
 </rss>

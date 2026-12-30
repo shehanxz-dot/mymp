@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4785/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Dr Ben Spencer (Conservative, Runnymede and Weybridge): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -98,14 +98,6 @@
       <description>To Cabinet Office: To ask the Minister for the Cabinet Office, pursuant to the Answer of 18 November 2026 to Question 43122, how many of the 50 commitments in the AI Opportunities Action Plan had been met by 1 December 2026. — Official answer: I refer the Hon. Member to the response of 18 November 2026 to Question 43122, by the AI Opportunities Action Plan&apos;s first anniversary the Government had met 38 of its 50 commitments, with the remaining 12 in progress.</description>
     </item>
     <item>
-      <title>Written Question (Cabinet Office): AI Taskforce</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52693</link>
-      <guid isPermaLink="false">mpcheck-4785-wq-1971738</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, what work the Prime Minister&apos;s AI Taskforce has completed in 2026. — Official answer: Since the Prime Minister’s AI Taskforce was established in July 2026, His Majesty’s Government has driven forward an ambitious agenda to harness artificial intelligence across national security, economic growth, and public sector transformation:National s...</description>
-    </item>
-    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-4785-vote-2530</guid>
@@ -144,6 +136,14 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Justice: To ask the Secretary of State for Justice, whether the Ministry of Justice has used any AI model developed by DeepSeek. — Official answer: The Ministry of Justice has not used any AI model developed by DeepSeek.</description>
+    </item>
+    <item>
+      <title>Written Question (Cabinet Office): Ministry of Justice: Artificial Intelligence</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49917</link>
+      <guid isPermaLink="false">mpcheck-4785-wq-1968306</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, whether the Ministry of Justice informed the Cabinet Office of its use of the Qwen AI model developed by Alibaba. — Official answer: Individual government departments are currently responsible for their own decisions on the procurement, use and governance of technology and artificial intelligence (AI) models, in line with established commercial and security frameworks.</description>
     </item>
     <item>
       <title>Written Question (Cabinet Office): Artificial Intelligence: Expenditure</title>

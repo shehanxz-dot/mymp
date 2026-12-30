@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5169/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Charlie Dewhirst (Conservative, Bridlington and The Wolds): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -90,14 +90,6 @@
       <description>To Foreign, Commonwealth and Development Office: To ask the Secretary of State for Foreign, Commonwealth and Development Affairs, pursuant to the answer of 8 December 2026, to Question 48204, on Foreign, Commonwealth and Development Office: Facilities Agreements, to the answer of 1 December 2026, to Que — Official answer: The Foreign, Commonwealth and Development Office recognises that the removal of statutory publication requirements does not remove the expectation to monitor and record facility time. While central collation for annual publication has ceased, responsibili...</description>
     </item>
     <item>
-      <title>Written Question (Treasury): Revenue and Customs: Social Media</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52525</link>
-      <guid isPermaLink="false">mpcheck-5169-wq-1971974</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, further to the HMRC newsletter entitled &quot;Edition 8: Making Tax Digital for Income Tax — software developer newsletter&quot;, published on 30 October 2026, how much HMRC is spending on social media influencers, and throug — Official answer: HMRC has spent £41,040 on social media influencer activity (excluding agency fees), as part of its Making Tax Digital for Income Tax campaign, which ran from 19 October to the end of November 2026.HMRC works with Accenture Song, as its specialist agency t...</description>
-    </item>
-    <item>
       <title>Written Question (Department for Digital, Culture, Media and Sport): Historic England: Greater Manchester</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52701</link>
       <guid isPermaLink="false">mpcheck-5169-wq-1971746</guid>
@@ -136,6 +128,14 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Work and Pensions): Skills England: Training</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51924</link>
+      <guid isPermaLink="false">mpcheck-5169-wq-1971124</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, pursuant to the answer of 8 September 2026, to Question 23913, on Department for Education: Senior Civil Servants, how many Skills England staff away days have taken place in calendar year 2026 to date; — Official answer: Skills England held two staff away days in 2026. The first took place at the Park Plaza, London at a cost of £31,500.48, covering venue hire, refreshments and audiovisual equipment. The second was held at London South Bank University, at a cost of £10,478...</description>
     </item>
     <item>
       <title>Written Question (Department for Transport): Driver and Vehicle Licensing Agency and Driver and Vehicle Standards Agency: Training</title>

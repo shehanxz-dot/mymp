@@ -6,16 +6,129 @@
     <atom:link href="https://mpcheck.uk/party/conservative/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK Parliament &amp; IPSA transparency updates for sitting Conservative MPs (118 members).</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
-      <title>Conservative MPs — Dataset Sync (2026-12-22, IPSA 2023–27)</title>
+      <title>Conservative MPs — Dataset Sync (2026-12-30, IPSA 2023–27)</title>
       <link>https://mpcheck.uk/?party=Conservative</link>
-      <guid isPermaLink="false">mpcheck-party-conservative-sync-2026-12-22</guid>
-      <pubDate>Tue, 22 Dec 2026 10:55:48 +0000</pubDate>
+      <guid isPermaLink="false">mpcheck-party-conservative-sync-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 11:27:36 +0000</pubDate>
       <category>Dataset Sync</category>
       <description>Covers 118 sitting Conservative MPs for IPSA period 2023–27.</description>
+    </item>
+    <item>
+      <title>Jack Rankin (Windsor): Donations and other support (including loans) for activities as an MP</title>
+      <link>https://mpcheck.uk/mp/5340#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-conservative-interest-5340-17897</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £10,000.00 — Trefor Williams - £10,000.00 (Support for my work as Member of Parliament for Windsor.)</description>
+    </item>
+    <item>
+      <title>Greg Smith (Mid Buckinghamshire): Donations and other support (including loans) for activities as an MP</title>
+      <link>https://mpcheck.uk/mp/4778#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-conservative-interest-4778-17911</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £2,000.00 — M &amp; M Supplies (UK) Plc - £2,000.00</description>
+    </item>
+    <item>
+      <title>Alan Mak (Havant): Employment and earnings - Ad hoc payments</title>
+      <link>https://mpcheck.uk/mp/4484#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-conservative-interest-4484-17907</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £1,093.06 — Payment received on 21 December 2026 - £1,093.06 (Advance to write book in personal time (received via literary agency Northbank Talent Management).)</description>
+    </item>
+    <item>
+      <title>Alan Mak (Havant): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/4484#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-conservative-interest-4484-17902</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Qatar between 04 December 2026 and 08 December 2026 (Conference attendance, as a member of cross-party Parliamentary delegation)</description>
+    </item>
+    <item>
+      <title>Tom Tugendhat (Tonbridge): Employment and earnings</title>
+      <link>https://mpcheck.uk/mp/4462#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-conservative-interest-4462-17870</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Writing a book - The Random House Group Limited</description>
+    </item>
+    <item>
+      <title>Tom Tugendhat (Tonbridge): Employment and earnings - Ongoing paid employment</title>
+      <link>https://mpcheck.uk/mp/4462#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-conservative-interest-4462-17869</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £5,625.00 — Agreement starting 16 December 2026 - £5,625.00</description>
+    </item>
+    <item>
+      <title>Martin Vickers (Brigg and Immingham): Visits outside the UK</title>
+      <link>https://mpcheck.uk/mp/3957#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-conservative-interest-3957-17912</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Saudi Arabia between 28 November 2026 and 01 December 2026 (To strengthen UK/Saudi relations and foster co-operation on security, trade and regional stability through discussions with ministers, members of the Shura Council. 
+Briefing from the British Ambassador.)</description>
+    </item>
+    <item>
+      <title>Sir Geoffrey Cox (Torridge and Tavistock): Employment and earnings - Ad hoc payments</title>
+      <link>https://mpcheck.uk/mp/1508#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-conservative-interest-1508-17893</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £11,050.00 — Payment received on 01 December 2026 - £11,050.00</description>
+    </item>
+    <item>
+      <title>Sir Geoffrey Cox (Torridge and Tavistock): Employment and earnings - Ad hoc payments</title>
+      <link>https://mpcheck.uk/mp/1508#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-conservative-interest-1508-17892</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £65,000.00 — Payment received on 01 December 2026 - £65,000.00</description>
+    </item>
+    <item>
+      <title>Mims Davies (East Grinstead and Uckfield): Gifts, benefits and hospitality from UK sources</title>
+      <link>https://mpcheck.uk/mp/4513#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-conservative-interest-4513-17887</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £250.00 — Spectator Magazine - £250.00 (Attended Politician of the Year Awards and hospitality was received)</description>
+    </item>
+    <item>
+      <title>Mims Davies (East Grinstead and Uckfield): Gifts, benefits and hospitality from UK sources</title>
+      <link>https://mpcheck.uk/mp/4513#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-conservative-interest-4513-17885</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £250.00 — Spectator Magazine - £250.00 (Attended the Spectator Summer Party. The value is estimated)</description>
+    </item>
+    <item>
+      <title>Mark Garnier (Wyre Forest): Gifts, benefits and hospitality from UK sources</title>
+      <link>https://mpcheck.uk/mp/4074#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-conservative-interest-4074-17888</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £3,995.00 — Institute of Directors - £3,995.00 (Training course on Role of Director, provided as part of the Industry and Parliament Trust scheme)</description>
+    </item>
+    <item>
+      <title>Sir Bernard Jenkin (Harwich and North Essex): Donations and other support (including loans) for activities as an MP</title>
+      <link>https://mpcheck.uk/mp/40#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-conservative-interest-40-17877</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £3,000.00 — Patrick Dalby - £3,000.00 (Donation to Harwich and North Essex Conservatives&apos; Fighting Fund)</description>
+    </item>
+    <item>
+      <title>Sir Bernard Jenkin (Harwich and North Essex): Donations and other support (including loans) for activities as an MP</title>
+      <link>https://mpcheck.uk/mp/40#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-conservative-interest-40-17874</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £22,000.00 — Christopher Moran - £22,000.00 (Dinner at home for party fundraiser, with security, staff support, serving staff, cooks, food and wines (value is estimaed))</description>
     </item>
     <item>
       <title>Peter Fortune (Bromley and Biggin Hill): Miscellaneous</title>
@@ -24,6 +137,22 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Director of Gigawatt, a small start up tech company, which aims to develop tech solutions. This is an unpaid role.</description>
+    </item>
+    <item>
+      <title>Sir Oliver Dowden (Hertsmere): Employment and earnings - Ad hoc payments</title>
+      <link>https://mpcheck.uk/mp/4441#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-conservative-interest-4441-17856</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £21,250.00 — Payment received on 16 December 2026 - £21,250.00</description>
+    </item>
+    <item>
+      <title>Sir Oliver Dowden (Hertsmere): Gifts, benefits and hospitality from UK sources</title>
+      <link>https://mpcheck.uk/mp/4441#sec-interests</link>
+      <guid isPermaLink="false">mpcheck-party-conservative-interest-4441-17818</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £1,200.00 — Actia ACP Holdings Limited - £1,200.00 (An unsolicited thank you gift after speaking at an event hosted by this firm (value of this payment is an estimate))</description>
     </item>
     <item>
       <title>Sir Julian Smith (Skipton and Ripon): Employment and earnings - Ad hoc payments</title>
@@ -200,134 +329,6 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Mr Peter Bedford (Mid Leicestershire) — Recorded position: No Vote Recorded.</description>
-    </item>
-    <item>
-      <title>Mr Peter Bedford voted Aye: Opposition day: Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2536</link>
-      <guid isPermaLink="false">mpcheck-party-conservative-vote-5330-2536</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Mr Peter Bedford (Mid Leicestershire) — Recorded position: Aye.</description>
-    </item>
-    <item>
-      <title>Harriet Cross voted No Vote Recorded: Government Amendment to Opposition day debate on Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2537</link>
-      <guid isPermaLink="false">mpcheck-party-conservative-vote-5311-2537</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Harriet Cross (Gordon and Buchan) — Recorded position: No Vote Recorded.</description>
-    </item>
-    <item>
-      <title>Harriet Cross voted Aye: Opposition day: Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2536</link>
-      <guid isPermaLink="false">mpcheck-party-conservative-vote-5311-2536</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Harriet Cross (Gordon and Buchan) — Recorded position: Aye.</description>
-    </item>
-    <item>
-      <title>Patrick Spencer voted No Vote Recorded: Government Amendment to Opposition day debate on Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2537</link>
-      <guid isPermaLink="false">mpcheck-party-conservative-vote-5303-2537</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Patrick Spencer (Central Suffolk and North Ipswich) — Recorded position: No Vote Recorded.</description>
-    </item>
-    <item>
-      <title>Patrick Spencer voted Aye (Teller): Opposition day: Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2536</link>
-      <guid isPermaLink="false">mpcheck-party-conservative-vote-5303-2536</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Patrick Spencer (Central Suffolk and North Ipswich) — Recorded position: Aye (Teller).</description>
-    </item>
-    <item>
-      <title>Rebecca Smith voted No Vote Recorded: Government Amendment to Opposition day debate on Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2537</link>
-      <guid isPermaLink="false">mpcheck-party-conservative-vote-5301-2537</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Rebecca Smith (South West Devon) — Recorded position: No Vote Recorded.</description>
-    </item>
-    <item>
-      <title>Rebecca Smith voted Aye (Teller): Opposition day: Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2536</link>
-      <guid isPermaLink="false">mpcheck-party-conservative-vote-5301-2536</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Rebecca Smith (South West Devon) — Recorded position: Aye (Teller).</description>
-    </item>
-    <item>
-      <title>Rebecca Paul voted No Vote Recorded: Government Amendment to Opposition day debate on Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2537</link>
-      <guid isPermaLink="false">mpcheck-party-conservative-vote-5297-2537</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Rebecca Paul (Reigate) — Recorded position: No Vote Recorded.</description>
-    </item>
-    <item>
-      <title>Rebecca Paul voted Aye: Opposition day: Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2536</link>
-      <guid isPermaLink="false">mpcheck-party-conservative-vote-5297-2536</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Rebecca Paul (Reigate) — Recorded position: Aye.</description>
-    </item>
-    <item>
-      <title>Katie Lam voted No Vote Recorded: Government Amendment to Opposition day debate on Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2537</link>
-      <guid isPermaLink="false">mpcheck-party-conservative-vote-5285-2537</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Katie Lam (Weald of Kent) — Recorded position: No Vote Recorded.</description>
-    </item>
-    <item>
-      <title>Katie Lam voted Aye: Opposition day: Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2536</link>
-      <guid isPermaLink="false">mpcheck-party-conservative-vote-5285-2536</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Katie Lam (Weald of Kent) — Recorded position: Aye.</description>
-    </item>
-    <item>
-      <title>Joe Robertson voted No Vote Recorded: Government Amendment to Opposition day debate on Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2537</link>
-      <guid isPermaLink="false">mpcheck-party-conservative-vote-5255-2537</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Joe Robertson (Isle of Wight East) — Recorded position: No Vote Recorded.</description>
-    </item>
-    <item>
-      <title>Joe Robertson voted No Vote Recorded: Opposition day: Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2536</link>
-      <guid isPermaLink="false">mpcheck-party-conservative-vote-5255-2536</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Joe Robertson (Isle of Wight East) — Recorded position: No Vote Recorded.</description>
-    </item>
-    <item>
-      <title>Aphra Brandreth voted No Vote Recorded: Government Amendment to Opposition day debate on Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2537</link>
-      <guid isPermaLink="false">mpcheck-party-conservative-vote-5241-2537</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Aphra Brandreth (Chester South and Eddisbury) — Recorded position: No Vote Recorded.</description>
-    </item>
-    <item>
-      <title>Aphra Brandreth voted Aye: Opposition day: Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2536</link>
-      <guid isPermaLink="false">mpcheck-party-conservative-vote-5241-2536</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Aphra Brandreth (Chester South and Eddisbury) — Recorded position: Aye.</description>
-    </item>
-    <item>
-      <title>Peter Fortune voted No Vote Recorded: Government Amendment to Opposition day debate on Defence spending</title>
-      <link>https://votes.parliament.uk/votes/commons/division/2537</link>
-      <guid isPermaLink="false">mpcheck-party-conservative-vote-5209-2537</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Commons Divisions</category>
-      <description>Peter Fortune (Bromley and Biggin Hill) — Recorded position: No Vote Recorded.</description>
     </item>
   </channel>
 </rss>

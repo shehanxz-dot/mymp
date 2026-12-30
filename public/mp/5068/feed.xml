@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5068/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Shivani Raja (Conservative, Leicester East): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -74,30 +74,6 @@
       <description>To Department for Education: To ask the Secretary of State for Education, what assessment her Department has made of the potential impact of covert filming through smart glasses on women and girls in educational settings. — Official answer: Schools have been expected to follow statutory ‘mobile phones in schools’ guidance since 1 September 2026 and be mobile phone-free environments by default. This includes prohibiting smart technology, such as smart glasses, and will remain the case when th...</description>
     </item>
     <item>
-      <title>Written Question (Department for Education): Schools: Wearable Technology</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52903</link>
-      <guid isPermaLink="false">mpcheck-5068-wq-1972734</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what assessment her Department has made of the potential impact of the use of smart glasses on safeguarding and privacy in schools in Leicester East constituency. — Official answer: Schools have been expected to follow statutory ‘mobile phones in schools’ guidance since 1 September 2026 and be mobile phone-free environments by default. This includes prohibiting smart technology, such as smart glasses, and will remain the case when th...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Schools: Wearable Technology</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52902</link>
-      <guid isPermaLink="false">mpcheck-5068-wq-1972733</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what steps her Department is taking to clarify school powers to restrict or confiscate smart glasses used without consent. — Official answer: Schools have been expected to follow statutory ‘mobile phones in schools’ guidance since 1 September 2026 and be mobile phone-free environments by default. This includes prohibiting smart technology, such as smart glasses, and will remain the case when th...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Education): Schools: Wearable Technology</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52901</link>
-      <guid isPermaLink="false">mpcheck-5068-wq-1972732</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Education: To ask the Secretary of State for Education, what assessment her Department has made of the potential merits of updating national guidance on mobile phones and personal devices in schools to cover smart glasses. — Official answer: Schools have been expected to follow statutory ‘mobile phones in schools’ guidance since 1 September 2026 and be mobile phone-free environments by default. This includes prohibiting smart technology, such as smart glasses, and will remain the case when th...</description>
-    </item>
-    <item>
       <title>Written Question (Department for Education): Children: Employment</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52898</link>
       <guid isPermaLink="false">mpcheck-5068-wq-1972729</guid>
@@ -138,6 +114,14 @@
       <description>To Ministry of Justice: To ask the Secretary of State for Justice, what assessment his Department has made of whether online image-based abuse disproportionately targets women and girls from different backgrounds or public roles. — Official answer: We are committed to halving violence against women and girls in a decade and to making women and girls safer in public, private and online spaces. We recognise that this abuse affects different groups in different ways, with some disproportionately impact...</description>
     </item>
     <item>
+      <title>Written Question (Department for Work and Pensions): Employment: Young People</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52355</link>
+      <guid isPermaLink="false">mpcheck-5068-wq-1972100</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what steps his Department is taking to help coordinate local employment support with further education colleges for young people at risk of leaving education without a destination. — Official answer: The Department works with local partners, including further education colleges, to provide joined-up employment and skills support and help young people progress into education, employment or training. Local Skills Improvement Plans (LSIPs) bring together...</description>
+    </item>
+    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-5068-vote-2530</guid>
@@ -162,12 +146,28 @@
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
+      <title>Written Question (Department for Work and Pensions): Small Businesses: Work Experience</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51647</link>
+      <guid isPermaLink="false">mpcheck-5068-wq-1970897</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what steps his Department is taking to encourage small and medium-sized enterprises to offer structured work experience to young people. — Official answer: The Department for Work and Pensions (DWP) works with employers, including small and medium-sized enterprises (SMEs), to encourage them to offer high-quality work experience opportunities that help young people develop practical skills, build confidence a...</description>
+    </item>
+    <item>
       <title>Written Question (Department for Education): Young People: Work Experience</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51085</link>
       <guid isPermaLink="false">mpcheck-5068-wq-1970397</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Education: To ask the Secretary of State for Education, what comparative assessment her Department has made of the effectiveness of the accessibility to early work experience by young people across different regions. — Official answer: The government’s reforms to work experience will ensure every pupil benefits from two weeks’ worth of meaningful experiences during secondary education.From September 2026, updated statutory careers guidance introduced new expectations for schools to prov...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Work and Pensions): Employment Schemes: Labour Turnover</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51079</link>
+      <guid isPermaLink="false">mpcheck-5068-wq-1970391</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what assessment his Department has made of trends in the level of job retention rates once young people complete state-funded work placements. — Official answer: The Department evaluates its employment programmes to assess how effectively they support claimants into sustained employment. The Government&apos;s Jobs Guarantee provides eligible young people with six months of paid employment, alongside tailored support to...</description>
     </item>
     <item>
       <title>Register of Interests (Visits outside the UK) — Shivani Raja</title>

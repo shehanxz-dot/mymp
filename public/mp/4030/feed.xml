@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4030/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Karl Turner (Labour, Kingston upon Hull East): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -178,12 +178,12 @@
       <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, how many meetings her Department has held with industry since July 2026. — Official answer: NHS England develops Pharmacy First clinical pathways and service specifications, drawing on clinical evidence, guidance from the National Institute for Health and Care Excellence, and advice from clinical experts. It assesses potential treatment areas wi...</description>
     </item>
     <item>
-      <title>Written Question (Department of Health and Social Care): Pharmacy: Finance</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50659</link>
-      <guid isPermaLink="false">mpcheck-4030-wq-1969428</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Written Question (Cabinet Office): Cabinet Office: Procurement</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/46988</link>
+      <guid isPermaLink="false">mpcheck-4030-wq-1964838</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, for what reason Pharmacists in England are reimbursed for issuing Pharmacy First Prescriptions and not for patient consultation. — Official answer: NHS England develops Pharmacy First clinical pathways and service specifications, drawing on clinical evidence, guidance from the National Institute for Health and Care Excellence, and advice from clinical experts. It assesses potential treatment areas wi...</description>
+      <description>To Cabinet Office: To ask the Minister for the Cabinet Office, how many companies bidding for procurement and tendering opportunities in his Department have been (a) excluded from the process and (b) requested to give an action plan due to not meeting payment performance re — Official answer: No suppliers bidding for Cabinet Office opportunities during the period have been excluded for the reasons stated.</description>
     </item>
     <item>
       <title>Register of Interests (Miscellaneous) — Karl Turner</title>
@@ -216,6 +216,14 @@
       <pubDate>Thu, 22 Jan 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £3,000.00 — Neil Hudgell Limited - £3,000.00 (Solicitors letter and King&apos;s Counsel advising Fee for a political case)</description>
+    </item>
+    <item>
+      <title>Register of Interests (Miscellaneous) — Karl Turner</title>
+      <link>https://members.parliament.uk/member/4030/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4030-interest-1264</guid>
+      <pubDate>Fri, 02 Dec 2022 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Trustee of Pelican Park Community Trust. This is an unpaid role.</description>
     </item>
   </channel>
 </rss>

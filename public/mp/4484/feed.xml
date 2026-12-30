@@ -6,9 +6,25 @@
     <atom:link href="https://mpcheck.uk/mp/4484/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Alan Mak (Conservative, Havant): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:55:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Alan Mak</title>
+      <link>https://members.parliament.uk/member/4484/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4484-interest-17907</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>Declared value £1,093.06 — Payment received on 21 December 2026 - £1,093.06 (Advance to write book in personal time (received via literary agency Northbank Talent Management).)</description>
+    </item>
+    <item>
+      <title>Register of Interests (Visits outside the UK) — Alan Mak</title>
+      <link>https://members.parliament.uk/member/4484/registeredinterests</link>
+      <guid isPermaLink="false">mpcheck-4484-interest-17902</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Declared Interests</category>
+      <description>International visit to Qatar between 04 December 2026 and 08 December 2026 (Conference attendance, as a member of cross-party Parliamentary delegation)</description>
+    </item>
     <item>
       <title>Commons Division: Government Amendment to Opposition day debate on Defence spending (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2537</link>
@@ -108,14 +124,6 @@
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Alan Mak</title>
       <link>https://members.parliament.uk/member/4484/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4484-interest-17732</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £5,000.00 — Thalexena Capital Ltd - £5,000.00</description>
-    </item>
-    <item>
-      <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Alan Mak</title>
-      <link>https://members.parliament.uk/member/4484/registeredinterests</link>
       <guid isPermaLink="false">mpcheck-4484-interest-17640</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
@@ -160,14 +168,6 @@
       <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>Declared value £5,000.00 — Chris Wood - £5,000.00</description>
-    </item>
-    <item>
-      <title>Register of Interests (Employment and earnings - Ad hoc payments) — Alan Mak</title>
-      <link>https://members.parliament.uk/member/4484/registeredinterests</link>
-      <guid isPermaLink="false">mpcheck-4484-interest-17182</guid>
-      <pubDate>Sun, 11 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Declared Interests</category>
-      <description>Declared value £2,388.96 — Payment received on 09 October 2026 - £2,388.96 (Advance for translation of book written in personal time (received via literary agency Northbank Talent Management).)</description>
     </item>
     <item>
       <title>Written Question (Treasury): Technology: Venture Capital Trusts</title>

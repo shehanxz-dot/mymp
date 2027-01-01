@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/3997/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Sir Alec Shelbrooke (Conservative, Wetherby and Easingwold): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:59:32 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Agriculture: Fires</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53405</link>
+      <guid isPermaLink="false">mpcheck-3997-wq-1972260</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, further to the Answer of 19 November 20206 to Question 39956 on Agriculture: Fires, if she will publish a list of the environmental land management scheme actions which slow or stop th — Official answer: Environmental Land Management schemes support wildfire prevention through actions including fire belts and fire and fuel breaks (see Grant finder for more details), but we have no plans to publish payment totals by action at this time. The Government has ...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye)</title>
@@ -144,14 +152,6 @@
       <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, for what reason regulations have not been made under section 31 of the Countryside and Rights of Way Act 2000 to enable the emergency exclusion or restriction of access for fire preven — Official answer: Section 25 of the Countryside and Rights of Way Act 2000 already enables relevant authorities to restrict or exclude public access to access land where exceptional weather conditions, or an exceptional change in the condition of the land, make this necess...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Environment, Food and Rural Affairs): Falcons: Exports</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-04/40928</link>
-      <guid isPermaLink="false">mpcheck-3997-wq-1956815</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of the potential financial impact of APHA delays on UK falcon breeders and their ability to meet seasonal export deadlines. — Official answer: The Animal and Plant Health Agency (APHA) monitors application volumes and service level performance to ensure the agency is effectively managing seasonal peaks of demand and export deadlines. APHA meets regularly with stakeholders in the falcon breeding ...</description>
     </item>
     <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Nature Conservation</title>

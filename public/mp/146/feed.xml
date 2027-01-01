@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/146/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Barry Gardiner (Labour, Brent West): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:59:32 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -82,6 +82,14 @@
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether she considers the Ofwat Enforcement Order issued to Thames Water in 2025 to constitute a serious breach of the company&apos;s statutory duties. — Official answer: Ofwat found Thames Water was in serious breach of its obligations under Section 94 of the Water Industry Act 1991 and the Urban Waste Water Treatment Regulations 1994. Ofwat is monitoring the delivery of the company&apos;s obligations under this Enforcement Or...</description>
     </item>
     <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): London &amp; Valley Water</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52555</link>
+      <guid isPermaLink="false">mpcheck-146-wq-1971900</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, whether Subsection 7 of Section 12A of the Water Industry Act 1991 applies to the current offer being put forward by London and Valley Water. — Official answer: The Secretary of State would be able to exercise her powers under section 12A(7) of the Water Industry act 1991 if she considered it appropriate in relation to any proposed licence modifications.</description>
+    </item>
+    <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Air Pollution</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52549</link>
       <guid isPermaLink="false">mpcheck-146-wq-1971894</guid>
@@ -152,14 +160,6 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, which stakeholders have made representations to her opposing the commencement of Section 156 of the Commonhold and Leasehold Reform Act 2002 and what reasons they provided for th — Official answer: I refer the hon. Member to the government response to questions 141-145 of the strengthening leaseholder protections over charges and services consultation: further service charge measures, which can be found on gov.uk here.</description>
-    </item>
-    <item>
-      <title>Written Question (Ministry of Housing, Communities and Local Government): Leasehold: Service Charges</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51327</link>
-      <guid isPermaLink="false">mpcheck-146-wq-1970146</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Ministry of Housing, Communities and Local Government: To ask the Secretary of State for Housing, Communities and Local Government, what assessment she has made of the extent of fraud, theft and misuse of Leaseholders&apos; funds in service charge accounts. — Official answer: I refer the hon. Member to the government response to questions 141-145 of the strengthening leaseholder protections over charges and services consultation: further service charge measures, which can be found on gov.uk here.</description>
     </item>
     <item>
       <title>Written Question (Department for Digital, Culture, Media and Sport): Cultural Heritage: Climate Change</title>

@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/4474/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Kevin Hollinrake (Conservative, Thirsk and Malton): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:59:32 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -82,14 +82,6 @@
       <description>To Treasury: To ask the Chancellor of the Exchequer, how many working days his Department took to complete the internal review of the Freedom of Information request made on 1 May 2024 relating to the Lloyds Banking Group Forward Plan; and what steps he is taking to en — Official answer: The government acquired a shareholding in Lloyds Banking Group as part of a number of interventions made as a result of the global financial crisis. The government exited the shareholding in 2017. Information relating to the shareholding is in the public ...</description>
     </item>
     <item>
-      <title>Written Question (Treasury): Lloyds Banking Group</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53167</link>
-      <guid isPermaLink="false">mpcheck-4474-wq-1972506</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Treasury: To ask the Chancellor of the Exchequer, whether his Department (a) proposed and (b) agreed any of the redactions to the European Commission decision of 18 November 2009 on the restructuring of Lloyds Banking Group, including paragraph 72. — Official answer: The government acquired a shareholding in Lloyds Banking Group as part of a number of interventions made as a result of the global financial crisis. The government exited the shareholding in 2017. Information relating to the shareholding is in the public ...</description>
-    </item>
-    <item>
       <title>Written Question (Treasury): Banks: Small Businesses</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53177</link>
       <guid isPermaLink="false">mpcheck-4474-wq-1972466</guid>
@@ -160,6 +152,14 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Declared Interests</category>
       <description>International visit to Israel between 09 November 2026 and 13 November 2026 (Fact finding political delegation)</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Water Charges</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/49155</link>
+      <guid isPermaLink="false">mpcheck-4474-wq-1967199</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the answer of 30 November 2026, to Question 45527, on Water: Meters, whether her Department&apos;s support for innovative charging approaches includes the permanent adoption of — Official answer: Since 2022, water companies have run charging trials to improve affordability and sustainability. Under Ofwat&apos;s rules, companies can innovate while ensuring charges remain fair and follow good practice. The Government welcomes companies exploring and tria...</description>
     </item>
     <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Sites of Special Scientific Interest</title>

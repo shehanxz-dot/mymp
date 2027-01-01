@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5122/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Manuela Perteghella (Liberal Democrat, Stratford-on-Avon): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:59:32 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -72,6 +72,14 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what role public access to inland waterways will have in the Access to Nature Green Paper. — Official answer: The Government is committed to improving public access to green and blue space as set out in the Environmental Improvement Plan. We are currently exploring further opportunities to progress to the access to nature outcome, including public access to inlan...</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Inland Waterways: Access</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53235</link>
+      <guid isPermaLink="false">mpcheck-5122-wq-1972367</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what assessment her Department has made of the main barriers to increasing public access to unregulated inland waterways. — Official answer: Defra continues to examine options and opportunities to progress the public access work across government and with delivery partners, including understanding existing barriers.</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (Aye (Teller))</title>
@@ -152,14 +160,6 @@
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Transport: To ask the Secretary of State for Transport, (a) what recent discussions she has had with operators of electric vehicle charging infrastructure at motorway service areas on charging tariffs; and (b) what steps she is taking to ensure consumers are protect — Official answer: A visible and effective charging network will build consumer confidence, which is vital for mass EV adoption. There are currently over 1795 (October 2026, industry data) open-access, rapid (50kW) and ultra-rapid (150kW+) charge points at motorway service ...</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Transport): Electric Vehicles: Charging Points</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41795</link>
-      <guid isPermaLink="false">mpcheck-5122-wq-1958233</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Transport: To ask the Secretary of State for Transport, what assessment she has made of the adequacy of requirements for public electric vehicle charge point operators to (a) provide advance information on charging costs; and (b) whether she plans to introduce requi — Official answer: A visible and effective charging network will build consumer confidence, which is vital for mass EV adoption. There are currently over 1795 (October 2026, industry data) open-access, rapid (50kW) and ultra-rapid (150kW+) charge points at motorway service ...</description>
     </item>
     <item>
       <title>Written Question (Ministry of Housing, Communities and Local Government): Planning Permission</title>

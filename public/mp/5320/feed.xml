@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5320/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Adrian Ramsay (Green Party, Waveney Valley): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:59:32 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Pets: Animal Breeding</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53204</link>
+      <guid isPermaLink="false">mpcheck-5320-wq-1972435</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what discussions her Department has had with the Pet Advertising Advisory Group on the forthcoming consultation on dog and cat breeding and sales; and whether her Department plans to w — Official answer: Under the SPS Agreement, Great Britain will align with EU Regulation (2026/1818) on the Welfare of Dogs and Cats and their Traceability. The Regulation contains measures relating to online advertising and breeding practices. The consultation will seek vie...</description>
     </item>
     <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
@@ -144,14 +152,6 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what consideration has been given to wildfire mitigation on arable land, in particular the introduction of firebreak margins on land adjoining residential areas. — Official answer: At the National Wildfire Summit in October, Defra announced an updated ELMs capital offer to fund the creation of fire breaks and fire ponds. We are building on this work through the development of a Wildfire Action Plan for England, which will strengthen...</description>
-    </item>
-    <item>
-      <title>Written Question (Department of Health and Social Care): Prescriptions</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48328</link>
-      <guid isPermaLink="false">mpcheck-5320-wq-1966740</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department of Health and Social Care: To ask the Secretary of State for Health and Social Care, regarding the Government&apos;s emergency resilience plans for households, what consideration has been given to extending the period of time over which prescription renewals can be ordered beyond the cu — Official answer: I refer the Hon. Member to the answer of 25 November in response to Question 45257.</description>
     </item>
     <item>
       <title>Written Question (Department for Environment, Food and Rural Affairs): Drinking Water: Lead</title>

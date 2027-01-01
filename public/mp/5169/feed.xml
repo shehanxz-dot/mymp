@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5169/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Charlie Dewhirst (Conservative, Bridlington and The Wolds): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:59:32 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -98,14 +98,6 @@
       <description>To Department for Digital, Culture, Media and Sport: To ask the Secretary of State for Digital, Culture, Media and Sport, pursuant to the answer of 19 October 2026 to Question 31949 on Historic England: Greater Manchester, if she will ask Historic England to write to provide that information on office atten — Official answer: The Department for Digital, Culture, Media and Sport asked Historic England to provide the requested information regarding its staff office attendance in Manchester. In the week commencing 7th December 2026, an average of 17.4 members of staff attended th...</description>
     </item>
     <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Medical Treatments: EU Law</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52753</link>
-      <guid isPermaLink="false">mpcheck-5169-wq-1971698</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, what assessment he has made of the potential impact of alignment with EU regulation on the ability of retailers in (a) Great Britain and (b) Northern Ireland to sell retinol creams — Official answer: The placing of cosmetic products containing Retinol above 0.3% concentration, on both EU and Northern Ireland markets has been prohibited since 1 November 2025. From 1 May 2027, products containing Retinol above a maximum 0.3% concentration should be rem...</description>
-    </item>
-    <item>
       <title>Commons Division: Highways (Financing) Bill Report: Amendment 6 (No Vote Recorded)</title>
       <link>https://votes.parliament.uk/votes/commons/division/2530</link>
       <guid isPermaLink="false">mpcheck-5169-vote-2530</guid>
@@ -128,6 +120,14 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 100, Noes 353.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Department for Environment, Food and Rural Affairs: Marketing</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52205</link>
+      <guid isPermaLink="false">mpcheck-5169-wq-1971392</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the answer of 26 November 2026 to Question 44657 on DEFRA: marketing, whether her Department holds information on which suppliers have been used to procure branded goods. — Official answer: The information requested is not held centrally and to obtain it would incur disproportionate costs.</description>
     </item>
     <item>
       <title>Written Question (Department for Work and Pensions): Skills England: Training</title>

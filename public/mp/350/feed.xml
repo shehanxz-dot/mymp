@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/350/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Sir John Hayes (Conservative, South Holland and The Deepings): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:59:32 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -122,14 +122,6 @@
       <description>Recorded position: Aye. House of Commons division result: Ayes 100, Noes 353.</description>
     </item>
     <item>
-      <title>Written Question (Department for Business, Innovation, Science and Trade): Department for Business, Innovation, Science and Trade: Artificial Intelligence</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52120</link>
-      <guid isPermaLink="false">mpcheck-350-wq-1971507</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Business, Innovation, Science and Trade: To ask the Secretary of State for Business, Innovation, Science and Trade, whether his Department permits civil servants to use AI agents. — Official answer: Yes, our vision for the Civil Service is to be a global leader in safe, AI-enabled state transformation and we need to take full advantage of what AI has to offer to deliver simpler, better, faster services to the public. However, ethical and transparent ...</description>
-    </item>
-    <item>
       <title>Written Question (Department for Digital, Culture, Media and Sport): Department for Digital, Culture, Media and Sport: Artificial Intelligence</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52119</link>
       <guid isPermaLink="false">mpcheck-350-wq-1971506</guid>
@@ -176,6 +168,14 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Transport: To ask the Secretary of State for Transport, whether her Department has created new single-sex (a) spaces or (b) facilities since 5 August 2026. — Official answer: The Department for Transport has not created any new single-sex (a) spaces or (b) facilities since 5 August 2026.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Department for Environment, Food and Rural Affairs: Social Media</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48209</link>
+      <guid isPermaLink="false">mpcheck-350-wq-1966824</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, how much her Department has spent on advertising on (a) Instagram (b) Facebook and (c) YouTube in each of the last three years. — Official answer: Defra has spent the following on the platforms over the last three complete financial years: PlatformFY23/24FY24/25FY25/26Meta£181,230£14,526.37£109,615Youtube-£3,691.89£15,000</description>
     </item>
     <item>
       <title>IPSA Business Costs Summary (2025-26) — Sir John Hayes</title>

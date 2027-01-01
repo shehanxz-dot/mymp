@@ -6,7 +6,7 @@
     <atom:link href="https://mpcheck.uk/mp/5066/feed.xml" rel="self" type="application/rss+xml" />
     <description>Official UK parliamentary transparency feed for Steve Darling (Liberal Democrat, Torbay): IPSA business costs, Register of Members&apos; Financial Interests, Commons divisions, and written questions.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:27:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:59:32 +0000</lastBuildDate>
     <copyright>Contains Parliamentary information licensed under the Open Parliament Licence v3.0 and IPSA Publication Terms.</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <item>
@@ -64,6 +64,22 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>Commons Divisions</category>
       <description>Recorded position: No Vote Recorded. House of Commons division result: Ayes 93, Noes 14.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Inland Waterways: Access</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53351</link>
+      <guid isPermaLink="false">mpcheck-5066-wq-1972282</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, what steps her Department plans to take in the first six months of 2027 to develop proposals for increasing public access to inland waterways. — Official answer: Defra continues to examine options and opportunities to progress the public access work across government and with delivery partners, including understanding existing barriers.</description>
+    </item>
+    <item>
+      <title>Written Question (Department for Environment, Food and Rural Affairs): Inland Waterways: Access</title>
+      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53350</link>
+      <guid isPermaLink="false">mpcheck-5066-wq-1972281</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Written Questions</category>
+      <description>To Department for Environment, Food and Rural Affairs: To ask the Secretary of State for Environment, Food and Rural Affairs, pursuant to the Answer of 12 October 2026 to Question 30086, what progress her Department has made in exploring the potential merits of increasing public access onto unregulated waterw — Official answer: Defra continues to examine options and opportunities to progress the public access work across government and with delivery partners, including understanding existing barriers.</description>
     </item>
     <item>
       <title>Written Question (Department of Health and Social Care): Haematology</title>
@@ -138,28 +154,12 @@
       <description>To Department for Transport: To ask the Secretary of State for Transport, what her department is doing to increase capacity on the rail corridor between Didcot and Wootton Bassett. — Official answer: Network Rail, as rail infrastructure manager, routinely assesses opportunities to enhance the capacity of the rail network as part of its forward planning, including the route between Didcot and Wootton Bassett. It is currently undertaking feasibility wor...</description>
     </item>
     <item>
-      <title>Written Question (Department for Work and Pensions): Members: Correspondence</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51255</link>
-      <guid isPermaLink="false">mpcheck-5066-wq-1970167</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, when his department will respond to the hon. Member for Torbay&apos;s correspondence from the 2nd November, with reference SD21679. — Official answer: The Child Maintenance Service is continuing to investigate the concerns raised in this case, including reviewing outstanding maintenance arrears and potential enforcement action.We issued an interim response on 10/12/26 to the hon. Member and the customer...</description>
-    </item>
-    <item>
       <title>Written Question (Department for Work and Pensions): Access to Work Programme: Staff</title>
       <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49928</link>
       <guid isPermaLink="false">mpcheck-5066-wq-1968317</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <category>Written Questions</category>
       <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what steps his Department is taking to resolve issues with Access to Work and ensure support workers are paid before Christmas. — Official answer: I refer the hon. Member to the Written Ministerial Statement on the Access to Work Backlog (UIN HCWS34) made on 19 May 2026.</description>
-    </item>
-    <item>
-      <title>Written Question (Department for Work and Pensions): Access to Work Programme: Staff</title>
-      <link>https://questions-statements.parliament.uk/written-questions/detail/2026-12-04/49927</link>
-      <guid isPermaLink="false">mpcheck-5066-wq-1968316</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Written Questions</category>
-      <description>To Department for Work and Pensions: To ask the Secretary of State for Work and Pensions, what estimate he has made of (a) the number of support workers on the Access to Work system who are currently unable to access their payments and (b) the amount of money outstanding. — Official answer: The Access to Work systems affected by the recent disruption are now back in service. The Department has made no estimate of either (a) the number of support workers currently unable to access payments or (b) the amount of money outstanding. Access to Wor...</description>
     </item>
     <item>
       <title>Register of Interests (Donations and other support (including loans) for activities as an MP) — Steve Darling</title>
